@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "f_47n_25_re_china_a884ba2e99",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_47n_25_re_china.blkx",
+  "fetchedAt": "2026-12-11T06:53:44.013Z",
+  "commitCount": 10,
+  "baselineSha": "0318335e4da73130bd924f139c22ffa22bbe0577",
+  "order": [
+    {
+      "sha": "0318335e4da73130bd924f139c22ffa22bbe0577",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/0318335e4da73130bd924f139c22ffa22bbe0577.json.gz",
+      "gzBytes": 313
+    },
+    {
+      "sha": "7fd7645764df2e5cf7b70463e09a4d5809fe5385",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/7fd7645764df2e5cf7b70463e09a4d5809fe5385.json.gz",
+      "bytes": 47123,
+      "gzBytes": 8340,
+      "sha256": "2a57cb269b4ccba392365394aa44f34f5112230a324ef42129f710f7565b43f4"
+    },
+    {
+      "sha": "e685feadbe7475d8feb113056d55df5991a8902e",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/e685feadbe7475d8feb113056d55df5991a8902e.json.gz",
+      "bytes": 47123,
+      "gzBytes": 8336,
+      "sha256": "f382ac5ddfa4e49efb1f0b6b2626011f449a3481f97b0be8c9e84805594fef20"
+    },
+    {
+      "sha": "8382c09fee22e5a32153dbc28022f93e56619364",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/8382c09fee22e5a32153dbc28022f93e56619364.json.gz",
+      "bytes": 47125,
+      "gzBytes": 8333,
+      "sha256": "4a100e17730018992cfa853dbdfb2846b249fab6b32a1a6b749f1cde1f75c083"
+    },
+    {
+      "sha": "0a718a62a9478d8bf31e6a5fed25a4f69317566a",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/0a718a62a9478d8bf31e6a5fed25a4f69317566a.json.gz",
+      "bytes": 47126,
+      "gzBytes": 8339,
+      "sha256": "1dae46780786dbe9f00c93c76583a59cb561a7ebce4b2c7c1bbfe54ed6ab0476"
+    },
+    {
+      "sha": "8e9b7a7342794f6dfab604a7925b0af9da2fcaa5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/8e9b7a7342794f6dfab604a7925b0af9da2fcaa5.json.gz",
+      "bytes": 47127,
+      "gzBytes": 8340,
+      "sha256": "8d88bcbe294c9e32317bf70ea6e5d556e87d9c6d9b6b17f349112e9a138546be"
+    },
+    {
+      "sha": "5d8adec811d8b202f5291171d85d0a953ce29529",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/5d8adec811d8b202f5291171d85d0a953ce29529.json.gz",
+      "bytes": 47128,
+      "gzBytes": 8339,
+      "sha256": "c159e86c30df153477e714f499382e862671124f3e2067178786d30cb7f8dd86"
+    },
+    {
+      "sha": "f3136787c72f7d553da0efdaa868f5296f78e573",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/f3136787c72f7d553da0efdaa868f5296f78e573.json.gz",
+      "bytes": 47758,
+      "gzBytes": 8455,
+      "sha256": "d022b63df37e1825a6a27e10d89be99d0d5a2f63e2dea71e5e47fef1f521daac"
+    },
+    {
+      "sha": "4809ab181ae19bb2ad7f24a297a3b5d810f9db68",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/4809ab181ae19bb2ad7f24a297a3b5d810f9db68.json.gz",
+      "bytes": 48426,
+      "gzBytes": 8575,
+      "sha256": "98f24ea2d0681fc79813d30aeaa8e493cc337fbc835880c92c10f11e22417583"
+    },
+    {
+      "sha": "acf7092e1bd88712e3a932bfadfd2644f26053f5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/acf7092e1bd88712e3a932bfadfd2644f26053f5.json.gz",
+      "bytes": 48802,
+      "gzBytes": 8693,
+      "sha256": "3ffd7601abd5c68cd551c33b2e8115be60553dbba97fca7993f1200d301b838d"
+    },
+    {
+      "sha": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_47n_25_re_china_a884ba2e99/12e6e3d4acbb5c4218aeb4c37e52a177e99b123f.json.gz",
+      "bytes": 50011,
+      "gzBytes": 8854,
+      "sha256": "be2bebc929166d57f800ca5880e23b069ce503703cd8ff41588a37ef219a64a3"
+    }
+  ],
+  "counts": {
+    "blobs": 11,
+    "ok": 10,
+    "missing404": 1,
+    "failed": 0
+  }
+}

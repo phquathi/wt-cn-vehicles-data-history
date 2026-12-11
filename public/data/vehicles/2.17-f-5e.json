@@ -1,0 +1,3376 @@
+{
+  "id": "2.17-f-5e",
+  "name": "F-5E",
+  "version": "2.17",
+  "updateName": "Danger Zone",
+  "date": "2022-06-15",
+  "category": "air",
+  "role": "战斗机",
+  "rank": 7,
+  "acquisition": "研发",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_17"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.17-f-5e-5ee14318.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "F-5E 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/f-5e_aidc"
+  },
+  "wiki": {
+    "unitId": "f-5e_aidc",
+    "url": "https://wiki.warthunder.com/unit/f-5e_aidc",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "␗F-5E",
+    "nation": "Aviation",
+    "rank": "VII",
+    "br": {
+      "AB": "11.3",
+      "RB": "11.0",
+      "SB": "—"
+    },
+    "role": "Fighter",
+    "research": "130,000",
+    "purchase": "720,000",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "flight-performance",
+      "title": "Flight performance",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "at 11,582 m",
+          "value": "RB 1,778 / 1,742 · AB 1,833 / 1,753 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "1,7781,7421,8331,753 km/h"
+        },
+        {
+          "group": "",
+          "label": "Rate of Climb",
+          "value": "RB 150 / 117 · AB 171.2 / 130.7 m/s",
+          "unit": "m/s",
+          "currency": "",
+          "raw": "150117171.2130.7 m/s"
+        },
+        {
+          "group": "",
+          "label": "Turn time",
+          "value": "RB 26 / 27.8 · AB 24.9 / 27.2 s",
+          "unit": "s",
+          "currency": "",
+          "raw": "2627.824.927.2 s"
+        },
+        {
+          "group": "",
+          "label": "Max altitude",
+          "value": "15,240 m",
+          "unit": "",
+          "currency": "",
+          "raw": "15,240 m"
+        },
+        {
+          "group": "",
+          "label": "Takeoff Run",
+          "value": "850 m",
+          "unit": "",
+          "currency": "",
+          "raw": "850 m"
+        }
+      ],
+      "features": [
+        "Arrestor gear",
+        "Drogue parachute"
+      ],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Landingflaps",
+              "Take-offflaps",
+              "Combatflaps",
+              "Airbrake"
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": "general-characteristics",
+      "title": "General characteristics",
+      "rows": [
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "1 person",
+          "unit": "",
+          "currency": "",
+          "raw": "1 person"
+        },
+        {
+          "group": "",
+          "label": "Engine",
+          "value": "2 x J85-GE-21A",
+          "unit": "",
+          "currency": "",
+          "raw": "2 x J85-GE-21A"
+        },
+        {
+          "group": "",
+          "label": "Length",
+          "value": "14.7 m",
+          "unit": "",
+          "currency": "",
+          "raw": "14.7 m"
+        },
+        {
+          "group": "",
+          "label": "Wingspan",
+          "value": "8.1 m",
+          "unit": "",
+          "currency": "",
+          "raw": "8.1 m"
+        },
+        {
+          "group": "",
+          "label": "Wing Loading",
+          "value": "402 kg/m²",
+          "unit": "",
+          "currency": "",
+          "raw": "402 kg/m²"
+        },
+        {
+          "group": "",
+          "label": "Base weight",
+          "value": "RB 4.95 / 5.11 · AB 4.82 / 5.08 t",
+          "unit": "t",
+          "currency": "",
+          "raw": "4.955.114.825.08 t"
+        },
+        {
+          "group": "",
+          "label": "Fuel in main tanks",
+          "value": "2 t (38m)",
+          "unit": "",
+          "currency": "",
+          "raw": "2 t (38m)"
+        },
+        {
+          "group": "",
+          "label": "Fuel in drop tanks",
+          "value": "1.38 t (26m)",
+          "unit": "",
+          "currency": "",
+          "raw": "1.38 t (26m)"
+        },
+        {
+          "group": "",
+          "label": "Max Speed Limit (IAS)",
+          "value": "1,458 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "1,458 km/h",
+          "changeIds": [
+            "c-2-35-5"
+          ]
+        },
+        {
+          "group": "",
+          "label": "Mach Number Limit",
+          "value": "1.75 M",
+          "unit": "",
+          "currency": "",
+          "raw": "1.75 M"
+        },
+        {
+          "group": "",
+          "label": "G limit",
+          "value": "≈ -5/11 G",
+          "unit": "",
+          "currency": "",
+          "raw": "≈ -5/11 G"
+        },
+        {
+          "group": "",
+          "label": "Gear Speed Limit (IAS)",
+          "value": "482 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "482 km/h",
+          "changeIds": [
+            "c-2-35-5"
+          ]
+        }
+      ],
+      "features": [
+        "Flares/Chaff",
+        "Radar",
+        "RWR",
+        "Ballistic Computer"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "offensive-armament",
+      "title": "Offensive armament",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "2 × 20 mm M39A3 cannon",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "560 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "560 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "1,698 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "1,698 shots/min"
+            },
+            {
+              "group": "",
+              "label": "One-second Burst Mass",
+              "value": "2.82 kg",
+              "unit": "",
+              "currency": "",
+              "raw": "2.82 kg"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/HEF-I/API-T/AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "38",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "10",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Universal",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/API-T/AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "38",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "10",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Air targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/HEF-I/HEF-I/API-T/AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "38",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "10",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Armored targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "API-T/AP-I/AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "38",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "10",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Stealth",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/HEF-I/HEF-I/AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "38",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "10",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ],
+      "changeIds": [
+        "c-2-37-11",
+        "c-2-41-9",
+        "c-2-41-10",
+        "c-2-45-11",
+        "c-2-45-12"
+      ]
+    },
+    {
+      "id": "suspended-armament",
+      "title": "Suspended armament",
+      "rows": [
+        {
+          "group": "",
+          "label": "Max weight",
+          "value": "7,257 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "7,257 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Maximum",
+          "value": "3,000 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "3,000 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Max. difference",
+          "value": "1,500 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "1,500 kg"
+        }
+      ],
+      "features": [],
+      "tables": [
+        {
+          "headers": [
+            [
+              {
+                "text": "Name",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Weight",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Slot",
+                "colspan": 7,
+                "rowspan": 1,
+                "header": true
+              }
+            ]
+          ],
+          "rows": [
+            [
+              {
+                "text": "AIM-9P Sidewinder air-to-air missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "76.9 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "500 lb LDGP Mk 82 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "240.9 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "500 lb Mk 82 Snakeye high-drag tail fin retarded bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "254 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "750 lb M117 cone 45 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "362.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "BLU-1 incendiary bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "401.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "19 × FFAR Mighty Mouse rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "233.7 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × Zuni Mk32 Mod 0 ATAP rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "280.3 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "AGM-65B air-to-ground missile",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "210.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "1000 lb LDGP Mk 83 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "446.8 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Drop tank (150 gal.)",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "80 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2000 lb LDGP Mk 84 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "893.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "30 mm GAU-13/A cannon",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "766.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Drop tank (150 gal.)",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "80 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ]
+          ]
+        }
+      ],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "2,934 → 4,049 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "2,934 → 4,049"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "9,162 → 12,644 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "9,162 → 12,644"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "8,871 → 12,242 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "8,871 → 12,242"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "200,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "200,000",
+          "changeIds": [
+            "c-2-19-2"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "720,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "720,000",
+          "changeIds": [
+            "c-2-19-2"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "3,200 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "3,200",
+          "changeIds": [
+            "c-2-19-2"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "1,210,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "1,210,000",
+          "changeIds": [
+            "c-2-19-2"
+          ]
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "100 / 330 / 600 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "100 / 330 / 600 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "244 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "244 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "218,600 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "218,600"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "343,200 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "343,200"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "3,000 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "3,000"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-19-2",
+      "version": "2.19",
+      "updateName": "Drone Age",
+      "date": "2022-09-14",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1414",
+      "text": "F-5E — \"AIM-9E\" modification has been revoked, RP or GE spent to research this modification will be refunded.",
+      "textZh": "F-5E — “AIM-9E”改装已被撤销，用于研究此改装的RP或GE将被退还。",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "c-2-33-5",
+      "version": "2.33",
+      "updateName": "Air Superiority",
+      "date": "2023-12-14",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1562",
+      "text": "F-5E Tiger II, AIDC F-5E — RWR type has been changed from AN/APR-36 to AN/ALR-46(V)3. Source: T.O. 1F-5E-1 F-5E/F Flight Manual. Самолеты зарубежных стран. В помощь строевым частям ВВС. Тактический истребитель F-5E (производство США). 1984",
+      "textZh": "F-5E Tiger II, AIDC F-5E — 雷达告警接收机（RWR）的型号已从AN/APR-36改为AN/ALR-46(V)3。资料来源：T.O. 1F-5E-1 F-5E/F 飞行手册。外国飞机。为空军作战部队提供帮助。F-5E 战术战斗机（美国制造）。1984 年",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-33-6",
+      "version": "2.33",
+      "updateName": "Air Superiority",
+      "date": "2023-12-14",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1562",
+      "text": "F-5E — a radar lead indicator has been added. Source: (NASA-CR-141627) NONCOOPERATIVE RENDEZVOUS RADAR SYSTEM Final Report.",
+      "textZh": "F-5E — 已添加雷达超前指示器。来源：（NASA-CR-141627）非合作交会雷达系统最终报告。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-33-9",
+      "version": "2.33",
+      "updateName": "Air Superiority",
+      "date": "2023-12-14",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1562",
+      "text": "F-4E/EJ KAI, Kurnass (all variants), F-5E/E (China), F-16 (all variants), F-14B, A-10 (all variants), AV-8B/C, Sea Harrier FRS.1, Tornado F.3/ADV, Su-17M4, Su-22M3/M4/UM3K, Su-25 (all variants), Su-39, MiG-27 (all variants), MiG-23MLD, MiG-29 (all variants), Yak-141, Mi-24P/V, Mi-35, Ka-50, Ka-52, Mi-28 (all variants), A-5C, Q-5L, J-7E, JH-7A, J-8F, J-11 — RWR, which in real life can identify friendly and enemy types of radars (NATO, Eastern Block + China), will be able to identify friendly and enemy radars by unit side in RB mode. This is implemented this way because players can use aircraft of any nation on any side.",
+      "textZh": "F-4E/EJ KAI, Kurnass (all variants), F-5E/E (China), F-16 (all variants), F-14B, A-10 (all variants), AV-8B/C, Sea Harrier FRS.1, Tornado F.3/ADV, Su-17M4, Su-22M3/M4/UM3K, Su-25 (all variants), Su-39, MiG-27 (all variants), MiG-23MLD, MiG-29 (all variants), Yak-141, Mi-24P/V, Mi-35, Ka-50, Ka-52, Mi-28 (all variants), A-5C, Q-5L, J-7E, JH-7A, J-8F, J-11 — 雷达告警接收机（RWR）在现实中可以识别友方和敌方雷达类型（北约、东欧集团+中国），在现实模式下将能够根据单位所属方识别友方和敌方雷达。之所以这样实施，是因为玩家可以在任何一方使用任何国家的飞机。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-35-5",
+      "version": "2.35",
+      "updateName": "Alpha Strike",
+      "date": "2024-03-13",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1595",
+      "text": "Automatic adjustment of the flap extension limit or automatic retraction of the flap depending on the current speed has been added to the aircraft with automatic flaps, \"floating\" type flaps and flaps with protective blow-up mechanisms. The list of these aircraft is: F8F-1, F8F-1B, P-51H-5, F-14A, F-14B, F-5E, F-16 (all variants), F-4 Phantom (all variants), AV-8A, AV-8C, AV-8B+, Harrier GR.1, Harrier GR.3, Harrier GR.7, Sea Harrier FRS.1, F-105D, A-4 (all variants), A-10A Early, A-10A Late, Mirage F1C, Mirage F1C-200, Lightning F.6, Lightning F.53, F-84F, F2H-2, MiG-21 (all variants), MiG-23 (all variants), MiG-27 (all variants), MiG-29 (all variants), J-7 (all variants), Typhoon Mk.1, F4F-3/4/Martlet, F6F (all variants), F4U (all variants), F2G-1, N1K1/2, J7W1, A7M (all variants), J6K1, Douglas AD-2/4, A-1H",
+      "textZh": "对于配备自动襟翼、“浮动”式襟翼和带保护性吹气机构的襟翼的飞机，已增加了根据当前速度自动调整襟翼伸展限制或自动收回襟翼的功能。 这些飞机的清单如下：F8F-1、F8F-1B、P-51H-5、F-14A、F-14B、F-5E、F-16（所有改型）、F-4“鬼怪”（所有改型）、AV-8A、AV-8C、AV-8B+、“鹞”GR.1、“鹞”GR.3、“鹞”GR.7、“海鹞”FRS.1、F-105D、A-4（所有型号）、A-10A早期型、A-10A晚期型、幻影F1C、幻影F1C-200、闪电F.6、闪电F.53、F-84F、F2H-2、米格-21（所有型号）、米格-23（所有型号）、米格-27（所有型号）、 米格-29（所有型号）、歼-7（所有型号）、台风 Mk.1、F4F-3/4/马特莱特、F6F（所有型号）、F4U（所有型号）、F2G-1、N1K1/2、J7W1、A7M（所有型号）、J6K1、道格拉斯 AD-2/4、A-1H",
+      "tags": [
+        "mobility"
+      ]
+    },
+    {
+      "id": "c-2-37-11",
+      "version": "2.37",
+      "updateName": "Seek & Destroy",
+      "date": "2024-06-19",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1626",
+      "text": "F-4E, F-4EJ, F-4EJ ADTW, F-4EJ Kai, F-4F (Germany), F-4J, Phantom FGR.2, Phantom FG.1, Kurnass, F-5E (all variants), F-20 — some countermeasure pods have been replaced with the large caliber countermeasure pods.",
+      "textZh": "F-4E, F-4EJ, F-4EJ ADTW, F-4EJ Kai, F-4F (Germany), F-4J, Phantom FGR.2, Phantom FG.1, Kurnass, F-5E (all variants), F-20 — 一些对抗吊舱已被大口径对抗吊舱所取代。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-39-8",
+      "version": "2.39",
+      "updateName": "Dance of Dragons",
+      "date": "2024-09-10",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1660",
+      "text": "F-5E (all variants) — the incorrect position of the left stabilizer has been fixed. (Report).",
+      "textZh": "F-5E (all variants) — 左侧稳定器的位置不正确问题已得到修复。（报告）。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-41-7",
+      "version": "2.41",
+      "updateName": "Firebirds",
+      "date": "2024-11-19",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1679",
+      "text": "MiG-21SMT/MF/bis (all variants), MiG-23 (all variants), MiG-29 (9-12 (all variants))/(9-13), Su-17M2/M3/M4, Su-22M4, Su-24M, Su-25 (all variants), Su-27, F-5E (all variants), F-20A, A-7D/K, F-14 (all variants), F-15 (all variants), F-16 (all variants), A-10 (all variants), Mirage 3E/5BA, J-7D, AJ37, Harrier GR.3, Sea Harrier FRS.1, AV-8B (all variants), F-4EJ Kai Phantom II — authentic cockpit RWR lights have been added. The text under the lights may differ from the text on the RWR indicator in the interface. There will also be no indication in the cockpit of radars that the RWR was unable to detect in real life.",
+      "textZh": "MiG-21SMT/MF/bis (all variants), MiG-23 (all variants), MiG-29 (9-12 (all variants))/(9-13), Su-17M2/M3/M4, Su-22M4, Su-24M, Su-25 (all variants), Su-27, F-5E (all variants), F-20A, A-7D/K, F-14 (all variants), F-15 (all variants), F-16 (all variants), A-10 (all variants), Mirage 3E/5BA, J-7D, AJ37, Harrier GR.3, Sea Harrier FRS.1, AV-8B (all variants), F-4EJ Kai Phantom II — 已添加真实的驾驶舱雷达告警指示灯。灯下的文字可能与界面中RWR指示灯上的文字不同。对于现实中RWR无法探测到的雷达，驾驶舱中也不会有任何指示。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-41-8",
+      "version": "2.41",
+      "updateName": "Firebirds",
+      "date": "2024-11-19",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1679",
+      "text": "A-4E (all variants), A-6E, A-4H/N, A-7D/E, A-10 (all variants), F-16 (all variants), F-15 (all variants), F-14 (all variants), F-5E (all variants), F-105D, Mirage 2000 (all variants), Tornado F3/ADV, F-4EJ Kai, F-4E Kurnass, Harrier GR.7, Sea Harrier FRS.1, AV-8B (all variants), F-20A, Kfir Canard, AMX (all variants), AH-64 (all variants), AH-1W/Z (all variants), OH-58 (all variants), AH-60 (Israel), A-129 (all variants) , BO 105 PAH-1 (all variants), AHS, Rooivalk — authentic RWR displays have been in the cockpit. Threat markers and their status indicators (locked on, launch, new threat, etc) may differ from how they are displayed on the RWR indicator in the interface. There will also be no indication in the cockpit about the radars, which the RWR was unable to detect in real life.",
+      "textZh": "A-4E (all variants), A-6E, A-4H/N, A-7D/E, A-10 (all variants), F-16 (all variants), F-15 (all variants), F-14 (all variants), F-5E (all variants), F-105D, Mirage 2000 (all variants), Tornado F3/ADV, F-4EJ Kai, F-4E Kurnass, Harrier GR.7, Sea Harrier FRS.1, AV-8B (all variants), F-20A, Kfir Canard, AMX (all variants), AH-64 (all variants), AH-1W/Z (all variants), OH-58 (all variants), AH-60 (Israel), A-129 (all variants) , BO 105 PAH-1 (all variants), AHS, Rooivalk — 驾驶舱中已安装真实的雷达告警接收器（RWR）显示器。威胁标记及其状态指示（锁定、发射、新威胁等）可能与界面中RWR指示器上的显示方式有所不同。对于雷达预警接收器在现实中无法探测到的雷达，驾驶舱中也不会有任何指示。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-41-9",
+      "version": "2.41",
+      "updateName": "Firebirds",
+      "date": "2024-11-19",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1679",
+      "text": "The threat identification capabilities of the following RWRs have been changed: ARI 18228/10 on the Buccaneer S.2B — the ability to identify specific radar models has been added. AN/APR-25/27/32/36 — radar type indication on the screen in accordance with frequency ranges E, G and I has been added. Examples of affected aircraft: F-4C, F-4J (UK), F-104, F-8, F-105, A-4. AN/ALR-56 (all variants)/67/68 (all variants)/69 — artillery SPAAs are now identified as anti-aircraft artillery, without identifying specific models. The SAMs are identified as before. Pulse radars of fighters other than the F-4, F-5, MiG-21 and MiG-23 are identified as pulse radars, without identification of specific models. Pulse-Doppler fighter radars are identified as before. JA37/AJ37 radar is recognized as the F-16. J-7, J-8 radars are recognized as the MiG-21. Examples of affected aircraft: F-14B, F-16 (all variants), AV-8B (all variants), F-15 (all variants). AN/APR-39 (all variants) — fighter radars are not identified as specific models anymore. ZSU-23-4 is identified as a specific model. NATO air defense systems, such as Roland, ItO 90M (Crotale), etc can no longer be identified as a specific model. Examples of affected aircraft: AH-64A, AH-1Z, A-129. Source: AN/APR-39A(V)1 RADAR SIGNAL DETECTING SET. US FORCES, KOREA 18-29 MAY 1998. AN/ALR-46 (all variants) — fighter radars and missile radars are identified as pulse and pulse-Doppler, without identifying specific models. Artillery SPAAs are now identified as anti-aircraft artillery, without identifying specific models. Examples of affected aircraft: F-4E, F-5E, A-7D/K.",
+      "textZh": "The threat identification capabilities of the following RWRs have been changed: ARI 18228/10 on the Buccaneer S.2B — the ability to identify specific radar models has been added. AN/APR-25/27/32/36 — radar type indication on the screen in accordance with frequency ranges E, G and I has been added. Examples of affected aircraft: F-4C, F-4J (UK), F-104, F-8, F-105, A-4. AN/ALR-56 (all variants)/67/68 (all variants)/69 — artillery SPAAs are now identified as anti-aircraft artillery, without identifying specific models. The SAMs are identified as before. Pulse radars of fighters other than the F-4, F-5, MiG-21 and MiG-23 are identified as pulse radars, without identification of specific models. Pulse-Doppler fighter radars are identified as before. JA37/AJ37 radar is recognized as the F-16. J-7, J-8 radars are recognized as the MiG-21. Examples of affected aircraft: F-14B, F-16 (all variants), AV-8B (all variants), F-15 (all variants). AN/APR-39 (all variants) — fighter radars are not identified as specific models anymore. ZSU-23-4 is identified as a specific model. NATO air defense systems, such as Roland, ItO 90M (Crotale), etc can no longer be identified as a specific model. Examples of affected aircraft: AH-64A, AH-1Z, A-129. Source: AN/APR-39A(V)1 RADAR SIGNAL DETECTING SET. US FORCES, KOREA 18-29 MAY 1998. AN/ALR-46 (all variants) — 战斗机雷达和导弹雷达被归类为脉冲雷达和脉冲多普勒雷达，未指明具体型号。自行高炮现被归类为高射炮，未指明具体型号。受影响的飞机示例：F-4E、F-5E、A-7D/K。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-41-10",
+      "version": "2.41",
+      "updateName": "Firebirds",
+      "date": "2024-11-19",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1679",
+      "text": "AN/ALR-46 (all variants) — fighter radars and missile radars are identified as pulse and pulse-Doppler, without identifying specific models. Artillery SPAAs are now identified as anti-aircraft artillery, without identifying specific models. Examples of affected aircraft: F-4E, F-5E, A-7D/K.",
+      "textZh": "AN/ALR-46 (all variants) — 战斗机雷达和导弹雷达被归类为脉冲雷达和脉冲多普勒雷达，未指明具体型号。自行高炮现被归类为高射炮，未指明具体型号。受影响的飞机示例：F-4E、F-5E、A-7D/K。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-45-8",
+      "version": "2.45",
+      "updateName": "Hornet's Sting",
+      "date": "2025-03-18",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1716",
+      "text": "F-5E — CCIP for the guns has been removed. Sources: T.O. 1F-5E-1 (1978); T.O. 1F-5E-1 (1984); T.O. 1F-5E-34-1-1 (1980).",
+      "textZh": "F-5E — 机炮的CCIP已被移除。资料来源：T.O. 1F-5E-1 (1978)；T.O. 1F-5E-1 (1984)；T.O. 1F-5E-34-1-1 (1980)。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-45-11",
+      "version": "2.45",
+      "updateName": "Hornet's Sting",
+      "date": "2025-03-18",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1716",
+      "text": "F-5E — in the modifications window, the following changes have been made: \"Flares/Chaff\" has been moved from tier II to tier I. The connection between the \"AIM-9J\" and \"Flares/Chaff\" modifications has been removed. \"G-suit\" has been moved from tier III to tier II.",
+      "textZh": "F-5E — 在改装窗口中，进行了以下更改：“曳光弹/箔条”已从二级移至一级。“AIM-9J”与“曳光弹/箔条”改装之间的关联已移除。“抗荷服”已从III级移至II级。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-45-12",
+      "version": "2.45",
+      "updateName": "Hornet's Sting",
+      "date": "2025-03-18",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1716",
+      "text": "F-5E (China), F-5E FCU — in the modifications window, the following changes have been made: \"Flares/Chaff\" has been moved from tier II to tier I. \"G-suit\" has been moved from tier III to tier II.",
+      "textZh": "F-5E (China), F-5E FCU — 在“改装”窗口中，进行了以下更改：“箔条/曳光弹”已从II级移至I级。“抗荷服”已从III级移至II级。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-51-1",
+      "version": "2.51",
+      "updateName": "Spearhead",
+      "date": "2025-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1797",
+      "text": "A new rank for reconnaissance aircraft has been added, and the previous ranks have been changed so that aircraft from all nations are roughly equal at each battle rank: China: #6: IL-28 -> Q-5 early #7: F-104A -> JH-7A France: #4: PB4Y-2 -> AD-4 #6: Etendard IVM -> Super Etendard #7: Mirage IIIC USSR: #6: IL-28 -> Yak-38M #7: Su-7B -> Su-24M Great Britain: #7: Lightning F.6 -> Tornado GR.4 Germany: #7: F-104G -> F-5E Italy: #5: P.108B serie 2 -> F-84G #7: F-104S -> Tornado IDS Japan: #6: T-2 -> AV-8S #7: F-1 -> F-5T",
+      "textZh": "新增了一个侦察机等级，并对之前的等级进行了调整，以便所有国家的飞机在每个战斗等级上大致相当：中国：#6：伊尔-28 -> Q-5早期型#7：F-104A -> JH-7A法国：#4：PB4Y-2 -> AD-4 #6：鹞式IVM -> 超级鹞式#7：幻影IIIC苏联：#6：伊尔-28 -> Yak-38M #7：苏-7B -> 苏-24M英国：#7：闪电F.6 -> 旋风GR.4德国：#7：F-104G -> F-5E 意大利：#5：P.108B系列2 -> F-84G #7：F-104S -> 狂风IDS日本：#6：T-2 -> AV-8S #7：F-1 -> F-5T",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-51-2",
+      "version": "2.51",
+      "updateName": "Spearhead",
+      "date": "2025-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1797",
+      "text": "The selection of attack aircraft for the Battle Rating of 10.7+ has been changed to better match the aircraft for different nations: USA: F-104C -> F-5E USSR: Su-7B -> Su-24M Germany: F-104G -> Su-22M4 Italy: F-104S -> Tornado IDS Japan: F-104S -> F-5T",
+      "textZh": "已更改战斗等级为10.7+的攻击机选择，以更好地匹配不同国家的飞机：美国：F-104C -> F-5E苏联：苏-7B -> 苏-24M德国：F-104G -> 苏-22M4意大利：F-104S -> 狂风IDS日本：F-104S -> F-5T",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-59-13",
+      "version": "2.59",
+      "updateName": "Sky Odyssey",
+      "date": "2026-09-16",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1894",
+      "text": "A129 (all variants), A-6E TRAM, A-7 (all variants), AH Mk.1 Apache, AH Mk.2 Apache, AH-1W (all variants), AH-1Z, AH-60, AH-64 (all variants), AH-6M, AJ37, AW159 HMA.2, B-52H, Buccaneer (all variants), EC-665 Tiger (all variants), F-1, F-14A (all variants), F-16A (all variants), F-20A, F-4E Phantom II (all variants), F-4F Phantom II (all variants), F-4J Phantom II (all variants), F-4S Phantom II, F-5E FCU, F-5T SCU, F-5TH TCU, H145M, Harrier GR.1, Harrier GR.3, Jaguar (all variants), Ka-50, Ka-52, Kfir (all variants), Kurnass, Kurnass 2000, MH-60L DAP, Mi-28 (all variants), Mi-35 (all variants), Mi-8AMTSh (all variants), MiG-21 2000, MiG-21 Bison, MiG-23BN, MiG-23ML, MiG-23MLA, MiG-23MLD, MiG-27 (all variants), MiG-29 (all variants), Mirage 2000C (all variants), Mirage F1C-200, Mirage F1CT, OH-58D (all variants), Phantom FG.1, Phantom FGR.2, RAH-66, Rooivalk Mk1F CSH, Sea Harrier FA 2, Sea Harrier FRS.1, Sea Harrier FRS.1 (e), Su-17M4, Su-22 (all variants), Su-25BM, Su-25T, Superhind, Tornado ADV, Tornado F.3, Tu-95M, YAH-64, Yak-130, Yak-141, Z-10 (all variants), Z-19 (all variants), Z-9WA — aiming point mechanic for aircraft and helicopters whose real-world counterparts feature a targeting-navigation system or INS/GPS capable of storing waypoints and target points has been added for the following aircraft.",
+      "textZh": "A129 (all variants), A-6E TRAM, A-7 (all variants), AH Mk.1 Apache, AH Mk.2 Apache, AH-1W (all variants), AH-1Z, AH-60, AH-64 (all variants), AH-6M, AJ37, AW159 HMA.2, B-52H, Buccaneer (all variants), EC-665 Tiger (all variants), F-1, F-14A (all variants), F-16A (all variants), F-20A, F-4E Phantom II (all variants), F-4F Phantom II (all variants), F-4J Phantom II (all variants), F-4S Phantom II, F-5E FCU, F-5T SCU, F-5TH TCU, H145M, Harrier GR.1, Harrier GR.3, Jaguar (all variants), Ka-50, Ka-52, Kfir (all variants), Kurnass, Kurnass 2000, MH-60L DAP, Mi-28 (all variants), Mi-35 (all variants), Mi-8AMTSh (all variants), MiG-21 2000, MiG-21 Bison, MiG-23BN, MiG-23ML, MiG-23MLA, MiG-23MLD, MiG-27 (all variants), MiG-29 (all variants), Mirage 2000C (all variants), Mirage F1C-200, Mirage F1CT, OH-58D (all variants), Phantom FG.1, Phantom FGR.2, RAH-66, Rooivalk Mk1F CSH, Sea Harrier FA 2, Sea Harrier FRS.1, Sea Harrier FRS.1 (e), Su-17M4, Su-22 (all variants), Su-25BM, Su-25T, Superhind, Tornado ADV, Tornado F.3, Tu-95M, YAH-64, Yak-130, Yak-141, Z-10 (all variants), Z-19 (all variants), Z-9WA — 对于其现实版配备了瞄准导航系统或能够存储航点和目标点的 INS/GPS 的飞机和直升机，已为其添加了瞄准点机制。",
+      "tags": [
+        "other"
+      ]
+    }
+  ],
+  "otherChangeIds": [
+    "c-2-33-5",
+    "c-2-33-6",
+    "c-2-33-9",
+    "c-2-39-8",
+    "c-2-41-7",
+    "c-2-41-8",
+    "c-2-45-8",
+    "c-2-51-1",
+    "c-2-51-2",
+    "c-2-59-13"
+  ],
+  "generatedAt": "2026-12-11T05:22:17.662Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.118Z",
+    "official": {
+      "timelineDate": "2022-06-15",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2022-06-15",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2022-06-15",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "f-5e_aidc",
+        "versionCount": 12,
+        "firstVersion": "2.27.2.59",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": true,
+        "path": "flightmodels/f-5e_aidc.blkx",
+        "snapshotCount": 7,
+        "firstCommitDate": "2022-09-08T09:20:37Z",
+        "lastCommitDate": "2023-06-26T14:57:09Z",
+        "firstGameVersion": "2.17.0.187",
+        "lastGameVersion": "2.27.0.61",
+        "covers217": true,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": true
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": true
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": true
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": true,
+          "datamine": true
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.21",
+        "2.23",
+        "2.37",
+        "2.41",
+        "2.47",
+        "2.49",
+        "2.51",
+        "2.59"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b",
+        "commitDate": "2022-09-08T09:20:37Z",
+        "commitMessage": "2.17.0.187",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b/aces.vromfs.bin_u/gamedata/flightmodels/f-5e_aidc.blkx",
+        "gameVersion": "2.17.0.187",
+        "gameVersionSource": "commit-message",
+        "path": "flightmodels/f-5e_aidc.blkx",
+        "major": "2.17",
+        "officialUpdateDate": "2022-06-15",
+        "officialUpdateName": "Danger Zone",
+        "fields": {
+          "mass": null,
+          "maxFwdSpeed": null,
+          "maxRevSpeed": null,
+          "maxAccel": null,
+          "maxDecel": null,
+          "maxAngSpeed": null,
+          "balanceMaxSpeed": 240.27,
+          "balanceClimbSpeed": 20,
+          "balanceTurnTime": 28.1492,
+          "balanceAccSpd": 4.03451,
+          "maxloadMass": 7257,
+          "weaponSlotCount": 8,
+          "weaponCount": 1,
+          "firstWeaponBullets": null,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": null,
+          "firstWeaponSpeedPitch": null,
+          "hullArmorMax": null,
+          "turretArmorMax": null,
+          "hullArmorParts": 0,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "4cabc88b2796ba04a7384804d320da1854ef1bbf",
+        "commitDate": "2022-09-07T16:30:59Z",
+        "commitMessage": "2.18.0.25",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/4cabc88b2796ba04a7384804d320da1854ef1bbf",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/4cabc88b2796ba04a7384804d320da1854ef1bbf/aces.vromfs.bin_u/gamedata/flightmodels/f-5e_aidc.blkx",
+        "gameVersion": "2.18.0.25",
+        "gameVersionSource": "commit-message",
+        "path": "flightmodels/f-5e_aidc.blkx",
+        "major": "2.18",
+        "officialUpdateDate": null,
+        "officialUpdateName": null,
+        "fields": {
+          "mass": null,
+          "maxFwdSpeed": null,
+          "maxRevSpeed": null,
+          "maxAccel": null,
+          "maxDecel": null,
+          "maxAngSpeed": null,
+          "balanceMaxSpeed": 240.27,
+          "balanceClimbSpeed": 20,
+          "balanceTurnTime": 28.1492,
+          "balanceAccSpd": 4.03451,
+          "maxloadMass": 7257,
+          "weaponSlotCount": 8,
+          "weaponCount": 1,
+          "firstWeaponBullets": null,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": null,
+          "firstWeaponSpeedPitch": null,
+          "hullArmorMax": null,
+          "turretArmorMax": null,
+          "hullArmorParts": 0,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "1e9cacf9002f2b8081259de792ae5fa63a531dd6",
+        "commitDate": "2022-09-14T09:46:05Z",
+        "commitMessage": "2.19.0.13",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/1e9cacf9002f2b8081259de792ae5fa63a531dd6",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1e9cacf9002f2b8081259de792ae5fa63a531dd6/aces.vromfs.bin_u/gamedata/flightmodels/f-5e_aidc.blkx",
+        "gameVersion": "2.19.0.13",
+        "gameVersionSource": "commit-message",
+        "path": "flightmodels/f-5e_aidc.blkx",
+        "major": "2.19",
+        "officialUpdateDate": "2022-09-14",
+        "officialUpdateName": "Drone Age",
+        "fields": {
+          "mass": null,
+          "maxFwdSpeed": null,
+          "maxRevSpeed": null,
+          "maxAccel": null,
+          "maxDecel": null,
+          "maxAngSpeed": null,
+          "balanceMaxSpeed": 240.27,
+          "balanceClimbSpeed": 20,
+          "balanceTurnTime": 28.1492,
+          "balanceAccSpd": 4.03451,
+          "maxloadMass": 7257,
+          "weaponSlotCount": 8,
+          "weaponCount": 1,
+          "firstWeaponBullets": null,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": null,
+          "firstWeaponSpeedPitch": null,
+          "hullArmorMax": null,
+          "turretArmorMax": null,
+          "hullArmorParts": 0,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "eedf412bc9929920b3ffa9450045007319aa3fbe",
+        "commitDate": "2022-12-09T17:35:57Z",
+        "commitMessage": "2.22.0.14",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/eedf412bc9929920b3ffa9450045007319aa3fbe",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/eedf412bc9929920b3ffa9450045007319aa3fbe/aces.vromfs.bin_u/gamedata/flightmodels/f-5e_aidc.blkx",
+        "gameVersion": "2.22.0.14",
+        "gameVersionSource": "commit-message",
+        "path": "flightmodels/f-5e_aidc.blkx",
+        "major": "2.22",
+        "officialUpdateDate": null,
+        "officialUpdateName": null,
+        "fields": {
+          "mass": null,
+          "maxFwdSpeed": null,
+          "maxRevSpeed": null,
+          "maxAccel": null,
+          "maxDecel": null,
+          "maxAngSpeed": null,
+          "balanceMaxSpeed": 240.27,
+          "balanceClimbSpeed": 20,
+          "balanceTurnTime": 28.1492,
+          "balanceAccSpd": 4.03451,
+          "maxloadMass": 7257,
+          "weaponSlotCount": 8,
+          "weaponCount": 1,
+          "firstWeaponBullets": null,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": null,
+          "firstWeaponSpeedPitch": null,
+          "hullArmorMax": null,
+          "turretArmorMax": null,
+          "hullArmorParts": 0,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "db65e1416670190f96eed1511e2a0f3639130567",
+        "commitDate": "2023-04-25T13:46:55Z",
+        "commitMessage": "2.25.1.76",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/db65e1416670190f96eed1511e2a0f3639130567",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db65e1416670190f96eed1511e2a0f3639130567/aces.vromfs.bin_u/gamedata/flightmodels/f-5e_aidc.blkx",
+        "gameVersion": "2.25.1.76",
+        "gameVersionSource": "commit-message",
+        "path": "flightmodels/f-5e_aidc.blkx",
+        "major": "2.25",
+        "officialUpdateDate": "2023-03-07",
+        "officialUpdateName": "Sky Guardians",
+        "fields": {
+          "mass": null,
+          "maxFwdSpeed": null,
+          "maxRevSpeed": null,
+          "maxAccel": null,
+          "maxDecel": null,
+          "maxAngSpeed": null,
+          "balanceMaxSpeed": 240.27,
+          "balanceClimbSpeed": 20,
+          "balanceTurnTime": 28.1492,
+          "balanceAccSpd": 4.03451,
+          "maxloadMass": 7257,
+          "weaponSlotCount": 8,
+          "weaponCount": 1,
+          "firstWeaponBullets": null,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": null,
+          "firstWeaponSpeedPitch": null,
+          "hullArmorMax": null,
+          "turretArmorMax": null,
+          "hullArmorParts": 0,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "d7412cb65e6add0f25601c6df9f21234f7b6eede",
+        "commitDate": "2023-05-19T17:33:29Z",
+        "commitMessage": "2.26.0.19",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/d7412cb65e6add0f25601c6df9f21234f7b6eede",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/d7412cb65e6add0f25601c6df9f21234f7b6eede/aces.vromfs.bin_u/gamedata/flightmodels/f-5e_aidc.blkx",
+        "gameVersion": "2.26.0.19",
+        "gameVersionSource": "commit-message",
+        "path": "flightmodels/f-5e_aidc.blkx",
+        "major": "2.26",
+        "officialUpdateDate": null,
+        "officialUpdateName": null,
+        "fields": {
+          "mass": null,
+          "maxFwdSpeed": null,
+          "maxRevSpeed": null,
+          "maxAccel": null,
+          "maxDecel": null,
+          "maxAngSpeed": null,
+          "balanceMaxSpeed": 240.27,
+          "balanceClimbSpeed": 20,
+          "balanceTurnTime": 28.1492,
+          "balanceAccSpd": 4.03451,
+          "maxloadMass": 7257,
+          "weaponSlotCount": 8,
+          "weaponCount": 1,
+          "firstWeaponBullets": null,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": null,
+          "firstWeaponSpeedPitch": null,
+          "hullArmorMax": null,
+          "turretArmorMax": null,
+          "hullArmorParts": 0,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "512193e1426c2ac1aabaf4766c614da4010d609f",
+        "commitDate": "2023-06-26T14:57:09Z",
+        "commitMessage": "2.27.0.61",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/512193e1426c2ac1aabaf4766c614da4010d609f",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/512193e1426c2ac1aabaf4766c614da4010d609f/aces.vromfs.bin_u/gamedata/flightmodels/f-5e_aidc.blkx",
+        "gameVersion": "2.27.0.61",
+        "gameVersionSource": "commit-message",
+        "path": "flightmodels/f-5e_aidc.blkx",
+        "major": "2.27",
+        "officialUpdateDate": "2023-06-14",
+        "officialUpdateName": "La Royale",
+        "fields": {
+          "mass": null,
+          "maxFwdSpeed": null,
+          "maxRevSpeed": null,
+          "maxAccel": null,
+          "maxDecel": null,
+          "maxAngSpeed": null,
+          "balanceMaxSpeed": 240.27,
+          "balanceClimbSpeed": 20,
+          "balanceTurnTime": 28.1492,
+          "balanceAccSpd": 4.03451,
+          "maxloadMass": 7257,
+          "weaponSlotCount": 8,
+          "weaponCount": 5,
+          "firstWeaponBullets": 280,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": null,
+          "firstWeaponSpeedPitch": null,
+          "hullArmorMax": null,
+          "turretArmorMax": null,
+          "hullArmorParts": 0,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.27.2.59",
+        "major": "2.27",
+        "officialUpdateDate": "2023-06-14",
+        "officialUpdateName": "La Royale",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 10.7,
+          "realistic_ground_br": 10.7,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 6730,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 310000,
+          "train2_cost": 1080000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 1080000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.29.0.111",
+        "major": "2.29",
+        "officialUpdateDate": "2023-09-19",
+        "officialUpdateName": "Sons of Attila",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 10.7,
+          "realistic_ground_br": 10.7,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 6730,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 950000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 950000,
+          "req_exp": 175000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 10.7,
+          "realistic_ground_br": 10.7,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 6850,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 950000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 950000,
+          "req_exp": 175000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 10.7,
+          "realistic_ground_br": 10.7,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 6850,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 950000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 950000,
+          "req_exp": 175000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.35.1.112",
+        "major": "2.35",
+        "officialUpdateDate": "2024-03-13",
+        "officialUpdateName": "Alpha Strike",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 10.7,
+          "realistic_ground_br": 11,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 6850,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 950000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 950000,
+          "req_exp": 175000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.39.0.103",
+        "major": "2.39",
+        "officialUpdateDate": "2024-09-10",
+        "officialUpdateName": "Dance of Dragons",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11.3,
+          "realistic_br": 11,
+          "realistic_ground_br": 11,
+          "simulator_br": 11.3,
+          "simulator_ground_br": 11.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 8230,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 950000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 950000,
+          "req_exp": 175000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.43.0.125",
+        "major": "2.43",
+        "officialUpdateDate": "2024-12-16",
+        "officialUpdateName": "Storm Warning",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11.3,
+          "realistic_br": 11,
+          "realistic_ground_br": 11,
+          "simulator_br": 11.3,
+          "simulator_ground_br": 11.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 8230,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 950000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 950000,
+          "req_exp": 175000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11.3,
+          "realistic_br": 11,
+          "realistic_ground_br": 11.3,
+          "simulator_br": 11.3,
+          "simulator_ground_br": 11.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 8230,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 950000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 950000,
+          "req_exp": 175000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11.3,
+          "realistic_br": 11,
+          "realistic_ground_br": 11.3,
+          "simulator_br": 11.3,
+          "simulator_ground_br": 11.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 8230,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 950000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 950000,
+          "req_exp": 175000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11.3,
+          "realistic_br": 11,
+          "realistic_ground_br": 11.3,
+          "simulator_br": 11.3,
+          "simulator_ground_br": 11.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 8230,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 200000,
+          "train2_cost": 720000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 720000,
+          "req_exp": 130000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11.3,
+          "realistic_br": 11,
+          "realistic_ground_br": 11.3,
+          "simulator_br": 11.3,
+          "simulator_ground_br": 11.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 8230,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 200000,
+          "train2_cost": 720000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 720000,
+          "req_exp": 130000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f-5e_aidc",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11.3,
+          "realistic_br": 11,
+          "realistic_ground_br": 11.7,
+          "simulator_br": 11.3,
+          "simulator_ground_br": 11.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 8230,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1844,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1778,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 200000,
+          "train2_cost": 720000,
+          "train3_cost_gold": 3200,
+          "train3_cost_exp": 1210000,
+          "value": 720000,
+          "req_exp": 130000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.04,
+          "sl_mul_realistic": 3.3,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.44,
+          "repair_cost_arcade": 2934,
+          "repair_cost_realistic": 9162,
+          "repair_cost_simulator": 8871,
+          "repair_cost_full_upgraded_arcade": 4046,
+          "repair_cost_full_upgraded_realistic": 12638,
+          "repair_cost_full_upgraded_simulator": 12236,
+          "modifications.length": 22,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "dm-2.17-f-5e-d7412cb65e6a-512193e1426c-weaponCount",
+        "source": "war-thunder-datamine",
+        "sourceType": "git-commit",
+        "field": "weaponCount",
+        "fieldLabel": "武器数量（原始配置）",
+        "unit": "",
+        "oldValue": 1,
+        "newValue": 5,
+        "fromVersion": "2.26.0.19",
+        "toVersion": "2.27.0.61",
+        "major": "2.27",
+        "officialUpdateDate": "2023-06-14",
+        "officialUpdateName": "La Royale",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/512193e1426c2ac1aabaf4766c614da4010d609f/aces.vromfs.bin_u/gamedata/flightmodels/f-5e_aidc.blkx",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/512193e1426c2ac1aabaf4766c614da4010d609f",
+        "apiId": null,
+        "commitSha": "512193e1426c2ac1aabaf4766c614da4010d609f",
+        "commitDate": "2023-06-26T14:57:09Z",
+        "snapshotDate": null,
+        "gameVersionSource": "commit-message",
+        "dateNote": "commitDate 是 Git 提交日期；gameVersion 来自提交信息/版本文件，二者不是正式发布日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.27.2.59-2.29.0.111-train1_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train1_cost",
+        "fieldLabel": "乘员培训费用 1",
+        "unit": "SL",
+        "oldValue": 310000,
+        "newValue": 270000,
+        "fromVersion": "2.27.2.59",
+        "toVersion": "2.29.0.111",
+        "major": "2.29",
+        "officialUpdateDate": "2023-09-19",
+        "officialUpdateName": "Sons of Attila",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.29.0.111",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.27.2.59-2.29.0.111-train2_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train2_cost",
+        "fieldLabel": "乘员培训费用 2",
+        "unit": "SL",
+        "oldValue": 1080000,
+        "newValue": 950000,
+        "fromVersion": "2.27.2.59",
+        "toVersion": "2.29.0.111",
+        "major": "2.29",
+        "officialUpdateDate": "2023-09-19",
+        "officialUpdateName": "Sons of Attila",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.29.0.111",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.27.2.59-2.29.0.111-value",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "value",
+        "fieldLabel": "购买费用",
+        "unit": "SL",
+        "oldValue": 1080000,
+        "newValue": 950000,
+        "fromVersion": "2.27.2.59",
+        "toVersion": "2.29.0.111",
+        "major": "2.29",
+        "officialUpdateDate": "2023-09-19",
+        "officialUpdateName": "Sons of Attila",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.29.0.111",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.27.2.59-2.29.0.111-req_exp",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "req_exp",
+        "fieldLabel": "研发点需求",
+        "unit": "RP",
+        "oldValue": 400000,
+        "newValue": 175000,
+        "fromVersion": "2.27.2.59",
+        "toVersion": "2.29.0.111",
+        "major": "2.29",
+        "officialUpdateDate": "2023-09-19",
+        "officialUpdateName": "Sons of Attila",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.29.0.111",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.29.0.111-2.31.1.65-mass",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "mass",
+        "fieldLabel": "质量",
+        "unit": "kg",
+        "oldValue": 6730,
+        "newValue": 6850,
+        "fromVersion": "2.29.0.111",
+        "toVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.31.1.65",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.33.0.161-2.35.1.112-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 10.7,
+        "newValue": 11,
+        "fromVersion": "2.33.0.161",
+        "toVersion": "2.35.1.112",
+        "major": "2.35",
+        "officialUpdateDate": "2024-03-13",
+        "officialUpdateName": "Alpha Strike",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.35.1.112",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.35.1.112-2.39.0.103-arcade_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "arcade_br",
+        "fieldLabel": "街机战斗评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 11.3,
+        "fromVersion": "2.35.1.112",
+        "toVersion": "2.39.0.103",
+        "major": "2.39",
+        "officialUpdateDate": "2024-09-10",
+        "officialUpdateName": "Dance of Dragons",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.39.0.103",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.35.1.112-2.39.0.103-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 10.7,
+        "newValue": 11,
+        "fromVersion": "2.35.1.112",
+        "toVersion": "2.39.0.103",
+        "major": "2.39",
+        "officialUpdateDate": "2024-09-10",
+        "officialUpdateName": "Dance of Dragons",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.39.0.103",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.35.1.112-2.39.0.103-simulator_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_br",
+        "fieldLabel": "全真战斗评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 11.3,
+        "fromVersion": "2.35.1.112",
+        "toVersion": "2.39.0.103",
+        "major": "2.39",
+        "officialUpdateDate": "2024-09-10",
+        "officialUpdateName": "Dance of Dragons",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.39.0.103",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.35.1.112-2.39.0.103-simulator_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_ground_br",
+        "fieldLabel": "全真陆战评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 11.3,
+        "fromVersion": "2.35.1.112",
+        "toVersion": "2.39.0.103",
+        "major": "2.39",
+        "officialUpdateDate": "2024-09-10",
+        "officialUpdateName": "Dance of Dragons",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.39.0.103",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.35.1.112-2.39.0.103-mass",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "mass",
+        "fieldLabel": "质量",
+        "unit": "kg",
+        "oldValue": 6850,
+        "newValue": 8230,
+        "fromVersion": "2.35.1.112",
+        "toVersion": "2.39.0.103",
+        "major": "2.39",
+        "officialUpdateDate": "2024-09-10",
+        "officialUpdateName": "Dance of Dragons",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.39.0.103",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.43.0.125-2.45.1.111-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 11.3,
+        "fromVersion": "2.43.0.125",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.45.1.111",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.53.0.109-2.55.1.153-train1_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train1_cost",
+        "fieldLabel": "乘员培训费用 1",
+        "unit": "SL",
+        "oldValue": 270000,
+        "newValue": 200000,
+        "fromVersion": "2.53.0.109",
+        "toVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.55.1.153",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.53.0.109-2.55.1.153-train2_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train2_cost",
+        "fieldLabel": "乘员培训费用 2",
+        "unit": "SL",
+        "oldValue": 950000,
+        "newValue": 720000,
+        "fromVersion": "2.53.0.109",
+        "toVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.55.1.153",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.53.0.109-2.55.1.153-value",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "value",
+        "fieldLabel": "购买费用",
+        "unit": "SL",
+        "oldValue": 950000,
+        "newValue": 720000,
+        "fromVersion": "2.53.0.109",
+        "toVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.55.1.153",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.53.0.109-2.55.1.153-req_exp",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "req_exp",
+        "fieldLabel": "研发点需求",
+        "unit": "RP",
+        "oldValue": 175000,
+        "newValue": 130000,
+        "fromVersion": "2.53.0.109",
+        "toVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.55.1.153",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-f-5e-2.57.1.132-2.61.0.21-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 11.3,
+        "newValue": 11.7,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f-5e_aidc?version=2.61.0.21",
+        "apiId": "f-5e_aidc",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      }
+    ],
+    "summary": {
+      "buff": 8,
+      "nerf": 7,
+      "neutral": 3,
+      "unknown": 0
+    }
+  }
+}

@@ -1,0 +1,2230 @@
+{
+  "id": "2.51-ah-64e",
+  "name": "AH-64E",
+  "version": "2.51",
+  "updateName": "Spearhead",
+  "date": "2025-11-11",
+  "category": "helicopter",
+  "role": "攻击直升机",
+  "rank": 7,
+  "acquisition": "研发",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_51"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.51-ah-64e-852163a1.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "AH-64E 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/ah_64e_china"
+  },
+  "wiki": {
+    "unitId": "ah_64e_china",
+    "url": "https://wiki.warthunder.com/unit/ah_64e_china",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "␗AH-64E",
+    "nation": "Helicopters",
+    "rank": "VII",
+    "br": {
+      "AB": "13.3",
+      "RB": "13.3",
+      "SB": "11.0"
+    },
+    "role": "Attack helicopter",
+    "research": "400,000",
+    "purchase": "1,030,000",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "flight-performance",
+      "title": "Flight performance",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "at 1,000 m",
+          "value": "RB 295 / 253 · AB 319 / 271 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "295253319271 km/h"
+        },
+        {
+          "group": "",
+          "label": "Rate of Climb",
+          "value": "RB 14.2 / 7.7 · AB 18.4 / 10.3 m/s",
+          "unit": "m/s",
+          "currency": "",
+          "raw": "14.27.718.410.3 m/s"
+        },
+        {
+          "group": "",
+          "label": "Max altitude",
+          "value": "5,400 m",
+          "unit": "",
+          "currency": "",
+          "raw": "5,400 m"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [],
+      "changeIds": [
+        "c-2-61-27"
+      ]
+    },
+    {
+      "id": "general-characteristics",
+      "title": "General characteristics",
+      "rows": [
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "2 persons",
+          "unit": "",
+          "currency": "",
+          "raw": "2 persons",
+          "changeIds": [
+            "c-2-59-11"
+          ]
+        },
+        {
+          "group": "",
+          "label": "Engine",
+          "value": "2 x T700-GE-701D",
+          "unit": "",
+          "currency": "",
+          "raw": "2 x T700-GE-701D"
+        },
+        {
+          "group": "",
+          "label": "Main rotor diameter",
+          "value": "14.6 m",
+          "unit": "",
+          "currency": "",
+          "raw": "14.6 m"
+        },
+        {
+          "group": "",
+          "label": "Base weight",
+          "value": "RB 5.74 / 5.8 · AB 5.7 / 5.79 t",
+          "unit": "t",
+          "currency": "",
+          "raw": "5.745.85.75.79 t"
+        },
+        {
+          "group": "",
+          "label": "Fuel in main tanks",
+          "value": "1.1 t (2h)",
+          "unit": "",
+          "currency": "",
+          "raw": "1.1 t (2h)"
+        }
+      ],
+      "features": [
+        "Flares/Chaff + MAW",
+        "Radar/Optical Detection",
+        "RWR",
+        "LWS",
+        "Ballistic Computer",
+        "HMD",
+        "Night vision device",
+        "Thermal imager",
+        "Voice warning system"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "offensive-armament",
+      "title": "Offensive armament",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "30 mm M230E-1 cannon",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "1,200 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "1,200 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "625 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "625 shots/min"
+            },
+            {
+              "group": "",
+              "label": "One-second Burst Mass",
+              "value": "2.39 kg",
+              "unit": "",
+              "currency": "",
+              "raw": "2.39 kg"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEDP",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "51",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "51",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "51",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "51",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "51",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "51",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ],
+      "changeIds": [
+        "c-2-55-13",
+        "c-2-61-21"
+      ]
+    },
+    {
+      "id": "suspended-armament",
+      "title": "Suspended armament",
+      "rows": [
+        {
+          "group": "",
+          "label": "Max weight",
+          "value": "5,000 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "5,000 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Maximum",
+          "value": "2,500 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "2,500 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Max. difference",
+          "value": "1,250 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "1,250 kg"
+        }
+      ],
+      "features": [],
+      "tables": [
+        {
+          "headers": [
+            [
+              {
+                "text": "Name",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Weight",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Slot",
+                "colspan": 7,
+                "rowspan": 1,
+                "header": true
+              }
+            ]
+          ],
+          "rows": [
+            [
+              {
+                "text": "4 × ATAS (AIM-92) missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "40.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "CIRCM pod",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "12 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "19 × 70 mm Hydra-70 M247 rocket",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "231.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "7 × AGR-20A (APKWS II M151) missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "144.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "7 × AGR-20B (APKWS II M282) missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "160.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × AGM-114K Hellfire II air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "128.3 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × AGM-114K Hellfire II air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "198.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × AGM-179 JAGM-MR (SAL) air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "231.2 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × AGM-179 JAGM-MR (IR) air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "231.2 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Spike NLOS targeting pod",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "15 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × ATAS (AIM-92) missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "20.2 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × Spike NLOS (MITL) air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "120 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × Spike NLOS (MITL) air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "232 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × Spike NLOS air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "120 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × Spike NLOS air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "232 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ]
+          ]
+        }
+      ],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "10,148 → 14,968 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "10,148 → 14,968"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "5,285 → 7,795 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "5,285 → 7,795"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "6,012 → 8,868 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "6,012 → 8,868"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "300,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "300,000",
+          "changeIds": [
+            "c-2-59-11"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "1,030,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "1,030,000",
+          "changeIds": [
+            "c-2-59-11"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "3,000 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "3,000",
+          "changeIds": [
+            "c-2-59-11"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "1,140,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "1,140,000",
+          "changeIds": [
+            "c-2-59-11"
+          ]
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "100 / 200 / 330 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "100 / 200 / 330 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "238 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "238 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "303,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "303,000"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "447,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "447,000"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "2,900 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,900"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-53-5",
+      "version": "2.53",
+      "updateName": "Line of Contact",
+      "date": "2025-12-16",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1806",
+      "text": "AH Mk.2 Apache, AH-64E (Japan), AH-64E (China), AH-64E (France) — Laser Directional Infrared Counter Measures (LDIRCM) have been added.",
+      "textZh": "AH Mk.2 Apache, AH-64E (Japan), AH-64E (China), AH-64E (France) — 新增了激光定向红外对抗（LDIRCM）。",
+      "tags": [
+        "optics"
+      ]
+    },
+    {
+      "id": "c-2-55-13",
+      "version": "2.55",
+      "updateName": "Ninth Wave",
+      "date": "2026-03-18",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1831",
+      "text": "AH-64E (China) — a bug that caused the LDIRCM blocks to display in X-ray view when ATAS missiles were equipped on the wingtips has been fixed.",
+      "textZh": "AH-64E (China) — 修复了在翼尖挂载 ATAS 导弹时，LDIRCM 模块会在 X 射线视图中显示的错误。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-59-11",
+      "version": "2.59",
+      "updateName": "Sky Odyssey",
+      "date": "2026-09-16",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1894",
+      "text": "AH-64E (all variants), AH Mk.2 Apache — Spike NLOS missiles have been added along with the corresponding modification. The \"Crew Protection\" modification has been moved from Tier 1 to Tier 2 in the modification research tree.",
+      "textZh": "AH-64E (all variants), AH Mk.2 Apache — 已添加 Spike NLOS 导弹及对应的改装件。“乘员防护”改装件在改装件研发树中已从 1 级移至 2 级。",
+      "tags": [
+        "survivability",
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-61-21",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "AH-64E (all versions) — Spike NLOS (MITL) missiles have been added along with the corresponding modification (which unlocks automatically when unlocking the Spike NLOS modification). The use of Spike NLOS (MITL) missiles increases the Battle Rating to 13.7.",
+      "textZh": "AH-64E (all versions) — 新增了 Spike NLOS (MITL) 导弹以及相应的改装件（在解锁 Spike NLOS 改装件时会自动解锁）。使用 Spike NLOS (MITL) 导弹会使战斗权重提升至 13.7。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-61-27",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "A more advanced DIRCM simulation has been implemented for the following vehicles: Puma (all variants), AH-64E (all variants), AW249 Fenice, Ka-52, Mi-28NM, Mi-8AMTSh-VN, Z-10ME. DIRCM is now available once the MAWS/DIRCM modification is unlocked. It replaces the previous MAWS-only modification on vehicles that had one. The jammer turrets are now animated for: Puma (all variants), Ka-52. Jammer beams are now visible in the RWR scope and in the sensor view in replays. Jammer visual effects are now visible in night vision view, and for some jammers also in thermal view. The system: assigns a threat from the MAWS to the jammer pointing closest to it. drops the threat if it veers off course or stops approaching. Each jammer: is limited to its own sectors. can't engage threats through the carrying vehicle itself. can only actively engage one threat at a time. It may, however, still jam multiple threats if they are very close together. has a limited slewing speed. is damaged separately. Destroying one jammer will not disable the others. has its own beam-width. Lamp-based DIRCM has a wider beam-width than laser-based DIRCM.",
+      "textZh": "以下载具已实装更先进的定向红外对抗（DIRCM）模拟：Puma（全部型号）、AH-64E（全部型号）、AW249 Fenice、Ka-52、Mi-28NM、Mi-8AMTSh-VN、Z-10ME。解锁 MAWS/DIRCM 改装件后即可使用 DIRCM，在原本仅有 MAWS 改装件的载具上，它将取代该改装件。以下载具的干扰器炮塔现已加入动画：Puma（全部型号）、Ka-52。干扰光束现可在雷达告警接收机（RWR）显示器以及录像的传感器视角中看到。干扰特效现可在夜视视角中看到，部分干扰器在热成像视角中同样可见。系统会将 MAWS 发现的威胁分配给指向最接近它的干扰器，若目标偏离航向或不再接近则放弃该威胁。每个干扰器：仅限自身的扇区；无法越过载机本身对抗目标；同一时间只能主动对抗一个目标，但若多个目标距离非常近，仍可同时干扰；转动速度有限；损伤单独计算，摧毁其中一个不会使其他干扰器失效；拥有各自的波束宽度。灯式 DIRCM 的波束宽度大于激光式 DIRCM。",
+      "tags": [
+        "survivability",
+        "mobility",
+        "optics"
+      ]
+    }
+  ],
+  "otherChangeIds": [
+    "c-2-53-5"
+  ],
+  "generatedAt": "2026-12-11T05:22:18.881Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.235Z",
+    "official": {
+      "timelineDate": "2025-11-11",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2025-11-11",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2025-11-11",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "ah_64e_china",
+        "versionCount": 6,
+        "firstVersion": "2.51.0.64",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.29",
+        "2.31",
+        "2.33",
+        "2.35",
+        "2.37",
+        "2.39",
+        "2.41",
+        "2.43",
+        "2.45",
+        "2.47",
+        "2.49"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "ah_64e_china",
+        "gameVersion": "2.51.0.64",
+        "major": "2.51",
+        "officialUpdateDate": "2025-11-11",
+        "officialUpdateName": "Spearhead",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13,
+          "realistic_ground_br": 13,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 6662,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 306,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 295,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8920,
+          "repair_cost_realistic": 4646,
+          "repair_cost_simulator": 5284,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 15,
+          "weapons.length": 0,
+          "presets.length": 8
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "ah_64e_china",
+        "gameVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13,
+          "realistic_ground_br": 13,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 6662,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 306,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 295,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8920,
+          "repair_cost_realistic": 4646,
+          "repair_cost_simulator": 5284,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 15,
+          "weapons.length": 0,
+          "presets.length": 8
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "ah_64e_china",
+        "gameVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13,
+          "realistic_ground_br": 13,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 6662,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 306,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 295,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8920,
+          "repair_cost_realistic": 4646,
+          "repair_cost_simulator": 5284,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 15,
+          "weapons.length": 0,
+          "presets.length": 8
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "ah_64e_china",
+        "gameVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13,
+          "realistic_ground_br": 13,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 6662,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 306,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 295,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8920,
+          "repair_cost_realistic": 4646,
+          "repair_cost_simulator": 5284,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 15,
+          "weapons.length": 0,
+          "presets.length": 8
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "ah_64e_china",
+        "gameVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13.3,
+          "realistic_ground_br": 13.3,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 6662,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 306,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 295,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8920,
+          "repair_cost_realistic": 4646,
+          "repair_cost_simulator": 5284,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 16,
+          "weapons.length": 0,
+          "presets.length": 9
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "ah_64e_china",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 13.3,
+          "realistic_br": 13.3,
+          "realistic_ground_br": 13.3,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 6662,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 306,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 295,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 10148,
+          "repair_cost_realistic": 5285,
+          "repair_cost_simulator": 6012,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 17,
+          "weapons.length": 0,
+          "presets.length": 11
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "api-2.51-ah-64e-2.57.1.132-2.59.0.94-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 13,
+        "newValue": 13.3,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/ah_64e_china?version=2.59.0.94",
+        "apiId": "ah_64e_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.51-ah-64e-2.57.1.132-2.59.0.94-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 13,
+        "newValue": 13.3,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/ah_64e_china?version=2.59.0.94",
+        "apiId": "ah_64e_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.51-ah-64e-2.57.1.132-2.59.0.94-modifications.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "modifications.length",
+        "fieldLabel": "改装件数量",
+        "unit": "",
+        "oldValue": 15,
+        "newValue": 16,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/ah_64e_china?version=2.59.0.94",
+        "apiId": "ah_64e_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.51-ah-64e-2.57.1.132-2.59.0.94-presets.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "presets.length",
+        "fieldLabel": "武器预设数量",
+        "unit": "",
+        "oldValue": 8,
+        "newValue": 9,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/ah_64e_china?version=2.59.0.94",
+        "apiId": "ah_64e_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.51-ah-64e-2.59.0.94-2.61.0.21-arcade_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "arcade_br",
+        "fieldLabel": "街机战斗评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 13.3,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/ah_64e_china?version=2.61.0.21",
+        "apiId": "ah_64e_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.51-ah-64e-2.59.0.94-2.61.0.21-repair_cost_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_arcade",
+        "fieldLabel": "街机维修费",
+        "unit": "SL",
+        "oldValue": 8920,
+        "newValue": 10148,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/ah_64e_china?version=2.61.0.21",
+        "apiId": "ah_64e_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.51-ah-64e-2.59.0.94-2.61.0.21-repair_cost_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_realistic",
+        "fieldLabel": "历史维修费",
+        "unit": "SL",
+        "oldValue": 4646,
+        "newValue": 5285,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/ah_64e_china?version=2.61.0.21",
+        "apiId": "ah_64e_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.51-ah-64e-2.59.0.94-2.61.0.21-repair_cost_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_simulator",
+        "fieldLabel": "全真维修费",
+        "unit": "SL",
+        "oldValue": 5284,
+        "newValue": 6012,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/ah_64e_china?version=2.61.0.21",
+        "apiId": "ah_64e_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.51-ah-64e-2.59.0.94-2.61.0.21-modifications.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "modifications.length",
+        "fieldLabel": "改装件数量",
+        "unit": "",
+        "oldValue": 16,
+        "newValue": 17,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/ah_64e_china?version=2.61.0.21",
+        "apiId": "ah_64e_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.51-ah-64e-2.59.0.94-2.61.0.21-presets.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "presets.length",
+        "fieldLabel": "武器预设数量",
+        "unit": "",
+        "oldValue": 9,
+        "newValue": 11,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/ah_64e_china?version=2.61.0.21",
+        "apiId": "ah_64e_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      }
+    ],
+    "summary": {
+      "buff": 0,
+      "nerf": 6,
+      "neutral": 4,
+      "unknown": 0
+    }
+  }
+}

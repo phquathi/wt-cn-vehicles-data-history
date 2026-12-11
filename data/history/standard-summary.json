@@ -1,0 +1,1796 @@
+{
+  "generatedAt": "2026-12-11T08:33:46.158Z",
+  "vehicles": 84,
+  "commits": 1181,
+  "changes": 23545,
+  "rawChanges": 72318,
+  "summaries": [
+    {
+      "vehicleId": "2.17-d-510c",
+      "commits": 4,
+      "changes": 137,
+      "transitions": 25,
+      "rawChanges": 1737,
+      "suppressed": {
+        "majorBefore217": 4,
+        "formatMigration": 19,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 4
+      },
+      "categories": {
+        "protection": 136,
+        "progression": 1
+      }
+    },
+    {
+      "vehicleId": "2.17-f-5e",
+      "commits": 19,
+      "changes": 278,
+      "transitions": 44,
+      "rawChanges": 2071,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 19,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 6,
+        "category": 3
+      },
+      "categories": {
+        "unclassified": 17,
+        "weapons": 13,
+        "protection": 239,
+        "sensors-firecontrol": 8,
+        "progression": 1
+      }
+    },
+    {
+      "vehicleId": "2.17-object-122mt-mc",
+      "commits": 17,
+      "changes": 276,
+      "transitions": 39,
+      "rawChanges": 1525,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 205,
+        "category": 291
+      },
+      "categories": {
+        "protection": 248,
+        "progression": 6,
+        "unclassified": 7,
+        "sensors-firecontrol": 1,
+        "weapons": 13,
+        "mobility": 1
+      }
+    },
+    {
+      "vehicleId": "2.17-z-19e",
+      "commits": 14,
+      "changes": 144,
+      "transitions": 35,
+      "rawChanges": 1236,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 22,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 65,
+        "category": 17
+      },
+      "categories": {
+        "progression": 10,
+        "protection": 100,
+        "sensors-firecontrol": 10,
+        "unclassified": 11,
+        "weapons": 13
+      }
+    },
+    {
+      "vehicleId": "2.17-ztz99a",
+      "commits": 34,
+      "changes": 589,
+      "transitions": 46,
+      "rawChanges": 2439,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 381,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 63,
+        "category": 291
+      },
+      "categories": {
+        "weapons": 7,
+        "progression": 16,
+        "unclassified": 1,
+        "protection": 558,
+        "sensors-firecontrol": 2,
+        "mobility": 5
+      }
+    },
+    {
+      "vehicleId": "2.19-aft09",
+      "commits": 13,
+      "changes": 114,
+      "transitions": 33,
+      "rawChanges": 914,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 206,
+        "category": 92
+      },
+      "categories": {
+        "weapons": 3,
+        "progression": 6,
+        "protection": 103,
+        "sensors-firecontrol": 1,
+        "unclassified": 1
+      }
+    },
+    {
+      "vehicleId": "2.19-sa-342l-gazelle",
+      "commits": 10,
+      "changes": 51,
+      "transitions": 14,
+      "rawChanges": 181,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 8
+      },
+      "categories": {
+        "weapons": 7,
+        "progression": 3,
+        "protection": 37,
+        "unclassified": 4
+      }
+    },
+    {
+      "vehicleId": "2.19-type-69-iia",
+      "commits": 23,
+      "changes": 535,
+      "transitions": 50,
+      "rawChanges": 2571,
+      "suppressed": {
+        "majorBefore217": 295,
+        "formatMigration": 273,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 149,
+        "category": 296
+      },
+      "categories": {
+        "protection": 504,
+        "progression": 16,
+        "sensors-firecontrol": 2,
+        "weapons": 10,
+        "mobility": 2,
+        "unclassified": 1
+      }
+    },
+    {
+      "vehicleId": "2.19-z-10",
+      "commits": 16,
+      "changes": 92,
+      "transitions": 36,
+      "rawChanges": 471,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 7,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 17,
+        "category": 15
+      },
+      "categories": {
+        "sensors-firecontrol": 6,
+        "protection": 42,
+        "unclassified": 4,
+        "weapons": 29,
+        "progression": 11
+      }
+    },
+    {
+      "vehicleId": "2.19-z-11wa",
+      "commits": 10,
+      "changes": 53,
+      "transitions": 19,
+      "rawChanges": 185,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 7,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 3
+      },
+      "categories": {
+        "weapons": 7,
+        "progression": 5,
+        "protection": 24,
+        "sensors-firecontrol": 16,
+        "unclassified": 1
+      }
+    },
+    {
+      "vehicleId": "2.19-z-19",
+      "commits": 12,
+      "changes": 73,
+      "transitions": 27,
+      "rawChanges": 325,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 7,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 13,
+        "category": 17
+      },
+      "categories": {
+        "protection": 52,
+        "sensors-firecontrol": 5,
+        "unclassified": 9,
+        "progression": 6,
+        "weapons": 1
+      }
+    },
+    {
+      "vehicleId": "2.19-z-9w",
+      "commits": 10,
+      "changes": 52,
+      "transitions": 30,
+      "rawChanges": 287,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 5,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 5,
+        "category": 10
+      },
+      "categories": {
+        "weapons": 15,
+        "protection": 30,
+        "sensors-firecontrol": 6,
+        "unclassified": 1
+      }
+    },
+    {
+      "vehicleId": "2.19-z-9wa",
+      "commits": 12,
+      "changes": 46,
+      "transitions": 29,
+      "rawChanges": 287,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 5,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 10,
+        "category": 10
+      },
+      "categories": {
+        "weapons": 9,
+        "protection": 21,
+        "progression": 2,
+        "sensors-firecontrol": 14
+      }
+    },
+    {
+      "vehicleId": "2.21-q-5l",
+      "commits": 15,
+      "changes": 185,
+      "transitions": 28,
+      "rawChanges": 590,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 3,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 3,
+        "category": 3
+      },
+      "categories": {
+        "weapons": 69,
+        "unclassified": 11,
+        "protection": 94,
+        "sensors-firecontrol": 7,
+        "progression": 4
+      }
+    },
+    {
+      "vehicleId": "2.21-tor-m1",
+      "commits": 28,
+      "changes": 202,
+      "transitions": 33,
+      "rawChanges": 719,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 2,
+        "emptyContainer": 185,
+        "category": 91
+      },
+      "categories": {
+        "weapons": 47,
+        "protection": 120,
+        "sensors-firecontrol": 8,
+        "unclassified": 4,
+        "progression": 3,
+        "mobility": 20
+      }
+    },
+    {
+      "vehicleId": "2.23-f-16a-mlu",
+      "commits": 28,
+      "changes": 270,
+      "transitions": 34,
+      "rawChanges": 1008,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 3,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 6,
+        "category": 15
+      },
+      "categories": {
+        "unclassified": 16,
+        "weapons": 57,
+        "progression": 10,
+        "protection": 133,
+        "sensors-firecontrol": 54
+      }
+    },
+    {
+      "vehicleId": "2.23-j-7d",
+      "commits": 14,
+      "changes": 158,
+      "transitions": 23,
+      "rawChanges": 544,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 5,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 5,
+        "category": 3
+      },
+      "categories": {
+        "unclassified": 15,
+        "sensors-firecontrol": 6,
+        "protection": 131,
+        "weapons": 6
+      }
+    },
+    {
+      "vehicleId": "2.23-wz1001-e-lct",
+      "commits": 24,
+      "changes": 566,
+      "transitions": 34,
+      "rawChanges": 1549,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 98,
+        "category": 96
+      },
+      "categories": {
+        "weapons": 15,
+        "progression": 25,
+        "unclassified": 1,
+        "protection": 523,
+        "sensors-firecontrol": 2
+      }
+    },
+    {
+      "vehicleId": "2.25-f-84g-31-re",
+      "commits": 4,
+      "changes": 76,
+      "transitions": 17,
+      "rawChanges": 518,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 7
+      },
+      "categories": {
+        "protection": 76
+      }
+    },
+    {
+      "vehicleId": "2.25-qn506",
+      "commits": 26,
+      "changes": 293,
+      "transitions": 32,
+      "rawChanges": 939,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 60,
+        "category": 100
+      },
+      "categories": {
+        "progression": 23,
+        "protection": 236,
+        "weapons": 24,
+        "sensors-firecontrol": 3,
+        "unclassified": 5,
+        "mobility": 2
+      }
+    },
+    {
+      "vehicleId": "2.25-sd-kfz-222",
+      "commits": 12,
+      "changes": 90,
+      "transitions": 25,
+      "rawChanges": 1133,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 175,
+        "category": 87
+      },
+      "categories": {
+        "protection": 81,
+        "weapons": 4,
+        "unclassified": 1,
+        "progression": 3,
+        "mobility": 1
+      }
+    },
+    {
+      "vehicleId": "2.25-zts63",
+      "commits": 13,
+      "changes": 492,
+      "transitions": 26,
+      "rawChanges": 1452,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 194,
+        "category": 93
+      },
+      "categories": {
+        "protection": 485,
+        "progression": 4,
+        "unclassified": 2,
+        "weapons": 1
+      }
+    },
+    {
+      "vehicleId": "2.27-j-8f",
+      "commits": 21,
+      "changes": 254,
+      "transitions": 21,
+      "rawChanges": 606,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 3,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 8,
+        "category": 2
+      },
+      "categories": {
+        "protection": 158,
+        "unclassified": 9,
+        "weapons": 66,
+        "progression": 9,
+        "sensors-firecontrol": 12
+      }
+    },
+    {
+      "vehicleId": "2.27-object-211",
+      "commits": 14,
+      "changes": 338,
+      "transitions": 27,
+      "rawChanges": 1420,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 173,
+        "category": 91
+      },
+      "categories": {
+        "weapons": 3,
+        "protection": 326,
+        "progression": 2,
+        "unclassified": 3,
+        "sensors-firecontrol": 4
+      }
+    },
+    {
+      "vehicleId": "2.27-ztz88b",
+      "commits": 16,
+      "changes": 379,
+      "transitions": 28,
+      "rawChanges": 1410,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 46,
+        "category": 93
+      },
+      "categories": {
+        "protection": 348,
+        "progression": 16,
+        "sensors-firecontrol": 2,
+        "weapons": 13
+      }
+    },
+    {
+      "vehicleId": "2.29-f-100f",
+      "commits": 7,
+      "changes": 76,
+      "transitions": 15,
+      "rawChanges": 343,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "unclassified": 4,
+        "weapons": 7,
+        "protection": 65
+      }
+    },
+    {
+      "vehicleId": "2.29-m41a3",
+      "commits": 12,
+      "changes": 321,
+      "transitions": 18,
+      "rawChanges": 1223,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 64,
+        "category": 86
+      },
+      "categories": {
+        "protection": 312,
+        "progression": 2,
+        "sensors-firecontrol": 1,
+        "mobility": 5,
+        "unclassified": 1
+      }
+    },
+    {
+      "vehicleId": "2.29-mbt-2000",
+      "commits": 24,
+      "changes": 652,
+      "transitions": 24,
+      "rawChanges": 1487,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 60,
+        "category": 91
+      },
+      "categories": {
+        "weapons": 4,
+        "progression": 8,
+        "unclassified": 3,
+        "protection": 630,
+        "sensors-firecontrol": 6,
+        "mobility": 1
+      }
+    },
+    {
+      "vehicleId": "2.29-oh-58d",
+      "commits": 12,
+      "changes": 56,
+      "transitions": 16,
+      "rawChanges": 234,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 7,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 5,
+        "category": 1
+      },
+      "categories": {
+        "protection": 29,
+        "progression": 9,
+        "sensors-firecontrol": 15,
+        "unclassified": 3
+      }
+    },
+    {
+      "vehicleId": "2.31-jh-7a",
+      "commits": 26,
+      "changes": 911,
+      "transitions": 27,
+      "rawChanges": 1720,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 3,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 12,
+        "category": 2
+      },
+      "categories": {
+        "unclassified": 102,
+        "weapons": 411,
+        "protection": 341,
+        "progression": 50,
+        "sensors-firecontrol": 7
+      }
+    },
+    {
+      "vehicleId": "2.31-plz83",
+      "commits": 12,
+      "changes": 94,
+      "transitions": 16,
+      "rawChanges": 778,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 79,
+        "category": 89
+      },
+      "categories": {
+        "protection": 89,
+        "progression": 2,
+        "mobility": 2,
+        "weapons": 1
+      }
+    },
+    {
+      "vehicleId": "2.33-j-11",
+      "commits": 30,
+      "changes": 449,
+      "transitions": 25,
+      "rawChanges": 1180,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 3,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 7,
+        "category": 2
+      },
+      "categories": {
+        "weapons": 229,
+        "sensors-firecontrol": 107,
+        "unclassified": 19,
+        "protection": 94
+      }
+    },
+    {
+      "vehicleId": "2.33-vt4a1",
+      "commits": 22,
+      "changes": 645,
+      "transitions": 24,
+      "rawChanges": 1828,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 2,
+        "emptyContainer": 185,
+        "category": 79
+      },
+      "categories": {
+        "weapons": 25,
+        "progression": 22,
+        "unclassified": 41,
+        "protection": 549,
+        "sensors-firecontrol": 8
+      }
+    },
+    {
+      "vehicleId": "2.35-ah-1w",
+      "commits": 15,
+      "changes": 347,
+      "transitions": 19,
+      "rawChanges": 729,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 7,
+        "category": 5
+      },
+      "categories": {
+        "weapons": 3,
+        "protection": 284,
+        "unclassified": 5,
+        "progression": 9,
+        "sensors-firecontrol": 46
+      }
+    },
+    {
+      "vehicleId": "2.35-p-51c-11-nt",
+      "commits": 4,
+      "changes": 56,
+      "transitions": 6,
+      "rawChanges": 202,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 2
+      },
+      "categories": {
+        "protection": 56
+      }
+    },
+    {
+      "vehicleId": "2.35-plz83-130",
+      "commits": 8,
+      "changes": 82,
+      "transitions": 14,
+      "rawChanges": 575,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 74,
+        "category": 77
+      },
+      "categories": {
+        "protection": 80,
+        "progression": 2
+      }
+    },
+    {
+      "vehicleId": "2.35-zbd04a",
+      "commits": 23,
+      "changes": 446,
+      "transitions": 20,
+      "rawChanges": 1281,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 71,
+        "category": 79
+      },
+      "categories": {
+        "progression": 33,
+        "protection": 360,
+        "sensors-firecontrol": 14,
+        "unclassified": 2,
+        "weapons": 30,
+        "mobility": 7
+      }
+    },
+    {
+      "vehicleId": "2.37-f-47n-25-re",
+      "commits": 3,
+      "changes": 38,
+      "transitions": 9,
+      "rawChanges": 178,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 1
+      },
+      "categories": {
+        "protection": 38
+      }
+    },
+    {
+      "vehicleId": "2.37-j-11a",
+      "commits": 31,
+      "changes": 310,
+      "transitions": 22,
+      "rawChanges": 1032,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 15,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 75,
+        "sensors-firecontrol": 107,
+        "unclassified": 19,
+        "protection": 94,
+        "progression": 15
+      }
+    },
+    {
+      "vehicleId": "2.37-zsl92",
+      "commits": 12,
+      "changes": 331,
+      "transitions": 15,
+      "rawChanges": 1139,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 47,
+        "category": 76
+      },
+      "categories": {
+        "unclassified": 3,
+        "protection": 312,
+        "mobility": 10,
+        "progression": 5,
+        "weapons": 1
+      }
+    },
+    {
+      "vehicleId": "2.39-al-khalid-i",
+      "commits": 16,
+      "changes": 423,
+      "transitions": 14,
+      "rawChanges": 1184,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 71,
+        "category": 84
+      },
+      "categories": {
+        "weapons": 11,
+        "progression": 24,
+        "unclassified": 9,
+        "protection": 372,
+        "mobility": 2,
+        "sensors-firecontrol": 5
+      }
+    },
+    {
+      "vehicleId": "2.39-antelope",
+      "commits": 18,
+      "changes": 127,
+      "transitions": 15,
+      "rawChanges": 573,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 33,
+        "category": 71
+      },
+      "categories": {
+        "weapons": 12,
+        "protection": 91,
+        "progression": 4,
+        "sensors-firecontrol": 4,
+        "unclassified": 7,
+        "mobility": 9
+      }
+    },
+    {
+      "vehicleId": "2.39-j-10a",
+      "commits": 18,
+      "changes": 316,
+      "transitions": 20,
+      "rawChanges": 1002,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 2,
+        "category": 0
+      },
+      "categories": {
+        "unclassified": 7,
+        "weapons": 170,
+        "protection": 125,
+        "sensors-firecontrol": 10,
+        "progression": 4
+      }
+    },
+    {
+      "vehicleId": "2.39-jf-17",
+      "commits": 22,
+      "changes": 790,
+      "transitions": 18,
+      "rawChanges": 1340,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "protection": 549,
+        "unclassified": 18,
+        "weapons": 181,
+        "progression": 32,
+        "sensors-firecontrol": 10
+      }
+    },
+    {
+      "vehicleId": "2.41-mi-35m",
+      "commits": 16,
+      "changes": 150,
+      "transitions": 19,
+      "rawChanges": 746,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 5
+      },
+      "categories": {
+        "sensors-firecontrol": 86,
+        "weapons": 21,
+        "unclassified": 10,
+        "protection": 31,
+        "progression": 2
+      }
+    },
+    {
+      "vehicleId": "2.41-mirage-2000-5ei",
+      "commits": 16,
+      "changes": 167,
+      "transitions": 13,
+      "rawChanges": 495,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "unclassified": 21,
+        "protection": 125,
+        "progression": 3,
+        "sensors-firecontrol": 13,
+        "weapons": 5
+      }
+    },
+    {
+      "vehicleId": "2.41-plz05",
+      "commits": 12,
+      "changes": 333,
+      "transitions": 11,
+      "rawChanges": 970,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 26,
+        "category": 44
+      },
+      "categories": {
+        "protection": 310,
+        "progression": 4,
+        "mobility": 7,
+        "weapons": 12
+      }
+    },
+    {
+      "vehicleId": "2.43-hq17",
+      "commits": 17,
+      "changes": 149,
+      "transitions": 13,
+      "rawChanges": 333,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 42,
+        "category": 34
+      },
+      "categories": {
+        "weapons": 38,
+        "unclassified": 2,
+        "protection": 106,
+        "progression": 3
+      }
+    },
+    {
+      "vehicleId": "2.43-t-80ud-be",
+      "commits": 8,
+      "changes": 307,
+      "transitions": 13,
+      "rawChanges": 1217,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 26,
+        "category": 31
+      },
+      "categories": {
+        "weapons": 2,
+        "progression": 6,
+        "protection": 299
+      }
+    },
+    {
+      "vehicleId": "2.45-j-11b",
+      "commits": 25,
+      "changes": 657,
+      "transitions": 14,
+      "rawChanges": 1324,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "unclassified": 26,
+        "weapons": 458,
+        "protection": 101,
+        "progression": 19,
+        "sensors-firecontrol": 53
+      }
+    },
+    {
+      "vehicleId": "2.45-vt5",
+      "commits": 19,
+      "changes": 655,
+      "transitions": 14,
+      "rawChanges": 1226,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 111,
+        "category": 42
+      },
+      "categories": {
+        "weapons": 41,
+        "progression": 66,
+        "protection": 508,
+        "mobility": 20,
+        "sensors-firecontrol": 15,
+        "unclassified": 5
+      }
+    },
+    {
+      "vehicleId": "2.47-cs-sa5",
+      "commits": 25,
+      "changes": 210,
+      "transitions": 13,
+      "rawChanges": 388,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 23,
+        "category": 24
+      },
+      "categories": {
+        "weapons": 48,
+        "progression": 52,
+        "unclassified": 3,
+        "protection": 106,
+        "sensors-firecontrol": 1
+      }
+    },
+    {
+      "vehicleId": "2.47-wz141-1",
+      "commits": 5,
+      "changes": 79,
+      "transitions": 10,
+      "rawChanges": 642,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 21,
+        "category": 18
+      },
+      "categories": {
+        "protection": 78,
+        "mobility": 1
+      }
+    },
+    {
+      "vehicleId": "2.47-z-10a",
+      "commits": 6,
+      "changes": 42,
+      "transitions": 10,
+      "rawChanges": 174,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 2,
+        "category": 0
+      },
+      "categories": {
+        "protection": 21,
+        "unclassified": 5,
+        "progression": 6,
+        "sensors-firecontrol": 4,
+        "weapons": 6
+      }
+    },
+    {
+      "vehicleId": "2.47-z-10me",
+      "commits": 12,
+      "changes": 66,
+      "transitions": 12,
+      "rawChanges": 228,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "progression": 10,
+        "weapons": 26,
+        "unclassified": 6,
+        "protection": 21,
+        "sensors-firecontrol": 3
+      }
+    },
+    {
+      "vehicleId": "2.49-m55",
+      "commits": 5,
+      "changes": 296,
+      "transitions": 10,
+      "rawChanges": 883,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 10,
+        "category": 13
+      },
+      "categories": {
+        "protection": 295,
+        "weapons": 1
+      }
+    },
+    {
+      "vehicleId": "2.49-qing-6",
+      "commits": 6,
+      "changes": 787,
+      "transitions": 7,
+      "rawChanges": 1551,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 1
+      },
+      "categories": {
+        "protection": 787
+      }
+    },
+    {
+      "vehicleId": "2.49-vt4",
+      "commits": 17,
+      "changes": 367,
+      "transitions": 29,
+      "rawChanges": 1810,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 244,
+        "category": 107
+      },
+      "categories": {
+        "weapons": 4,
+        "progression": 10,
+        "unclassified": 1,
+        "protection": 350,
+        "mobility": 1,
+        "sensors-firecontrol": 1
+      }
+    },
+    {
+      "vehicleId": "2.51-ah-64e",
+      "commits": 10,
+      "changes": 48,
+      "transitions": 8,
+      "rawChanges": 250,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "progression": 4,
+        "weapons": 28,
+        "unclassified": 6,
+        "protection": 8,
+        "sensors-firecontrol": 2
+      }
+    },
+    {
+      "vehicleId": "2.51-cm34",
+      "commits": 13,
+      "changes": 454,
+      "transitions": 11,
+      "rawChanges": 1096,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 18,
+        "category": 13
+      },
+      "categories": {
+        "weapons": 25,
+        "progression": 103,
+        "unclassified": 1,
+        "protection": 313,
+        "mobility": 12
+      }
+    },
+    {
+      "vehicleId": "2.51-jh-7",
+      "commits": 15,
+      "changes": 444,
+      "transitions": 9,
+      "rawChanges": 685,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 3
+      },
+      "categories": {
+        "unclassified": 52,
+        "weapons": 245,
+        "protection": 122,
+        "progression": 14,
+        "sensors-firecontrol": 11
+      }
+    },
+    {
+      "vehicleId": "2.51-jh-7a-prototype",
+      "commits": 17,
+      "changes": 617,
+      "transitions": 11,
+      "rawChanges": 1013,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "unclassified": 61,
+        "weapons": 413,
+        "protection": 127,
+        "progression": 16
+      }
+    },
+    {
+      "vehicleId": "2.51-oplot-m",
+      "commits": 8,
+      "changes": 150,
+      "transitions": 10,
+      "rawChanges": 496,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 10,
+        "category": 15
+      },
+      "categories": {
+        "weapons": 2,
+        "progression": 2,
+        "protection": 144,
+        "unclassified": 2
+      }
+    },
+    {
+      "vehicleId": "2.53-h-75m",
+      "commits": 5,
+      "changes": 66,
+      "transitions": 4,
+      "rawChanges": 147,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 1
+      },
+      "categories": {
+        "protection": 58,
+        "unclassified": 3,
+        "sensors-firecontrol": 4,
+        "weapons": 1
+      }
+    },
+    {
+      "vehicleId": "2.53-hq11",
+      "commits": 16,
+      "changes": 133,
+      "transitions": 9,
+      "rawChanges": 478,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 28,
+        "category": 16
+      },
+      "categories": {
+        "weapons": 42,
+        "protection": 87,
+        "unclassified": 3,
+        "mobility": 1
+      }
+    },
+    {
+      "vehicleId": "2.53-j-10c",
+      "commits": 24,
+      "changes": 200,
+      "transitions": 8,
+      "rawChanges": 740,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 61,
+        "unclassified": 27,
+        "sensors-firecontrol": 8,
+        "protection": 104
+      }
+    },
+    {
+      "vehicleId": "2.53-m1a2t",
+      "commits": 8,
+      "changes": 155,
+      "transitions": 9,
+      "rawChanges": 373,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 10,
+        "category": 13
+      },
+      "categories": {
+        "weapons": 4,
+        "progression": 4,
+        "unclassified": 5,
+        "protection": 142
+      }
+    },
+    {
+      "vehicleId": "2.53-su-30mkk",
+      "commits": 19,
+      "changes": 196,
+      "transitions": 8,
+      "rawChanges": 795,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 84,
+        "unclassified": 16,
+        "sensors-firecontrol": 4,
+        "protection": 90,
+        "progression": 2
+      }
+    },
+    {
+      "vehicleId": "2.55-f-6c",
+      "commits": 3,
+      "changes": 100,
+      "transitions": 3,
+      "rawChanges": 100,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "protection": 71,
+        "weapons": 25,
+        "unclassified": 3,
+        "sensors-firecontrol": 1
+      }
+    },
+    {
+      "vehicleId": "2.55-j-15t",
+      "commits": 22,
+      "changes": 1428,
+      "transitions": 6,
+      "rawChanges": 2054,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 1301,
+        "sensors-firecontrol": 75,
+        "unclassified": 39,
+        "progression": 11,
+        "protection": 2
+      }
+    },
+    {
+      "vehicleId": "2.55-mbt-2000-sm",
+      "commits": 8,
+      "changes": 328,
+      "transitions": 7,
+      "rawChanges": 950,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 10,
+        "category": 4
+      },
+      "categories": {
+        "weapons": 2,
+        "progression": 3,
+        "unclassified": 8,
+        "protection": 315
+      }
+    },
+    {
+      "vehicleId": "2.55-ztz96b",
+      "commits": 17,
+      "changes": 377,
+      "transitions": 8,
+      "rawChanges": 984,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 10,
+        "category": 13
+      },
+      "categories": {
+        "weapons": 11,
+        "progression": 19,
+        "protection": 338,
+        "mobility": 9
+      }
+    },
+    {
+      "vehicleId": "2.57-f-16v",
+      "commits": 11,
+      "changes": 63,
+      "transitions": 5,
+      "rawChanges": 538,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 45,
+        "unclassified": 15,
+        "sensors-firecontrol": 3
+      }
+    },
+    {
+      "vehicleId": "2.57-jh-7a2",
+      "commits": 8,
+      "changes": 193,
+      "transitions": 5,
+      "rawChanges": 459,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 149,
+        "progression": 3,
+        "unclassified": 4,
+        "protection": 37
+      }
+    },
+    {
+      "vehicleId": "2.57-pgz88",
+      "commits": 24,
+      "changes": 563,
+      "transitions": 25,
+      "rawChanges": 1621,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 1,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 211,
+        "category": 103
+      },
+      "categories": {
+        "weapons": 28,
+        "progression": 8,
+        "protection": 524,
+        "unclassified": 2,
+        "sensors-firecontrol": 1
+      }
+    },
+    {
+      "vehicleId": "2.59-fk-2000",
+      "commits": 6,
+      "changes": 100,
+      "transitions": 4,
+      "rawChanges": 127,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 22,
+        "progression": 1,
+        "protection": 75,
+        "unclassified": 1,
+        "sensors-firecontrol": 1
+      }
+    },
+    {
+      "vehicleId": "2.59-j-16",
+      "commits": 13,
+      "changes": 312,
+      "transitions": 4,
+      "rawChanges": 1856,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 181,
+        "sensors-firecontrol": 8,
+        "unclassified": 121,
+        "protection": 2
+      }
+    },
+    {
+      "vehicleId": "2.59-plz45",
+      "commits": 2,
+      "changes": 304,
+      "transitions": 4,
+      "rawChanges": 555,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "protection": 304
+      }
+    },
+    {
+      "vehicleId": "2.61-q-5d",
+      "commits": 4,
+      "changes": 16,
+      "transitions": 1,
+      "rawChanges": 20,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 7,
+        "unclassified": 9
+      }
+    },
+    {
+      "vehicleId": "2.61-t-34-85-tpo-50",
+      "commits": 1,
+      "changes": 6,
+      "transitions": 1,
+      "rawChanges": 8,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "protection": 1,
+        "weapons": 5
+      }
+    },
+    {
+      "vehicleId": "2.61-zbd04",
+      "commits": 6,
+      "changes": 34,
+      "transitions": 2,
+      "rawChanges": 52,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 12,
+        "progression": 12,
+        "unclassified": 4,
+        "mobility": 6
+      }
+    },
+    {
+      "vehicleId": "2.63-j-15",
+      "commits": 2,
+      "changes": 11,
+      "transitions": 0,
+      "rawChanges": 11,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 0
+      },
+      "categories": {
+        "weapons": 6,
+        "sensors-firecontrol": 1,
+        "unclassified": 4
+      }
+    },
+    {
+      "vehicleId": "2.63-j-35",
+      "commits": 4,
+      "changes": 762,
+      "transitions": 0,
+      "rawChanges": 763,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 0,
+        "category": 1
+      },
+      "categories": {
+        "protection": 63,
+        "weapons": 582,
+        "unclassified": 41,
+        "progression": 11,
+        "sensors-firecontrol": 65
+      }
+    },
+    {
+      "vehicleId": "2.63-vn20",
+      "commits": 2,
+      "changes": 7,
+      "transitions": 0,
+      "rawChanges": 15,
+      "suppressed": {
+        "majorBefore217": 0,
+        "formatMigration": 0,
+        "arrayReorder": 0,
+        "floatPrecision": 0,
+        "emptyContainer": 8,
+        "category": 0
+      },
+      "categories": {
+        "protection": 6,
+        "unclassified": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "h_75m_china_41fd08e1e3",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/h_75m_china.blkx",
+  "fetchedAt": "2026-12-11T06:53:41.625Z",
+  "commitCount": 2,
+  "baselineSha": "ccdf938ccd771cc853f74d6085b67c4b2c4f2c46",
+  "order": [
+    {
+      "sha": "ccdf938ccd771cc853f74d6085b67c4b2c4f2c46",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/h_75m_china_41fd08e1e3/ccdf938ccd771cc853f74d6085b67c4b2c4f2c46.json.gz",
+      "gzBytes": 311
+    },
+    {
+      "sha": "acf7092e1bd88712e3a932bfadfd2644f26053f5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/h_75m_china_41fd08e1e3/acf7092e1bd88712e3a932bfadfd2644f26053f5.json.gz",
+      "bytes": 46868,
+      "gzBytes": 8340,
+      "sha256": "4232a2a2fcce3399927d0a7f2c500c64ae88ad171fc84a14a52a7f41ea607d47"
+    },
+    {
+      "sha": "ec2a93a45dbd99e60872c73963972f1660b8e448",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/h_75m_china_41fd08e1e3/ec2a93a45dbd99e60872c73963972f1660b8e448.json.gz",
+      "bytes": 46565,
+      "gzBytes": 8289,
+      "sha256": "01ffbbe41085bf3a51b57a09224aa326b8b47cb935e57fb98260849b9e3b4921"
+    }
+  ],
+  "counts": {
+    "blobs": 3,
+    "ok": 2,
+    "missing404": 1,
+    "failed": 0
+  }
+}

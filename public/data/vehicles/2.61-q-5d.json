@@ -1,0 +1,1691 @@
+{
+  "id": "2.61-q-5d",
+  "name": "Q-5D",
+  "version": "2.61",
+  "updateName": "Eagle's Shadow",
+  "date": "2026-11-11",
+  "category": "air",
+  "role": "攻击机",
+  "rank": 6,
+  "acquisition": "礼包",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_61"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.61-q-5d-3ba44547.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "Q-5D 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/q_5d"
+  },
+  "wiki": {
+    "unitId": "q_5d",
+    "url": "https://wiki.warthunder.com/unit/q_5d",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "Q-5D",
+    "nation": "Aviation",
+    "rank": "VI",
+    "br": {
+      "AB": "10.0",
+      "RB": "10.0",
+      "SB": "—"
+    },
+    "role": "Strike aircraft",
+    "research": "",
+    "purchase": "",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "flight-performance",
+      "title": "Flight performance",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "at 7,000 m",
+          "value": "RB 1,444 / 1,432 · AB 1,453 / 1,436 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "1,4441,4321,4531,436 km/h"
+        },
+        {
+          "group": "",
+          "label": "Rate of Climb",
+          "value": "RB 162 / 129.3 · AB 192.8 / 133.9 m/s",
+          "unit": "m/s",
+          "currency": "",
+          "raw": "162129.3192.8133.9 m/s"
+        },
+        {
+          "group": "",
+          "label": "Turn time",
+          "value": "RB 25 / 26.7 · AB 24.2 / 25.9 s",
+          "unit": "s",
+          "currency": "",
+          "raw": "2526.724.225.9 s"
+        },
+        {
+          "group": "",
+          "label": "Max altitude",
+          "value": "16,500 m",
+          "unit": "",
+          "currency": "",
+          "raw": "16,500 m"
+        },
+        {
+          "group": "",
+          "label": "Takeoff Run",
+          "value": "850 m",
+          "unit": "",
+          "currency": "",
+          "raw": "850 m"
+        }
+      ],
+      "features": [
+        "Drogue parachute"
+      ],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Landingflaps",
+              "Take-offflaps",
+              "Combatflaps",
+              "Airbrake"
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": "general-characteristics",
+      "title": "General characteristics",
+      "rows": [
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "1 person",
+          "unit": "",
+          "currency": "",
+          "raw": "1 person"
+        },
+        {
+          "group": "",
+          "label": "Engine",
+          "value": "2 x WP-6A-III",
+          "unit": "",
+          "currency": "",
+          "raw": "2 x WP-6A-III"
+        },
+        {
+          "group": "",
+          "label": "Length",
+          "value": "15.4 m",
+          "unit": "",
+          "currency": "",
+          "raw": "15.4 m"
+        },
+        {
+          "group": "",
+          "label": "Wingspan",
+          "value": "9.7 m",
+          "unit": "",
+          "currency": "",
+          "raw": "9.7 m"
+        },
+        {
+          "group": "",
+          "label": "Wing Loading",
+          "value": "337 kg/m²",
+          "unit": "",
+          "currency": "",
+          "raw": "337 kg/m²"
+        },
+        {
+          "group": "",
+          "label": "Base weight",
+          "value": "RB 6.6 / 6.82 · AB 6.43 / 6.78 t",
+          "unit": "t",
+          "currency": "",
+          "raw": "6.66.826.436.78 t"
+        },
+        {
+          "group": "",
+          "label": "Fuel in main tanks",
+          "value": "2.83 t (34m)",
+          "unit": "",
+          "currency": "",
+          "raw": "2.83 t (34m)"
+        },
+        {
+          "group": "",
+          "label": "Fuel in drop tanks",
+          "value": "1.21 t (14m)",
+          "unit": "",
+          "currency": "",
+          "raw": "1.21 t (14m)"
+        },
+        {
+          "group": "",
+          "label": "Max Speed Limit (IAS)",
+          "value": "1,260 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "1,260 km/h"
+        },
+        {
+          "group": "",
+          "label": "Mach Number Limit",
+          "value": "1.65 M",
+          "unit": "",
+          "currency": "",
+          "raw": "1.65 M"
+        },
+        {
+          "group": "",
+          "label": "G limit",
+          "value": "≈ -5/9 G",
+          "unit": "",
+          "currency": "",
+          "raw": "≈ -5/9 G"
+        },
+        {
+          "group": "",
+          "label": "Gear Speed Limit (IAS)",
+          "value": "577 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "577 km/h"
+        }
+      ],
+      "features": [
+        "Flares/Chaff",
+        "RWR",
+        "Ballistic Computer"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "offensive-armament",
+      "title": "Offensive armament",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "2 × 23 mm Type 23-2K autocannon",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "240 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "240 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "1,150 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "1,150 shots/min"
+            },
+            {
+              "group": "",
+              "label": "One-second Burst Mass",
+              "value": "3.33 kg",
+              "unit": "",
+              "currency": "",
+              "raw": "3.33 kg"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP-I/HEF-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "31",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "29",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "13",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Armored targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/AP-I/AP-I/AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "31",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "29",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "13",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Air targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/HEF-I/HEF-I/AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "31",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "29",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "13",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Stealth",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "31",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "29",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "13",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ]
+    },
+    {
+      "id": "suspended-armament",
+      "title": "Suspended armament",
+      "rows": [
+        {
+          "group": "",
+          "label": "Max weight",
+          "value": "2,000 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "2,000 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Maximum",
+          "value": "1,000 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "1,000 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Max. difference",
+          "value": "1,000 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "1,000 kg"
+        }
+      ],
+      "features": [],
+      "tables": [
+        {
+          "headers": [
+            [
+              {
+                "text": "Name",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Weight",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Slot",
+                "colspan": 7,
+                "rowspan": 1,
+                "header": true
+              }
+            ]
+          ],
+          "rows": [
+            [
+              {
+                "text": "250 kg 250-3 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "216.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "250 kg 250-4 parachute retarded bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "240 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "250 kg 250-3 cluster bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "277 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "250-2 incendiary bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "135 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × Type 130-1 rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "234.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "7 × Type 90-1 HEAT rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "153.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "500 kg 500-3 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "469 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "500 kg 500-4 parachute retarded bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "508.3 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Drop tank (760 liters)",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "145 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × 250 kg 250-3 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "866 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × 250 kg 250-4 parachute retarded bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "960 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × 250-2 incendiary bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "540 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Drop tank (760 liters)",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "145 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ]
+          ]
+        }
+      ],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost",
+          "label": "AB",
+          "value": "2,123 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "2,123"
+        },
+        {
+          "group": "Repair cost",
+          "label": "RB",
+          "value": "6,280 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "6,280"
+        },
+        {
+          "group": "Repair cost",
+          "label": "SB",
+          "value": "6,801 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "6,801"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "10,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "10,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "860,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "860,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "2,600 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,600"
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "2,020,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "2,020,000"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "2 x (95 / 305 / 600) % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "2 x (95 / 305 / 600) %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "2 x 226 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "2 x 226 %"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [],
+  "otherChangeIds": [],
+  "generatedAt": "2026-12-11T05:22:19.283Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.249Z",
+    "official": {
+      "timelineDate": "2026-11-11",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2026-11-11",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2026-11-11",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "q_5d",
+        "versionCount": 1,
+        "firstVersion": "2.61.0.21",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.29",
+        "2.31",
+        "2.33",
+        "2.35",
+        "2.37",
+        "2.39",
+        "2.41",
+        "2.43",
+        "2.45",
+        "2.47",
+        "2.49",
+        "2.51",
+        "2.53",
+        "2.55",
+        "2.57",
+        "2.59"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "q_5d",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 10,
+          "realistic_br": 10,
+          "realistic_ground_br": 9,
+          "simulator_br": 10.3,
+          "simulator_ground_br": 10.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 10550,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1496,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1443,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 10000,
+          "train2_cost": 860000,
+          "train3_cost_gold": 2600,
+          "train3_cost_exp": 2020000,
+          "value": 0,
+          "req_exp": 190000,
+          "ge_cost": 9090,
+          "sl_mul_arcade": 1.86,
+          "sl_mul_realistic": 6.05,
+          "sl_mul_simulator": 12,
+          "exp_mul": 2.26,
+          "repair_cost_arcade": 2123,
+          "repair_cost_realistic": 6280,
+          "repair_cost_simulator": 6801,
+          "repair_cost_full_upgraded_arcade": 2123,
+          "repair_cost_full_upgraded_realistic": 6280,
+          "repair_cost_full_upgraded_simulator": 6801,
+          "modifications.length": 16,
+          "weapons.length": 0,
+          "presets.length": 12
+        }
+      }
+    ],
+    "changes": [],
+    "summary": {
+      "buff": 0,
+      "nerf": 0,
+      "neutral": 0,
+      "unknown": 0
+    }
+  }
+}

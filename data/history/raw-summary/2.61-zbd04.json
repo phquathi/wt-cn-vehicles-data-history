@@ -1,0 +1,72 @@
+{
+  "vehicleId": "2.61-zbd04",
+  "unitId": "cn_zbd_04",
+  "path": "aces.vromfs.bin_u/gamedata/units/tankmodels/cn_zbd_04.blkx",
+  "generatedAt": "2026-12-11T06:51:37.449Z",
+  "commitsTotal": 9,
+  "commitsProcessed": 9,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 52,
+  "sameChannelChanges": 34,
+  "crossChannelChanges": 18,
+  "changesByCategory": {
+    "weapons": 16,
+    "progression": 16,
+    "mobility": 6,
+    "unclassified": 12,
+    "protection": 2
+  },
+  "changesByChangeType": {
+    "removed": 17,
+    "added": 16,
+    "modified": 19
+  },
+  "changesByChannel": {
+    "dev": 41,
+    "live": 11
+  },
+  "changesByVersion": {
+    "2.60.0.23": 16,
+    "2.60.0.27": 1,
+    "2.60.0.31": 11,
+    "2.60.0.33": 3,
+    "2.60.0.34": 1,
+    "2.61.0.9": 9,
+    "2.61.0.10": 2,
+    "2.62.0.21": 9
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 0,
+  "unclassifiedChanges": 12,
+  "channels": [
+    {
+      "cycle": "dev:2.60",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 6,
+      "changes": 32
+    },
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 2,
+      "changes": 11
+    },
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 9
+    }
+  ],
+  "firstCommit": "786352eff7590fea784b902487d7389977072964",
+  "lastCommit": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+  "firstVersion": "2.60.0.20",
+  "lastVersion": "2.62.0.21",
+  "errors": []
+}

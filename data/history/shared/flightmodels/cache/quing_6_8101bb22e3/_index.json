@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "quing_6_8101bb22e3",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/quing_6.blkx",
+  "fetchedAt": "2026-12-11T06:53:40.158Z",
+  "commitCount": 1,
+  "baselineSha": "768de0c993b959273d0b108831f04305d5144956",
+  "order": [
+    {
+      "sha": "768de0c993b959273d0b108831f04305d5144956",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/quing_6_8101bb22e3/768de0c993b959273d0b108831f04305d5144956.json.gz",
+      "gzBytes": 310
+    },
+    {
+      "sha": "c21e8c1988f4f369601acef53a3fc156a3f28ae5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/quing_6_8101bb22e3/c21e8c1988f4f369601acef53a3fc156a3f28ae5.json.gz",
+      "bytes": 59780,
+      "gzBytes": 9645,
+      "sha256": "e38da050d86afc8274d90424f912e9b1a31bd804d0d77d692cce7fb5a0c97c43"
+    }
+  ],
+  "counts": {
+    "blobs": 2,
+    "ok": 1,
+    "missing404": 1,
+    "failed": 0
+  }
+}

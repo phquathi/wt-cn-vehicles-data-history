@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "stage": "commits",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "tpo_50_flamethrower_e139fc5f8e",
+  "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/tpo_50_flamethrower.blkx",
+  "since": "2022-01-01T00:00:00Z",
+  "fetchedAt": "2026-12-11T08:28:03.402Z",
+  "pagesFetched": 1,
+  "complete": true,
+  "order": "oldest-first",
+  "commitCount": 1,
+  "errors": [],
+  "commits": [
+    {
+      "sha": "f35cb120151fa8fc65dc9b257ba06fb76b7cf52f",
+      "parents": [
+        "b6336660458b326209f1985134ccb2576042f16e"
+      ],
+      "date": "2026-11-30T15:35:05Z",
+      "authorDate": "2026-11-30T15:35:05Z",
+      "message": "2.61.0.54",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/f35cb120151fa8fc65dc9b257ba06fb76b7cf52f",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/f35cb120151fa8fc65dc9b257ba06fb76b7cf52f"
+    }
+  ]
+}

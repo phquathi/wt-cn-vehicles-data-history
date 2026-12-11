@@ -1,0 +1,22 @@
+node_modules/
+dist/
+src/generated/
+public/data/timeline.json
+public/data/source.md
+research/
+tests/node_modules/
+tests/screenshots/
+tests/test-output.txt
+tests/editor-test-output.txt
+.DS_Store
+*.local
+*.log
+*.tmpdir/
+
+# Reproducible blob caches and derived duplicates
+data/history/cache/
+data/history/shared/weapons/cache/
+data/history/shared/weapons/pl12/**/cache/
+data/history/shared/weapons/important-changes.jsonl
+data/history/dependencies/refs-by-vehicle.json
+data/history/source/tree.json

@@ -1,0 +1,58 @@
+cockpit|[]§座舱设备条目§座舱内仪表与显示器设备的列表条目定义。§属于座舱表现层结构变化，通常不直接反映飞行性能。§visual§medium
+cockpit|sightFov§瞄准视场角§座舱瞄准具的视场角设定。§变化会改变瞄准视角的观感与放大效果，实际以游戏内显示为准。§sensor§high
+cockpit|hmdEnabledByDefault§头显默认开启§头盔显示器是否默认启用的标记。§属于显示设备开关配置，变化会影响默认开启状态而非飞行性能。§sensor§high
+cockpit|lightRadius2§座舱灯光半径§座舱内灯光照明的半径参数。§属于表现层参数，变化影响灯光覆盖观感而非性能。§visual§medium
+cockpit|altitude1_10k§高度表设备§座舱内高度表仪表的设备定义条目。§属于仪表表现层结构变化，通常不直接影响飞行性能。§visual§medium
+cockpit|compass1§罗盘设备§座舱内罗盘仪表的设备定义条目。§属于仪表表现层结构变化，通常不直接影响飞行性能。§visual§medium
+cockpit|fuel_pressure1§燃油压力表§座舱内燃油压力表的设备定义条目。§属于仪表表现层结构变化，通常不直接影响飞行性能。§visual§medium
+cockpit|mfdTextureSize§显示器贴图尺寸§多功能显示器使用的贴图尺寸设定。§属于界面贴图参数，变化会影响显示清晰度观感。§visual§medium
+cockpit|prop_pitch_min§最小桨距指示§座舱内螺旋桨最小桨距的指示参数。§变化会影响桨距指示显示，实际桨距仍由发动机控制逻辑决定。§sensor§medium
+cockpit|rpm2§转速表设备§座舱内转速表的设备定义条目。§属于仪表表现层结构变化，通常不直接影响飞行性能。§visual§medium
+cockpit|trackLamp§告警跟踪灯§雷达告警显示器上的跟踪状态指示灯。§属于告警显示细节，变化只影响提示呈现。§sensor§medium
+commanderView|zoomOutFov§车长镜远视场§车长镜拉远时的视场角度。§变化会影响车长观瞄的视野范围，具体以游戏内观感为准。§sensor§high
+commanderView|commanderView§车长视角配置§车长观瞄视角的整体配置块。§属于视角配置结构，变化会影响车长视角的可用参数。§sensor§medium
+rwrIndicator|rwrIndicator§雷达告警显示器§雷达告警接收机使用的显示器型号标识。§属于座舱显示设备引用，变化通常只影响显示界面外观。§sensor§medium
+nightVision|gunnerIr§炮手红外夜视§炮手位置红外夜视设备的配置块。§变化会影响炮手夜视成像配置，实际视野以游戏内为准。§sensor§high
+nightVision|commanderViewIr§车长红外夜视§车长位置红外夜视设备的配置块。§变化会影响车长夜视成像配置，实际视野以游戏内为准。§sensor§high
+radarAntenaSpeed|radarAntenaSpeed§雷达天线转速§雷达天线旋转速度的设定值。§变化会影响雷达扫描刷新节奏，具体探测表现还取决于雷达体制。§sensor§high
+thermalExhaustFx|thermalExhaustFx§热排气特效§发动机热排气在夜视下的特效名称。§属于表现层特效引用，通常不作为性能依据。§visual§medium
+EngineType0|RPM§温度模式转速§发动机温度与工况模式下的转速设定。§变化会改变该工况的转速取值，实际动力表现还取决于整机调校。§mobility§high
+EngineType0|Throttle§工况油门设定§发动机散热或负载工况对应的油门取值。§影响该工况的油门基准，实际响应还受控制与负载影响。§mobility§high
+EngineType0|WorkTime§工况持续时间§发动机某负载或温度工况的持续时间。§变化会影响该工况可维持的时长，具体以整体热管理为准。§mobility§medium
+EngineType0|OilThermalConductionCrossCoeffTable[]§滑油导热系数表§滑油与相邻部件之间热传导系数的表格。§变化会影响滑油升温与散热节奏，实际温度还取决于散热器与工况。§mobility§medium
+EngineType0|ThrottleRPMAuto0[]§自动油门转速表0§自动油门在对应档位下的转速对应表。§变化会改变自动油门的转速匹配，实际表现还取决于控制逻辑。§mobility§medium
+EngineType0|RPMMin§最低转速§发动机维持稳定运转的最低转速。§变化会影响怠速与低油门响应，具体表现还取决于螺旋桨负载。§mobility§high
+EngineType0|ShaftRPMMax§最大轴转速§发动机输出轴允许的最高转速。§变化会影响高油门下的转速上限，实际输出还受传动与限流影响。§mobility§high
+EngineType0|PowerAtCeiling0§升限功率§发动机在对应升限高度可提供的功率。§变化会影响高空功率储备，具体爬升表现还取决于重量与气动。§mobility§high
+EngineType0|ThrottleRPMAuto3[]§自动油门转速表3§自动油门第 3 组档位的转速对应表。§变化会改变该档位的转速匹配，实际表现还取决于控制逻辑。§mobility§medium
+EngineType0|OilTemperatureInertia§滑油温度惯性§滑油温度变化的惯性时间参数。§变化会影响油温升降的快慢，实际温度还取决于散热与负载。§mobility§medium
+EngineType0|WaterAirDensityPower§水温空气密度指数§冷却水温受空气密度影响的指数。§变化会影响不同高度下的水温修正，实际散热还取决于气流与散热器。§mobility§low
+EngineType0|OilAirDensityPower§油温空气密度指数§滑油温度受空气密度影响的指数。§变化会影响不同高度下的油温修正，实际散热还取决于气流与散热器。§mobility§low
+EngineType0|ContorllerKp§自动油门比例系数§自动油门控制器的比例增益。§变化会改变自动油门的调节力度，实际响应还取决于控制参数整定。§mobility§low
+EngineType0|HalfHealthOilTemperatureToleranceDecrease§半血油温容差§发动机半损伤时油温容差的下降量。§变化会影响受损后油温余量，具体表现还取决于损伤程度。§mobility§medium
+EngineType0|OilRadiatorAuto§滑油散热自动§滑油散热器是否自动调节的开关。§属于控制策略开关，变化会影响散热调节方式而非直接功率。§mobility§medium
+EngineType0|ThrottleBoost§油门增益§油门输入的整体增益系数。§变化会放大或收敛油门响应，实际手感还取决于发动机控制。§mobility§medium
+EngineType0|WaterThermalConductionCrossCoeffTable[]§水温导热系数表§冷却水与相邻部件热传导系数的表格。§变化会影响水温升降节奏，实际温度还取决于散热器与工况。§mobility§medium
+EngineType0|Altitude_5§高度档5§发动机高度表中第 5 个高度档位。§变化会调整该高度档的取值，实际动力还取决于整机与气压条件。§mobility§medium
+EngineType0|ContorllerImax§自动油门积分上限§自动油门控制器的积分项上限。§变化会影响自动油门的稳态修正幅度，具体表现取决于整定。§mobility§low
+EngineType0|ExactAltitudes§精确高度模式§是否按精确高度档位计算的开关。§属于计算方式开关，变化会影响高度插值方式。§mobility§medium
+EngineType0|hasMagnetoControl§磁电机控制§是否提供磁电机控制的标记。§属于可用控制项，变化只影响操作可用性。§mobility§medium
+EngineType0|iasToVtolLim§空速转垂直起降限制§指示空速与垂直起降模式切换的限制表。§变化会影响模式切换的空速条件，实际限制还取决于飞行状态。§mobility§low
+EngineType0|Load3§负载档3§发动机第 3 组负载工况的定义块。§属于工况结构，变化会影响该负载档的参数组合。§mobility§medium
+EngineType0|NitroConsumption§硝基消耗§加力或硝基系统单位时间的消耗量。§变化会影响加力可用时长，具体表现还取决于载量与工况。§mobility§medium
+EngineType0|OilMinThermostatThermalConductionCoeff§油温节温器最小导热§滑油节温器全关时的最小导热系数。§变化会影响冷机升温速度，实际温度还取决于节温器设定。§mobility§medium
+EngineType0|reverseToThrottleLim§反推转油门限制§反推状态与油门联动的限制表。§变化会影响反推操作边界，具体限制还取决于控制逻辑。§mobility§low
+EngineType0|Stage3§增压级3§发动机第 3 级增压段的定义块。§属于增压结构，变化会影响该级的增压参数。§mobility§medium
+EngineType0|ThrottleRPMAuto4§自动油门档4§自动油门第 4 组档位的转速定义。§变化会改变该档位的自动油门匹配，实际表现取决于控制逻辑。§mobility§medium
+EngineType0|WaterFlowEffectPower§水流影响指数§冷却水流对散热效果的影响指数。§变化会影响散热效率随流量的变化，实际温度还取决于工况。§mobility§low
+EngineType0|Mode5§工况模式5§发动机第 5 组工况模式的定义块。§属于工况结构，变化会影响该模式下的参数组合。§mobility§medium
+EngineType0|AltitudeConstRPM0§定转速高度0§定转速模式下第 0 个高度档的转速。§变化会影响该高度的定转速设定，实际功率还取决于进气条件。§mobility§medium
+EngineType0|AltitudeConstRPM1§定转速高度1§定转速模式下第 1 个高度档的转速。§变化会影响该高度的定转速设定，实际功率还取决于进气条件。§mobility§medium
+EngineType0|ExtinguisherNum§灭火器数量§发动机舱配备的灭火器数量。§属于设备数量配置，变化会影响灭火次数而非动力。§structure§medium
+EngineType0|Power1§功率档1§发动机第 1 组功率档的取值。§变化会影响该功率档输出，实际表现还取决于整机匹配。§mobility§medium
+EngineType0|RadiatorMode2§散热模式2§发动机第 2 组散热模式的定义块。§属于散热结构，变化会影响该模式的散热参数。§mobility§medium
+EngineType0|WaterRadiatorEffectPower§水散热器效果指数§水散热器散热能力随条件变化的指数。§变化会影响散热曲线，实际温度还取决于气流与工况。§mobility§low
+EngineType0|AltitudePressureToP0§高度压力换算§高度与进气压力之间的换算系数。§变化会影响不同高度的进气压力计算，实际功率还取决于增压器。§mobility§medium
+EngineType0|NumSteps§增压级数§增压器包含的级数。§属于增压结构数量，变化会影响多级增压的配置。§mobility§medium
+EngineType0|Velocity_10§速度档10§推力表中第 10 个速度档位的取值。§变化会调整该速度档的取值，实际推力还取决于高度与转速。§mobility§medium
+EngineType0|Velocity_6§速度档6§推力表中第 6 个速度档位的取值。§变化会调整该速度档的取值，实际推力还取决于高度与转速。§mobility§medium

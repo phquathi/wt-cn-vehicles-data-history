@@ -1,0 +1,138 @@
+{
+  "vehicleId": "2.47-z-10me",
+  "unitId": "z_10me",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/z_10me.blkx",
+  "generatedAt": "2026-12-11T06:51:35.528Z",
+  "commitsTotal": 25,
+  "commitsProcessed": 25,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 228,
+  "sameChannelChanges": 66,
+  "crossChannelChanges": 162,
+  "changesByCategory": {
+    "weapons": 75,
+    "unclassified": 23,
+    "progression": 28,
+    "sensors-firecontrol": 48,
+    "protection": 54
+  },
+  "changesByChangeType": {
+    "removed": 42,
+    "added": 114,
+    "modified": 71,
+    "type_changed": 1
+  },
+  "changesByChannel": {
+    "dev": 177,
+    "live": 51
+  },
+  "changesByVersion": {
+    "2.46.0.43": 9,
+    "2.46.0.45": 6,
+    "2.46.0.46": 2,
+    "2.47.0.9": 12,
+    "2.47.0.138": 12,
+    "2.48.0.16": 8,
+    "2.48.0.18": 7,
+    "2.48.0.25": 6,
+    "2.49.0.4": 8,
+    "2.49.0.17": 10,
+    "2.50.0.17": 7,
+    "2.50.0.30": 1,
+    "2.51.0.16": 1,
+    "2.53.0.38": 9,
+    "2.53.0.42": 12,
+    "2.54.0.20": 11,
+    "2.56.0.28": 25,
+    "2.58.0.21": 3,
+    "2.60.0.20": 59,
+    "2.60.0.27": 1,
+    "2.60.0.31": 1,
+    "2.60.0.35": 11,
+    "2.61.0.9": 6,
+    "2.61.0.13": 1
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 0,
+  "unclassifiedChanges": 23,
+  "channels": [
+    {
+      "cycle": "dev:2.46",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 4,
+      "changes": 17
+    },
+    {
+      "cycle": "dev:2.47",
+      "channel": "dev",
+      "evidence": "before-official-major-date",
+      "commits": 1,
+      "changes": 12
+    },
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 7,
+      "changes": 51
+    },
+    {
+      "cycle": "dev:2.48",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 3,
+      "changes": 21
+    },
+    {
+      "cycle": "dev:2.49",
+      "channel": "dev",
+      "evidence": "before-official-major-date",
+      "commits": 1,
+      "changes": 8
+    },
+    {
+      "cycle": "dev:2.50",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 2,
+      "changes": 8
+    },
+    {
+      "cycle": "dev:2.54",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 11
+    },
+    {
+      "cycle": "dev:2.56",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 25
+    },
+    {
+      "cycle": "dev:2.58",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 3
+    },
+    {
+      "cycle": "dev:2.60",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 4,
+      "changes": 72
+    }
+  ],
+  "firstCommit": "466d105431b5c812fad9369f252084a150ec5d94",
+  "lastCommit": "dff461e08f7ca9f8548938ad55e3239d71aceb85",
+  "firstVersion": "2.46.0.28",
+  "lastVersion": "2.61.0.13",
+  "errors": []
+}

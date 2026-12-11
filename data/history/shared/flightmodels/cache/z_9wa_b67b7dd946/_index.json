@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "z_9wa_b67b7dd946",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_9wa.blkx",
+  "fetchedAt": "2026-12-11T06:53:14.037Z",
+  "commitCount": 14,
+  "baselineSha": "a0cf5abc21f403e5e0c2f0fe2952270a50fdd2bf",
+  "order": [
+    {
+      "sha": "a0cf5abc21f403e5e0c2f0fe2952270a50fdd2bf",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/z_9wa_b67b7dd946/a0cf5abc21f403e5e0c2f0fe2952270a50fdd2bf.json.gz",
+      "gzBytes": 304
+    },
+    {
+      "sha": "4cabc88b2796ba04a7384804d320da1854ef1bbf",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/4cabc88b2796ba04a7384804d320da1854ef1bbf.json.gz",
+      "bytes": 43187,
+      "gzBytes": 7961,
+      "sha256": "0752dfc655c4ee2dda6fdcd495376c7741708ac25d704e880689ad2e4bc790f6"
+    },
+    {
+      "sha": "717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b",
+      "role": "commit",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/z_9wa_b67b7dd946/717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b.json.gz",
+      "gzBytes": 303
+    },
+    {
+      "sha": "1e9cacf9002f2b8081259de792ae5fa63a531dd6",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/1e9cacf9002f2b8081259de792ae5fa63a531dd6.json.gz",
+      "bytes": 56249,
+      "gzBytes": 9138,
+      "sha256": "577d2e880393493826e63e2147e0ca3242172173723fa36aaf4f7bc8520b41e6"
+    },
+    {
+      "sha": "691be797fdfaffc725f62dbdadf18ca6d727866c",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/691be797fdfaffc725f62dbdadf18ca6d727866c.json.gz",
+      "bytes": 56251,
+      "gzBytes": 9145,
+      "sha256": "3029e5f8da8d926421790b093b30c55967521302bb74c1b935b20b69c5f3346f"
+    },
+    {
+      "sha": "815dc7e071c94dcd824557bae4e9a78e82556e4b",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/815dc7e071c94dcd824557bae4e9a78e82556e4b.json.gz",
+      "bytes": 56275,
+      "gzBytes": 9135,
+      "sha256": "7f4dc2793c7a518de13a22088d8b6e02f361fb5e78ce84e5a54740cd28b167dd"
+    },
+    {
+      "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/c542b78b2fac9e06da3283627ad05a66dc4c03f9.json.gz",
+      "bytes": 58900,
+      "gzBytes": 9216,
+      "sha256": "dc4d3e5c3feef2d88c32d6cb749a86dfe5e3e2dc5879ca31ca8c8e0f6afdcd7e"
+    },
+    {
+      "sha": "c58417e6a504cf4ea62271eb9780ff9f5f2e36f9",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/c58417e6a504cf4ea62271eb9780ff9f5f2e36f9.json.gz",
+      "bytes": 58900,
+      "gzBytes": 9216,
+      "sha256": "32ed9a1e812ecbe575e3f66611743664c81971a64956c006a857ff7efe5d94d0"
+    },
+    {
+      "sha": "0f6b1a055884d6d776349b715dce7cf67ed2d2a8",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/0f6b1a055884d6d776349b715dce7cf67ed2d2a8.json.gz",
+      "bytes": 56299,
+      "gzBytes": 9128,
+      "sha256": "59f4b73c985e77eb579740898a889d6fd9d09319fcba2172c208de7a15da332e"
+    },
+    {
+      "sha": "5cdd8e5b8bab22d2c9c5b97f49a5090da55ec2fb",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/5cdd8e5b8bab22d2c9c5b97f49a5090da55ec2fb.json.gz",
+      "bytes": 56315,
+      "gzBytes": 9126,
+      "sha256": "6733bea9440ff789dcfaf3f3e86b562b899fa605413dfe75e2887b7540eaab96"
+    },
+    {
+      "sha": "bcde66666683fb1623c042537f35c73149c8e406",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/bcde66666683fb1623c042537f35c73149c8e406.json.gz",
+      "bytes": 56316,
+      "gzBytes": 9126,
+      "sha256": "10e3f5085f2491ab1ec1eab34e2ea13acc8515198ea9d51d6dd587ebdfb0e3b1"
+    },
+    {
+      "sha": "ef1a168bfb5ff35471f62591be5d26c3e35134f5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/ef1a168bfb5ff35471f62591be5d26c3e35134f5.json.gz",
+      "bytes": 56351,
+      "gzBytes": 9137,
+      "sha256": "95e4f35fe1077d5bd38fd6f8c6565ebdf2c8019361afd335cce44fdf2b0d1ec8"
+    },
+    {
+      "sha": "ee1327983275cf2ad8f08279786fd5061b4d1a78",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/ee1327983275cf2ad8f08279786fd5061b4d1a78.json.gz",
+      "bytes": 56351,
+      "gzBytes": 9136,
+      "sha256": "128509868fbde5406492c05d5b69f4e1ffb12432827285265622b69bd07c5c0f"
+    },
+    {
+      "sha": "c21e8c1988f4f369601acef53a3fc156a3f28ae5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/c21e8c1988f4f369601acef53a3fc156a3f28ae5.json.gz",
+      "bytes": 56354,
+      "gzBytes": 9136,
+      "sha256": "90d042f5b2513a4614bf6e54038f067740463379d3319ba1a4527112da51865d"
+    },
+    {
+      "sha": "5557440eca1b9394d81b5533b053deda6b492361",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/z_9wa_b67b7dd946/5557440eca1b9394d81b5533b053deda6b492361.json.gz",
+      "bytes": 56354,
+      "gzBytes": 9140,
+      "sha256": "9e5c9e34bea83d0c53c791550310e98d79460f904c1014405953933a560ae091"
+    }
+  ],
+  "counts": {
+    "blobs": 15,
+    "ok": 13,
+    "missing404": 2,
+    "failed": 0
+  }
+}

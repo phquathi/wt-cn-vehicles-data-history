@@ -1,0 +1,2002 @@
+{
+  "id": "2.47-z-10me",
+  "name": "Z-10ME",
+  "version": "2.47",
+  "updateName": "Leviathans",
+  "date": "2025-06-25",
+  "category": "helicopter",
+  "role": "攻击直升机",
+  "rank": 7,
+  "acquisition": "研发",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_47"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.47-z-10me-6eb6cb37.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "Z-10ME 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/z_10me"
+  },
+  "wiki": {
+    "unitId": "z_10me",
+    "url": "https://wiki.warthunder.com/unit/z_10me",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "Z-10ME",
+    "nation": "Helicopters",
+    "rank": "VII",
+    "br": {
+      "AB": "13.3",
+      "RB": "13.3",
+      "SB": "11.0"
+    },
+    "role": "Attack helicopter",
+    "research": "400,000",
+    "purchase": "1,030,000",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "flight-performance",
+      "title": "Flight performance",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "at 1,000 m",
+          "value": "RB 310 / 270 · AB 333 / 287 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "310270333287 km/h"
+        },
+        {
+          "group": "",
+          "label": "Rate of Climb",
+          "value": "RB 12 / 5.6 · AB 16.2 / 8 m/s",
+          "unit": "m/s",
+          "currency": "",
+          "raw": "125.616.28 m/s"
+        },
+        {
+          "group": "",
+          "label": "Max altitude",
+          "value": "6,000 m",
+          "unit": "",
+          "currency": "",
+          "raw": "6,000 m"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [],
+      "changeIds": [
+        "c-2-61-27"
+      ]
+    },
+    {
+      "id": "general-characteristics",
+      "title": "General characteristics",
+      "rows": [
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "2 persons",
+          "unit": "",
+          "currency": "",
+          "raw": "2 persons"
+        },
+        {
+          "group": "",
+          "label": "Engine",
+          "value": "2 x WZ-9C",
+          "unit": "",
+          "currency": "",
+          "raw": "2 x WZ-9C"
+        },
+        {
+          "group": "",
+          "label": "Main rotor diameter",
+          "value": "13 m",
+          "unit": "",
+          "currency": "",
+          "raw": "13 m"
+        },
+        {
+          "group": "",
+          "label": "Base weight",
+          "value": "RB 4.21 / 4.25 · AB 4.18 / 4.24 t",
+          "unit": "t",
+          "currency": "",
+          "raw": "4.214.254.184.24 t"
+        },
+        {
+          "group": "",
+          "label": "Fuel in main tanks",
+          "value": "1.66 t (2h 11m)",
+          "unit": "",
+          "currency": "",
+          "raw": "1.66 t (2h 11m)"
+        }
+      ],
+      "features": [
+        "Flares/Chaff + MAW",
+        "IRCM",
+        "Radar/Optical Detection",
+        "RWR",
+        "LWS",
+        "Ballistic Computer",
+        "HMD",
+        "Night vision device",
+        "Thermal imager"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "offensive-armament",
+      "title": "Offensive armament",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "23 mm Type 23L cannon",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "350 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "350 rounds",
+              "changeIds": [
+                "c-2-49-6"
+              ]
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "396 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "396 shots/min"
+            },
+            {
+              "group": "",
+              "label": "One-second Burst Mass",
+              "value": "1.16 kg",
+              "unit": "",
+              "currency": "",
+              "raw": "1.16 kg"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEFI-T/AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "35",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "33",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "24",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "17",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Armored targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HVAP/HVAP/HVAP/HVAP",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "61",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "56",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "40",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "26",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "17",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "11",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Air targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEFI-T/HEFI-T/HEFI-T/AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "35",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "33",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "24",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "17",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ],
+      "changeIds": [
+        "c-2-61-26"
+      ]
+    },
+    {
+      "id": "suspended-armament",
+      "title": "Suspended armament",
+      "rows": [
+        {
+          "group": "",
+          "label": "Max weight",
+          "value": "1,200 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "1,200 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Maximum",
+          "value": "1,000 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "1,000 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Max. difference",
+          "value": "1,000 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "1,000 kg"
+        }
+      ],
+      "features": [],
+      "tables": [
+        {
+          "headers": [
+            [
+              {
+                "text": "Name",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Weight",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Slot",
+                "colspan": 5,
+                "rowspan": 1,
+                "header": true
+              }
+            ]
+          ],
+          "rows": [
+            [
+              {
+                "text": "7 × FS70 rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "112.8 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × AKD-9 air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "124 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × AKD-10 air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "266.3 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × CM-502KG (MITL) air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "221.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × Blue Arrow 11 air-to-ground missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "290.3 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × TY-90 air-to-air missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "158.3 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "18 × Type 57-1 rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "115.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "12.7 mm QJK99-12.7-1 machine gun",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "90.8 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ]
+          ]
+        }
+      ],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "8,815 → 14,977 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "8,815 → 14,977"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "4,591 → 7,800 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "4,591 → 7,800"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "5,222 → 8,872 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "5,222 → 8,872"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "300,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "300,000",
+          "changeIds": [
+            "c-2-49-6",
+            "c-2-51-9"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "1,030,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "1,030,000",
+          "changeIds": [
+            "c-2-49-6",
+            "c-2-51-9"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "3,000 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "3,000",
+          "changeIds": [
+            "c-2-49-6",
+            "c-2-51-9"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "1,140,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "1,140,000",
+          "changeIds": [
+            "c-2-49-6",
+            "c-2-51-9"
+          ]
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "100 / 200 / 330 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "100 / 200 / 330 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "238 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "238 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "303,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "303,000"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "448,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "448,000"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "2,900 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,900"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-49-6",
+      "version": "2.49",
+      "updateName": "Tusk Force",
+      "date": "2025-09-23",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1781",
+      "text": "Z-10ME — CM-502KG guided missiles have been added. The Battle Rating in Ground Realistic Battles has been increased from 12.0 to 12.3. The HF-7D modification has been moved from tier II to tier I in the modification research window.",
+      "textZh": "Z-10ME — 添加了 CM-502KG 制导导弹。陆战历史模式中的战斗权重已从 12.0 提升至 12.3。在改装研究窗口中，HF-7D 改装已从 II 级移至 I 级。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-51-9",
+      "version": "2.51",
+      "updateName": "Spearhead",
+      "date": "2025-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1797",
+      "text": "Z-10ME — Blue Arrow 11 missiles have been added. The AKD-10 and CM-502KG modifications have been moved from tier II to tier III in the modification research window.",
+      "textZh": "Z-10ME — 加入了 Blue Arrow 11 导弹。AKD-10 和 CM-502KG 改装件在改装研究窗口中已从 II 级移至 III 级。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-57-2",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "Z-10ME — detailed cockpit has been added.",
+      "textZh": "Z-10ME — 加入了精细座舱。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-61-16",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "Z-10ME — the MAWS type has been corrected from optical to the radar.",
+      "textZh": "Z-10ME — MAWS 类型已由光学型修正为雷达型。",
+      "tags": [
+        "optics"
+      ]
+    },
+    {
+      "id": "c-2-61-26",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "Z-10ME — CM-502KG (MITL) missiles have been added along with the corresponding modification (which unlocks automatically when unlocking the CM-502KG modification). The use of CM-502KG (MITL) missiles increases the Battle Rating to 13.7.",
+      "textZh": "Z-10ME — 已添加 CM-502KG（MITL）导弹及对应的改装件（解锁 CM-502KG 改装件后将自动解锁）。使用 CM-502KG（MITL）导弹会使战斗权重提升至 13.7。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-61-27",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "A more advanced DIRCM simulation has been implemented for the following vehicles: Puma (all variants), AH-64E (all variants), AW249 Fenice, Ka-52, Mi-28NM, Mi-8AMTSh-VN, Z-10ME. DIRCM is now available once the MAWS/DIRCM modification is unlocked. It replaces the previous MAWS-only modification on vehicles that had one. The jammer turrets are now animated for: Puma (all variants), Ka-52. Jammer beams are now visible in the RWR scope and in the sensor view in replays. Jammer visual effects are now visible in night vision view, and for some jammers also in thermal view. The system: assigns a threat from the MAWS to the jammer pointing closest to it. drops the threat if it veers off course or stops approaching. Each jammer: is limited to its own sectors. can't engage threats through the carrying vehicle itself. can only actively engage one threat at a time. It may, however, still jam multiple threats if they are very close together. has a limited slewing speed. is damaged separately. Destroying one jammer will not disable the others. has its own beam-width. Lamp-based DIRCM has a wider beam-width than laser-based DIRCM.",
+      "textZh": "以下载具已实装更先进的定向红外对抗（DIRCM）模拟：Puma（全部型号）、AH-64E（全部型号）、AW249 Fenice、Ka-52、Mi-28NM、Mi-8AMTSh-VN、Z-10ME。解锁 MAWS/DIRCM 改装件后即可使用 DIRCM，在原本仅有 MAWS 改装件的载具上，它将取代该改装件。以下载具的干扰器炮塔现已加入动画：Puma（全部型号）、Ka-52。干扰光束现可在雷达告警接收机（RWR）显示器以及录像的传感器视角中看到。干扰特效现可在夜视视角中看到，部分干扰器在热成像视角中同样可见。系统会将 MAWS 发现的威胁分配给指向最接近它的干扰器，若目标偏离航向或不再接近则放弃该威胁。每个干扰器：仅限自身的扇区；无法越过载机本身对抗目标；同一时间只能主动对抗一个目标，但若多个目标距离非常近，仍可同时干扰；转动速度有限；损伤单独计算，摧毁其中一个不会使其他干扰器失效；拥有各自的波束宽度。灯式 DIRCM 的波束宽度大于激光式 DIRCM。",
+      "tags": [
+        "survivability",
+        "mobility",
+        "optics"
+      ]
+    }
+  ],
+  "otherChangeIds": [
+    "c-2-57-2",
+    "c-2-61-16"
+  ],
+  "generatedAt": "2026-12-11T05:22:18.687Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.224Z",
+    "official": {
+      "timelineDate": "2025-06-25",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2025-06-25",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2025-06-25",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "z_10me",
+        "versionCount": 8,
+        "firstVersion": "2.47.0.143",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.29",
+        "2.31",
+        "2.33",
+        "2.35",
+        "2.37",
+        "2.39",
+        "2.41",
+        "2.43",
+        "2.45"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "z_10me",
+        "gameVersion": "2.47.0.143",
+        "major": "2.47",
+        "officialUpdateDate": "2025-06-25",
+        "officialUpdateName": "Leviathans",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 12,
+          "realistic_ground_br": 12,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 5690,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 320,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 309,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8815,
+          "repair_cost_realistic": 4591,
+          "repair_cost_simulator": 5222,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 17,
+          "weapons.length": 0,
+          "presets.length": 8
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "z_10me",
+        "gameVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13,
+          "realistic_ground_br": 13,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 5690,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 320,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 309,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8815,
+          "repair_cost_realistic": 4591,
+          "repair_cost_simulator": 5222,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 18,
+          "weapons.length": 0,
+          "presets.length": 9
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "z_10me",
+        "gameVersion": "2.51.0.64",
+        "major": "2.51",
+        "officialUpdateDate": "2025-11-11",
+        "officialUpdateName": "Spearhead",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13,
+          "realistic_ground_br": 13,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 5690,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 320,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 309,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8815,
+          "repair_cost_realistic": 4591,
+          "repair_cost_simulator": 5222,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 19,
+          "weapons.length": 0,
+          "presets.length": 10
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "z_10me",
+        "gameVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13,
+          "realistic_ground_br": 13,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 5690,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 320,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 309,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8815,
+          "repair_cost_realistic": 4591,
+          "repair_cost_simulator": 5222,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 19,
+          "weapons.length": 0,
+          "presets.length": 10
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "z_10me",
+        "gameVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13,
+          "realistic_ground_br": 13,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 5690,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 320,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 309,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8815,
+          "repair_cost_realistic": 4591,
+          "repair_cost_simulator": 5222,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 19,
+          "weapons.length": 0,
+          "presets.length": 10
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "z_10me",
+        "gameVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13,
+          "realistic_ground_br": 13,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 5690,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 320,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 309,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8815,
+          "repair_cost_realistic": 4591,
+          "repair_cost_simulator": 5222,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 19,
+          "weapons.length": 0,
+          "presets.length": 10
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "z_10me",
+        "gameVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 13.3,
+          "realistic_ground_br": 13.3,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 5690,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 320,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 309,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8815,
+          "repair_cost_realistic": 4591,
+          "repair_cost_simulator": 5222,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 19,
+          "weapons.length": 0,
+          "presets.length": 10
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "z_10me",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 13.3,
+          "realistic_br": 13.3,
+          "realistic_ground_br": 13.3,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 2,
+          "visibility": 0,
+          "mass": 5690,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 320,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 309,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 300000,
+          "train2_cost": 1030000,
+          "train3_cost_gold": 3000,
+          "train3_cost_exp": 1140000,
+          "value": 1030000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1,
+          "sl_mul_realistic": 2.02,
+          "sl_mul_simulator": 3.31,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 8815,
+          "repair_cost_realistic": 4591,
+          "repair_cost_simulator": 5222,
+          "repair_cost_full_upgraded_arcade": 14967,
+          "repair_cost_full_upgraded_realistic": 7795,
+          "repair_cost_full_upgraded_simulator": 8867,
+          "modifications.length": 20,
+          "weapons.length": 0,
+          "presets.length": 11
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "api-2.47-z-10me-2.47.0.143-2.49.0.86-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 12,
+        "newValue": 13,
+        "fromVersion": "2.47.0.143",
+        "toVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.49.0.86",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.47-z-10me-2.47.0.143-2.49.0.86-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 12,
+        "newValue": 13,
+        "fromVersion": "2.47.0.143",
+        "toVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.49.0.86",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.47-z-10me-2.47.0.143-2.49.0.86-modifications.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "modifications.length",
+        "fieldLabel": "改装件数量",
+        "unit": "",
+        "oldValue": 17,
+        "newValue": 18,
+        "fromVersion": "2.47.0.143",
+        "toVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.49.0.86",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.47-z-10me-2.47.0.143-2.49.0.86-presets.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "presets.length",
+        "fieldLabel": "武器预设数量",
+        "unit": "",
+        "oldValue": 8,
+        "newValue": 9,
+        "fromVersion": "2.47.0.143",
+        "toVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.49.0.86",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.47-z-10me-2.49.0.86-2.51.0.64-modifications.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "modifications.length",
+        "fieldLabel": "改装件数量",
+        "unit": "",
+        "oldValue": 18,
+        "newValue": 19,
+        "fromVersion": "2.49.0.86",
+        "toVersion": "2.51.0.64",
+        "major": "2.51",
+        "officialUpdateDate": "2025-11-11",
+        "officialUpdateName": "Spearhead",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.51.0.64",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.47-z-10me-2.49.0.86-2.51.0.64-presets.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "presets.length",
+        "fieldLabel": "武器预设数量",
+        "unit": "",
+        "oldValue": 9,
+        "newValue": 10,
+        "fromVersion": "2.49.0.86",
+        "toVersion": "2.51.0.64",
+        "major": "2.51",
+        "officialUpdateDate": "2025-11-11",
+        "officialUpdateName": "Spearhead",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.51.0.64",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.47-z-10me-2.57.1.132-2.59.0.94-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 13,
+        "newValue": 13.3,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.59.0.94",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.47-z-10me-2.57.1.132-2.59.0.94-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 13,
+        "newValue": 13.3,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.59.0.94",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.47-z-10me-2.59.0.94-2.61.0.21-arcade_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "arcade_br",
+        "fieldLabel": "街机战斗评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 13.3,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.61.0.21",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.47-z-10me-2.59.0.94-2.61.0.21-modifications.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "modifications.length",
+        "fieldLabel": "改装件数量",
+        "unit": "",
+        "oldValue": 19,
+        "newValue": 20,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.61.0.21",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.47-z-10me-2.59.0.94-2.61.0.21-presets.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "presets.length",
+        "fieldLabel": "武器预设数量",
+        "unit": "",
+        "oldValue": 10,
+        "newValue": 11,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/z_10me?version=2.61.0.21",
+        "apiId": "z_10me",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      }
+    ],
+    "summary": {
+      "buff": 0,
+      "nerf": 5,
+      "neutral": 6,
+      "unknown": 0
+    }
+  }
+}

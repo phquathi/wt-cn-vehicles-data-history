@@ -1,0 +1,91 @@
+Engine0|TorqueMultMaxRpm§最大转速扭矩倍率§最大转速下扭矩的倍率取值。§变化会影响高转速段的扭矩输出，实际表现还取决于螺旋桨负载。§mobility§medium
+Engine0|minTime§阶段最短时间§发动机某阶段可维持的最短时间。§变化会影响阶段切换节奏，具体表现取决于工况与控制逻辑。§mobility§medium
+Engine0|FlapsToThrust[]§襟翼推力映射§襟翼偏转对推力影响的映射表。§变化会影响放襟翼时的推力补偿，具体表现取决于襟翼档位。§mobility§medium
+Engine0|IsControllable§可控标记§该部件是否可被玩家控制的标记。§属于控制可用性配置，变化只影响操作方式。§structure§medium
+Engine0|TorqueMult§扭矩倍率§发动机扭矩的整体倍率。§变化会影响输出扭矩，实际表现还取决于传动与转速。§mobility§high
+Engine0|ElevatorToThrustDeflection[]§升降舵推力偏转§升降舵输入对推力矢量偏转的映射表。§变化会影响推力矢量随操纵的偏转量，实际响应还取决于喷口配置。§aerodynamics§medium
+Engine0|Direction2[]§喷口方向表2§喷口第 2 组方向角的取值表。§变化会调整该组喷口方向，实际效果还取决于矢量控制逻辑。§structure§medium
+Engine0|Elevator§升降舵权重§喷口角度轴权重中的升降舵权重。§变化会影响推力矢量随升降舵的分配比例。§aerodynamics§medium
+Engine0|ReverseToThrust[]§反推推力映射§反推状态与推力输出的映射表。§变化会影响反推时的推力大小，实际表现还取决于地面状态。§mobility§medium
+Engine0|ThrottleRPMAuto1[]§自动油门转速表1§自动油门在对应档位下的转速对应表。§变化会改变自动油门的转速匹配，实际表现还取决于控制逻辑。§mobility§medium
+Engine0|VtolToThrustDeflection[]§垂直起降推力偏转§垂直起降状态对推力矢量偏转的映射表。§变化会影响垂直起降时的推力方向，实际表现还取决于喷口配置。§mobility§medium
+Engine0|ExtinguisherNum§灭火器数量§发动机舱配备的灭火器数量。§属于设备数量配置，变化会影响灭火次数而非动力。§structure§medium
+Engine0|Power§发动机功率§发动机或灭火系统的功率取值。§变化会影响对应系统的出力，实际表现还取决于具体用途。§mobility§medium
+Engine0|Altitude_1§高度档1§发动机高度表中第 1 个高度档位。§变化会调整该高度档的取值，实际动力还取决于整机与气压条件。§mobility§medium
+Engine0|AfterburnerBoostMul0§加力增压倍率0§加力系统第 0 组增压倍率。§变化会影响加力推力增量，实际表现还取决于高度与转速。§mobility§medium
+Engine0|AllowAutoTurboCharger§自动增压器开关§是否允许自动调节涡轮增压器的开关。§属于控制策略开关，变化会影响高空功率维持方式。§mobility§medium
+Engine0|Ceiling0§升限高度0§发动机第 0 组升限高度。§变化会影响高空功率衰减的起点，实际爬升还取决于重量与气动。§mobility§high
+Engine0|Cylinders§气缸数量§发动机的气缸数量。§属于发动机结构参数，变化会改变动力单元的基础配置。§mobility§medium
+Engine0|ExactAltitudes§精确高度模式§是否按精确高度档位计算的开关。§属于计算方式开关，变化会影响高度插值方式。§mobility§medium
+Engine0|HalfHealthOilTemperatureToleranceDecrease§半血油温容差§发动机半损伤时油温容差的下降量。§变化会影响受损后油温余量，具体表现还取决于损伤程度。§mobility§medium
+Engine0|hasThrottleControl§油门控制§是否提供油门控制的标记。§属于可用控制项，变化只影响操作可用性。§mobility§medium
+Engine0|Load2§负载档2§发动机第 2 组负载工况的定义块。§属于工况结构，变化会影响该负载档的参数组合。§mobility§medium
+Engine0|Mode4§工况模式4§发动机第 4 组工况模式的定义块。§属于工况结构，变化会影响该模式下的参数组合。§mobility§medium
+Engine0|NozzleAnglesRanges§喷口角度范围§喷口可偏转角度范围的配置块。§变化会影响推力矢量的可用角度，实际表现还取决于控制模式。§mobility§medium
+Engine0|OilMinThermostatThermalConductionCoeff§油温节温器最小导热§滑油节温器全关时的最小导热系数。§变化会影响冷机升温速度，实际温度还取决于节温器设定。§mobility§medium
+Engine0|OilThermostatSetPoint§滑油节温点§滑油节温器开始调节的温度点。§变化会影响油温稳定的目标区间，实际温度还取决于散热与工况。§mobility§medium
+Engine0|RadiatorAuto§散热自动§散热器是否自动调节的开关。§属于控制策略开关，变化会影响散热调节方式而非直接功率。§mobility§medium
+Engine0|RPMAmplitude1§转速振幅1§第 1 组转速振幅的配置。§变化会影响转速波动范围，实际表现还取决于控制与负载。§mobility§low
+Engine0|SpeedManifoldMultiplier§进气歧管速度倍率§进气歧管压力随速度变化的倍率。§变化会影响不同速度下的进气效率，实际功率还取决于增压器。§mobility§medium
+Engine0|Stages§增压级配置§发动机增压级的整体配置块。§属于增压结构，变化会影响多级增压的组合方式。§mobility§medium
+Engine0|ThrustOmegaMinCoeff§最小推力角速度系数§推力随角速度变化的最小系数。§变化会影响低转速段的推力响应，实际表现还取决于螺旋桨。§mobility§low
+Engine0|TurboChargerRPMMax§增压器最大转速§涡轮增压器允许的最高转速。§变化会影响高空的增压能力，实际功率还取决于进气温度。§mobility§high
+Engine0|WaterAirDensityPower§水温空气密度指数§冷却水温受空气密度影响的指数。§变化会影响不同高度下的水温修正，实际散热还取决于气流与散热器。§mobility§low
+Engine0|AdvancedPropRadius§先进螺旋桨半径§先进螺旋桨模型的半径参数。§属于螺旋桨几何参数，变化会影响滑流与推力表现。§mobility§medium
+Engine0|Altitude_0§高度档0§发动机高度表中第 0 个高度档位。§变化会调整该高度档的取值，实际动力还取决于整机与气压条件。§mobility§medium
+Engine0|CdMin§最小阻力系数§螺旋桨极曲线的最小阻力系数。§变化会影响桨叶阻力，实际表现还取决于转速与前进比。§aerodynamics§medium
+Engine0|ContorllerKd§自动油门微分系数§自动油门控制器的微分增益。§变化会改变自动油门的阻尼响应，具体表现取决于整定。§mobility§low
+Engine0|FireExtinguisher§灭火系统§发动机灭火系统的配置块。§属于设备配置，变化会影响灭火触发与效果。§structure§medium
+Engine0|HasFeatheringControl§顺桨控制§是否提供螺旋桨顺桨控制的标记。§属于可用控制项，变化会影响顺桨操作可用性。§mobility§medium
+Engine0|MachCrit4§临界马赫4§螺旋桨极曲线第 4 段临界马赫数。§变化会影响高速段桨叶气动特性，实际表现还取决于转速。§aerodynamics§medium
+Engine0|MachMax3§最大马赫3§螺旋桨极曲线第 3 段马赫数上限。§变化会影响该段气动特性，实际表现还取决于前进比。§aerodynamics§medium
+Engine0|MultLimit2§极曲线限制2§螺旋桨极曲线第 2 段的限制倍率。§变化会限制该段气动系数，实际表现还取决于桨叶配置。§aerodynamics§medium
+Engine0|MultLineCoeff2§线性段系数2§螺旋桨极曲线第 2 段线性区系数。§变化会改变该段斜率，实际气动还取决于整机配置。§aerodynamics§medium
+Engine0|MultMachMax2§马赫上限倍率2§螺旋桨极曲线第 2 段马赫上限倍率。§变化会影响该段高速特性，实际表现还取决于转速。§aerodynamics§medium
+Engine0|NumBlades§桨叶数量§螺旋桨的桨叶数量。§属于螺旋桨几何参数，变化会影响推力与滑流分布。§mobility§high
+Engine0|Polar§螺旋桨极曲线§螺旋桨的气动极曲线定义块。§属于螺旋桨基础气动数据，变化会整体影响推力与阻力。§aerodynamics§high
+Engine0|PropPos§螺旋桨位置§螺旋桨在机体上的安装位置。§属于结构参数，变化会影响滑流与重心分布。§structure§medium
+Engine0|StandbyFriction§待机摩擦§发动机待机状态下的摩擦阻力。§变化会影响怠速与滑行阻力，实际表现还取决于转速。§mobility§low
+Engine0|Velocity_1§速度档1§推力表中第 1 个速度档位的取值。§变化会调整该速度档的取值，实际推力还取决于高度与转速。§mobility§medium
+Engine0|WaterFlowEffectPower§水流影响指数§冷却水流对散热效果的影响指数。§变化会影响散热效率随流量的变化，实际温度还取决于工况。§mobility§low
+Engine0|ATA3§进气压力3§发动机进气压力表中第 3 档的绝对压力值。§变化会影响该档的进气密度与功率，实际表现还取决于增压器。§mobility§medium
+Engine0|ContorllerImax§自动油门积分上限§自动油门控制器的积分项上限。§变化会影响自动油门的稳态修正幅度，具体表现取决于整定。§mobility§low
+Engine0|Mode7§工况模式7§发动机第 7 组工况模式的定义块。§属于工况结构，变化会影响该模式下的参数组合。§mobility§medium
+Engine0|RadiatorMode1§散热模式1§发动机第 1 组散热模式的定义块。§属于散热结构，变化会影响该模式的散热参数。§mobility§medium
+Engine0|ShaftRPMMax§最大轴转速§发动机输出轴允许的最高转速。§变化会影响高油门下的转速上限，实际输出还受传动与限流影响。§mobility§high
+Engine0|WaterTemperatureNoFlow§无流时水温§冷却水无流动时的温度基准。§变化会影响冷机与静止状态的水温，实际温度还取决于散热与工况。§mobility§low
+Engine1|RudderToThrust[]§方向舵推力映射§方向舵输入对推力影响的映射表。§变化会影响偏航操纵与推力的耦合，实际表现还取决于喷口配置。§mobility§medium
+Engine1|VtolToThrust[]§垂直起降推力映射§垂直起降状态与推力输出的映射表。§变化会影响垂直起降时的推力分配，实际表现还取决于控制模式。§mobility§medium
+Engine1|ConsumptionOmegaMax§最大角速度消耗§发动机在最大角速度下的消耗量。§变化会影响高功率状态的耗油，实际续航还取决于工况。§mobility§medium
+Engine1|Engine1§第二发动机§第二台发动机的整体配置块。§属于动力结构，变化会影响该发动机的部件组合。§mobility§high
+Engine1|Nozzle0§喷口配置0§第一组喷口的配置块。§属于矢量喷口结构，变化会影响喷口角度与推力方向。§mobility§medium
+Engine1|RudderToThrust§方向舵推力配置§方向舵与推力联动的配置块。§变化会影响偏航输入对推力的影响方式。§mobility§medium
+Engine1|TipPosition§喷口位置§喷口安装位置的标记。§属于结构参数，变化会影响推力作用点。§structure§medium
+Engine1|VtolToThrustDeflection§垂直起降推力偏转§垂直起降状态推力偏转的配置。§变化会影响垂直起降时的推力方向。§mobility§medium
+Engine1|Automatic§自动灭火§灭火系统是否自动触发的开关。§属于设备策略开关，变化会影响灭火触发方式。§structure§medium
+Engine1|HasThrustVecMainControlsMode§主操纵矢量模式§是否启用主操纵推力矢量模式的标记。§属于控制模式开关，变化会影响矢量控制方式。§mobility§medium
+Transmission0|AxisPitch0[]§轴桨距表0§传动轴第 0 组桨距的取值表。§变化会影响该轴段的桨距设定，实际表现还取决于传动配置。§mobility§medium
+Transmission0|MidAxisPitch0§中轴桨距0§传动中轴第 0 组桨距的配置。§变化会影响中轴桨距，实际表现还取决于传动配置。§mobility§medium
+Transmission0|EngineAcceleration§发动机加速§传动模型中的发动机加速度参数。§变化会影响转速变化速率，实际响应还取决于惯量与负载。§mobility§medium
+Transmission0|UseAutoPropInertia§自动桨惯量§是否自动计算螺旋桨惯量的开关。§属于计算方式开关，变化会影响传动惯量取值。§mobility§medium
+FlyByWire|ModePreset2§电传模式预设2§电传飞控第 2 组模式预设的配置块。§属于飞控结构，变化会影响该预设的控制律组合。§aerodynamics§medium
+ArcadeYawMutilpliers[]|ArcadeYawMutilpliers[]§街机偏航倍率§街机模式下偏航操纵的倍率表。§变化会影响街机模式的偏航响应，历史模式通常不受影响。§aerodynamics§medium
+flapsLimByIas[]|flapsLimByIas[]§襟翼空速限制§按指示空速划分的襟翼限制表。§变化会影响襟翼可用速度区间，实际限制还取决于档位与挂载。§structure§high
+ElevatorPowerLoss|ElevatorPowerLoss§升降舵功率损失§升降舵在特定状态下损失操纵功率的参数。§变化会影响高速或大过载时的俯仰操纵余量。§aerodynamics§medium
+VneControl|VneControl§最大允许空速§载具的最大允许指示空速设定。§变化会影响高速飞行限制，实际表现还取决于高度与挂载。§aerodynamics§high
+AileronAngles|AileronAngles§副翼角度§副翼可偏转的角度范围。§变化会影响滚转操纵幅度，实际响应还取决于速度。§aerodynamics§high
+ArcadeLimitWepMultiplier|ArcadeLimitWepMultiplier§街机加力限制倍率§街机模式下加力使用限制的倍率。§变化会影响街机模式的加力时长，历史模式通常不受影响。§mobility§medium
+Areas|Elevator§升降舵面积§升降舵的参考面积。§变化会影响俯仰操纵效率，实际响应还取决于速度与重心。§aerodynamics§high
+Areas|WingLeftOut§左外翼面积§左翼外侧部分的参考面积。§变化会影响升力与阻力计算，实际表现还取决于翼型与襟翼。§aerodynamics§high
+Areas|WingLeftCut§左翼切口面积§左翼切口处的参考面积。§变化会影响局部气动计算，实际表现还取决于机体布局。§aerodynamics§medium
+AvailableControls|applySecondaryMechRequiredValue§副机构需求值§副机构动作是否套用所需值的标记。§属于控制逻辑开关，变化会影响机构动作判定。§structure§low
+AvailableControls|hasParkingBrakeControl§驻车刹车控制§是否提供驻车刹车控制的标记。§属于可用控制项，变化只影响操作可用性。§mobility§medium
+AvailableControls|secondaryMechDependentRange§副机构关联范围§副机构随主机构变化的取值范围。§属于控制结构，变化会影响机构联动范围。§structure§low
+AvailableControls|hasWingFoldControl§机翼折叠控制§是否提供机翼折叠控制的标记。§属于可用控制项，变化只影响操作可用性。§structure§medium
+AvailableControls|flapsLimits§襟翼限制配置§襟翼可用范围与限制的整体配置块。§属于控制结构，变化会影响襟翼限制参数。§structure§medium
+DisableRendinstCollision|DisableRendinstCollision§渲染实例碰撞开关§是否禁用渲染实例碰撞的标记。§属于表现层开关，通常只影响视觉碰撞而非物理判定。§visual§medium
+Focus|AirbrakesShift§减速板焦点偏移§减速板对气动焦点的偏移量。§变化会影响放减速板后的配平，实际表现还取决于速度。§aerodynamics§medium
+Focus|GearShift§起落架焦点偏移§起落架对气动焦点的偏移量。§变化会影响放起落架后的配平，实际表现还取决于速度。§aerodynamics§medium
+Focus|Stabilizer§稳定器焦点§稳定器对气动焦点的位置参数。§变化会影响纵向稳定性，实际表现还取决于重心。§aerodynamics§medium
+Focus|WingVertPos§机翼垂直位置§机翼相对机体的垂直位置参数。§属于几何参数，变化会影响气动焦点与稳定性。§aerodynamics§medium
+WingTaperRatio|WingTaperRatio§机翼渐缩比§机翼翼根与翼尖弦长的比值。§变化会影响展向升力分布，实际气动还取决于翼型与后掠。§aerodynamics§high

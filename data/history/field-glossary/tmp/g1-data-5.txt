@@ -1,0 +1,95 @@
+modifications|rangefinderDmPart§测距仪损伤部件§测距仪改装件关联的损伤部件条目。§属于改装效果引用，变化会影响该改装对应的部件关联。§reference§medium
+modifications|deactivationIsAllowed§允许关闭§该改装件是否允许在战斗中关闭的标记。§属于改装规则开关，变化会影响改装件的启用方式。§progression§medium
+modifications|cn_type_250_ls_6§国产250炸弹改装§中国 250 公斤级激光制导炸弹的改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+modifications|cn_ts_250§国产250通用炸弹§中国 250 公斤级通用炸弹的改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+modifications|verDriveDm§炮塔俯仰驱动损伤§炮塔俯仰驱动关联的损伤部件引用。§属于改装效果引用，变化会影响对应部件的关联。§reference§medium
+modifications|commanderViewThermal§车长热成像§夜视改装件中的车长热成像配置。§变化会影响车长热成像的可用配置，实际视野以游戏内为准。§sensor§medium
+modifications|modern_tank_laser_rangefinder§现代坦克激光测距§现代坦克激光测距仪改装件的定义块。§属于改装件结构，变化会影响测距功能的解锁与配置。§progression§medium
+modifications|speedPitch§俯仰速度§武器或炮塔的俯仰速度参数。§变化会影响俯仰瞄准速度，实际表现还取决于驱动与稳定器。§firepower§medium
+modifications|cn_k_adc03a§国产ADC03A挂载§中国 ADC03A 挂载的改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+modifications|q_5b_type130§强5乙130火箭§强-5 乙型 130 毫米火箭弹的改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+modifications|allowableDelta§允许偏差§武器或炮塔允许的角度偏差。§变化会影响瞄准允许误差，实际表现还取决于火控。§firepower§medium
+modifications|cn_hj8§国产HJ8导弹§中国 HJ-8 反坦克导弹的改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+modifications|driverThermal§驾驶员热成像§夜视改装件中的驾驶员热成像配置。§变化会影响驾驶员热成像的可用配置，实际视野以游戏内为准。§sensor§medium
+modifications|errMeasureVelFast§快速测速误差§武器快速测速时的误差参数。§变化会影响测距精度，实际表现还取决于火控与目标状态。§firepower§medium
+modifications|ignoreLoaderPenalty§忽略装填惩罚§是否忽略装填手惩罚的标记。§属于装填规则开关，变化会影响装填节奏。§firepower§medium
+modifications|openHatchTime§开舱盖时间§舱盖开启所需的时间。§属于机构参数，变化会影响开舱动作耗时。§structure§medium
+modifications|shellCasingLifeTime§弹壳存活时间§抛出的弹壳在场景中保留的时间。§属于表现层参数，通常不作为性能依据。§visual§medium
+modifications|useEmitter§使用发射器§武器是否使用发射器节点的标记。§属于结构开关，变化会影响发射特效与节点绑定。§firepower§medium
+modifications|ai§AI控制标记§传感器或改装件是否为 AI 控制的标记。§属于控制方式配置，变化只影响由谁操作。§sensor§low
+modifications|ch_gb6a§国产GB6A炸弹§中国 GB-6A 制导炸弹的改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+modifications|cn_k_pzs_01§国产PZS01挂载§中国 PZS-01 挂载的改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+modifications|defaultPitch§默认俯仰§武器或炮塔的默认俯仰角。§变化会影响初始瞄准角度，实际表现还取决于火控。§firepower§medium
+modifications|g_suit§抗荷服改装§抗荷服改装件的定义块。§属于改装件结构，变化会影响乘员抗过载能力。§progression§medium
+modifications|lim5§限制表5§武器限制表中的第 5 组限位。§变化会影响对应角度或射界限制，实际表现还取决于炮塔结构。§firepower§low
+modifications|mig_29_r_27et1§米格29R27ET挂载§米格-29 的 R-27ET 导弹挂载改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+modifications|secondGunnerDm§第二炮手损伤§第二炮手关联的损伤部件引用。§属于改装效果引用，变化会影响对应乘员的部件关联。§reference§medium
+modifications|su_r_27t1_r_27et1§苏27R27导弹挂载§苏-27 的 R-27T1 与 R-27ET1 导弹挂载改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+modifications|tv_atgm§电视制导反坦克弹§电视制导反坦克导弹的改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+modifications|us_gbu_10§美制GBU10炸弹§美制 GBU-10 制导炸弹的改装件定义块。§属于改装件结构，变化会影响该挂载的解锁与配置。§progression§medium
+AfterBurner0|maxStartingRingHeight§加力环起始高度§加力可视化火焰环起始高度。§属于表现层参数，变化会影响尾焰形状观感。§visual§medium
+AfterBurner0|ringIntensityMax§火焰环强度上限§加力火焰环的最大亮度。§属于表现层参数，变化会影响尾焰亮度观感。§visual§medium
+AfterBurner0|headHeightFadeMax§焰头淡出高度§尾焰头部淡出效果的高度上限。§属于表现层参数，变化会影响尾焰过渡观感。§visual§medium
+AfterBurner0|shakeNoiseStrength§抖动噪声强度§加力尾焰抖动噪声的强度。§属于表现层参数，变化会影响尾焰抖动观感。§visual§medium
+AfterBurner0|minRingCount§最小环数量§加力火焰环的最小数量。§属于表现层参数，变化会影响尾焰层次观感。§visual§medium
+cutting|[]§断裂参数条目§机翼或尾翼断裂特效的坐标条目。§属于表现层结构变化，通常不作为性能依据。§visual§medium
+cutting|emtr_break_tail_from§断尾起点§尾翼断裂特效的起始坐标。§属于表现层坐标参数，变化会影响断裂特效位置。§visual§medium
+cutting|_emtr_break_wing0_r_from§右翼断裂起点§右翼断裂特效的起始坐标。§属于表现层坐标参数，变化会影响断裂特效位置。§visual§medium
+cutting|emtr_break_wing0_r_from§右翼断裂起点配置§右翼断裂特效起始坐标的配置项。§属于表现层坐标参数，变化会影响断裂特效位置。§visual§medium
+customTooltipImage|customTooltipImage§自定义提示图§载具提示卡使用的自定义图片路径。§属于界面资源引用，变化只影响提示图显示。§visual§high
+rearmTimeOnField|rearmTimeOnField§野战补给时间§在野战点完成补给所需的时间。§变化会影响补给耗时，实际表现还取决于弹药与改装。§progression§high
+rearmSmokeTimeOnField|rearmSmokeTimeOnField§补给烟雾时间§野战补给时烟雾特效的持续时间。§属于表现层参数，变化会影响补给过程观感。§visual§medium
+gunnerOpticFps|name§炮手光电名称§炮手光电观瞄通道的名称标识。§属于显示配置，变化会影响观瞄通道的命名与切换。§sensor§medium
+gunnerOpticFps|TV2§光电通道2§炮手光电第 2 组通道的配置块。§属于观瞄结构，变化会影响该通道的可用参数。§sensor§medium
+parachutes|parachutes§减速伞配置§减速伞系统的整体配置块。§属于结构配置，变化会影响减速伞的展开与效果。§mobility§medium
+helmetDesignatorZone0|helmetDesignatorZone0§头盔瞄准区§头盔瞄准具第 0 组指示区域的坐标表。§变化会影响头盔瞄准的覆盖范围，实际表现还取决于航电。§sensor§medium
+ikGunner|model§乘员模型§炮手使用的乘员三维模型名称。§属于表现层模型引用，通常不作为性能依据。§visual§medium
+lerxVapors|lerxVapors§边条涡流§边条翼涡流特效的配置块。§属于表现层特效，变化会影响大迎角涡流观感。§visual§medium
+tpsCameraTargetOffsetAtZoom|tpsCameraTargetOffsetAtZoom§第三人称瞄准偏移§第三人称视角放大时的瞄准点偏移。§属于视角参数，变化会影响瞄准观感。§sensor§medium
+controlDevices|controlDevices§控制设备§载具控制设备的配置块。§属于控制结构，变化会影响设备参数组合。§structure§medium
+disableExhaustFxIfContrailIsActive|disableExhaustFxIfContrailIsActive§关闭排气特效§凝结尾迹出现时是否关闭排气特效的标记。§属于表现层开关，变化只影响特效显示。§visual§medium
+hmdA10c|hmdA10c§A10C头显§A-10C 头盔显示器的启用标记。§属于显示设备开关，变化会影响头显可用性。§sensor§medium
+ilsJ15t|ilsJ15t§J15T仪表着陆§J-15T 仪表着陆系统的启用标记。§属于航电配置，变化会影响着陆引导可用性。§sensor§medium
+overheatBlk|overheatBlk§过热配置引用§过热数据配置文件的路径引用。§属于资源引用，变化只影响读取的配置来源。§reference§high
+supportPlane|supportPlane§支援飞机配置§支援飞机的配置块。§属于任务结构配置，变化会影响支援单位参数。§reference§medium
+WeaponSlots|reqModification§所需改装件§武器预设需要解锁的改装件标识。§属于挂载前置条件，变化会影响该预设是否可用。§reference§high
+WeaponSlots|blk§武器文件引用§武器预设引用的武器配置文件路径。§属于资源引用，变化会切换实际使用的武器数据。§reference§high
+WeaponSlots|separate§独立挂载§该武器是否作为独立挂载项的标记。§属于挂载结构，变化会影响挂载组合方式。§structure§medium
+WeaponSlots|ShowNodes§显示节点§武器挂载显示的节点配置。§属于表现层结构，变化会影响挂载点显示。§visual§medium
+WeaponSlots|jettisonable§可抛弃挂载§该挂载是否可抛弃的标记。§属于挂载规则，变化会影响抛弃操作可用性。§structure§medium
+ammoStowages|[]§弹药架条目§弹药架内弹药或装药列表的条目定义。§属于弹药结构变化，会影响弹药架内容组织。§firepower§medium
+ammoStowages|weaponTrigger§武器触发通道§弹药架对应的武器触发通道。§变化会影响弹药与武器的绑定，实际表现还取决于挂载配置。§firepower§high
+ammoStowages|ammo_body_27_dm§弹体27损伤§弹药架中弹体 27 的损伤模块定义。§属于损伤结构，变化会影响该弹体的受击判定。§armor§medium
+ammoStowages|ammo_turret_27_dm§炮塔弹药27损伤§炮塔内弹药 27 的损伤模块定义。§属于损伤结构，变化会影响该弹药的受击判定。§armor§medium
+ammoStowages|fatalFire§致命起火§该弹药架被击中是否可能引发致命起火的标记。§变化会影响弹药殉爆风险，实际效果还取决于防护与命中。§firepower§medium
+commonWeapons|rotatedTurret§旋转炮塔§该武器是否使用可旋转炮塔的标记。§属于武器结构，变化会影响炮塔旋转与射界。§firepower§medium
+commonWeapons|targetAngularRateMax§目标角速度上限§武器跟踪目标的最大角速度。§变化会影响对高速目标的跟踪能力，实际表现还取决于火控。§sensor§medium
+commonWeapons|shellGroundRangeMax§对地射程上限§武器对地面目标的最大射程。§变化会影响对地攻击距离，实际表现还取决于弹种与观瞄。§firepower§medium
+commonWeapons|AttackShellMaxRadius§攻击半径上限§武器攻击范围的最大半径。§变化会影响可攻击区域大小，实际表现还取决于制导方式。§firepower§medium
+commonWeapons|gunStabilizer§火炮稳定器§火炮稳定器的配置块。§属于火控结构，变化会影响行进间瞄准稳定性。§firepower§medium
+commonWeapons|recoilMultiplier§后坐力倍率§武器后坐力的倍率取值。§变化会影响连射后的炮口跳动，实际表现还取决于炮架与稳定器。§firepower§high
+commonWeapons|shellCasingMesh§弹壳模型§抛壳时使用的弹壳模型名称。§属于表现层引用，通常不作为性能依据。§visual§medium
+commonWeapons|animatedEmitter§动画发射点§武器发射特效使用的动画节点。§属于表现层参数，变化会影响发射特效位置。§visual§medium
+commonWeapons|defaultPitch§默认俯仰§武器的默认俯仰角。§变化会影响初始瞄准角度，实际表现还取决于火控。§firepower§medium
+commonWeapons|lim5§限制表5§武器限制表中的第 5 组限位。§变化会影响对应角度或射界限制，实际表现还取决于炮塔结构。§firepower§low
+commonWeapons|targetMsl§目标导弹§该武器是否用于指示目标导弹的标记。§属于武器用途配置，变化会影响与导弹的联动。§firepower§low
+commonWeapons|weaponType§武器类型§武器类型标识，决定该武器的归类与处理方式。§属于分类引用，变化会影响武器归类与处理方式。§reference§medium
+DamageParts|armorThickness§装甲厚度§该损伤部件的装甲厚度。§厚度变化会影响该部位防护，但实际效果还受倾角、复合装甲和覆盖影响。§armor§high
+DamageParts|kineticProtectionEquivalent§动能防护等效§复合或反应装甲对动能弹的等效防护值。§变化会影响该部位对动能弹的防护，实际效果还取决于命中角度与弹种。§armor§high
+DamageParts|steel_tank_armor§钢制油箱装甲§钢制油箱装甲材质的配置块。§属于装甲材质结构，变化会影响该部位防护参数组合。§armor§medium
+DamageParts|body_shields§车体屏蔽§车体屏蔽装甲的配置块。§属于装甲结构，变化会影响屏蔽部位的防护分布。§armor§medium
+DamageParts|armor_steel§钢装甲材质§钢装甲材质的配置块。§属于装甲材质结构，变化会影响使用该材质的部位防护。§armor§medium
+DamageParts|boron_carbide20§碳化硼装甲§碳化硼陶瓷装甲材质的配置块。§属于装甲材质结构，变化会影响使用该材质的部位防护。§armor§medium
+DamageParts|hull_rha§车体均质装甲§车体轧制均质装甲的配置块。§属于装甲结构，变化会影响车体部位的防护参数。§armor§medium
+DamageEffects|expl§击杀爆炸特效§击杀时使用的爆炸特效参数。§属于表现层参数，通常不作为性能依据。§visual§medium
+DamageEffects|cut§击杀切割特效§击杀时使用的切割特效参数。§属于表现层参数，通常不作为性能依据。§visual§medium
+attachables|ex_armor_01_dm§外挂装甲01§外挂装甲 01 的可挂载标记。§属于挂载结构开关，变化会影响该装甲件是否出现。§armor§medium
+attachables|ex_armor_body_l_07_dm§车体左外挂装甲07§车体左侧外挂装甲 07 的挂载标记。§属于挂载结构开关，变化会影响该装甲件是否出现。§armor§medium
+attachables|ex_decor_14_dm§装饰件14§装饰件 14 的可挂载标记。§属于表现层挂载开关，变化只影响外观。§visual§medium
+damagePartsDependencyMapBlk|damagePartsDependencyMapBlk§损伤依赖表引用§损伤部件依赖关系配置文件的路径引用。§属于资源引用，变化只影响读取的依赖关系来源。§reference§high
+damagePartsToCollisionObjectsMapBlk|damagePartsToCollisionObjectsMapBlk§损伤碰撞映射引用§损伤部件与碰撞对象映射文件的路径引用。§属于资源引用，变化只影响读取的映射来源。§reference§high
+xray_viewer_data|armorArrayTurret§炮塔装甲数组§X 光查看器中炮塔装甲的数组数据。§属于装甲展示结构，变化会影响 X 光视图的装甲分区。§armor§medium
+SelfSealingTanks|tank10_dm§10号油箱自封§10 号油箱是否具备自封能力的标记。§属于防护结构开关，变化会影响该油箱被击中后的漏油与起火风险。§armor§medium
+SelfSealingTanks|tank15_dm§15号油箱自封§15 号油箱是否具备自封能力的标记。§属于防护结构开关，变化会影响该油箱被击中后的漏油与起火风险。§armor§medium
+SelfSealingTanks|tank8_dm§8号油箱自封§8 号油箱是否具备自封能力的标记。§属于防护结构开关，变化会影响该油箱被击中后的漏油与起火风险。§armor§medium
+SelfSealingTanks|tank4_dm§4号油箱自封§4 号油箱是否具备自封能力的标记。§属于防护结构开关，变化会影响该油箱被击中后的漏油与起火风险。§armor§medium

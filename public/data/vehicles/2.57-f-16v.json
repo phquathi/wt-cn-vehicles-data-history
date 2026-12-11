@@ -1,0 +1,6169 @@
+{
+  "id": "2.57-f-16v",
+  "name": "F-16V",
+  "version": "2.57",
+  "updateName": "Heavy Cavalry",
+  "date": "2026-06-24",
+  "category": "air",
+  "role": "战斗机",
+  "rank": 9,
+  "acquisition": "研发",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_57"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.57-f-16v-ce258ff5.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "F-16V 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/f_16a_block_72v_china"
+  },
+  "wiki": {
+    "unitId": "f_16a_block_72v_china",
+    "url": "https://wiki.warthunder.com/unit/f_16a_block_72v_china",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "␗F-16V",
+    "nation": "Aviation",
+    "rank": "IX",
+    "br": {
+      "AB": "14.3",
+      "RB": "14.3",
+      "SB": "—"
+    },
+    "role": "Fighter",
+    "research": "400,000",
+    "purchase": "1,080,000",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "flight-performance",
+      "title": "Flight performance",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "at 10,973 m",
+          "value": "RB 2,146 / 2,063 · AB 2,198 / 2,093 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "2,1462,0632,1982,093 km/h"
+        },
+        {
+          "group": "",
+          "label": "Rate of Climb",
+          "value": "RB 295 / 243.9 · AB 338.2 / 255.4 m/s",
+          "unit": "m/s",
+          "currency": "",
+          "raw": "295243.9338.2255.4 m/s"
+        },
+        {
+          "group": "",
+          "label": "Turn time",
+          "value": "RB 20.5 / 22.3 · AB 19.3 / 21.9 s",
+          "unit": "s",
+          "currency": "",
+          "raw": "20.522.319.321.9 s"
+        },
+        {
+          "group": "",
+          "label": "Max altitude",
+          "value": "15,240 m",
+          "unit": "",
+          "currency": "",
+          "raw": "15,240 m"
+        },
+        {
+          "group": "",
+          "label": "Takeoff Run",
+          "value": "850 m",
+          "unit": "",
+          "currency": "",
+          "raw": "850 m"
+        }
+      ],
+      "features": [
+        "Arrestor gear",
+        "Drogue parachute"
+      ],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Landingflaps",
+              "Take-offflaps",
+              "Combatflaps",
+              "Airbrake"
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": "general-characteristics",
+      "title": "General characteristics",
+      "rows": [
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "1 person",
+          "unit": "",
+          "currency": "",
+          "raw": "1 person"
+        },
+        {
+          "group": "",
+          "label": "Engine",
+          "value": "F100-PW-220",
+          "unit": "",
+          "currency": "",
+          "raw": "F100-PW-220"
+        },
+        {
+          "group": "",
+          "label": "Length",
+          "value": "15.1 m",
+          "unit": "",
+          "currency": "",
+          "raw": "15.1 m"
+        },
+        {
+          "group": "",
+          "label": "Wingspan",
+          "value": "9.4 m",
+          "unit": "",
+          "currency": "",
+          "raw": "9.4 m"
+        },
+        {
+          "group": "",
+          "label": "Wing Loading",
+          "value": "408 kg/m²",
+          "unit": "",
+          "currency": "",
+          "raw": "408 kg/m²"
+        },
+        {
+          "group": "",
+          "label": "Base weight",
+          "value": "RB 8.07 / 8.33 · AB 7.86 / 8.29 t",
+          "unit": "t",
+          "currency": "",
+          "raw": "8.078.337.868.29 t"
+        },
+        {
+          "group": "",
+          "label": "Fuel in main tanks",
+          "value": "3.31 t (41m)",
+          "unit": "",
+          "currency": "",
+          "raw": "3.31 t (41m)"
+        },
+        {
+          "group": "",
+          "label": "Fuel in drop tanks",
+          "value": "3.09 t (38m)",
+          "unit": "",
+          "currency": "",
+          "raw": "3.09 t (38m)"
+        },
+        {
+          "group": "",
+          "label": "Max Speed Limit (IAS)",
+          "value": "1,555 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "1,555 km/h"
+        },
+        {
+          "group": "",
+          "label": "Mach Number Limit",
+          "value": "2.2 M",
+          "unit": "",
+          "currency": "",
+          "raw": "2.2 M"
+        },
+        {
+          "group": "",
+          "label": "G limit",
+          "value": "≈ -7/14 G",
+          "unit": "",
+          "currency": "",
+          "raw": "≈ -7/14 G"
+        },
+        {
+          "group": "",
+          "label": "Gear Speed Limit (IAS)",
+          "value": "482 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "482 km/h"
+        }
+      ],
+      "features": [
+        "Flares/Chaff + MAW",
+        "Radar/Optical Detection",
+        "RWR",
+        "Ballistic Computer",
+        "HMD",
+        "Night vision device",
+        "Thermal imager",
+        "Voice warning system"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "offensive-armament",
+      "title": "Offensive armament",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "20 mm M61A1 cannon",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "512 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "512 rounds",
+              "changeIds": [
+                "c-2-57-31"
+              ]
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "6,000 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "6,000 shots/min"
+            },
+            {
+              "group": "",
+              "label": "One-second Burst Mass",
+              "value": "9.98 kg",
+              "unit": "",
+              "currency": "",
+              "raw": "9.98 kg"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/API-T/AP-I/SAPHEI",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "40",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "36",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "21",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "11",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Air targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/HEF-I/API-T/HEF-I/HEF-I/AP-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "40",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "36",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "21",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "11",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Stealth",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/AP-I/AP-I/SAPHEI",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "40",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "36",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "21",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "11",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Armored targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "SAPHEI",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "33",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "11",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "4",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ],
+      "changeIds": [
+        "c-2-61-10"
+      ]
+    },
+    {
+      "id": "suspended-armament",
+      "title": "Suspended armament",
+      "rows": [
+        {
+          "group": "",
+          "label": "Max weight",
+          "value": "5,420 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "5,420 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Maximum",
+          "value": "3,000 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "3,000 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Max. difference",
+          "value": "2,000 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "2,000 kg"
+        }
+      ],
+      "features": [],
+      "tables": [
+        {
+          "headers": [
+            [
+              {
+                "text": "Name",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Weight",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Slot",
+                "colspan": 11,
+                "rowspan": 1,
+                "header": true
+              }
+            ]
+          ],
+          "rows": [
+            [
+              {
+                "text": "AIM-9M Sidewinder air-to-air missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "84.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "AIM-120B AMRAAM air-to-air missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "156.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "AIM-120C-5 AMRAAM air-to-air missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "161.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "AIM-120D AMRAAM air-to-air missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "162.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "57 × FFAR Mighty Mouse rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "688.9 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "19 × 70 mm Hydra-70 M247 rocket",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "256.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "21 × AGR-20A (APKWS II M151) missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "433.8 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "21 × AGR-20B (APKWS II M282) missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "481.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "AGM-65D air-to-ground missile",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "226.8 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "3 × AGM-65D air-to-ground missile",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "680.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "AGM-65G air-to-ground missile",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "303.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "8.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "3 × 500 lb LDGP Mk 82 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "722.7 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "3 × 500 lb LDGP Mk 82 bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "730.8 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2000 lb LDGP Mk 84 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "893.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2000 lb LDGP Mk 84 bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "901.7 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2000 lb LDGP Mk 84 Air bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "893.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2000 lb LDGP Mk 84 Air bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "901.7 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "3 × 500 lb Mk 82 Snakeye high-drag tail fin retarded bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "762 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "3 × 500 lb Mk 82 Snakeye high-drag tail fin retarded bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "770.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × CBU-87/B Combined Effects Munition",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "862.8 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × CBU-87/B Combined Effects Munition90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "870.9 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-49 Paveway II guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "554.3 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-49 Paveway II guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "562.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "3 × GBU-49 Paveway II guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "831.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "3 × GBU-49 Paveway II guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "839.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "EGBU-24B Paveway III guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "1,079.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "EGBU-24B Paveway III guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "1,087.7 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-38 JDAM guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "506.2 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-38 JDAM guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "514.3 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "GBU-31 JDAM guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "893.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "GBU-31 JDAM guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "901.7 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-62 LJDAM-ER guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "579.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-62 LJDAM-ER guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "587.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × GBU-39/B (SDB I) guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "633.3 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × GBU-39/B (SDB I) guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "641.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × GBU-53 (SDB II) guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "517.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "4 × GBU-53 (SDB II) guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "525.2 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-62 JDAM-ER guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "579.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-62 JDAM-ER guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "587.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "GBU-64 JDAM-ER guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "987 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "GBU-64 JDAM-ER guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "995.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-54B LJDAM guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "521.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-54B LJDAM guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "529.7 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "AGM-154A1 JSOW guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "497 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × AGM-154A1 JSOW guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "994 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × AGM-154A1 JSOW guided bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "1,002.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × BLU-27/B incendiary bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "802.8 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × BLU-27/B incendiary bomb90 × Countermeasures",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "810.9 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "AGM-88C HARM anti-radiation missile",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "362.9 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "AGM-84D Harpoon anti-ship missile",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "549.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "GBU-49 Paveway II guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "277.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "GBU-38 JDAM guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "253.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "GBU-62 JDAM-ER guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "289.7 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "GBU-54B LJDAM guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "260.8 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × GBU-62 LJDAM-ER guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "579.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "6 × 500 lb LDGP Mk 82 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "1,445.4 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "6 × 500 lb Mk 82 Snakeye high-drag tail fin retarded bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "1,524 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Drop tank (370 gal.)",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "100 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "AN/ASQ-213 R5 HARM targeting pod",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "41 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Drop tank (300 gal.)",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "100 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Sniper targeting pod",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "202 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ]
+          ]
+        }
+      ],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "3,398 → 4,506 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "3,398 → 4,506"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "9,767 → 12,951 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "9,767 → 12,951"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "11,493 → 15,240 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "11,493 → 15,240"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "310,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "310,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "1,080,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "1,080,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "3,800 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "3,800"
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "1,400,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "1,400,000"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "100 / 320 / 510 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "100 / 320 / 510 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "268 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "268 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "310,600 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "310,600"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "480,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "480,000"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "3,500 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "3,500"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-57-31",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "Changes in Ground Simulator Battles lineups: 3_1: Added Hummel. Removed Churchill Crocodile and A.C.IV 5_1. Removed M26E1 8_2. Removed CLOVIS (France) and CLOVIS (Germany) 8_2_2. Removed VBC (PT2) and T58. Added Palmaria, Object 120 and Object 906 9_2. Added PGZ88, Leopard 1A5BE (France), M60A1 Predator, F-101C, L-39ZA/ART Albatros (Japan), Mi-24D (Germany), Type 16 (FPS) and VBC (PT2) 10_2. Added J-22M1A, Yak-130, Puma u14, Hunter AFV. Removed AGS and HSTV-L 11_2. Added MBT-2000 (SM), T-90M (Arena-M), MiG-29KR (9-41R), JH-7A2, F-16V (China), F-14D, F-16AM (France), M-346FA, MiG-21 2000 (Israel), AJS37 (Early), Leopard 2 RI, Type 90 (B) (SM), Puma u14, NOMADS, Challenger 2 OES (SM), M1A1 (Britain), M1A2 (Britain), M1A2 (Trophy-HV), M1A2 SEPv3, AGS.",
+      "textZh": "陆战全真模式阵容变动：3_1：新增 Hummel。移除 Churchill Crocodile 和 A.C.IV 5_1。移除 M26E1 8_2。移除 CLOVIS（法国）和 CLOVIS（德国）8_2_2。移除 VBC (PT2) 和 T58。新增 Palmaria、Object 120 和 Object 906 9_2。新增 PGZ88、Leopard 1A5BE（法国）、M60A1 Predator、F-101C、L-39ZA/ART Albatros（日本）、Mi-24D（德国）、Type 16 (FPS) 和 VBC (PT2) 10_2。新增 J-22M1A、Yak-130、Puma u14、Hunter AFV。移除 AGS 和 HSTV-L 11_2。新增 MBT-2000 (SM)、T-90M (Arena-M)、MiG-29KR (9-41R)、JH-7A2、F-16V（中国）、F-14D、F-16AM（法国）、M-346FA、MiG-21 2000（以色列）、AJS37 (Early)、Leopard 2 RI、Type 90 (B) (SM)、Puma u14、NOMADS、Challenger 2 OES (SM)、M1A1（英国）、M1A2（英国）、M1A2 (Trophy-HV)、M1A2 SEPv3、AGS。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-57-33",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "11_2. Added MBT-2000 (SM), T-90M (Arena-M), MiG-29KR (9-41R), JH-7A2, F-16V (China), F-14D, F-16AM (France), M-346FA, MiG-21 2000 (Israel), AJS37 (Early), Leopard 2 RI, Type 90 (B) (SM), Puma u14, NOMADS, Challenger 2 OES (SM), M1A1 (Britain), M1A2 (Britain), M1A2 (Trophy-HV), M1A2 SEPv3, AGS.",
+      "textZh": "11_2。新增 MBT-2000 (SM)、T-90M (Arena-M)、MiG-29KR (9-41R)、JH-7A2、F-16V（中国）、F-14D、F-16AM（法国）、M-346FA、MiG-21 2000（以色列）、AJS37 (Early)、Leopard 2 RI、Type 90 (B) (SM)、Puma u14、NOMADS、Challenger 2 OES (SM)、M1A1（英国）、M1A2（英国）、M1A2 (Trophy-HV)、M1A2 SEPv3、AGS。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-61-10",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "F-111F, F-16CM, F-16CM PoBIT, F-15E, A-10A Early, A-10A Late, A-10C, F-15C MSIP II, F-15C Golden Eagle, F-16AM (Sweden), F-16AM (France), F-16V (China), F-15J, F-15J(M), F-1, F-2A, F-2A ADTW, F-4E Phantom II, F-4EJ Phantom II, F-4EJ Kai Phantom II, F-4EJ ADTW — CBU-87B cluster bombs have been added.",
+      "textZh": "F-111F, F-16CM, F-16CM PoBIT, F-15E, A-10A Early, A-10A Late, A-10C, F-15C MSIP II, F-15C Golden Eagle, F-16AM (Sweden), F-16AM (France), F-16V (China), F-15J, F-15J(M), F-1, F-2A, F-2A ADTW, F-4E Phantom II, F-4EJ Phantom II, F-4EJ Kai Phantom II, F-4EJ ADTW — 新增了 CBU-87B 集束炸弹。",
+      "tags": [
+        "armaments"
+      ]
+    }
+  ],
+  "otherChangeIds": [
+    "c-2-57-33"
+  ],
+  "generatedAt": "2026-12-11T05:22:19.179Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.247Z",
+    "official": {
+      "timelineDate": "2026-06-24",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2026-06-24",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2026-06-24",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "f_16a_block_72v_china",
+        "versionCount": 3,
+        "firstVersion": "2.57.1.132",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.29",
+        "2.31",
+        "2.33",
+        "2.35",
+        "2.37",
+        "2.39",
+        "2.41",
+        "2.43",
+        "2.45",
+        "2.47",
+        "2.49",
+        "2.51",
+        "2.53",
+        "2.55"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f_16a_block_72v_china",
+        "gameVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14.3,
+          "realistic_br": 14.3,
+          "realistic_ground_br": 13,
+          "simulator_br": 14.3,
+          "simulator_ground_br": 14.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 14378,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2224,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2145,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 310000,
+          "train2_cost": 1080000,
+          "train3_cost_gold": 3800,
+          "train3_cost_exp": 1400000,
+          "value": 1080000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.96,
+          "sl_mul_realistic": 3.24,
+          "sl_mul_simulator": 5.08,
+          "exp_mul": 2.68,
+          "repair_cost_arcade": 3398,
+          "repair_cost_realistic": 9767,
+          "repair_cost_simulator": 11493,
+          "repair_cost_full_upgraded_arcade": 4501,
+          "repair_cost_full_upgraded_realistic": 12937,
+          "repair_cost_full_upgraded_simulator": 15223,
+          "modifications.length": 25,
+          "weapons.length": 0,
+          "presets.length": 47
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f_16a_block_72v_china",
+        "gameVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14.3,
+          "realistic_br": 14.3,
+          "realistic_ground_br": 14,
+          "simulator_br": 14.3,
+          "simulator_ground_br": 14.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 14378,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2224,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2145,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 310000,
+          "train2_cost": 1080000,
+          "train3_cost_gold": 3800,
+          "train3_cost_exp": 1400000,
+          "value": 1080000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.96,
+          "sl_mul_realistic": 3.24,
+          "sl_mul_simulator": 5.08,
+          "exp_mul": 2.68,
+          "repair_cost_arcade": 3398,
+          "repair_cost_realistic": 9767,
+          "repair_cost_simulator": 11493,
+          "repair_cost_full_upgraded_arcade": 4501,
+          "repair_cost_full_upgraded_realistic": 12937,
+          "repair_cost_full_upgraded_simulator": 15223,
+          "modifications.length": 25,
+          "weapons.length": 0,
+          "presets.length": 47
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f_16a_block_72v_china",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14.3,
+          "realistic_br": 14.3,
+          "realistic_ground_br": 14,
+          "simulator_br": 14.3,
+          "simulator_ground_br": 14.3,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 14378,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2224,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2145,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 310000,
+          "train2_cost": 1080000,
+          "train3_cost_gold": 3800,
+          "train3_cost_exp": 1400000,
+          "value": 1080000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.96,
+          "sl_mul_realistic": 3.24,
+          "sl_mul_simulator": 5.08,
+          "exp_mul": 2.68,
+          "repair_cost_arcade": 3398,
+          "repair_cost_realistic": 9767,
+          "repair_cost_simulator": 11493,
+          "repair_cost_full_upgraded_arcade": 4501,
+          "repair_cost_full_upgraded_realistic": 12937,
+          "repair_cost_full_upgraded_simulator": 15223,
+          "modifications.length": 25,
+          "weapons.length": 0,
+          "presets.length": 49
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "api-2.57-f-16v-2.57.1.132-2.59.0.94-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 13,
+        "newValue": 14,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f_16a_block_72v_china?version=2.59.0.94",
+        "apiId": "f_16a_block_72v_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.57-f-16v-2.59.0.94-2.61.0.21-presets.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "presets.length",
+        "fieldLabel": "武器预设数量",
+        "unit": "",
+        "oldValue": 47,
+        "newValue": 49,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f_16a_block_72v_china?version=2.61.0.21",
+        "apiId": "f_16a_block_72v_china",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      }
+    ],
+    "summary": {
+      "buff": 0,
+      "nerf": 1,
+      "neutral": 1,
+      "unknown": 0
+    }
+  }
+}

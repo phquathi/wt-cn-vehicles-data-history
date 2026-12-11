@@ -1,0 +1,87 @@
+{
+  "vehicleId": "2.53-h-75m",
+  "unitId": "h-75m_china",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/h-75m_china.blkx",
+  "generatedAt": "2026-12-11T06:51:36.207Z",
+  "commitsTotal": 10,
+  "commitsProcessed": 10,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 147,
+  "sameChannelChanges": 66,
+  "crossChannelChanges": 81,
+  "changesByCategory": {
+    "weapons": 10,
+    "protection": 126,
+    "sensors-firecontrol": 4,
+    "unclassified": 6,
+    "effects": 1
+  },
+  "changesByChangeType": {
+    "added": 65,
+    "removed": 52,
+    "modified": 30
+  },
+  "changesByChannel": {
+    "dev": 119,
+    "live": 28
+  },
+  "changesByVersion": {
+    "2.52.0.42": 1,
+    "2.52.0.57": 38,
+    "2.52.0.58": 3,
+    "2.53.0.24": 4,
+    "2.53.0.38": 12,
+    "2.53.0.42": 12,
+    "2.54.0.20": 8,
+    "2.56.0.28": 41,
+    "2.60.0.20": 28
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 0,
+  "unclassifiedChanges": 6,
+  "channels": [
+    {
+      "cycle": "dev:2.52",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 4,
+      "changes": 42
+    },
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 3,
+      "changes": 28
+    },
+    {
+      "cycle": "dev:2.54",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 8
+    },
+    {
+      "cycle": "dev:2.56",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 41
+    },
+    {
+      "cycle": "dev:2.60",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 28
+    }
+  ],
+  "firstCommit": "acf7092e1bd88712e3a932bfadfd2644f26053f5",
+  "lastCommit": "786352eff7590fea784b902487d7389977072964",
+  "firstVersion": "2.52.0.30",
+  "lastVersion": "2.60.0.20",
+  "errors": []
+}

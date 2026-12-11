@@ -1,0 +1,30 @@
+﻿const fs=require('fs');
+const ROOT='data/history/field-glossary';
+const inp=JSON.parse(fs.readFileSync(ROOT+'/input/chunk-03.json','utf8')).fields;
+const out=JSON.parse(fs.readFileSync(ROOT+'/output/chunk-03.json','utf8'));
+const errs=[];
+if(out.chunk!==3) errs.push('chunk != 3');
+if(!Array.isArray(out.entries)) errs.push('entries not array');
+if(out.entries.length!==inp.length) errs.push(`length ${out.entries.length} != ${inp.length}`);
+const ids=new Set(); const kinds=new Set(['armor','firepower','mobility','sensor','aerodynamics','structure','reference','visual','progression','unknown']);
+const confs=new Set(['high','medium','low']);
+out.entries.forEach((e,i)=>{
+  if(e.id!==inp[i].id) errs.push(`order mismatch at ${i}: ${e.id} vs ${inp[i].id}`);
+  if(ids.has(e.id)) errs.push('duplicate id '+e.id); ids.add(e.id);
+  for(const k of ['label','plain','effect','impactKind','confidence']) if(typeof e[k]!=='string'||!e[k].trim()) errs.push(`empty ${k} at ${e.id}`);
+  if(!kinds.has(e.impactKind)) errs.push('bad kind '+e.id+' '+e.impactKind);
+  if(!confs.has(e.confidence)) errs.push('bad conf '+e.id+' '+e.confidence);
+  if(!/[\u4e00-\u9fff]/.test(e.label)) errs.push('non-CJK label '+e.id);
+  const labelLen=[...e.label].length;
+  if(labelLen<4||labelLen>12) errs.push(`label length ${labelLen} ${e.id} ${e.label}`);
+  if(!/[\u4e00-\u9fff]/.test(e.plain)) errs.push('non-CJK plain '+e.id);
+  if(!/[\u4e00-\u9fff]/.test(e.effect)) errs.push('non-CJK effect '+e.id);
+  if(e.plain.length<8) errs.push('short plain '+e.id);
+  if(e.effect.length<12) errs.push('short effect '+e.id);
+});
+// id set equality
+const a=[...ids].sort(), b=inp.map(f=>f.id).sort();
+if(JSON.stringify(a)!==JSON.stringify(b)) errs.push('id set mismatch');
+console.log('entries:',out.entries.length,'unique:',ids.size,'input:',inp.length);
+console.log('errors:',errs.length);
+console.log(errs.slice(0,80).join('\n'));

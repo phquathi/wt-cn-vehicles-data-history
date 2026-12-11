@@ -1,0 +1,77 @@
+{
+  "generatedAt": "2026-12-11T08:33:46.159Z",
+  "boundary": {
+    "officialVersion": "2.39.0.8",
+    "officialDate": "2024-09-10",
+    "devVersion": "2.38.0.21",
+    "devDate": "2024-09-05T14:06:16Z"
+  },
+  "removed": [
+    {
+      "fieldPath": "/DamageParts/turret/gun_mask_01_dm",
+      "armorThickness": 50,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5587eba144b861b6c02499fbbff07ac9c7d09a5b/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_ztz_99a.blkx"
+    },
+    {
+      "fieldPath": "/DamageParts/turret/gun_mask_03_dm",
+      "armorThickness": 50,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5587eba144b861b6c02499fbbff07ac9c7d09a5b/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_ztz_99a.blkx"
+    }
+  ],
+  "totalArmorThicknessRemoved": 100,
+  "derived": {
+    "commitSha": "56ea47679cb91ce8e59a49237aa3351ea72d9340",
+    "version": "2.39.0.8",
+    "previousVersion": "2.38.0.21",
+    "date": "2024-09-10",
+    "channel": "live",
+    "previousChannel": "dev",
+    "comparisonType": "cross-channel",
+    "fallbackCrossChannel": false,
+    "derived": "model-update-armor",
+    "derivedNote": "开发服已在 2.38.0.21 移除两件 50 mm 炮盾；正式服 2.39.0.8 外观模型更新时生效。保留原始两条移除记录。",
+    "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5587eba144b861b6c02499fbbff07ac9c7d09a5b/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_ztz_99a.blkx",
+    "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/ed68d6b7191ecb1692941f13f5050fc76cbecbcf/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_ztz_99a.blkx",
+    "officialSourceUrl": null,
+    "changeCount": 1,
+    "categories": {
+      "protection": 1
+    },
+    "changes": [
+      {
+        "fieldPath": "/derived/gunMaskArmorRemoved",
+        "fieldLabel": "移除炮盾装甲合计",
+        "fieldKey": "gunMaskArmorRemoved",
+        "unit": "mm",
+        "changeType": "modified",
+        "oldValue": 100,
+        "newValue": 0,
+        "oldText": "100 mm",
+        "newText": "0 mm",
+        "category": "protection",
+        "categoryLabel": "装甲与损伤模型",
+        "subcategory": "model-update-armor",
+        "focus": "armor",
+        "direction": "nerf",
+        "interpretation": "2024-09-10 模型更新边界上，两件各 50 mm 的炮盾损伤体被移除，合计 100 mm 可命中装甲消失。",
+        "impact": "数值调整",
+        "deltaText": "-100 mm（-100%）",
+        "aiMeaning": "两件炮盾损伤体（gun_mask_01_dm、gun_mask_03_dm）所带装甲厚度合计；每件 50 mm。",
+        "aiChange": "开发服 2.38.0.21（2024-09-05）移除两件部件；正式服 2.39.0.8（2024-09-10）外观模型更新时生效。",
+        "aiEffect": "可命中装甲合计减少 100 mm；实际防护还受覆盖角、复合结构和命中位置影响，不能只看单一数值。",
+        "aiDirection": "装甲赋值下降，按当前规则属于削弱向。",
+        "aiConfidence": "high",
+        "glossaryId": null,
+        "classificationStatus": "derived",
+        "noiseFlags": [],
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5587eba144b861b6c02499fbbff07ac9c7d09a5b/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_ztz_99a.blkx",
+        "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/ed68d6b7191ecb1692941f13f5050fc76cbecbcf/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_ztz_99a.blkx",
+        "derivedFrom": [
+          "gun_mask_01_dm",
+          "gun_mask_03_dm",
+          "model-update-boundary"
+        ]
+      }
+    ]
+  }
+}

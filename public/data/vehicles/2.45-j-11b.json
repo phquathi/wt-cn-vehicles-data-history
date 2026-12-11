@@ -1,0 +1,4803 @@
+{
+  "id": "2.45-j-11b",
+  "name": "J-11B",
+  "version": "2.45",
+  "updateName": "Hornet's Sting",
+  "date": "2025-03-18",
+  "category": "air",
+  "role": "战斗机",
+  "rank": 8,
+  "acquisition": "研发",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_45"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.45-j-11b-659fb67c.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "J-11B 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/j_11b"
+  },
+  "wiki": {
+    "unitId": "j_11b",
+    "url": "https://wiki.warthunder.com/unit/j_11b",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "J-11B",
+    "nation": "Aviation",
+    "rank": "VIII",
+    "br": {
+      "AB": "14.0",
+      "RB": "14.0",
+      "SB": "—"
+    },
+    "role": "Fighter",
+    "research": "350,000",
+    "purchase": "940,000",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "flight-performance",
+      "title": "Flight performance",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "at 12,000 m",
+          "value": "RB 2,498 / 2,335 · AB 2,613 / 2,388 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "2,4982,3352,6132,388 km/h"
+        },
+        {
+          "group": "",
+          "label": "Rate of Climb",
+          "value": "RB 235 / 182.9 · AB 278 / 195.3 m/s",
+          "unit": "m/s",
+          "currency": "",
+          "raw": "235182.9278195.3 m/s"
+        },
+        {
+          "group": "",
+          "label": "Turn time",
+          "value": "RB 24.2 / 25.6 · AB 23.3 / 25.2 s",
+          "unit": "s",
+          "currency": "",
+          "raw": "24.225.623.325.2 s"
+        },
+        {
+          "group": "",
+          "label": "Max altitude",
+          "value": "16,000 m",
+          "unit": "",
+          "currency": "",
+          "raw": "16,000 m"
+        },
+        {
+          "group": "",
+          "label": "Takeoff Run",
+          "value": "750 m",
+          "unit": "",
+          "currency": "",
+          "raw": "750 m"
+        }
+      ],
+      "features": [
+        "Drogue parachute"
+      ],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Landingflaps",
+              "Take-offflaps",
+              "Combatflaps",
+              "Airbrake"
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": "general-characteristics",
+      "title": "General characteristics",
+      "rows": [
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "1 person",
+          "unit": "",
+          "currency": "",
+          "raw": "1 person"
+        },
+        {
+          "group": "",
+          "label": "Engine",
+          "value": "2 x WS-10A",
+          "unit": "",
+          "currency": "",
+          "raw": "2 x WS-10A",
+          "changeIds": [
+            "c-2-49-11"
+          ]
+        },
+        {
+          "group": "",
+          "label": "Length",
+          "value": "21.9 m",
+          "unit": "",
+          "currency": "",
+          "raw": "21.9 m"
+        },
+        {
+          "group": "",
+          "label": "Wingspan",
+          "value": "14.7 m",
+          "unit": "",
+          "currency": "",
+          "raw": "14.7 m"
+        },
+        {
+          "group": "",
+          "label": "Wing Loading",
+          "value": "421 kg/m²",
+          "unit": "",
+          "currency": "",
+          "raw": "421 kg/m²"
+        },
+        {
+          "group": "",
+          "label": "Base weight",
+          "value": "RB 16.7 / 17.25 · AB 16.26 / 17.16 t",
+          "unit": "t",
+          "currency": "",
+          "raw": "16.717.2516.2617.16 t"
+        },
+        {
+          "group": "",
+          "label": "Fuel in main tanks",
+          "value": "9.4 t (42m)",
+          "unit": "",
+          "currency": "",
+          "raw": "9.4 t (42m)"
+        },
+        {
+          "group": "",
+          "label": "Max Speed Limit (IAS)",
+          "value": "1,540 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "1,540 km/h"
+        },
+        {
+          "group": "",
+          "label": "Mach Number Limit",
+          "value": "2.35 M",
+          "unit": "",
+          "currency": "",
+          "raw": "2.35 M"
+        },
+        {
+          "group": "",
+          "label": "G limit",
+          "value": "≈ -4/11 G",
+          "unit": "",
+          "currency": "",
+          "raw": "≈ -4/11 G"
+        },
+        {
+          "group": "",
+          "label": "Gear Speed Limit (IAS)",
+          "value": "700 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "700 km/h"
+        }
+      ],
+      "features": [
+        "Flares/Chaff + MAW",
+        "Radar/Optical Detection",
+        "RWR",
+        "Ballistic Computer",
+        "HMD",
+        "Thermal imager",
+        "Voice warning system",
+        "Fuel dumping"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "offensive-armament",
+      "title": "Offensive armament",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "30 mm Type 30-4 cannon",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "150 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "150 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "1,800 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "1,800 shots/min"
+            },
+            {
+              "group": "",
+              "label": "One-second Burst Mass",
+              "value": "11.85 kg",
+              "unit": "",
+              "currency": "",
+              "raw": "11.85 kg"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP-T/HEF-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "55",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "53",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "45",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "31",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "25",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Universal",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP-T/HEF-I/APHE/HEF-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "55",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "53",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "45",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "31",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "25",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Ground targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP-T/APHE",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "55",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "53",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "45",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "31",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "25",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Air targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP-T/HEF-I/HEF-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "55",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "53",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "45",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "31",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "25",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Stealth",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "APHE/HEF-I/HEF-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "42",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "40",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "28",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "23",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "19",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ],
+      "changeIds": [
+        "c-2-45-16",
+        "c-2-53-6",
+        "c-2-55-10",
+        "c-2-57-9",
+        "c-2-57-11",
+        "c-2-57-12",
+        "c-2-57-18",
+        "c-2-59-6",
+        "c-2-61-12"
+      ]
+    },
+    {
+      "id": "suspended-armament",
+      "title": "Suspended armament",
+      "rows": [
+        {
+          "group": "",
+          "label": "Max weight",
+          "value": "8,040 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "8,040 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Maximum",
+          "value": "3,000 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "3,000 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Max. difference",
+          "value": "1,500 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "1,500 kg"
+        }
+      ],
+      "features": [],
+      "tables": [
+        {
+          "headers": [
+            [
+              {
+                "text": "Name",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Weight",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Slot",
+                "colspan": 11,
+                "rowspan": 1,
+                "header": true
+              }
+            ]
+          ],
+          "rows": [
+            [
+              {
+                "text": "PL-8B air-to-air missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "121 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "250 kg 250-3 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "216.5 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "500 kg 500-3 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "469 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "250 kg 250-4 parachute retarded bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "240 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "500 kg 500-4 parachute retarded bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "508.3 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "250 kg 250-3 cluster bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "277 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "GB250 guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "260 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "GB500 guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "570 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "LS-6 250 guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "294 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "LS-6(IR) 250 guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "300 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "LS-6 500 guided bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "630 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "PL-12 air-to-air missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "198 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "LD-10 anti-radiation missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "234 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "20 × S-8KO rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "376 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "16 × Type 90-1 HEAT rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "267.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "5 × S-13OF rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "505 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "S-25O rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "370 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "S-25OF rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "367 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "S-25OFM rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "367 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "40 × S-8KO rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "752 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "32 × Type 90-1 HEAT rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "535.2 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "10 × S-13OF rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "1,010 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × S-25O rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "740 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × S-25OF rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "734 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × S-25OFM rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "734 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Kh-29TE missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "690 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "YJ-91 anti-ship missile",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "610 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "YJ-91A anti-radiation missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "600 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "CM-102 anti-radiation missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "350 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × 250 kg 250-3 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "433 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × 500 kg 500-3 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "938 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × 250 kg 250-4 parachute retarded bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "480 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × 500 kg 500-4 parachute retarded bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "1,016.6 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "2 × 250 kg 250-3 cluster bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "554 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "K/ADC03A targeting pod",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "227 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ]
+          ]
+        }
+      ],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "2,580 → 4,466 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "2,580 → 4,466"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "7,422 → 12,847 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "7,422 → 12,847"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "8,748 → 15,143 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "8,748 → 15,143"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "270,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "270,000",
+          "changeIds": [
+            "c-2-47-4"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "940,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "940,000",
+          "changeIds": [
+            "c-2-47-4"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "3,700 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "3,700",
+          "changeIds": [
+            "c-2-47-4"
+          ]
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "1,380,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "1,380,000",
+          "changeIds": [
+            "c-2-47-4"
+          ]
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "100 / 320 / 500 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "100 / 320 / 500 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "262 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "262 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "298,200 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "298,200"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "457,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "457,000"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "3,300 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "3,300"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-45-16",
+      "version": "2.45",
+      "updateName": "Hornet's Sting",
+      "date": "2025-03-18",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1716",
+      "text": "Mechanics for predicting the lead direction for launching air-to-air missiles to ensure the most efficient kinematic trajectory has been added. The mechanics for predicting the optimal lead point are enabled on the F-15 (all variants), F-16A OCU, F-16AM MLU, F-16C (all variants), F-16D Barak II, F-18C Late, MiG-29SMT, Su-27SM, Su-30SM, Su-34, EF-2000 (all variants), Tornado F.3 Late, J-8F, J-10A, J-11A, J-11B, JF-17, Mirage 2000-5F, Mirage 2000-5 Ei, Rafale C F3, JA37DI (all variants), JAS39 (all variants), Kfir C.10.",
+      "textZh": "增加了预测发射空对空导弹的超前方向的机制，以确保最有效的运动轨迹。 F-15（所有型号）、F-16A OCU、F-16AM MLU、F-16C（所有型号）、F-16D Barak II、F-18C Late、米格-29SMT、苏-27SM、苏-30SM、苏-34、EF-2000（所有型号）、旋风F.3后期型、歼-8F、歼-10A、歼-11A、歼-11B、枭龙JF-17、幻影2000-5F、幻影2000-5 Ei、阵风C F3、JA37DI（所有型号）、JAS39（所有型号）、狮式C.10。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-47-4",
+      "version": "2.47",
+      "updateName": "Leviathans",
+      "date": "2025-06-25",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1749",
+      "text": "J-11B — the name of the PL-8 modification in the research menu has been changed to PL-8B. (Report).",
+      "textZh": "J-11B — 研发菜单中 PL-8 改装件的名称已改为 PL-8B。（报告）。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-49-11",
+      "version": "2.49",
+      "updateName": "Tusk Force",
+      "date": "2025-09-23",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1781",
+      "text": "J-10A, J-11B, JF-17 — the the target recognition by size and engine type by radar signature (NCTR) ability has been added to the single target track (TRK) radar mode.",
+      "textZh": "J-10A, J-11B, JF-17 — 已为单目标跟踪（TRK）雷达模式添加基于雷达信号特征的目标识别（NCTR）能力，可按目标大小和发动机类型进行识别。",
+      "tags": [
+        "mobility"
+      ]
+    },
+    {
+      "id": "c-2-53-6",
+      "version": "2.53",
+      "updateName": "Line of Contact",
+      "date": "2025-12-16",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1806",
+      "text": "JH-7A, JH-7A Prototype, J-10A, JF-17, J-11B — LS-6(IR) 250 guided bombs with IR+IOG+GNSS guidance have been added.",
+      "textZh": "JH-7A, JH-7A Prototype, J-10A, JF-17, J-11B — 已添加采用 IR+IOG+GNSS 制导的 LS-6(IR) 250 制导炸弹。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-55-10",
+      "version": "2.55",
+      "updateName": "Ninth Wave",
+      "date": "2026-03-18",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1831",
+      "text": "J-11B — a bug that prevented the creation of a weapon preset which used 500-3 bombs on a double adapter on the right wing has been fixed. (Report).",
+      "textZh": "J-11B — 已修复无法创建在右翼双联挂架上使用 500-3 炸弹的武器预设的问题（报告）。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-55-14",
+      "version": "2.55",
+      "updateName": "Ninth Wave",
+      "date": "2026-03-18",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1831",
+      "text": "Su-30 (all variants), Su-27 (all variants), Su-33, J-11, J-11B, BO 105 (all variants), HKP9 (all variants), OH-58D (all variants), FR-1 Fireball, MiG-29 (all variants), F-5 (all variants), AH-6M, XF5U-1, Ka-29, Hawk 200 (all variants) — detailed damage model has been added.",
+      "textZh": "Su-30 (all variants), Su-27 (all variants), Su-33, J-11, J-11B, BO 105 (all variants), HKP9 (all variants), OH-58D (all variants), FR-1 Fireball, MiG-29 (all variants), F-5 (all variants), AH-6M, XF5U-1, Ka-29, Hawk 200 (all variants) — 添加了细化损伤模型。",
+      "tags": [
+        "survivability"
+      ]
+    },
+    {
+      "id": "c-2-57-9",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "J-10C, J-11B, J-15T — YJ-91A anti-radiation missiles have been added along with a corresponding ARM modification.",
+      "textZh": "J-10C, J-11B, J-15T — 已添加 YJ-91A 反辐射导弹及对应的 ARM 改装件。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-57-11",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "Su-30MKK, J-11B, J-15T, J-10A, J-10C — LD-10 anti-radiation missiles have been added along with a corresponding ARM modification.",
+      "textZh": "Su-30MKK, J-11B, J-15T, J-10A, J-10C — 添加了 LD-10 反辐射导弹以及相应的 ARM 改装。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-57-12",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "J-11B, J-15T, J-10A, J-10C — the CM-102 anti-radar missile has been added along with a corresponding modification.",
+      "textZh": "J-11B, J-15T, J-10A, J-10C — 新增了 CM-102 反辐射导弹及相应的改装件。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-57-18",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "J-10C, J-11B, J-15T, Su-30MKK — the YJ-91 anti-ship missile has been added along with a corresponding modification.",
+      "textZh": "J-10C, J-11B, J-15T, Su-30MKK — 加入了 YJ-91 反舰导弹及相应的改装件。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-59-6",
+      "version": "2.59",
+      "updateName": "Sky Odyssey",
+      "date": "2026-09-16",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1894",
+      "text": "J-11B — Type 90-1 unguided rockets have been added.",
+      "textZh": "J-11B — 加入了 Type 90-1 无制导火箭弹。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-61-12",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "A-5C, J-7E, J-8B, J-8F, J-10A, J-10C, J-11B, J-15T, J-16, JF-17, JH-7, JH-7A, JH-7A Prototype, JH-7A2, Q-5L — Type 250-3 cluster bombs have been added.",
+      "textZh": "A-5C, J-7E, J-8B, J-8F, J-10A, J-10C, J-11B, J-15T, J-16, JF-17, JH-7, JH-7A, JH-7A Prototype, JH-7A2, Q-5L — 已添加250-3型集束炸弹。",
+      "tags": [
+        "armaments"
+      ]
+    }
+  ],
+  "otherChangeIds": [
+    "c-2-55-14"
+  ],
+  "generatedAt": "2026-12-11T05:22:18.652Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.221Z",
+    "official": {
+      "timelineDate": "2025-03-18",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2025-03-18",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2025-03-18",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "j_11b",
+        "versionCount": 8,
+        "firstVersion": "2.45.1.111",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.29",
+        "2.31",
+        "2.33",
+        "2.35",
+        "2.37",
+        "2.39",
+        "2.41",
+        "2.43",
+        "2.49"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "j_11b",
+        "gameVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14,
+          "realistic_br": 13.7,
+          "realistic_ground_br": 12.7,
+          "simulator_br": 13.7,
+          "simulator_ground_br": 13.7,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 26010,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2590,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2498,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 320000,
+          "train2_cost": 1120000,
+          "train3_cost_gold": 3800,
+          "train3_cost_exp": 1430000,
+          "value": 1120000,
+          "req_exp": 420000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.95,
+          "sl_mul_realistic": 3.21,
+          "sl_mul_simulator": 5.04,
+          "exp_mul": 2.62,
+          "repair_cost_arcade": 2580,
+          "repair_cost_realistic": 7422,
+          "repair_cost_simulator": 8748,
+          "repair_cost_full_upgraded_arcade": 4464,
+          "repair_cost_full_upgraded_realistic": 12842,
+          "repair_cost_full_upgraded_simulator": 15135,
+          "modifications.length": 20,
+          "weapons.length": 0,
+          "presets.length": 15
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "j_11b",
+        "gameVersion": "2.47.0.143",
+        "major": "2.47",
+        "officialUpdateDate": "2025-06-25",
+        "officialUpdateName": "Leviathans",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14,
+          "realistic_br": 13.7,
+          "realistic_ground_br": 12.7,
+          "simulator_br": 13.7,
+          "simulator_ground_br": 13.7,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 26010,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2590,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2498,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 320000,
+          "train2_cost": 1120000,
+          "train3_cost_gold": 3800,
+          "train3_cost_exp": 1430000,
+          "value": 1120000,
+          "req_exp": 420000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.95,
+          "sl_mul_realistic": 3.21,
+          "sl_mul_simulator": 5.04,
+          "exp_mul": 2.62,
+          "repair_cost_arcade": 2580,
+          "repair_cost_realistic": 7422,
+          "repair_cost_simulator": 8748,
+          "repair_cost_full_upgraded_arcade": 4464,
+          "repair_cost_full_upgraded_realistic": 12842,
+          "repair_cost_full_upgraded_simulator": 15135,
+          "modifications.length": 20,
+          "weapons.length": 0,
+          "presets.length": 15
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "j_11b",
+        "gameVersion": "2.51.0.64",
+        "major": "2.51",
+        "officialUpdateDate": "2025-11-11",
+        "officialUpdateName": "Spearhead",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14,
+          "realistic_br": 13.7,
+          "realistic_ground_br": 12.7,
+          "simulator_br": 13.7,
+          "simulator_ground_br": 13.7,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 26010,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2590,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2498,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 320000,
+          "train2_cost": 1120000,
+          "train3_cost_gold": 3800,
+          "train3_cost_exp": 1430000,
+          "value": 1120000,
+          "req_exp": 420000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.95,
+          "sl_mul_realistic": 3.21,
+          "sl_mul_simulator": 5.04,
+          "exp_mul": 2.62,
+          "repair_cost_arcade": 2580,
+          "repair_cost_realistic": 7422,
+          "repair_cost_simulator": 8748,
+          "repair_cost_full_upgraded_arcade": 4464,
+          "repair_cost_full_upgraded_realistic": 12842,
+          "repair_cost_full_upgraded_simulator": 15135,
+          "modifications.length": 20,
+          "weapons.length": 0,
+          "presets.length": 15
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "j_11b",
+        "gameVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14,
+          "realistic_br": 13.7,
+          "realistic_ground_br": 12.7,
+          "simulator_br": 13.7,
+          "simulator_ground_br": 13.7,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 26010,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2590,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2498,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 320000,
+          "train2_cost": 1120000,
+          "train3_cost_gold": 3800,
+          "train3_cost_exp": 1430000,
+          "value": 1120000,
+          "req_exp": 420000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.95,
+          "sl_mul_realistic": 3.21,
+          "sl_mul_simulator": 5.04,
+          "exp_mul": 2.62,
+          "repair_cost_arcade": 2580,
+          "repair_cost_realistic": 7422,
+          "repair_cost_simulator": 8748,
+          "repair_cost_full_upgraded_arcade": 4464,
+          "repair_cost_full_upgraded_realistic": 12842,
+          "repair_cost_full_upgraded_simulator": 15135,
+          "modifications.length": 21,
+          "weapons.length": 0,
+          "presets.length": 16
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "j_11b",
+        "gameVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14,
+          "realistic_br": 13.7,
+          "realistic_ground_br": 12.7,
+          "simulator_br": 13.7,
+          "simulator_ground_br": 13.7,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 26010,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2590,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2498,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 940000,
+          "train3_cost_gold": 3700,
+          "train3_cost_exp": 1380000,
+          "value": 940000,
+          "req_exp": 350000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.95,
+          "sl_mul_realistic": 3.21,
+          "sl_mul_simulator": 5.04,
+          "exp_mul": 2.62,
+          "repair_cost_arcade": 2580,
+          "repair_cost_realistic": 7422,
+          "repair_cost_simulator": 8748,
+          "repair_cost_full_upgraded_arcade": 4464,
+          "repair_cost_full_upgraded_realistic": 12842,
+          "repair_cost_full_upgraded_simulator": 15135,
+          "modifications.length": 21,
+          "weapons.length": 0,
+          "presets.length": 16
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "j_11b",
+        "gameVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14,
+          "realistic_br": 13.7,
+          "realistic_ground_br": 12.7,
+          "simulator_br": 13.7,
+          "simulator_ground_br": 13.7,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 26010,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2590,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2498,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 940000,
+          "train3_cost_gold": 3700,
+          "train3_cost_exp": 1380000,
+          "value": 940000,
+          "req_exp": 350000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.95,
+          "sl_mul_realistic": 3.21,
+          "sl_mul_simulator": 5.04,
+          "exp_mul": 2.62,
+          "repair_cost_arcade": 2580,
+          "repair_cost_realistic": 7422,
+          "repair_cost_simulator": 8748,
+          "repair_cost_full_upgraded_arcade": 4464,
+          "repair_cost_full_upgraded_realistic": 12842,
+          "repair_cost_full_upgraded_simulator": 15135,
+          "modifications.length": 21,
+          "weapons.length": 0,
+          "presets.length": 20
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "j_11b",
+        "gameVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14,
+          "realistic_br": 14,
+          "realistic_ground_br": 13.3,
+          "simulator_br": 14,
+          "simulator_ground_br": 14,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 26010,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2590,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2498,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 940000,
+          "train3_cost_gold": 3700,
+          "train3_cost_exp": 1380000,
+          "value": 940000,
+          "req_exp": 350000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.95,
+          "sl_mul_realistic": 3.21,
+          "sl_mul_simulator": 5.04,
+          "exp_mul": 2.62,
+          "repair_cost_arcade": 2580,
+          "repair_cost_realistic": 7422,
+          "repair_cost_simulator": 8748,
+          "repair_cost_full_upgraded_arcade": 4464,
+          "repair_cost_full_upgraded_realistic": 12842,
+          "repair_cost_full_upgraded_simulator": 15135,
+          "modifications.length": 21,
+          "weapons.length": 0,
+          "presets.length": 21
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "j_11b",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 14,
+          "realistic_br": 14,
+          "realistic_ground_br": 13.3,
+          "simulator_br": 14,
+          "simulator_ground_br": 14,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 26010,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 2590,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 2498,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 1,
+          "rangefinder_type": null,
+          "train1_cost": 270000,
+          "train2_cost": 940000,
+          "train3_cost_gold": 3700,
+          "train3_cost_exp": 1380000,
+          "value": 940000,
+          "req_exp": 350000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 0.95,
+          "sl_mul_realistic": 3.21,
+          "sl_mul_simulator": 5.04,
+          "exp_mul": 2.62,
+          "repair_cost_arcade": 2580,
+          "repair_cost_realistic": 7422,
+          "repair_cost_simulator": 8748,
+          "repair_cost_full_upgraded_arcade": 4464,
+          "repair_cost_full_upgraded_realistic": 12842,
+          "repair_cost_full_upgraded_simulator": 15135,
+          "modifications.length": 21,
+          "weapons.length": 0,
+          "presets.length": 22
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "api-2.45-j-11b-2.51.0.64-2.53.0.109-modifications.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "modifications.length",
+        "fieldLabel": "改装件数量",
+        "unit": "",
+        "oldValue": 20,
+        "newValue": 21,
+        "fromVersion": "2.51.0.64",
+        "toVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.53.0.109",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.51.0.64-2.53.0.109-presets.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "presets.length",
+        "fieldLabel": "武器预设数量",
+        "unit": "",
+        "oldValue": 15,
+        "newValue": 16,
+        "fromVersion": "2.51.0.64",
+        "toVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.53.0.109",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.53.0.109-2.55.1.153-train1_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train1_cost",
+        "fieldLabel": "乘员培训费用 1",
+        "unit": "SL",
+        "oldValue": 320000,
+        "newValue": 270000,
+        "fromVersion": "2.53.0.109",
+        "toVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.55.1.153",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.53.0.109-2.55.1.153-train2_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train2_cost",
+        "fieldLabel": "乘员培训费用 2",
+        "unit": "SL",
+        "oldValue": 1120000,
+        "newValue": 940000,
+        "fromVersion": "2.53.0.109",
+        "toVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.55.1.153",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.53.0.109-2.55.1.153-train3_cost_gold",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train3_cost_gold",
+        "fieldLabel": "王牌乘员培训（金鹰）",
+        "unit": "GE",
+        "oldValue": 3800,
+        "newValue": 3700,
+        "fromVersion": "2.53.0.109",
+        "toVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.55.1.153",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.53.0.109-2.55.1.153-train3_cost_exp",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train3_cost_exp",
+        "fieldLabel": "王牌乘员研发点",
+        "unit": "RP",
+        "oldValue": 1430000,
+        "newValue": 1380000,
+        "fromVersion": "2.53.0.109",
+        "toVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.55.1.153",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.53.0.109-2.55.1.153-value",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "value",
+        "fieldLabel": "购买费用",
+        "unit": "SL",
+        "oldValue": 1120000,
+        "newValue": 940000,
+        "fromVersion": "2.53.0.109",
+        "toVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.55.1.153",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.53.0.109-2.55.1.153-req_exp",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "req_exp",
+        "fieldLabel": "研发点需求",
+        "unit": "RP",
+        "oldValue": 420000,
+        "newValue": 350000,
+        "fromVersion": "2.53.0.109",
+        "toVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.55.1.153",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.55.1.153-2.57.1.132-presets.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "presets.length",
+        "fieldLabel": "武器预设数量",
+        "unit": "",
+        "oldValue": 16,
+        "newValue": 20,
+        "fromVersion": "2.55.1.153",
+        "toVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.57.1.132",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.57.1.132-2.59.0.94-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 13.7,
+        "newValue": 14,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.59.0.94",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.57.1.132-2.59.0.94-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 12.7,
+        "newValue": 13.3,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.59.0.94",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.57.1.132-2.59.0.94-simulator_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_br",
+        "fieldLabel": "全真战斗评分",
+        "unit": "",
+        "oldValue": 13.7,
+        "newValue": 14,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.59.0.94",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.57.1.132-2.59.0.94-simulator_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_ground_br",
+        "fieldLabel": "全真陆战评分",
+        "unit": "",
+        "oldValue": 13.7,
+        "newValue": 14,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.59.0.94",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.57.1.132-2.59.0.94-presets.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "presets.length",
+        "fieldLabel": "武器预设数量",
+        "unit": "",
+        "oldValue": 20,
+        "newValue": 21,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.59.0.94",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      },
+      {
+        "id": "api-2.45-j-11b-2.59.0.94-2.61.0.21-presets.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "presets.length",
+        "fieldLabel": "武器预设数量",
+        "unit": "",
+        "oldValue": 21,
+        "newValue": 22,
+        "fromVersion": "2.59.0.94",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/j_11b?version=2.61.0.21",
+        "apiId": "j_11b",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      }
+    ],
+    "summary": {
+      "buff": 6,
+      "nerf": 4,
+      "neutral": 5,
+      "unknown": 0
+    }
+  }
+}

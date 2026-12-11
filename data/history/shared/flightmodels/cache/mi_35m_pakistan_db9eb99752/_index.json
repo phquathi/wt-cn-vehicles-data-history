@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "mi_35m_pakistan_db9eb99752",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/mi_35m_pakistan.blkx",
+  "fetchedAt": "2026-12-11T06:53:43.658Z",
+  "commitCount": 5,
+  "baselineSha": "b768cc5b37b60c83e01eb97c38440de4d088411d",
+  "order": [
+    {
+      "sha": "b768cc5b37b60c83e01eb97c38440de4d088411d",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/mi_35m_pakistan_db9eb99752/b768cc5b37b60c83e01eb97c38440de4d088411d.json.gz",
+      "gzBytes": 314
+    },
+    {
+      "sha": "c2891cc467640dcdbede6706a48036c456a5ee4b",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/mi_35m_pakistan_db9eb99752/c2891cc467640dcdbede6706a48036c456a5ee4b.json.gz",
+      "bytes": 55868,
+      "gzBytes": 8404,
+      "sha256": "7be8785dc15f44c87715cb3665765cea08d236c4e0497cd044ae03e40db20959"
+    },
+    {
+      "sha": "ee1327983275cf2ad8f08279786fd5061b4d1a78",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/mi_35m_pakistan_db9eb99752/ee1327983275cf2ad8f08279786fd5061b4d1a78.json.gz",
+      "bytes": 55868,
+      "gzBytes": 8405,
+      "sha256": "d8d98b8e8a4648d86aeba5aaebb8916b7fa1bbd4fbe2d8c45c5ab7ee812d7609"
+    },
+    {
+      "sha": "5557440eca1b9394d81b5533b053deda6b492361",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/mi_35m_pakistan_db9eb99752/5557440eca1b9394d81b5533b053deda6b492361.json.gz",
+      "bytes": 55982,
+      "gzBytes": 8426,
+      "sha256": "ff40c3474b676e5baca5ee8933dfac938de5ad210c2ac090e2df75c171eafa14"
+    },
+    {
+      "sha": "4809ab181ae19bb2ad7f24a297a3b5d810f9db68",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/mi_35m_pakistan_db9eb99752/4809ab181ae19bb2ad7f24a297a3b5d810f9db68.json.gz",
+      "bytes": 55982,
+      "gzBytes": 8426,
+      "sha256": "c96507db9003724b6dc2536a4dde59a0217dab620fd4f0a67f5c27f7c3eaf8e6"
+    },
+    {
+      "sha": "acf7092e1bd88712e3a932bfadfd2644f26053f5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/mi_35m_pakistan_db9eb99752/acf7092e1bd88712e3a932bfadfd2644f26053f5.json.gz",
+      "bytes": 56834,
+      "gzBytes": 8541,
+      "sha256": "efd45d8d9a0ba72737d8b62a849d367eb4a54fc419194649b616f5388f337f5c"
+    }
+  ],
+  "counts": {
+    "blobs": 6,
+    "ok": 5,
+    "missing404": 1,
+    "failed": 0
+  }
+}

@@ -1,0 +1,110 @@
+Autopilot|AoaLimits[]§迎角限制表§自动驾驶各通道的迎角限制表。§变化会限制自动操纵的迎角范围，实际手感还取决于飞控模式。§aerodynamics§high
+Autopilot|AoaLimitsMargin§迎角限制裕度§迎角限制之外保留的余量。§变化会影响限制介入的早晚，实际手感还取决于操纵设置。§aerodynamics§medium
+Autopilot|AoaLimitsMult0[]§迎角限制倍率0§第 0 组迎角限制的倍率表。§变化会缩放该组迎角限制，实际限制还取决于飞行状态。§aerodynamics§medium
+Autopilot|AngleLimByRaltitude[]§相对高度角限制§按相对高度划分的操纵角限制表。§变化会影响低空或贴地时的操纵边界。§aerodynamics§medium
+Autopilot|LoadFactorFilterSmoothCoeff§过载滤波平滑系数§过载限制滤波器的平滑系数。§变化会影响限制介入的平滑程度，具体表现取决于整定。§aerodynamics§low
+Autopilot|AutoAngleMax[]§自动角上限表§自动配平或自动改平的角上限表。§变化会影响自动操纵的最大角度，实际表现还取决于模式。§aerodynamics§medium
+Autopilot|VelMaxMinMult§速度上下限倍率§自动驾驶速度限制的上下限倍率表。§变化会影响自动油门的调速范围，实际表现还取决于发动机。§aerodynamics§medium
+Autopilot|AoaLimits§迎角限制§迎角限制的配置块。§属于飞控结构，变化会影响限制参数组合。§aerodynamics§medium
+Autopilot|LoadFactorTimeMult§过载时间倍率§过载限制随时间变化的倍率。§变化会影响限制建立的快慢，具体表现取决于机动方式。§aerodynamics§medium
+Autopilot|UseAoAGLimits§迎角过载限制§是否启用迎角与过载联合限制的开关。§属于飞控策略开关，变化会影响限制介入方式。§aerodynamics§medium
+Autopilot|PitchLim§俯仰限制§俯仰通道的操纵角限制。§变化会影响俯仰操纵范围，实际响应还取决于飞控模式。§aerodynamics§medium
+Autopilot|SpeedMult[]§速度倍率表§自动驾驶速度通道的倍率表。§变化会影响自动调速的响应，实际表现还取决于发动机。§aerodynamics§medium
+Autopilot|AoaLimitsManeuverabilityMult0[]§机动迎角倍率0§机动状态下第 0 组迎角限制的倍率表。§变化会影响机动时的迎角余量，实际手感还取决于飞控模式。§aerodynamics§medium
+Autopilot|AutoAngleMax§自动角上限§自动配平或自动改平的角上限配置。§变化会影响自动操纵的最大角度，实际表现还取决于模式。§aerodynamics§medium
+Autopilot|CruiseAssist§巡航辅助§巡航辅助功能的配置块。§属于辅助控制结构，变化会影响巡航时的自动调节方式。§aerodynamics§medium
+Autopilot|OverridenRollLim§滚转限制覆盖§滚转通道限制的覆盖值。§变化会覆盖默认滚转限制，实际响应还取决于飞控模式。§aerodynamics§medium
+Autopilot|Autopilot§自动驾驶根节点§自动驾驶系统的整体配置块。§属于飞控结构，变化会影响各通道参数的组合。§aerodynamics§high
+Autopilot|HeadingToRoll§航向转滚转§航向偏差到滚转指令的映射表。§变化会影响航向保持的滚转响应，实际表现还取决于飞控整定。§aerodynamics§medium
+Autopilot|PosDeadZone§位置死区§自动驾驶位置误差的死区。§变化会影响修正介入的灵敏度，实际表现还取决于控制模式。§aerodynamics§low
+Autopilot|RateMax3§角速度上限3§第 3 组角速度上限的配置。§变化会影响对应通道的最大角速度，实际响应还取决于飞控模式。§aerodynamics§medium
+Autopilot|Table0[]§配平表0§自动驾驶第 0 组配平查找表。§变化会影响配平量的取值，实际表现还取决于飞行状态。§aerodynamics§medium
+Autopilot|ThrottleToYawRateMult§油门偏航倍率§油门输入对偏航角速度影响的倍率表。§变化会影响油门与偏航的耦合，实际表现还取决于动力配置。§aerodynamics§medium
+Autopilot|YawRatePID§偏航PID配置§偏航角速度 PID 控制器的参数块。§属于飞控整定参数，变化会影响偏航稳定与响应。§aerodynamics§medium
+Autopilot|AxesTreshold§轴输入阈值§自动驾驶各轴输入的死区阈值。§变化会影响操纵介入的灵敏度，实际表现还取决于控制设置。§aerodynamics§low
+PropellerType0|DampingMultByFlow[]§流量阻尼倍率§桨叶阻尼随气流变化的倍率表。§变化会影响不同气流下的桨叶摆动阻尼，实际表现还取决于转速。§aerodynamics§medium
+PropellerType0|alphaCritHigh§高迎角临界§桨叶高迎角段的临界迎角。§变化会影响高迎角下的桨叶气动，实际表现还取决于前进比。§aerodynamics§medium
+PropellerType0|GovernorAfterburnerParam§加力调速器参数§加力状态下调速器的参数取值。§变化会影响加力时的桨距调节，实际表现还取决于调速器配置。§mobility§medium
+PropellerType0|AfterCritMaxDistanceAngle§临界后最大距离角§超过临界迎角后最大距离对应的角度。§变化会影响失速后的桨叶气动形态。§aerodynamics§medium
+PropellerType0|BladeWidth3§桨叶宽度3§第 3 段桨叶的宽度。§属于螺旋桨几何参数，变化会影响推力与阻力。§mobility§medium
+PropellerType0|GovernorFast§快速调速器§调速器是否使用快速响应模式的标记。§属于控制策略开关，变化会影响桨距调节速度。§mobility§medium
+PropellerType0|MachCrit4§临界马赫4§桨叶极曲线第 4 段临界马赫数。§变化会影响高速段桨叶气动特性，实际表现还取决于转速。§aerodynamics§medium
+PropellerType0|MultMachMax3§马赫上限倍率3§桨叶极曲线第 3 段马赫上限倍率。§变化会影响该段高速特性，实际表现还取决于前进比。§aerodynamics§medium
+PropellerType0|AlwaysEnableForce§始终启用力§是否始终启用桨叶作用力的标记。§属于气动模型开关，变化会影响低速或停转状态的受力。§aerodynamics§medium
+PropellerType0|BladeWidth1§桨叶宽度1§第 1 段桨叶的宽度。§属于螺旋桨几何参数，变化会影响推力与阻力。§mobility§medium
+PropellerType0|CxAfterCoeff§临界后阻力系数§超过临界迎角后的阻力系数。§变化会影响失速后的阻力，实际表现还取决于桨叶配置。§aerodynamics§medium
+PropellerType0|FlyBarStabilizationMult§飞杆稳定倍率§自转旋翼飞杆稳定性的倍率。§变化会影响旋翼稳定性，实际表现还取决于旋翼配置。§aerodynamics§medium
+PropellerType0|HasAutoPitchControl§自动桨距控制§是否提供自动桨距控制的标记。§属于可用控制项，变化会影响桨距自动调节。§mobility§medium
+PropellerType0|MachCrit5§临界马赫5§桨叶极曲线第 5 段临界马赫数。§变化会影响高速段桨叶气动，实际表现还取决于转速。§aerodynamics§medium
+PropellerType0|MachMax4§最大马赫4§桨叶极曲线第 4 段马赫数上限。§变化会影响该段气动特性，实际表现还取决于前进比。§aerodynamics§medium
+PropellerType0|MultLimit4§极曲线限制4§桨叶极曲线第 4 段的限制倍率。§变化会限制该段气动系数，实际表现还取决于桨叶配置。§aerodynamics§medium
+PropellerType0|MultLineCoeff4§线性段系数4§桨叶极曲线第 4 段线性区系数。§变化会改变该段斜率，实际气动还取决于整机配置。§aerodynamics§medium
+PropellerType0|NumBlades§桨叶数量§螺旋桨的桨叶数量。§属于螺旋桨几何参数，变化会影响推力与滑流分布。§mobility§high
+PropellerType0|PropellerType0§螺旋桨类型0§螺旋桨类型 0 的整体配置块。§属于螺旋桨结构，变化会影响各几何与气动参数组合。§mobility§high
+PropellerType0|VortexRingVFlowToReturnDist§涡环流返回距离§涡环状态下气流返回的距离参数。§变化会影响涡环状态的判定范围，实际表现还取决于旋翼配置。§aerodynamics§low
+PropellerType0|AirFlow4§第四组气流§第 4 组气流参数的取值表。§变化会影响该组气流条件下的桨叶受力，实际表现还取决于转速。§aerodynamics§medium
+Propeller0|AirFlow1[]§气流表1§第 1 组气流条件的取值表。§变化会影响该组气流下的桨叶受力，实际表现还取决于转速。§aerodynamics§medium
+Propeller0|PitchDamping[]§桨距阻尼§桨距变化时的阻尼参数表。§变化会影响桨距调节的阻尼，实际表现还取决于调速器。§mobility§medium
+Propeller0|Mass§螺旋桨质量§螺旋桨部件的质量取值。§变化会影响转动惯量与整机重量，实际表现还取决于配重。§mobility§medium
+Propeller0|AfterCritParabAngle§临界后抛物角§桨叶极曲线临界后抛物线段的转折角。§变化会影响失速后的升力衰减形态。§aerodynamics§medium
+Propeller0|alphaCritHigh§高迎角临界§桨叶高迎角段的临界迎角。§变化会影响高迎角下的桨叶气动，实际表现还取决于前进比。§aerodynamics§medium
+Propeller0|ArcadeTangAirFlowMin§街机切向气流下限§街机模式下切向气流的下限值。§变化会影响街机模式的桨叶受力，历史模式通常不受影响。§aerodynamics§low
+Propeller0|BladePitch3§桨叶桨距3§第 3 段桨叶的桨距角。§变化会影响该段桨叶的迎角与推力，实际表现还取决于调速器。§mobility§medium
+Propeller0|CdMin§最小阻力系数§螺旋桨极曲线的最小阻力系数。§变化会影响桨叶阻力，实际表现还取决于转速与前进比。§aerodynamics§medium
+Propeller0|Controls§螺旋桨控制§螺旋桨控制项的配置块。§属于控制结构，变化会影响可用控制与桨距调节方式。§mobility§medium
+Propeller0|DampingMultByFlow§流量阻尼倍率§桨叶阻尼随气流变化的倍率。§变化会影响不同气流下的桨叶摆动阻尼，实际表现还取决于转速。§aerodynamics§medium
+Propeller0|Geometry§螺旋桨几何§螺旋桨几何参数的配置块。§属于几何结构，变化会影响桨叶尺寸与安装参数。§mobility§medium
+Propeller0|GovernorSpeed§调速器速度§调速器的调节速度参数。§变化会影响桨距变化快慢，实际表现还取决于发动机工况。§mobility§medium
+Propeller0|HasPitchCoaxialDiffControl§同轴桨距差控制§是否提供同轴桨距差控制的标记。§属于控制项，变化会影响同轴螺旋桨的桨距调节。§mobility§medium
+Propeller0|MachCrit4§临界马赫4§桨叶极曲线第 4 段临界马赫数。§变化会影响高速段桨叶气动，实际表现还取决于转速。§aerodynamics§medium
+Propeller0|MachMax2§最大马赫2§桨叶极曲线第 2 段马赫数上限。§变化会影响该段气动特性，实际表现还取决于前进比。§aerodynamics§medium
+Propeller0|MultLimit1§极曲线限制1§桨叶极曲线第 1 段的限制倍率。§变化会限制该段气动系数，实际表现还取决于桨叶配置。§aerodynamics§medium
+Propeller0|MultLimit7§极曲线限制7§桨叶极曲线第 7 段的限制倍率。§变化会限制该段气动系数，实际表现还取决于桨叶配置。§aerodynamics§medium
+Propeller0|MultLineCoeff6§线性段系数6§桨叶极曲线第 6 段线性区系数。§变化会改变该段斜率，实际气动还取决于整机配置。§aerodynamics§medium
+Propeller0|MultMachMax5§马赫上限倍率5§桨叶极曲线第 5 段马赫上限倍率。§变化会影响该段高速特性，实际表现还取决于转速。§aerodynamics§medium
+Propeller0|PitchCoaxialDiffAngles§同轴桨距差角§同轴螺旋桨桨距差的角度表。§变化会影响前后桨的桨距配合，实际表现还取决于调速器。§mobility§medium
+Propeller0|Polar§螺旋桨极曲线§螺旋桨的气动极曲线定义块。§属于螺旋桨基础气动数据，变化会整体影响推力与阻力。§aerodynamics§high
+Propeller0|ScreenEffectThrustMult10Dist§屏效应推力距离§屏效应推力倍率在对应距离上的取值。§变化会影响地面效应下的推力修正，实际表现还取决于离地高度。§aerodynamics§low
+Propeller1|AirFlow3[]§气流表3§第 3 组气流条件的取值表。§变化会影响该组气流下的桨叶受力，实际表现还取决于转速。§aerodynamics§medium
+Propeller1|ClAfterCritHigh§临界后高升力§超过高迎角临界后的升力系数。§变化会影响失速后的升力水平，实际表现还取决于桨叶配置。§aerodynamics§medium
+Propeller1|Pos[]§螺旋桨位置§螺旋桨安装位置的坐标表。§属于结构参数，变化会影响滑流与重心分布。§structure§medium
+Propeller1|AfterCritParabAngle§临界后抛物角§桨叶极曲线临界后抛物线段的转折角。§变化会影响失速后的升力衰减形态。§aerodynamics§medium
+Propeller1|alphaCritLow§低迎角临界§桨叶低迎角段的临界迎角。§变化会影响低迎角下的桨叶气动，实际表现还取决于前进比。§aerodynamics§medium
+Propeller1|BladeAngleMax§桨叶角上限§桨叶角允许的最大值。§变化会影响桨距范围，实际表现还取决于调速器。§mobility§medium
+Propeller1|BladeWidth0§桨叶宽度0§第 0 段桨叶的宽度。§属于螺旋桨几何参数，变化会影响推力与阻力。§mobility§medium
+Propeller1|ClCritHigh§高迎角临界升力§高迎角临界点对应的升力系数。§变化会影响临界升力水平，实际表现还取决于桨叶配置。§aerodynamics§medium
+Propeller1|CxAfterCoeff§临界后阻力系数§超过临界迎角后的阻力系数。§变化会影响失速后的阻力，实际表现还取决于桨叶配置。§aerodynamics§medium
+Propeller1|FlyBarAngleMax§飞杆角上限§自转旋翼飞杆允许的最大角度。§变化会影响旋翼操纵范围，实际表现还取决于旋翼配置。§aerodynamics§medium
+Propeller1|GovernorMaxParam§调速器最大参数§调速器参数允许的最大值。§变化会影响桨距调节上限，实际表现还取决于调速器配置。§mobility§medium
+Propeller1|HasFeatheringControl§顺桨控制§是否提供螺旋桨顺桨控制的标记。§属于可用控制项，变化会影响顺桨操作可用性。§mobility§medium
+Propeller1|MachCrit2§临界马赫2§桨叶极曲线第 2 段临界马赫数。§变化会影响高速段桨叶气动，实际表现还取决于转速。§aerodynamics§medium
+Propeller1|MachFactor§马赫因子§桨叶气动计算中的马赫修正因子。§变化会影响高速段气动修正，实际表现还取决于前进比。§aerodynamics§low
+Propeller1|MachMax6§最大马赫6§桨叶极曲线第 6 段马赫数上限。§变化会影响该段气动特性，实际表现还取决于前进比。§aerodynamics§medium
+Propeller1|MultLimit5§极曲线限制5§桨叶极曲线第 5 段的限制倍率。§变化会限制该段气动系数，实际表现还取决于桨叶配置。§aerodynamics§medium
+Propeller1|MultLineCoeff4§线性段系数4§桨叶极曲线第 4 段线性区系数。§变化会改变该段斜率，实际气动还取决于整机配置。§aerodynamics§medium
+Propeller1|MultMachMax3§马赫上限倍率3§桨叶极曲线第 3 段马赫上限倍率。§变化会影响该段高速特性，实际表现还取决于前进比。§aerodynamics§medium
+Propeller1|OswaldsEfficiencyNumber§奥斯瓦尔德效率§螺旋桨诱导损失的效率系数。§变化会影响诱导阻力与效率，实际表现还取决于桨叶配置。§aerodynamics§medium
+Propeller1|PitchMin§最小桨距§螺旋桨桨距的最小值。§变化会影响低桨距端的推力与转速，实际表现还取决于调速器。§mobility§medium
+Propeller1|ScreenEffectThrustMultMax§屏效应推力上限§屏效应推力倍率的最大值。§变化会影响地面效应下的推力上限，实际表现还取决于离地高度。§aerodynamics§low
+PropellerType1|AirFlow1[]§气流表1§第 1 组气流条件的取值表。§变化会影响该组气流下的桨叶受力，实际表现还取决于转速。§aerodynamics§medium
+PropellerType1|FlapCompensatorEfficiency[]§襟翼补偿效率§襟翼补偿器的效率表。§变化会影响襟翼补偿效果，实际表现还取决于襟翼档位。§aerodynamics§medium
+PropellerType1|PitchCyclicPitchAngles[]§周期桨距角§周期变距对应的桨距角表。§变化会影响周期变距范围，实际表现还取决于旋翼配置。§mobility§medium
+PropellerType1|Mass§螺旋桨质量§螺旋桨部件的质量取值。§变化会影响转动惯量与整机重量，实际表现还取决于配重。§mobility§medium
+PropellerType1|AirFlow2§第二组气流§第 2 组气流参数的取值表。§变化会影响该组气流条件下的桨叶受力，实际表现还取决于转速。§aerodynamics§medium
+PropellerType1|AlwaysEnableTorqueAndGyro§始终启用扭矩陀螺§是否始终计算扭矩与陀螺效应的开关。§属于气动模型开关，变化会影响旋翼受力计算。§aerodynamics§medium
+PropellerType1|BladePitch1§桨叶桨距1§第 1 段桨叶的桨距角。§变化会影响该段桨叶的迎角与推力，实际表现还取决于调速器。§mobility§medium
+PropellerType1|BladeWidth2§桨叶宽度2§第 2 段桨叶的宽度。§属于螺旋桨几何参数，变化会影响推力与阻力。§mobility§medium
+PropellerType1|ClCritLow§低迎角临界升力§低迎角临界点对应的升力系数。§变化会影响低迎角临界升力，实际表现还取决于桨叶配置。§aerodynamics§medium
+PropellerType1|Damage§螺旋桨损伤§螺旋桨损伤相关的配置块。§属于损伤结构，变化会影响该部件的受损判定。§armor§medium
+PropellerType1|FlyBarStabilizationMult§飞杆稳定倍率§自转旋翼飞杆稳定性的倍率。§变化会影响旋翼稳定性，实际表现还取决于旋翼配置。§aerodynamics§medium
+PropellerType1|GovernorMaxParam§调速器最大参数§调速器参数允许的最大值。§变化会影响桨距调节上限，实际表现还取决于调速器配置。§mobility§medium
+PropellerType1|HasFeatheringControl§顺桨控制§是否提供螺旋桨顺桨控制的标记。§属于可用控制项，变化会影响顺桨操作可用性。§mobility§medium
+PropellerType1|MachCrit2§临界马赫2§桨叶极曲线第 2 段临界马赫数。§变化会影响高速段桨叶气动，实际表现还取决于转速。§aerodynamics§medium
+PropellerType1|MachFactor§马赫因子§桨叶气动计算中的马赫修正因子。§变化会影响高速段气动修正，实际表现还取决于前进比。§aerodynamics§low
+PropellerType1|MachMax6§最大马赫6§桨叶极曲线第 6 段马赫数上限。§变化会影响该段气动特性，实际表现还取决于前进比。§aerodynamics§medium
+PropellerType1|MultLimit5§极曲线限制5§桨叶极曲线第 5 段的限制倍率。§变化会限制该段气动系数，实际表现还取决于桨叶配置。§aerodynamics§medium
+PropellerType1|MultLineCoeff4§线性段系数4§桨叶极曲线第 4 段线性区系数。§变化会改变该段斜率，实际气动还取决于整机配置。§aerodynamics§medium
+PropellerType1|MultMachMax3§马赫上限倍率3§桨叶极曲线第 3 段马赫上限倍率。§变化会影响该段高速特性，实际表现还取决于前进比。§aerodynamics§medium
+PropellerType1|NumBlades§桨叶数配置§旋翼的桨叶数量配置。§属于旋翼几何参数，变化会影响推力与振动表现。§mobility§high
+PropellerType1|PitchMax§最大桨距§螺旋桨桨距的最大值。§变化会影响高桨距端的推力与转速，实际表现还取决于调速器。§mobility§medium
+PropellerType1|ScreenEffectThrustMult10Dist§屏效应推力距离§屏效应推力倍率在对应距离上的取值。§变化会影响地面效应下的推力修正，实际表现还取决于离地高度。§aerodynamics§low

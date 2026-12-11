@@ -1,0 +1,4845 @@
+{
+  "vehicleId": "2.29-oh-58d",
+  "generatedAt": "2026-12-11T08:33:42.986Z",
+  "source": "War-Thunder-Datamine",
+  "sourcePath": "aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+  "coverage": {
+    "commitsTotal": 35,
+    "commitsProcessed": 33,
+    "baselineCommits": 3,
+    "missingBlob": 2,
+    "notCached": 0,
+    "parseFailed": 0,
+    "rawChanges": 234,
+    "sameChannelChanges": 62,
+    "crossChannelChanges": 171,
+    "displayChanges": 56,
+    "suppressed": {
+      "majorBefore217": 0,
+      "formatMigration": 7,
+      "arrayReorder": 0,
+      "floatPrecision": 0,
+      "emptyContainer": 5,
+      "category": 1
+    },
+    "categories": {
+      "sensors-firecontrol": 42,
+      "protection": 111,
+      "weapons": 54,
+      "progression": 19,
+      "unclassified": 6,
+      "audio": 1
+    },
+    "displayedCategories": {
+      "protection": 29,
+      "progression": 9,
+      "sensors-firecontrol": 15,
+      "unclassified": 3
+    },
+    "channels": [
+      {
+        "cycle": "dev:2.28",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 2,
+        "changes": 0
+      },
+      {
+        "cycle": "dev:2.29",
+        "channel": "dev",
+        "evidence": "before-official-major-date",
+        "commits": 2,
+        "changes": 2
+      },
+      {
+        "cycle": "dev:2.32",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 1,
+        "changes": 3
+      },
+      {
+        "cycle": "live",
+        "channel": "live",
+        "evidence": "on-or-after-official-major-date",
+        "commits": 14,
+        "changes": 107
+      },
+      {
+        "cycle": "dev:2.34",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 1,
+        "changes": 3
+      },
+      {
+        "cycle": "dev:2.36",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 1,
+        "changes": 3
+      },
+      {
+        "cycle": "dev:2.38",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 2,
+        "changes": 16
+      },
+      {
+        "cycle": "dev:2.40",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 3,
+        "changes": 11
+      },
+      {
+        "cycle": "dev:2.44",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 1,
+        "changes": 1
+      },
+      {
+        "cycle": "dev:2.46",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 2,
+        "changes": 3
+      },
+      {
+        "cycle": "dev:2.52",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 1,
+        "changes": 2
+      },
+      {
+        "cycle": "dev:2.54",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 1,
+        "changes": 23
+      },
+      {
+        "cycle": "dev:2.58",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 1,
+        "changes": 6
+      },
+      {
+        "cycle": "dev:2.60",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 1,
+        "changes": 54
+      }
+    ],
+    "formatMigrations": 1,
+    "firstVersion": "2.28.0.21",
+    "lastVersion": "2.60.0.20",
+    "firstDisplayVersion": "2.29.0.7",
+    "lastDisplayVersion": "2.53.0.42",
+    "firstCommit": "30e74aa70de15856654e74eadb1131e6928b019e",
+    "lastCommit": "786352eff7590fea784b902487d7389977072964"
+  },
+  "commits": [
+    {
+      "commitSha": "db2c08f15565624b64800d0c4c3546c6d2469884",
+      "version": "2.53.0.42",
+      "previousVersion": "2.53.0.38",
+      "date": "2025-12-26T22:35:02Z",
+      "channel": "live",
+      "previousChannel": "live",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db2c08f15565624b64800d0c4c3546c6d2469884/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/b2344a820f1453fb47c2942ba4c4fffad6d30193/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 4,
+      "categories": {
+        "protection": 4
+      },
+      "changes": [
+        {
+          "fieldPath": "/DamageEffects/part/21/onHit/5",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onHit",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "damage": 250,
+            "damageType": "explosion",
+            "spar1_l_dm": 1,
+            "spar1_r_dm": 1,
+            "canCut": true
+          },
+          "newValue": null,
+          "oldText": "对象（5 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次移除「命中击毁特效」，对象（5 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db2c08f15565624b64800d0c4c3546c6d2469884/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次移除「命中击毁特效」，对象（5 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        },
+        {
+          "fieldPath": "/DamageEffects/part/21/onHit/5",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onHit",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "damage": 250,
+            "damageType": "explosion",
+            "spar1_l_dm": 0.5,
+            "spar1_r_dm": 0.5,
+            "expl": 1,
+            "canCut": true
+          },
+          "oldText": "—",
+          "newText": "对象（6 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次新增「命中击毁特效」，对象（6 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db2c08f15565624b64800d0c4c3546c6d2469884/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次新增「命中击毁特效」，对象（6 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        },
+        {
+          "fieldPath": "/DamageEffects/part/21/onKill/3",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onKill",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "damage": 200,
+            "wingcontrol_dm": 0.4,
+            "wingcontrol_l_dm": 0.4,
+            "wingcontrol_r_dm": 0.4
+          },
+          "newValue": null,
+          "oldText": "对象（4 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次移除「命中击毁特效」，对象（4 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db2c08f15565624b64800d0c4c3546c6d2469884/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次移除「命中击毁特效」，对象（4 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        },
+        {
+          "fieldPath": "/DamageEffects/part/21/onKill/3",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onKill",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "damage": 200,
+            "expl": 1
+          },
+          "oldText": "—",
+          "newText": "对象（2 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次新增「命中击毁特效」，对象（2 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db2c08f15565624b64800d0c4c3546c6d2469884/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次新增「命中击毁特效」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        }
+      ]
+    },
+    {
+      "commitSha": "4a9fb660a940a804dd28403a8062e362e63181ab",
+      "version": "2.51.0.16",
+      "previousVersion": "2.47.0.138",
+      "date": "2025-11-11T06:25:14Z",
+      "channel": "live",
+      "previousChannel": "live",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/4a9fb660a940a804dd28403a8062e362e63181ab/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/d690291e21e22f35b7274ddf7454f302d2c23c7b/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 2,
+      "categories": {
+        "protection": 2
+      },
+      "changes": [
+        {
+          "fieldPath": "/DamageEffects/part/5/onHit/6",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onHit",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "damage": 200,
+            "tail_dm": 1,
+            "wing_l_dm": 1,
+            "wing_r_dm": 1
+          },
+          "newValue": null,
+          "oldText": "对象（4 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次移除「命中击毁特效」，对象（4 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/4a9fb660a940a804dd28403a8062e362e63181ab/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次移除「命中击毁特效」，对象（4 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        },
+        {
+          "fieldPath": "/DamageEffects/part/5/onHit/6",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onHit",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "damage": 200,
+            "tail_dm": 1,
+            "spar1_r_dm": 1,
+            "spar1_l_dm": 1,
+            "canCut": true
+          },
+          "oldText": "—",
+          "newText": "对象（5 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次新增「命中击毁特效」，对象（5 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/4a9fb660a940a804dd28403a8062e362e63181ab/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次新增「命中击毁特效」，对象（5 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        }
+      ]
+    },
+    {
+      "commitSha": "d690291e21e22f35b7274ddf7454f302d2c23c7b",
+      "version": "2.47.0.138",
+      "previousVersion": "2.47.0.91",
+      "date": "2025-09-03T12:31:19Z",
+      "channel": "live",
+      "previousChannel": "live",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/d690291e21e22f35b7274ddf7454f302d2c23c7b/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c5c309a993a5770b8950bb5a10f317f1c9e2cf3d/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 6,
+      "categories": {
+        "protection": 6
+      },
+      "changes": [
+        {
+          "fieldPath": "/DamageEffects/part/3/onHit/4",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onHit",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "damage": 200,
+            "damageType": "explosion",
+            "spar1_r_dm": 0.4,
+            "spar1_l_dm": 0.4,
+            "canCut": true
+          },
+          "oldText": "—",
+          "newText": "对象（5 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次新增「命中击毁特效」，对象（5 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/d690291e21e22f35b7274ddf7454f302d2c23c7b/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次新增「命中击毁特效」，对象（5 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        },
+        {
+          "fieldPath": "/DamageEffects/part/3/onHit/5",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onHit",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "damage": 250,
+            "damageType": "explosion",
+            "spar1_l_dm": 1,
+            "spar1_r_dm": 1,
+            "canCut": true
+          },
+          "oldText": "—",
+          "newText": "对象（5 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次新增「命中击毁特效」，对象（5 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/d690291e21e22f35b7274ddf7454f302d2c23c7b/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次新增「命中击毁特效」，对象（5 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        },
+        {
+          "fieldPath": "/DamageEffects/part/3/onKill/4",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onKill",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "damage": 200,
+            "spar1_l_dm": 1,
+            "spar1_r_dm": 1,
+            "canCut": true
+          },
+          "oldText": "—",
+          "newText": "对象（4 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次新增「命中击毁特效」，对象（4 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/d690291e21e22f35b7274ddf7454f302d2c23c7b/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次新增「命中击毁特效」，对象（4 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        },
+        {
+          "fieldPath": "/DamageEffects/part/22/onHit/4",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onHit",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "damage": 200,
+            "damageType": "explosion",
+            "spar1_r_dm": 0.4,
+            "spar1_l_dm": 0.4,
+            "canCut": true
+          },
+          "oldText": "—",
+          "newText": "对象（5 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次新增「命中击毁特效」，对象（5 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/d690291e21e22f35b7274ddf7454f302d2c23c7b/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次新增「命中击毁特效」，对象（5 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        },
+        {
+          "fieldPath": "/DamageEffects/part/22/onHit/5",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onHit",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "damage": 250,
+            "damageType": "explosion",
+            "spar1_l_dm": 1,
+            "spar1_r_dm": 1,
+            "canCut": true
+          },
+          "oldText": "—",
+          "newText": "对象（5 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次新增「命中击毁特效」，对象（5 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/d690291e21e22f35b7274ddf7454f302d2c23c7b/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次新增「命中击毁特效」，对象（5 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        },
+        {
+          "fieldPath": "/DamageEffects/part/22/onKill/4",
+          "fieldLabel": "命中击毁特效",
+          "fieldKey": "onKill",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "damage": 200,
+            "spar1_l_dm": 1,
+            "spar1_r_dm": 1,
+            "canCut": true
+          },
+          "oldText": "—",
+          "newText": "对象（4 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。 本次新增「命中击毁特效」，对象（4 个键）。 属于表现层配置增删，通常不作为性能强弱依据。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/d690291e21e22f35b7274ddf7454f302d2c23c7b/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+          "aiEffect": "属于表现层配置增删，通常不作为性能强弱依据。",
+          "aiChange": "本次新增「命中击毁特效」，对象（4 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "DamageEffects|[]"
+        }
+      ]
+    },
+    {
+      "commitSha": "a2d123a9d8ff85d0868969e93d03890aee696f40",
+      "version": "2.46.0.43",
+      "previousVersion": "2.46.0.16",
+      "date": "2025-06-16T10:20:15Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/a2d123a9d8ff85d0868969e93d03890aee696f40/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/ef1a168bfb5ff35471f62591be5d26c3e35134f5/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 1,
+      "categories": {
+        "progression": 1
+      },
+      "changes": [
+        {
+          "fieldPath": "/modifications/heli_night_vision_system/image",
+          "fieldLabel": "改装图标",
+          "fieldKey": "image",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": "#ui/gameuiskin#thermal_sight",
+          "newValue": "!#ui/gameuiskin#thermal_sight.avif",
+          "oldText": "#ui/gameuiskin#thermal_sight",
+          "newText": "!#ui/gameuiskin#thermal_sight.avif",
+          "category": "progression",
+          "categoryLabel": "改装件与进度",
+          "subcategory": "modifications",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "改装件在界面中显示的图标资源路径。 本次由 #ui/gameuiskin#thermal_sight 变为 !#ui/gameuiskin#thermal_sight.avif。 属于界面表现配置，更换图标不会改变载具性能。",
+          "impact": "引用/文本变化",
+          "deltaText": "字符串变更",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/a2d123a9d8ff85d0868969e93d03890aee696f40/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "改装件在界面中显示的图标资源路径。",
+          "aiEffect": "属于界面表现配置，更换图标不会改变载具性能。",
+          "aiChange": "本次由 #ui/gameuiskin#thermal_sight 变为 !#ui/gameuiskin#thermal_sight.avif。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "modifications|image"
+        }
+      ]
+    },
+    {
+      "commitSha": "db3318bb37c2b26c75465c4e86263865940c7e9f",
+      "version": "2.40.0.53",
+      "previousVersion": "2.40.0.44",
+      "date": "2024-11-07T13:41:48Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db3318bb37c2b26c75465c4e86263865940c7e9f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c0932fdafba76ea8def049e328cce367eebb3f2f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 2,
+      "categories": {
+        "progression": 1,
+        "sensors-firecontrol": 1
+      },
+      "changes": [
+        {
+          "fieldPath": "/modifications/countermeasures_belt_pack/reqModification",
+          "fieldLabel": "前置改装件",
+          "fieldKey": "reqModification",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": "heli_flak_jacket_and_armor",
+          "oldText": "—",
+          "newText": "heli_flak_jacket_and_armor",
+          "category": "progression",
+          "categoryLabel": "改装件与进度",
+          "subcategory": "modifications",
+          "direction": "neutral",
+          "focus": "progression",
+          "interpretation": "该改装件需要先解锁的前置改装件名称。 本次新增「前置改装件」（heli_flak_jacket_and_armor）。 属于改装树依赖关系，变化会影响解锁顺序，不直接改变载具性能。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db3318bb37c2b26c75465c4e86263865940c7e9f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "该改装件需要先解锁的前置改装件名称。",
+          "aiEffect": "属于改装树依赖关系，变化会影响解锁顺序，不直接改变载具性能。",
+          "aiChange": "本次新增「前置改装件」（heli_flak_jacket_and_armor）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "modifications|reqModification"
+        },
+        {
+          "fieldPath": "/nightVision",
+          "fieldLabel": "夜视系统",
+          "fieldKey": "nightVision",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "gunnerIr": {
+              "resolution": [
+                1920,
+                1080
+              ],
+              "lightMult": 10,
+              "ghosting": 0.7,
+              "noiseFactor": 0.15
+            },
+            "pilotIr": {
+              "resolution": [
+                1920,
+                1080
+              ],
+              "lightMult": 10,
+              "ghosting": 0.7,
+              "noiseFactor": 0.15
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（2 个键）",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "载具夜视与热成像系统的顶层配置对象。 本次新增「夜视系统」，对象（2 个键）。 增删会改变夜视设备层级与可用性，具体成像效果取决于设备类型。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db3318bb37c2b26c75465c4e86263865940c7e9f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "载具夜视与热成像系统的顶层配置对象。",
+          "aiEffect": "增删会改变夜视设备层级与可用性，具体成像效果取决于设备类型。",
+          "aiChange": "本次新增「夜视系统」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "nightVision|nightVision"
+        }
+      ]
+    },
+    {
+      "commitSha": "c0932fdafba76ea8def049e328cce367eebb3f2f",
+      "version": "2.40.0.44",
+      "previousVersion": "2.40.0.30",
+      "date": "2024-11-01T10:14:57Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c0932fdafba76ea8def049e328cce367eebb3f2f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/bcde66666683fb1623c042537f35c73149c8e406/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 7,
+      "categories": {
+        "progression": 7
+      },
+      "changes": [
+        {
+          "fieldPath": "/modifications/heli_night_vision_system/effects/nightVision/gunnerIr/resolution/0",
+          "fieldLabel": "改装效果条目",
+          "fieldKey": "resolution",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 1024,
+          "newValue": 1920,
+          "oldText": "1,024",
+          "newText": "1,920",
+          "category": "progression",
+          "categoryLabel": "改装件与进度",
+          "subcategory": "modifications",
+          "direction": "neutral",
+          "focus": "progression",
+          "interpretation": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。 本次由 1,024 变为 1,920，变化 +896（+87.5%）。 条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "impact": "数值调整",
+          "deltaText": "+896（+87.5%）",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c0932fdafba76ea8def049e328cce367eebb3f2f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。",
+          "aiEffect": "条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "aiChange": "本次由 1,024 变为 1,920，变化 +896（+87.5%）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "modifications|[]"
+        },
+        {
+          "fieldPath": "/modifications/heli_night_vision_system/effects/nightVision/gunnerIr/resolution/1",
+          "fieldLabel": "改装效果条目",
+          "fieldKey": "resolution",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 768,
+          "newValue": 1080,
+          "oldText": "768",
+          "newText": "1,080",
+          "category": "progression",
+          "categoryLabel": "改装件与进度",
+          "subcategory": "modifications",
+          "direction": "neutral",
+          "focus": "progression",
+          "interpretation": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。 本次由 768 变为 1,080，变化 +312（+40.6%）。 条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "impact": "数值调整",
+          "deltaText": "+312（+40.6%）",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c0932fdafba76ea8def049e328cce367eebb3f2f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。",
+          "aiEffect": "条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "aiChange": "本次由 768 变为 1,080，变化 +312（+40.6%）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "modifications|[]"
+        },
+        {
+          "fieldPath": "/modifications/heli_night_vision_system/effects/nightVision/pilotIr/resolution/0",
+          "fieldLabel": "改装效果条目",
+          "fieldKey": "resolution",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 1024,
+          "newValue": 1920,
+          "oldText": "1,024",
+          "newText": "1,920",
+          "category": "progression",
+          "categoryLabel": "改装件与进度",
+          "subcategory": "modifications",
+          "direction": "neutral",
+          "focus": "progression",
+          "interpretation": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。 本次由 1,024 变为 1,920，变化 +896（+87.5%）。 条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "impact": "数值调整",
+          "deltaText": "+896（+87.5%）",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c0932fdafba76ea8def049e328cce367eebb3f2f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。",
+          "aiEffect": "条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "aiChange": "本次由 1,024 变为 1,920，变化 +896（+87.5%）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "modifications|[]"
+        },
+        {
+          "fieldPath": "/modifications/heli_night_vision_system/effects/nightVision/pilotIr/resolution/1",
+          "fieldLabel": "改装效果条目",
+          "fieldKey": "resolution",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 768,
+          "newValue": 1080,
+          "oldText": "768",
+          "newText": "1,080",
+          "category": "progression",
+          "categoryLabel": "改装件与进度",
+          "subcategory": "modifications",
+          "direction": "neutral",
+          "focus": "progression",
+          "interpretation": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。 本次由 768 变为 1,080，变化 +312（+40.6%）。 条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "impact": "数值调整",
+          "deltaText": "+312（+40.6%）",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c0932fdafba76ea8def049e328cce367eebb3f2f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。",
+          "aiEffect": "条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "aiChange": "本次由 768 变为 1,080，变化 +312（+40.6%）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "modifications|[]"
+        },
+        {
+          "fieldPath": "/modifications/heli_night_vision_system/effects/nightVision/sightThermal/noiseFactor",
+          "fieldLabel": "夜视噪声系数",
+          "fieldKey": "noiseFactor",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 0.05,
+          "newValue": 0.04,
+          "oldText": "0.05",
+          "newText": "0.04",
+          "category": "progression",
+          "categoryLabel": "改装件与进度",
+          "subcategory": "modifications",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "夜视或热像通道的噪声强度系数。 本次由 0.05 变为 0.04，变化 -0.010（-20.0%）。 影响夜视画面的噪点表现，属于观感参数。",
+          "impact": "数值调整",
+          "deltaText": "-0.010（-20.0%）",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c0932fdafba76ea8def049e328cce367eebb3f2f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "夜视或热像通道的噪声强度系数。",
+          "aiEffect": "影响夜视画面的噪点表现，属于观感参数。",
+          "aiChange": "本次由 0.05 变为 0.04，变化 -0.010（-20.0%）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "modifications|noiseFactor"
+        },
+        {
+          "fieldPath": "/modifications/heli_night_vision_system/effects/nightVision/sightThermal/resolution/0",
+          "fieldLabel": "改装效果条目",
+          "fieldKey": "resolution",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 1024,
+          "newValue": 1200,
+          "oldText": "1,024",
+          "newText": "1,200",
+          "category": "progression",
+          "categoryLabel": "改装件与进度",
+          "subcategory": "modifications",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。 本次由 1,024 变为 1,200，变化 +176（+17.2%）。 条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "impact": "数值调整",
+          "deltaText": "+176（+17.2%）",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c0932fdafba76ea8def049e328cce367eebb3f2f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。",
+          "aiEffect": "条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "aiChange": "本次由 1,024 变为 1,200，变化 +176（+17.2%）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "modifications|[]"
+        },
+        {
+          "fieldPath": "/modifications/heli_night_vision_system/effects/nightVision/sightThermal/resolution/1",
+          "fieldLabel": "改装效果条目",
+          "fieldKey": "resolution",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 768,
+          "newValue": 800,
+          "oldText": "768",
+          "newText": "800",
+          "category": "progression",
+          "categoryLabel": "改装件与进度",
+          "subcategory": "modifications",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。 本次由 768 变为 800，变化 +32（+4.2%）。 条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "impact": "数值调整",
+          "deltaText": "+32（+4.2%）",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c0932fdafba76ea8def049e328cce367eebb3f2f/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "某个改装件效果配置下的条目数组，用于向载具注入武器、传感器或损伤部件配置。",
+          "aiEffect": "条目增删会改变该改装件启用后生效的配置；具体效果取决于挂载的载具与改装内容。",
+          "aiChange": "本次由 768 变为 800，变化 +32（+4.2%）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "modifications|[]"
+        }
+      ]
+    },
+    {
+      "commitSha": "1bc153b0d22ac06719f6ce1ba2c25b567285cc99",
+      "version": "2.39.0.39",
+      "previousVersion": "2.39.0.8",
+      "date": "2024-09-20T17:15:46Z",
+      "channel": "live",
+      "previousChannel": "live",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/56ea47679cb91ce8e59a49237aa3351ea72d9340/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 16,
+      "categories": {
+        "protection": 16
+      },
+      "changes": [
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/0",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "avionics": "indicators",
+            "health": {
+              "dm": "fuse_dm"
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.4
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.4
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（3 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次移除「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次移除「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/1",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "avionics": "weaponControls",
+            "health": {
+              "dm": "fuse_dm"
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 11,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.2
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 20,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.4
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 20,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.4
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（3 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次移除「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次移除「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/2",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "avionics": "optics",
+            "health": {
+              "dm": "fuse_dm"
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.4
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 12,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.4
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 12,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.4
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（3 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次移除「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次移除「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/3",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "avionics": "guidance",
+            "health": {
+              "dm": "fuse_dm"
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.3
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 12,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 12,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.5
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（3 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次移除「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次移除「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/4",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "avionics": "radar",
+            "health": {
+              "dm": "radar_dm",
+              "killHp": 0.09
+            },
+            "damage": {
+              "dm": "radar_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.5
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 12,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.5
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 12,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.5
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（3 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次移除「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次移除「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/5",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "avionics": "counterMeasures",
+            "health": {
+              "dm": "fuse_dm"
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.3
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 12,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.5
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 12,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.5
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（3 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次移除「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次移除「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/6",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "avionics": "rwr",
+            "health": {
+              "dm": "fuse_dm"
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.15
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.25
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.4
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.5
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（3 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次移除「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次移除「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/7",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "avionics": "nightVision",
+            "health": {
+              "dm": "fuse_dm"
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.4
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 35,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（3 个键）",
+          "newText": "—",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次移除「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次移除「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/0",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "avionics": "indicators",
+            "health": {
+              "dm": "fuse_dm",
+              "killHp": 0
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 30,
+                      "prob": 0.4
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 16,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 30,
+                      "prob": 0.4
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 30,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（3 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次新增「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次新增「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/1",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "avionics": "weaponControls",
+            "health": {
+              "dm": "fuse_dm",
+              "killHp": 0
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 11,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 30,
+                      "prob": 0.2
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 16,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 30,
+                      "prob": 0.4
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.4
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 30,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.4
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（3 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次新增「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次新增「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/2",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "avionics": "optics",
+            "health": {
+              "dm": "fuse_dm",
+              "killHp": 0
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 30,
+                      "prob": 0.4
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 16,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.4
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 40,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（3 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次新增「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次新增「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/3",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "avionics": "guidance",
+            "health": {
+              "dm": "fuse_dm",
+              "killHp": 0
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": {
+                    "damage": 30,
+                    "prob": 0.3
+                  }
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 16,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.4
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 40,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（3 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次新增「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次新增「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/4",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "avionics": "radar",
+            "health": {
+              "dm": "radar_dm",
+              "killHp": 0.09
+            },
+            "damage": {
+              "dm": "radar_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 30,
+                      "prob": 0.5
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 12,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.5
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 12,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.5
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（3 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次新增「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次新增「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/5",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "avionics": "counterMeasures",
+            "health": {
+              "dm": "fuse_dm",
+              "killHp": 0
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.1
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.2
+                    },
+                    {
+                      "damage": 30,
+                      "prob": 0.3
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 16,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 40,
+                      "prob": 0.4
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 40,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（3 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次新增「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次新增「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/6",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "avionics": "rwr",
+            "health": {
+              "dm": "fuse_dm",
+              "killHp": 0
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": [
+                    {
+                      "damage": 5,
+                      "prob": 0.05
+                    },
+                    {
+                      "damage": 11,
+                      "prob": 0.15
+                    },
+                    {
+                      "damage": 20,
+                      "prob": 0.25
+                    },
+                    {
+                      "damage": 30,
+                      "prob": 0.4
+                    }
+                  ]
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 16,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 30,
+                      "prob": 0.4
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 30,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（3 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次新增「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次新增「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        },
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap/avionics/7",
+          "fieldLabel": "损伤航电映射条目",
+          "fieldKey": "avionics",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "avionics": "nightVision",
+            "health": {
+              "dm": "fuse_dm",
+              "killHp": 0
+            },
+            "damage": {
+              "dm": "fuse_dm",
+              "damageTypeHitEffect": [
+                {
+                  "damageType": "shatter",
+                  "hitEffect": {
+                    "damage": 30,
+                    "prob": 0.4
+                  }
+                },
+                {
+                  "damageType": "generic",
+                  "hitEffect": [
+                    {
+                      "damage": 16,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 30,
+                      "prob": 0.4
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                },
+                {
+                  "damageType": "explosion",
+                  "hitEffect": [
+                    {
+                      "damage": 30,
+                      "prob": 0.3
+                    },
+                    {
+                      "damage": 100,
+                      "prob": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（3 个键）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件的映射表中按索引给出的条目。 本次新增「损伤航电映射条目」，对象（3 个键）。 属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/1bc153b0d22ac06719f6ce1ba2c25b567285cc99/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件的映射表中按索引给出的条目。",
+          "aiEffect": "属于映射结构项，变化会改变损伤部件对应的航电判定，不直接代表装甲。",
+          "aiChange": "本次新增「损伤航电映射条目」，对象（3 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|[]"
+        }
+      ]
+    },
+    {
+      "commitSha": "dfca6e75be92e9adbcb261e2c386c477dbc71d16",
+      "version": "2.38.0.20",
+      "previousVersion": "2.38.0.15",
+      "date": "2024-09-04T10:19:08Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/dfca6e75be92e9adbcb261e2c386c477dbc71d16/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5d8adec811d8b202f5291171d85d0a953ce29529/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 1,
+      "categories": {
+        "protection": 1
+      },
+      "changes": [
+        {
+          "fieldPath": "/damagePartsToAvionicsPartsMap",
+          "fieldLabel": "损伤航电映射",
+          "fieldKey": "damagePartsToAvionicsPartsMap",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "kind": "object",
+            "digest": "{\"avionics\":[{\"avionics\":\"indicators\",\"health\":{\"dm\":\"fuse_dm\",\"killHp\":0.09},\"damage\":{\"dm\":\"fuse_dm\",\"damageTypeHitEff",
+            "truncated": true,
+            "preview": "{\"avionics\":[{\"avionics\":\"indicators\",\"health\":{\"dm\":\"fuse_dm\",\"killHp\":0.09},\"damage\":{\"dm\":\"fuse_dm\",\"damageTypeHitEffect\":[{\"damageType\":\"generic\",\"hitEffect\":[{\"damage\":20,\"prob\":0.2},{\"damage\":35,\"prob\":0.3},{\"damage\":100,\"prob\":0.5}]},{\"damageType\":\"explosion\",\"hitEffect\":[{\"damage\":20,\"prob\":0.2},{\"damage\":35,\"prob\":0.3},{\"damage\":100,\"prob\":0.5}]}]}},{\"avionics\":\"weaponControls\",\"health\":{\"dm\":\"fuse_dm\",\"killHp\":0.5},\"damage\":{\"dm\":\"fuse_dm\",\"damageTypeHitEffect\":[{\"damageType\":\"generic\",\"hitEffect\":[{\"damage\":20,\"prob\":0.05},{\"damage\":35,\"prob\":0.2},{\"damage\":100,\"prob\":0.4}]},{\"damageType\":\"explosion\",\"hitEffect\":[{\"damage\":20,\"prob\":0.1},{\"damage\":35,\"prob\":0.2},{\"damage\":100,\"prob\":0.4}]}]}},{\"avionics\":\"optics\",\"health\":{\"dm\":\"fuse_dm\",\"killHp\":0.5},\"damage\":{\"dm\":\"optic_block"
+          },
+          "oldText": "—",
+          "newText": "对象（已截断，800 字符预览）",
+          "category": "protection",
+          "categoryLabel": "装甲与损伤模型",
+          "subcategory": "damage-model",
+          "direction": "neutral",
+          "focus": "armor",
+          "interpretation": "损伤部件到航电部件映射表的整体配置。 本次新增「损伤航电映射」，对象（已截断，800 字符预览）。 属于映射结构容器，变化通常表示整组映射关系被替换。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/dfca6e75be92e9adbcb261e2c386c477dbc71d16/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "损伤部件到航电部件映射表的整体配置。",
+          "aiEffect": "属于映射结构容器，变化通常表示整组映射关系被替换。",
+          "aiChange": "本次新增「损伤航电映射」，对象（已截断，800 字符预览）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "damagePartsToAvionicsPartsMap|damagePartsToAvionicsPartsMap"
+        }
+      ]
+    },
+    {
+      "commitSha": "5e1ba2e4294d256553873f9fffbeee7f91658c84",
+      "version": "2.37.0.97",
+      "previousVersion": "2.37.5.9",
+      "date": "2024-08-07T10:07:07Z",
+      "channel": "live",
+      "previousChannel": "live",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5e1ba2e4294d256553873f9fffbeee7f91658c84/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/57557df4a56737b8c519fe89eb5f46f2eb8a0738/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 5,
+      "categories": {
+        "sensors-firecontrol": 4,
+        "unclassified": 1
+      },
+      "changes": [
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/2",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "kind": "object",
+            "digest": "{\"textureArea\":[0,0.5,0.33,1],\"page\":[{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTex",
+            "truncated": true,
+            "preview": "{\"textureArea\":[0,0.5,0.33,1],\"page\":[{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.91,0.89],\"size\":[192,192],\"color\":[0,255,255,255],\"valueTextSize\":30,\"valueMul\":0.539957,\"ranges\":{\"limits\":[[50,100,-0.24,0.3],[100,150,0.3,0.69],[150,200,0.69,1],[200,250,1,1.32]]}},\"vario\":{\"texture\":\"us_mfd_vario\",\"position\":[552,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.89,0.89],\"size\":[192,192],\"color\":[255,30,30,255],\"valueTextSize\":30,\"valueMul\":0.19685,\"ranges\":{\"limits\":[[-6,-4,0.05,0.22],[-4,-2,0.22,0.56],[-2,-1,0.56,0.72],[-1,1,0.72,1.28],[1,2,1.28,1.44],[2,4,1.44,1.78],[4,6,1.78,1.95]]}},\"altitude_hour\":{\"texture\":\"us_mfd_altitude\",\"position\":[552,402],\"backgroundTexCoord\":[0,0,0.89"
+          },
+          "newValue": null,
+          "oldText": "对象（已截断，800 字符预览）",
+          "newText": "—",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次移除「座舱设备条目」，对象（已截断，800 字符预览）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5e1ba2e4294d256553873f9fffbeee7f91658c84/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次移除「座舱设备条目」，对象（已截断，800 字符预览）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/3",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "textureArea": [
+              0.5,
+              0.5,
+              1,
+              1
+            ],
+            "page": {
+              "type": "rwr",
+              "scale": 1.35
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（2 个键）",
+          "newText": "—",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次移除「座舱设备条目」，对象（2 个键）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5e1ba2e4294d256553873f9fffbeee7f91658c84/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次移除「座舱设备条目」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/2",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "kind": "object",
+            "digest": "{\"textureArea\":[0,0.5,0.33,1],\"page\":{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTexC",
+            "truncated": true,
+            "preview": "{\"textureArea\":[0,0.5,0.33,1],\"page\":{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.91,0.89],\"size\":[192,192],\"color\":[0,255,255,255],\"valueTextSize\":30,\"valueMul\":0.539957,\"ranges\":{\"limits\":[[50,100,-0.24,0.3],[100,150,0.3,0.69],[150,200,0.69,1],[200,250,1,1.32]]}},\"vario\":{\"texture\":\"us_mfd_vario\",\"position\":[552,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.89,0.89],\"size\":[192,192],\"color\":[255,30,30,255],\"valueTextSize\":30,\"valueMul\":0.19685,\"ranges\":{\"limits\":[[-6,-4,0.05,0.22],[-4,-2,0.22,0.56],[-2,-1,0.56,0.72],[-1,1,0.72,1.28],[1,2,1.28,1.44],[2,4,1.44,1.78],[4,6,1.78,1.95]]}},\"altitude_hour\":{\"texture\":\"us_mfd_altitude\",\"position\":[552,402],\"backgroundTexCoord\":[0,0,0.89,"
+          },
+          "oldText": "—",
+          "newText": "对象（已截断，800 字符预览）",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次新增「座舱设备条目」，对象（已截断，800 字符预览）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5e1ba2e4294d256553873f9fffbeee7f91658c84/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次新增「座舱设备条目」，对象（已截断，800 字符预览）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/3",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "textureArea": [
+              0.5,
+              0.5,
+              1,
+              1
+            ],
+            "page": {
+              "type": "rwr",
+              "scale": 1,
+              "hideBackground": true
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（2 个键）",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次新增「座舱设备条目」，对象（2 个键）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5e1ba2e4294d256553873f9fffbeee7f91658c84/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次新增「座舱设备条目」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/mfdCamTadsApache",
+          "fieldLabel": "阿帕奇光电转塔",
+          "fieldKey": "mfdCamTadsApache",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": true,
+          "oldText": "—",
+          "newText": "true（是）",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "阿帕奇多功能显示器光电转塔的启用配置。 本次新增「阿帕奇光电转塔」（开启）。 属于功能开关，变化会影响光电转塔是否可用。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5e1ba2e4294d256553873f9fffbeee7f91658c84/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "阿帕奇多功能显示器光电转塔的启用配置。",
+          "aiEffect": "属于功能开关，变化会影响光电转塔是否可用。",
+          "aiChange": "本次新增「阿帕奇光电转塔」（开启）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "mfdCamTadsApache|mfdCamTadsApache"
+        }
+      ]
+    },
+    {
+      "commitSha": "57557df4a56737b8c519fe89eb5f46f2eb8a0738",
+      "version": "2.37.5.9",
+      "previousVersion": "2.37.0.50",
+      "date": "2024-07-29T16:05:27Z",
+      "channel": "live",
+      "previousChannel": "live",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/57557df4a56737b8c519fe89eb5f46f2eb8a0738/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/2d19958a462fc10faa849d245a70a15f65d0cda5/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 5,
+      "categories": {
+        "sensors-firecontrol": 4,
+        "unclassified": 1
+      },
+      "changes": [
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/2",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "kind": "object",
+            "digest": "{\"textureArea\":[0,0.5,0.33,1],\"page\":{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTexC",
+            "truncated": true,
+            "preview": "{\"textureArea\":[0,0.5,0.33,1],\"page\":{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.91,0.89],\"size\":[192,192],\"color\":[0,255,255,255],\"valueTextSize\":30,\"valueMul\":0.539957,\"ranges\":{\"limits\":[[50,100,-0.24,0.3],[100,150,0.3,0.69],[150,200,0.69,1],[200,250,1,1.32]]}},\"vario\":{\"texture\":\"us_mfd_vario\",\"position\":[552,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.89,0.89],\"size\":[192,192],\"color\":[255,30,30,255],\"valueTextSize\":30,\"valueMul\":0.19685,\"ranges\":{\"limits\":[[-6,-4,0.05,0.22],[-4,-2,0.22,0.56],[-2,-1,0.56,0.72],[-1,1,0.72,1.28],[1,2,1.28,1.44],[2,4,1.44,1.78],[4,6,1.78,1.95]]}},\"altitude_hour\":{\"texture\":\"us_mfd_altitude\",\"position\":[552,402],\"backgroundTexCoord\":[0,0,0.89,"
+          },
+          "newValue": null,
+          "oldText": "对象（已截断，800 字符预览）",
+          "newText": "—",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次移除「座舱设备条目」，对象（已截断，800 字符预览）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/57557df4a56737b8c519fe89eb5f46f2eb8a0738/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次移除「座舱设备条目」，对象（已截断，800 字符预览）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/3",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "textureArea": [
+              0.5,
+              0.5,
+              1,
+              1
+            ],
+            "page": {
+              "type": "rwr",
+              "scale": 1,
+              "hideBackground": true
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（2 个键）",
+          "newText": "—",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次移除「座舱设备条目」，对象（2 个键）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/57557df4a56737b8c519fe89eb5f46f2eb8a0738/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次移除「座舱设备条目」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/2",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "kind": "object",
+            "digest": "{\"textureArea\":[0,0.5,0.33,1],\"page\":[{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTex",
+            "truncated": true,
+            "preview": "{\"textureArea\":[0,0.5,0.33,1],\"page\":[{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.91,0.89],\"size\":[192,192],\"color\":[0,255,255,255],\"valueTextSize\":30,\"valueMul\":0.539957,\"ranges\":{\"limits\":[[50,100,-0.24,0.3],[100,150,0.3,0.69],[150,200,0.69,1],[200,250,1,1.32]]}},\"vario\":{\"texture\":\"us_mfd_vario\",\"position\":[552,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.89,0.89],\"size\":[192,192],\"color\":[255,30,30,255],\"valueTextSize\":30,\"valueMul\":0.19685,\"ranges\":{\"limits\":[[-6,-4,0.05,0.22],[-4,-2,0.22,0.56],[-2,-1,0.56,0.72],[-1,1,0.72,1.28],[1,2,1.28,1.44],[2,4,1.44,1.78],[4,6,1.78,1.95]]}},\"altitude_hour\":{\"texture\":\"us_mfd_altitude\",\"position\":[552,402],\"backgroundTexCoord\":[0,0,0.89"
+          },
+          "oldText": "—",
+          "newText": "对象（已截断，800 字符预览）",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次新增「座舱设备条目」，对象（已截断，800 字符预览）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/57557df4a56737b8c519fe89eb5f46f2eb8a0738/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次新增「座舱设备条目」，对象（已截断，800 字符预览）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/3",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "textureArea": [
+              0.5,
+              0.5,
+              1,
+              1
+            ],
+            "page": {
+              "type": "rwr",
+              "scale": 1.35
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（2 个键）",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次新增「座舱设备条目」，对象（2 个键）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/57557df4a56737b8c519fe89eb5f46f2eb8a0738/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次新增「座舱设备条目」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/mfdCamTadsApache",
+          "fieldLabel": "阿帕奇光电转塔",
+          "fieldKey": "mfdCamTadsApache",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": true,
+          "newValue": null,
+          "oldText": "true（是）",
+          "newText": "—",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "阿帕奇多功能显示器光电转塔的启用配置。 本次移除「阿帕奇光电转塔」（开启）。 属于功能开关，变化会影响光电转塔是否可用。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/57557df4a56737b8c519fe89eb5f46f2eb8a0738/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "阿帕奇多功能显示器光电转塔的启用配置。",
+          "aiEffect": "属于功能开关，变化会影响光电转塔是否可用。",
+          "aiChange": "本次移除「阿帕奇光电转塔」（开启）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "mfdCamTadsApache|mfdCamTadsApache"
+        }
+      ]
+    },
+    {
+      "commitSha": "2d19958a462fc10faa849d245a70a15f65d0cda5",
+      "version": "2.37.0.50",
+      "previousVersion": "2.37.0.9",
+      "date": "2024-07-04T09:53:05Z",
+      "channel": "live",
+      "previousChannel": "live",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/2d19958a462fc10faa849d245a70a15f65d0cda5/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/3b4170f2bfa10c5e988c112e64432b9686a26a88/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 5,
+      "categories": {
+        "sensors-firecontrol": 4,
+        "unclassified": 1
+      },
+      "changes": [
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/2",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "kind": "object",
+            "digest": "{\"textureArea\":[0,0.5,0.33,1],\"page\":[{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTex",
+            "truncated": true,
+            "preview": "{\"textureArea\":[0,0.5,0.33,1],\"page\":[{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.91,0.89],\"size\":[192,192],\"color\":[0,255,255,255],\"valueTextSize\":30,\"valueMul\":0.539957,\"ranges\":{\"limits\":[[50,100,-0.24,0.3],[100,150,0.3,0.69],[150,200,0.69,1],[200,250,1,1.32]]}},\"vario\":{\"texture\":\"us_mfd_vario\",\"position\":[552,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.89,0.89],\"size\":[192,192],\"color\":[255,30,30,255],\"valueTextSize\":30,\"valueMul\":0.19685,\"ranges\":{\"limits\":[[-6,-4,0.05,0.22],[-4,-2,0.22,0.56],[-2,-1,0.56,0.72],[-1,1,0.72,1.28],[1,2,1.28,1.44],[2,4,1.44,1.78],[4,6,1.78,1.95]]}},\"altitude_hour\":{\"texture\":\"us_mfd_altitude\",\"position\":[552,402],\"backgroundTexCoord\":[0,0,0.89"
+          },
+          "newValue": null,
+          "oldText": "对象（已截断，800 字符预览）",
+          "newText": "—",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次移除「座舱设备条目」，对象（已截断，800 字符预览）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/2d19958a462fc10faa849d245a70a15f65d0cda5/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次移除「座舱设备条目」，对象（已截断，800 字符预览）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/3",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "textureArea": [
+              0.5,
+              0.5,
+              1,
+              1
+            ],
+            "page": {
+              "type": "rwr",
+              "scale": 1.35
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（2 个键）",
+          "newText": "—",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次移除「座舱设备条目」，对象（2 个键）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/2d19958a462fc10faa849d245a70a15f65d0cda5/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次移除「座舱设备条目」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/2",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "kind": "object",
+            "digest": "{\"textureArea\":[0,0.5,0.33,1],\"page\":{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTexC",
+            "truncated": true,
+            "preview": "{\"textureArea\":[0,0.5,0.33,1],\"page\":{\"type\":\"devices\",\"speed\":{\"texture\":\"us_mfd_speed\",\"position\":[120,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.91,0.89],\"size\":[192,192],\"color\":[0,255,255,255],\"valueTextSize\":30,\"valueMul\":0.539957,\"ranges\":{\"limits\":[[50,100,-0.24,0.3],[100,150,0.3,0.69],[150,200,0.69,1],[200,250,1,1.32]]}},\"vario\":{\"texture\":\"us_mfd_vario\",\"position\":[552,110],\"arrowTexCoord\":[0,0.93,0.4,0.97],\"backgroundTexCoord\":[0,0,0.89,0.89],\"size\":[192,192],\"color\":[255,30,30,255],\"valueTextSize\":30,\"valueMul\":0.19685,\"ranges\":{\"limits\":[[-6,-4,0.05,0.22],[-4,-2,0.22,0.56],[-2,-1,0.56,0.72],[-1,1,0.72,1.28],[1,2,1.28,1.44],[2,4,1.44,1.78],[4,6,1.78,1.95]]}},\"altitude_hour\":{\"texture\":\"us_mfd_altitude\",\"position\":[552,402],\"backgroundTexCoord\":[0,0,0.89,"
+          },
+          "oldText": "—",
+          "newText": "对象（已截断，800 字符预览）",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次新增「座舱设备条目」，对象（已截断，800 字符预览）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/2d19958a462fc10faa849d245a70a15f65d0cda5/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次新增「座舱设备条目」，对象（已截断，800 字符预览）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/3",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "textureArea": [
+              0.5,
+              0.5,
+              1,
+              1
+            ],
+            "page": {
+              "type": "rwr",
+              "scale": 1,
+              "hideBackground": true
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（2 个键）",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次新增「座舱设备条目」，对象（2 个键）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/2d19958a462fc10faa849d245a70a15f65d0cda5/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次新增「座舱设备条目」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/mfdCamTadsApache",
+          "fieldLabel": "阿帕奇光电转塔",
+          "fieldKey": "mfdCamTadsApache",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": true,
+          "oldText": "—",
+          "newText": "true（是）",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "阿帕奇多功能显示器光电转塔的启用配置。 本次新增「阿帕奇光电转塔」（开启）。 属于功能开关，变化会影响光电转塔是否可用。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/2d19958a462fc10faa849d245a70a15f65d0cda5/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "阿帕奇多功能显示器光电转塔的启用配置。",
+          "aiEffect": "属于功能开关，变化会影响光电转塔是否可用。",
+          "aiChange": "本次新增「阿帕奇光电转塔」（开启）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "mfdCamTadsApache|mfdCamTadsApache"
+        }
+      ]
+    },
+    {
+      "commitSha": "a19e3f24bf239dd9f8711abe49536887cd6b5f36",
+      "version": "2.29.0.7",
+      "previousVersion": "2.29.0.5",
+      "date": "2023-09-13T09:52:21Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/a19e3f24bf239dd9f8711abe49536887cd6b5f36/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/ea1b407906380d315a59c79f68c397775728d423/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "officialSourceUrl": "https://warthunder.com/en/game/changelog/current/1536",
+      "changeCount": 2,
+      "categories": {
+        "sensors-firecontrol": 2
+      },
+      "changes": [
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/3",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": {
+            "textureArea": [
+              0.5,
+              0.5,
+              1,
+              1
+            ],
+            "page": {
+              "type": "rwr",
+              "radarScale": 1.35
+            }
+          },
+          "newValue": null,
+          "oldText": "对象（2 个键）",
+          "newText": "—",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次移除「座舱设备条目」，对象（2 个键）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/a19e3f24bf239dd9f8711abe49536887cd6b5f36/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次移除「座舱设备条目」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        },
+        {
+          "fieldPath": "/cockpit/multifunctionDisplays/display/3",
+          "fieldLabel": "座舱设备条目",
+          "fieldKey": "display",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "textureArea": [
+              0.5,
+              0.5,
+              1,
+              1
+            ],
+            "page": {
+              "type": "rwr",
+              "scale": 1.35
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（2 个键）",
+          "category": "sensors-firecontrol",
+          "categoryLabel": "传感器与火控",
+          "subcategory": "sensor-optics",
+          "direction": "neutral",
+          "focus": "sensor",
+          "interpretation": "座舱内仪表与显示器设备的列表条目定义。 本次新增「座舱设备条目」，对象（2 个键）。 属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/a19e3f24bf239dd9f8711abe49536887cd6b5f36/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+          "aiMeaning": "座舱内仪表与显示器设备的列表条目定义。",
+          "aiEffect": "属于座舱表现层结构变化，通常不直接反映飞行性能。",
+          "aiChange": "本次新增「座舱设备条目」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "cockpit|[]"
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "commitSha": "786352eff7590fea784b902487d7389977072964",
+      "version": "2.60.0.20",
+      "previousVersion": "2.58.0.21",
+      "date": "2026-10-30T16:26:59Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/786352eff7590fea784b902487d7389977072964/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 54,
+      "categories": {
+        "protection": 11,
+        "weapons": 32,
+        "unclassified": 2,
+        "progression": 1,
+        "sensors-firecontrol": 8
+      }
+    },
+    {
+      "commitSha": "3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+      "version": "2.58.0.21",
+      "previousVersion": "2.57.0.8",
+      "date": "2026-09-04T14:39:20Z",
+      "channel": "dev",
+      "previousChannel": "live",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 6,
+      "categories": {
+        "weapons": 5,
+        "unclassified": 1
+      }
+    },
+    {
+      "commitSha": "14d4e5ffee4bc44f8299eb036d0636ea61379129",
+      "version": "2.57.0.8",
+      "previousVersion": "2.54.0.20",
+      "date": "2026-06-24T06:15:43Z",
+      "channel": "live",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/14d4e5ffee4bc44f8299eb036d0636ea61379129/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 22,
+      "categories": {
+        "protection": 11,
+        "weapons": 8,
+        "progression": 3
+      }
+    },
+    {
+      "commitSha": "8b2668f3994d515c27a90cacf64798bb2a8abba2",
+      "version": "2.54.0.20",
+      "previousVersion": "2.53.0.42",
+      "date": "2026-03-02T10:02:11Z",
+      "channel": "dev",
+      "previousChannel": "live",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/8b2668f3994d515c27a90cacf64798bb2a8abba2/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 23,
+      "categories": {
+        "protection": 23
+      }
+    },
+    {
+      "commitSha": "b2344a820f1453fb47c2942ba4c4fffad6d30193",
+      "version": "2.53.0.38",
+      "previousVersion": "2.52.0.30",
+      "date": "2025-12-25T10:58:05Z",
+      "channel": "live",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/b2344a820f1453fb47c2942ba4c4fffad6d30193/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 3,
+      "categories": {
+        "protection": 3
+      }
+    },
+    {
+      "commitSha": "acf7092e1bd88712e3a932bfadfd2644f26053f5",
+      "version": "2.52.0.30",
+      "previousVersion": "2.51.0.16",
+      "date": "2025-12-05T16:11:25Z",
+      "channel": "dev",
+      "previousChannel": "live",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/acf7092e1bd88712e3a932bfadfd2644f26053f5/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 2,
+      "categories": {
+        "sensors-firecontrol": 2
+      }
+    },
+    {
+      "commitSha": "c5c309a993a5770b8950bb5a10f317f1c9e2cf3d",
+      "version": "2.47.0.91",
+      "previousVersion": "2.46.0.43",
+      "date": "2025-08-05T14:53:44Z",
+      "channel": "live",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c5c309a993a5770b8950bb5a10f317f1c9e2cf3d/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 2,
+      "categories": {
+        "protection": 2
+      }
+    },
+    {
+      "commitSha": "ef1a168bfb5ff35471f62591be5d26c3e35134f5",
+      "version": "2.46.0.16",
+      "previousVersion": "2.44.0.21",
+      "date": "2025-05-30T17:46:05Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/ef1a168bfb5ff35471f62591be5d26c3e35134f5/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 2,
+      "categories": {
+        "sensors-firecontrol": 2
+      }
+    },
+    {
+      "commitSha": "bcde66666683fb1623c042537f35c73149c8e406",
+      "version": "2.40.0.30",
+      "previousVersion": "2.39.0.39",
+      "date": "2024-10-25T19:31:51Z",
+      "channel": "dev",
+      "previousChannel": "live",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/bcde66666683fb1623c042537f35c73149c8e406/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 2,
+      "categories": {
+        "sensors-firecontrol": 2
+      }
+    },
+    {
+      "commitSha": "56ea47679cb91ce8e59a49237aa3351ea72d9340",
+      "version": "2.39.0.8",
+      "previousVersion": "2.38.0.20",
+      "date": "2024-09-10T07:21:32Z",
+      "channel": "live",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/56ea47679cb91ce8e59a49237aa3351ea72d9340/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 17,
+      "categories": {
+        "protection": 17
+      }
+    },
+    {
+      "commitSha": "5d8adec811d8b202f5291171d85d0a953ce29529",
+      "version": "2.38.0.15",
+      "previousVersion": "2.37.0.97",
+      "date": "2024-08-30T15:55:11Z",
+      "channel": "dev",
+      "previousChannel": "live",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/5d8adec811d8b202f5291171d85d0a953ce29529/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 15,
+      "categories": {
+        "protection": 14,
+        "sensors-firecontrol": 1
+      }
+    },
+    {
+      "commitSha": "3b4170f2bfa10c5e988c112e64432b9686a26a88",
+      "version": "2.37.0.9",
+      "previousVersion": "2.36.0.16",
+      "date": "2024-06-19T05:42:33Z",
+      "channel": "live",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/3b4170f2bfa10c5e988c112e64432b9686a26a88/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 6,
+      "categories": {
+        "weapons": 6
+      }
+    },
+    {
+      "commitSha": "0318335e4da73130bd924f139c22ffa22bbe0577",
+      "version": "2.36.0.16",
+      "previousVersion": "2.34.0.19",
+      "date": "2024-05-31T17:13:47Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/0318335e4da73130bd924f139c22ffa22bbe0577/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 3,
+      "categories": {
+        "progression": 1,
+        "sensors-firecontrol": 2
+      }
+    },
+    {
+      "commitSha": "e465941af28118767ac364e94130c56d5c8f634b",
+      "version": "2.34.0.19",
+      "previousVersion": "2.33.0.60",
+      "date": "2024-03-01T16:20:08Z",
+      "channel": "dev",
+      "previousChannel": "live",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/e465941af28118767ac364e94130c56d5c8f634b/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 3,
+      "categories": {
+        "weapons": 3
+      }
+    },
+    {
+      "commitSha": "3313713bfe89b529d23ae8e71c3d90449cfe659b",
+      "version": "2.33.0.14",
+      "previousVersion": "2.32.0.23",
+      "date": "2023-12-14T09:44:02Z",
+      "channel": "live",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/3313713bfe89b529d23ae8e71c3d90449cfe659b/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 2,
+      "categories": {
+        "sensors-firecontrol": 2
+      }
+    },
+    {
+      "commitSha": "c81fa9a4501e7c04e0b05931ca6e776134a1d872",
+      "version": "2.32.0.23",
+      "previousVersion": "2.29.0.7",
+      "date": "2023-12-07T17:37:34Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/c81fa9a4501e7c04e0b05931ca6e776134a1d872/aces.vromfs.bin_u/gamedata/flightmodels/oh_58d_china.blkx",
+      "changeCount": 3,
+      "categories": {
+        "sensors-firecontrol": 2,
+        "protection": 1
+      }
+    }
+  ],
+  "totals": {
+    "commits": 12,
+    "changes": 56,
+    "categories": {
+      "protection": 29,
+      "progression": 9,
+      "sensors-firecontrol": 15,
+      "unclassified": 3
+    }
+  },
+  "shared": {
+    "flightModels": [
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+        "coverage": {
+          "commitCount": 12,
+          "snapshots": 13,
+          "present": 10,
+          "absent": 3,
+          "unavailable": 0,
+          "comparisons": 9,
+          "presenceTransitions": 3,
+          "firstCommitDate": "2023-09-01T17:48:28Z",
+          "lastCommitDate": "2025-10-24T15:14:24Z"
+        },
+        "vehicles": [
+          "2.29-oh-58d"
+        ],
+        "mappingBasis": "data/history/shared/flightmodels-paths.json",
+        "note": "Vehicle IDs are the archive current mapping of this file path; they are NOT proven historical ownership. A file can be shared, renamed, or repurposed across versions (see basename caveat in REPORT.md).",
+        "commits": [
+          {
+            "commitSha": "f64f067a5801b79cba794acf77fc47e660c1b4a1",
+            "version": "2.29.0.21",
+            "previousVersion": "2.29.0.5",
+            "date": "2023-09-18T21:20:43Z",
+            "channel": "dev",
+            "previousChannel": "dev",
+            "comparisonType": "same-channel",
+            "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/f64f067a5801b79cba794acf77fc47e660c1b4a1",
+            "previousSourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/ea1b407906380d315a59c79f68c397775728d423/aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+            "officialSourceUrl": null,
+            "changeCount": 3,
+            "categories": {
+              "flight-model": 3
+            },
+            "changes": [
+              {
+                "fieldPath": "Gear.StrutC.SpringCoeff",
+                "fieldLabel": "起落架弹簧系数",
+                "fieldKey": "SpringCoeff",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 19000,
+                "newValue": 0.1,
+                "oldText": "19000",
+                "newText": "0.1",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱弹簧的刚度系数。 本次由 19000 变为 0.1，变化 -18999.900（-100.0%）。 刚度变化会影响落地缓冲与地面姿态，具体表现取决于机重与支柱行程。",
+                "impact": "数值调整",
+                "deltaText": "-18999.900（-100.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/f64f067a5801b79cba794acf77fc47e660c1b4a1",
+                "aiMeaning": "起落架支柱弹簧的刚度系数。",
+                "aiEffect": "刚度变化会影响落地缓冲与地面姿态，具体表现取决于机重与支柱行程。",
+                "aiChange": "本次由 19000 变为 0.1，变化 -18999.900（-100.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringCoeff"
+              },
+              {
+                "fieldPath": "Gear.StrutC.SpringDampForceMaxMult",
+                "fieldLabel": "弹簧阻尼力上限",
+                "fieldKey": "SpringDampForceMaxMult",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 1,
+                "newValue": 0.1,
+                "oldText": "1",
+                "newText": "0.1",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱弹簧-阻尼系统的最大作用力倍率。 本次由 1 变为 0.1，变化 -0.900（-90.0%）。 影响落地与滑行时的支撑吸能表现，具体还取决于载具重量与下沉率。",
+                "impact": "数值调整",
+                "deltaText": "-0.900（-90.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/f64f067a5801b79cba794acf77fc47e660c1b4a1",
+                "aiMeaning": "起落架支柱弹簧-阻尼系统的最大作用力倍率。",
+                "aiEffect": "影响落地与滑行时的支撑吸能表现，具体还取决于载具重量与下沉率。",
+                "aiChange": "本次由 1 变为 0.1，变化 -0.900（-90.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringDampForceMaxMult"
+              },
+              {
+                "fieldPath": "Gear.StrutC.SpringHeight",
+                "fieldLabel": "起落架弹簧高度",
+                "fieldKey": "SpringHeight",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 0.05,
+                "newValue": 5.05,
+                "oldText": "0.05",
+                "newText": "5.05",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱弹簧的压缩高度设定。 本次由 0.05 变为 5.05，变化 +5（+10000.0%）。 高度变化会影响机身离地与缓冲行程，进而影响起降表现。",
+                "impact": "数值调整",
+                "deltaText": "+5（+10000.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/f64f067a5801b79cba794acf77fc47e660c1b4a1",
+                "aiMeaning": "起落架支柱弹簧的压缩高度设定。",
+                "aiEffect": "高度变化会影响机身离地与缓冲行程，进而影响起降表现。",
+                "aiChange": "本次由 0.05 变为 5.05，变化 +5（+10000.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "medium",
+                "glossaryId": "Gear|SpringHeight"
+              }
+            ],
+            "dependencyType": "shared-flight-model",
+            "dependencyPath": "aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+            "mappingNote": "Vehicle IDs are the archive current mapping of this file path; they are NOT proven historical ownership. A file can be shared, renamed, or repurposed across versions (see basename caveat in REPORT.md)."
+          },
+          {
+            "commitSha": "ea1b407906380d315a59c79f68c397775728d423",
+            "version": "2.29.0.5",
+            "previousVersion": "2.28.0.24",
+            "date": "2023-09-12T13:18:31Z",
+            "channel": "dev",
+            "previousChannel": "dev",
+            "comparisonType": "same-channel",
+            "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/ea1b407906380d315a59c79f68c397775728d423",
+            "previousSourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/ddb3975860ef59336d157552d45e48509f7b9c24/aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+            "officialSourceUrl": null,
+            "changeCount": 1,
+            "categories": {
+              "flight-model": 1
+            },
+            "changes": [
+              {
+                "fieldPath": "FlyByWire.ModePreset3.RudderMode",
+                "fieldLabel": "方向舵模式",
+                "fieldKey": "RudderMode",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": "Angle",
+                "newValue": "Rate",
+                "oldText": "Angle",
+                "newText": "Rate",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "loadout",
+                "interpretation": "电传飞控预设中的方向舵控制模式。 本次由 Angle 变为 Rate。 改动会改变方向舵控制律，具体表现取决于机型。",
+                "impact": "引用/文本变化",
+                "deltaText": "字符串变更",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/ea1b407906380d315a59c79f68c397775728d423",
+                "aiMeaning": "电传飞控预设中的方向舵控制模式。",
+                "aiEffect": "改动会改变方向舵控制律，具体表现取决于机型。",
+                "aiChange": "本次由 Angle 变为 Rate。",
+                "aiDirection": "",
+                "aiConfidence": "medium",
+                "glossaryId": "FlyByWire|RudderMode"
+              }
+            ],
+            "dependencyType": "shared-flight-model",
+            "dependencyPath": "aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+            "mappingNote": "Vehicle IDs are the archive current mapping of this file path; they are NOT proven historical ownership. A file can be shared, renamed, or repurposed across versions (see basename caveat in REPORT.md)."
+          },
+          {
+            "commitSha": "ddb3975860ef59336d157552d45e48509f7b9c24",
+            "version": "2.28.0.24",
+            "previousVersion": "2.28.0.22",
+            "date": "2023-09-05T10:20:40Z",
+            "channel": "dev",
+            "previousChannel": "dev",
+            "comparisonType": "same-channel",
+            "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/ddb3975860ef59336d157552d45e48509f7b9c24",
+            "previousSourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/13e3ba0d5ef77bc4874116da7cc133784785a288/aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+            "officialSourceUrl": null,
+            "changeCount": 2,
+            "categories": {
+              "flight-model": 2
+            },
+            "changes": [
+              {
+                "fieldPath": "Autopilot.Yaw.AnglePID.Kd",
+                "fieldLabel": "自动驾驶微分增益",
+                "fieldKey": "Kd",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 4,
+                "newValue": 0.2,
+                "oldText": "4",
+                "newText": "0.2",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "flight",
+                "interpretation": "自动驾驶控制器的微分增益。 本次由 4 变为 0.2，变化 -3.800（-95.0%）。 变化会影响姿态控制的阻尼与超调，实际表现取决于同组比例、积分参数。",
+                "impact": "数值调整",
+                "deltaText": "-3.800（-95.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/ddb3975860ef59336d157552d45e48509f7b9c24",
+                "aiMeaning": "自动驾驶控制器的微分增益。",
+                "aiEffect": "变化会影响姿态控制的阻尼与超调，实际表现取决于同组比例、积分参数。",
+                "aiChange": "本次由 4 变为 0.2，变化 -3.800（-95.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Autopilot|Kd"
+              },
+              {
+                "fieldPath": "PropellerType0.Geometry.ArcadeTangAirFlowMin",
+                "fieldLabel": "街机切向气流下限",
+                "fieldKey": "ArcadeTangAirFlowMin",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 75,
+                "newValue": 10,
+                "oldText": "75",
+                "newText": "10",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "flight",
+                "interpretation": "街机模式下切向气流速度的下限。 本次由 75 变为 10，变化 -65（-86.7%）。 下限变化会影响街机模式的螺旋桨表现，不影响真实模式。",
+                "impact": "数值调整",
+                "deltaText": "-65（-86.7%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/ddb3975860ef59336d157552d45e48509f7b9c24",
+                "aiMeaning": "街机模式下切向气流速度的下限。",
+                "aiEffect": "下限变化会影响街机模式的螺旋桨表现，不影响真实模式。",
+                "aiChange": "本次由 75 变为 10，变化 -65（-86.7%）。",
+                "aiDirection": "",
+                "aiConfidence": "low",
+                "glossaryId": "PropellerType0|ArcadeTangAirFlowMin"
+              }
+            ],
+            "dependencyType": "shared-flight-model",
+            "dependencyPath": "aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+            "mappingNote": "Vehicle IDs are the archive current mapping of this file path; they are NOT proven historical ownership. A file can be shared, renamed, or repurposed across versions (see basename caveat in REPORT.md)."
+          },
+          {
+            "commitSha": "13e3ba0d5ef77bc4874116da7cc133784785a288",
+            "version": "2.28.0.22",
+            "previousVersion": "2.28.0.21",
+            "date": "2023-09-04T10:53:53Z",
+            "channel": "dev",
+            "previousChannel": "dev",
+            "comparisonType": "same-channel",
+            "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+            "previousSourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/30e74aa70de15856654e74eadb1131e6928b019e/aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+            "officialSourceUrl": null,
+            "changeCount": 12,
+            "categories": {
+              "flight-model": 12
+            },
+            "changes": [
+              {
+                "fieldPath": "Autopilot.Pitch.VelPID.Kp",
+                "fieldLabel": "自动驾驶比例增益",
+                "fieldKey": "Kp",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 0.04,
+                "newValue": 0.06,
+                "oldText": "0.04",
+                "newText": "0.06",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "flight",
+                "interpretation": "增稳或自动驾驶回路中比例项的增益系数。 本次由 0.04 变为 0.06，变化 +0.020（+50.0%）。 数值变化会改变舵面修正力度与回中快慢，具体手感还取决于同回路的积分与微分项。",
+                "impact": "数值调整",
+                "deltaText": "+0.020（+50.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "增稳或自动驾驶回路中比例项的增益系数。",
+                "aiEffect": "数值变化会改变舵面修正力度与回中快慢，具体手感还取决于同回路的积分与微分项。",
+                "aiChange": "本次由 0.04 变为 0.06，变化 +0.020（+50.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Autopilot|Kp"
+              },
+              {
+                "fieldPath": "Gear.GearOffset",
+                "fieldLabel": "起落架偏移",
+                "fieldKey": "GearOffset",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 0,
+                "newValue": -0.3,
+                "oldText": "0",
+                "newText": "-0.3",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架安装位置的整体偏移量。 本次由 0 变为 -0.3，变化 -0.300。 会改变接地姿态与支撑点，具体表现取决于整机结构。",
+                "impact": "数值调整",
+                "deltaText": "-0.300",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "起落架安装位置的整体偏移量。",
+                "aiEffect": "会改变接地姿态与支撑点，具体表现取决于整机结构。",
+                "aiChange": "本次由 0 变为 -0.3，变化 -0.300。",
+                "aiDirection": "",
+                "aiConfidence": "medium",
+                "glossaryId": "Gear|GearOffset"
+              },
+              {
+                "fieldPath": "Gear.Strut2C.SpringCoeff",
+                "fieldLabel": "起落架弹簧系数",
+                "fieldKey": "SpringCoeff",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 19000,
+                "newValue": 1900,
+                "oldText": "19000",
+                "newText": "1900",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱弹簧的刚度系数。 本次由 19000 变为 1900，变化 -17,100（-90.0%）。 刚度变化会影响落地缓冲与地面姿态，具体表现取决于机重与支柱行程。",
+                "impact": "数值调整",
+                "deltaText": "-17,100（-90.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "起落架支柱弹簧的刚度系数。",
+                "aiEffect": "刚度变化会影响落地缓冲与地面姿态，具体表现取决于机重与支柱行程。",
+                "aiChange": "本次由 19000 变为 1900，变化 -17,100（-90.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringCoeff"
+              },
+              {
+                "fieldPath": "Gear.Strut2C.SpringDampCoeff",
+                "fieldLabel": "弹簧阻尼系数",
+                "fieldKey": "SpringDampCoeff",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 2,
+                "newValue": 1,
+                "oldText": "2",
+                "newText": "1",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱的弹簧刚度与阻尼系数。 本次由 2 变为 1，变化 -1（-50.0%）。 会改变接地时的压缩与回弹，具体表现取决于重量与下沉率。",
+                "impact": "数值调整",
+                "deltaText": "-1（-50.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "起落架支柱的弹簧刚度与阻尼系数。",
+                "aiEffect": "会改变接地时的压缩与回弹，具体表现取决于重量与下沉率。",
+                "aiChange": "本次由 2 变为 1，变化 -1（-50.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringDampCoeff"
+              },
+              {
+                "fieldPath": "Gear.Strut2C.SpringDampForceMaxMult",
+                "fieldLabel": "弹簧阻尼力上限",
+                "fieldKey": "SpringDampForceMaxMult",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 4,
+                "newValue": 1,
+                "oldText": "4",
+                "newText": "1",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱弹簧-阻尼系统的最大作用力倍率。 本次由 4 变为 1，变化 -3（-75.0%）。 影响落地与滑行时的支撑吸能表现，具体还取决于载具重量与下沉率。",
+                "impact": "数值调整",
+                "deltaText": "-3（-75.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "起落架支柱弹簧-阻尼系统的最大作用力倍率。",
+                "aiEffect": "影响落地与滑行时的支撑吸能表现，具体还取决于载具重量与下沉率。",
+                "aiChange": "本次由 4 变为 1，变化 -3（-75.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringDampForceMaxMult"
+              },
+              {
+                "fieldPath": "Gear.StrutC.SpringDampCoeff",
+                "fieldLabel": "弹簧阻尼系数",
+                "fieldKey": "SpringDampCoeff",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 2,
+                "newValue": 1,
+                "oldText": "2",
+                "newText": "1",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱的弹簧刚度与阻尼系数。 本次由 2 变为 1，变化 -1（-50.0%）。 会改变接地时的压缩与回弹，具体表现取决于重量与下沉率。",
+                "impact": "数值调整",
+                "deltaText": "-1（-50.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "起落架支柱的弹簧刚度与阻尼系数。",
+                "aiEffect": "会改变接地时的压缩与回弹，具体表现取决于重量与下沉率。",
+                "aiChange": "本次由 2 变为 1，变化 -1（-50.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringDampCoeff"
+              },
+              {
+                "fieldPath": "Gear.StrutC.SpringDampForceMaxMult",
+                "fieldLabel": "弹簧阻尼力上限",
+                "fieldKey": "SpringDampForceMaxMult",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 4,
+                "newValue": 1,
+                "oldText": "4",
+                "newText": "1",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱弹簧-阻尼系统的最大作用力倍率。 本次由 4 变为 1，变化 -3（-75.0%）。 影响落地与滑行时的支撑吸能表现，具体还取决于载具重量与下沉率。",
+                "impact": "数值调整",
+                "deltaText": "-3（-75.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "起落架支柱弹簧-阻尼系统的最大作用力倍率。",
+                "aiEffect": "影响落地与滑行时的支撑吸能表现，具体还取决于载具重量与下沉率。",
+                "aiChange": "本次由 4 变为 1，变化 -3（-75.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringDampForceMaxMult"
+              },
+              {
+                "fieldPath": "Gear.StrutL.SpringCoeff",
+                "fieldLabel": "起落架弹簧系数",
+                "fieldKey": "SpringCoeff",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 190000,
+                "newValue": 110000,
+                "oldText": "190000",
+                "newText": "110000",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱弹簧的刚度系数。 本次由 190000 变为 110000，变化 -80,000（-42.1%）。 刚度变化会影响落地缓冲与地面姿态，具体表现取决于机重与支柱行程。",
+                "impact": "数值调整",
+                "deltaText": "-80,000（-42.1%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "起落架支柱弹簧的刚度系数。",
+                "aiEffect": "刚度变化会影响落地缓冲与地面姿态，具体表现取决于机重与支柱行程。",
+                "aiChange": "本次由 190000 变为 110000，变化 -80,000（-42.1%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringCoeff"
+              },
+              {
+                "fieldPath": "Gear.StrutN.SpringDampCoeff",
+                "fieldLabel": "弹簧阻尼系数",
+                "fieldKey": "SpringDampCoeff",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 2,
+                "newValue": 1,
+                "oldText": "2",
+                "newText": "1",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱的弹簧刚度与阻尼系数。 本次由 2 变为 1，变化 -1（-50.0%）。 会改变接地时的压缩与回弹，具体表现取决于重量与下沉率。",
+                "impact": "数值调整",
+                "deltaText": "-1（-50.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "起落架支柱的弹簧刚度与阻尼系数。",
+                "aiEffect": "会改变接地时的压缩与回弹，具体表现取决于重量与下沉率。",
+                "aiChange": "本次由 2 变为 1，变化 -1（-50.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringDampCoeff"
+              },
+              {
+                "fieldPath": "Gear.StrutN.SpringDampForceMaxMult",
+                "fieldLabel": "弹簧阻尼力上限",
+                "fieldKey": "SpringDampForceMaxMult",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 4,
+                "newValue": 1,
+                "oldText": "4",
+                "newText": "1",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱弹簧-阻尼系统的最大作用力倍率。 本次由 4 变为 1，变化 -3（-75.0%）。 影响落地与滑行时的支撑吸能表现，具体还取决于载具重量与下沉率。",
+                "impact": "数值调整",
+                "deltaText": "-3（-75.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "起落架支柱弹簧-阻尼系统的最大作用力倍率。",
+                "aiEffect": "影响落地与滑行时的支撑吸能表现，具体还取决于载具重量与下沉率。",
+                "aiChange": "本次由 4 变为 1，变化 -3（-75.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringDampForceMaxMult"
+              },
+              {
+                "fieldPath": "Gear.StrutR.SpringCoeff",
+                "fieldLabel": "起落架弹簧系数",
+                "fieldKey": "SpringCoeff",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 190000,
+                "newValue": 110000,
+                "oldText": "190000",
+                "newText": "110000",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "起落架支柱弹簧的刚度系数。 本次由 190000 变为 110000，变化 -80,000（-42.1%）。 刚度变化会影响落地缓冲与地面姿态，具体表现取决于机重与支柱行程。",
+                "impact": "数值调整",
+                "deltaText": "-80,000（-42.1%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "起落架支柱弹簧的刚度系数。",
+                "aiEffect": "刚度变化会影响落地缓冲与地面姿态，具体表现取决于机重与支柱行程。",
+                "aiChange": "本次由 190000 变为 110000，变化 -80,000（-42.1%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Gear|SpringCoeff"
+              },
+              {
+                "fieldPath": "Mass.CenterOfGravity[0]",
+                "fieldLabel": "重心位置",
+                "fieldKey": "CenterOfGravity[0]",
+                "unit": "",
+                "changeType": "modified",
+                "oldValue": 0.1,
+                "newValue": 0.2,
+                "oldText": "0.1",
+                "newText": "0.2",
+                "category": "mobility",
+                "categoryLabel": "飞行模型",
+                "subcategory": "flight-model",
+                "direction": "neutral",
+                "focus": "mobility",
+                "interpretation": "载具重心在机体坐标系中的位置。 本次由 0.1 变为 0.2，变化 +0.100（+100.0%）。 变化会影响配平与操纵稳定性，实际手感还取决于载重分布。",
+                "impact": "数值调整",
+                "deltaText": "+0.100（+100.0%）",
+                "classificationStatus": "classified",
+                "noiseFlags": [],
+                "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/13e3ba0d5ef77bc4874116da7cc133784785a288",
+                "aiMeaning": "载具重心在机体坐标系中的位置。",
+                "aiEffect": "变化会影响配平与操纵稳定性，实际手感还取决于载重分布。",
+                "aiChange": "本次由 0.1 变为 0.2，变化 +0.100（+100.0%）。",
+                "aiDirection": "",
+                "aiConfidence": "high",
+                "glossaryId": "Mass|CenterOfGravity[]"
+              }
+            ],
+            "dependencyType": "shared-flight-model",
+            "dependencyPath": "aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+            "mappingNote": "Vehicle IDs are the archive current mapping of this file path; they are NOT proven historical ownership. A file can be shared, renamed, or repurposed across versions (see basename caveat in REPORT.md)."
+          }
+        ]
+      }
+    ],
+    "totals": {
+      "files": 1,
+      "commits": 4,
+      "changes": 18
+    }
+  },
+  "sharedWeapons": [
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/rocketguns/countermeasure_split_launcher_jet.blkx",
+      "name": "countermeasure_split_launcher_jet",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/rocketguns/countermeasure_split_launcher_jet.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "label": "装填时间",
+          "value": 48,
+          "type": "number",
+          "key": "reloadTime",
+          "displayValue": "48 s",
+          "unit": "s"
+        },
+        {
+          "path": "bullet/reloadTime",
+          "label": "装填时间",
+          "value": 8,
+          "type": "number",
+          "key": "reloadTime",
+          "displayValue": "8 s",
+          "unit": "s"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/reloadTime",
+          "label": "装填时间",
+          "value": 8,
+          "type": "number",
+          "key": "reloadTime",
+          "displayValue": "8 s",
+          "unit": "s"
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 100,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "100 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 90,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "90 发",
+          "unit": "发"
+        },
+        {
+          "path": "bullet/rocket/caliber",
+          "label": "口径",
+          "value": 0.026,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "26.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/caliber",
+          "label": "口径",
+          "value": 0.026,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "26.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bullet/rocket/maxDistance",
+          "label": "最大距离",
+          "value": 1000,
+          "type": "number",
+          "key": "maxDistance",
+          "displayValue": "1000 m",
+          "unit": "m"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 0,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/mass",
+          "label": "质量",
+          "value": 0.09,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.09 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/rocket/mass",
+          "label": "质量",
+          "value": 0.09,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.09 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/mass",
+          "label": "质量",
+          "value": 0.1,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.1 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/mass",
+          "label": "质量",
+          "value": 0.01,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.01 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/rocket/endSpeed",
+          "label": "末速",
+          "value": 0,
+          "type": "number",
+          "key": "endSpeed",
+          "displayValue": "0 m/s",
+          "unit": "m/s"
+        },
+        {
+          "path": "bullet/rocket/force",
+          "label": "推力",
+          "value": 0.1,
+          "type": "number",
+          "key": "force",
+          "displayValue": "0.1",
+          "unit": ""
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/force",
+          "label": "推力",
+          "value": 0.1,
+          "type": "number",
+          "key": "force",
+          "displayValue": "0.1",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/timeFire",
+          "label": "燃烧时间",
+          "value": 4.4,
+          "type": "number",
+          "key": "timeFire",
+          "displayValue": "4.4 s",
+          "unit": "s"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/timeFire",
+          "label": "燃烧时间",
+          "value": 0,
+          "type": "number",
+          "key": "timeFire",
+          "displayValue": "0 s",
+          "unit": "s"
+        },
+        {
+          "path": "bullet/rocket/timeLife",
+          "label": "制导寿命",
+          "value": 4.4,
+          "type": "number",
+          "key": "timeLife",
+          "displayValue": "4.4 s",
+          "unit": "s"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/timeLife",
+          "label": "制导寿命",
+          "value": 15,
+          "type": "number",
+          "key": "timeLife",
+          "displayValue": "15 s",
+          "unit": "s"
+        },
+        {
+          "path": "bullet/rocket/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        },
+        {
+          "path": "bulletsCluster",
+          "label": "集束数量",
+          "value": 1,
+          "type": "number",
+          "key": "bulletsCluster",
+          "displayValue": "1 发",
+          "unit": "发"
+        },
+        {
+          "path": "bullet/rocket/stabilityCaliberToArmorThreshold",
+          "label": "口径/装甲稳定阈值",
+          "value": 5,
+          "type": "number",
+          "key": "stabilityCaliberToArmorThreshold",
+          "displayValue": "5",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/CxK",
+          "label": "阻力系数",
+          "value": 2.58,
+          "type": "number",
+          "key": "CxK",
+          "displayValue": "2.58",
+          "unit": ""
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/CxK",
+          "label": "阻力系数",
+          "value": 100,
+          "type": "number",
+          "key": "CxK",
+          "displayValue": "100",
+          "unit": ""
+        },
+        {
+          "path": "maxDeltaAngle",
+          "label": "最大离轴角",
+          "value": 0.1,
+          "type": "number",
+          "key": "maxDeltaAngle",
+          "displayValue": "0.1 rad",
+          "unit": "rad"
+        },
+        {
+          "path": "bullet/rocket/maxDeltaAngle",
+          "label": "最大离轴角",
+          "value": 25,
+          "type": "number",
+          "key": "maxDeltaAngle",
+          "displayValue": "25 rad",
+          "unit": "rad"
+        },
+        {
+          "path": "bullet/allowHumanReload",
+          "label": "allowHumanReload",
+          "value": true,
+          "type": "boolean",
+          "key": "allowHumanReload",
+          "displayValue": "true",
+          "unit": ""
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/allowHumanReload",
+          "label": "allowHumanReload",
+          "value": true,
+          "type": "boolean",
+          "key": "allowHumanReload",
+          "displayValue": "true",
+          "unit": ""
+        },
+        {
+          "path": "changeBulletTypeReloadTime",
+          "label": "changeBulletTypeReloadTime",
+          "value": 1,
+          "type": "number",
+          "key": "changeBulletTypeReloadTime",
+          "displayValue": "1",
+          "unit": ""
+        },
+        {
+          "path": "dragCx",
+          "label": "dragCx",
+          "value": 0.00005,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.0001",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/dragCx",
+          "label": "dragCx",
+          "value": 0.0001,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.0001",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/maxDeltaAngleVertical",
+          "label": "maxDeltaAngleVertical",
+          "value": 5,
+          "type": "number",
+          "key": "maxDeltaAngleVertical",
+          "displayValue": "5",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/rendinstDamageRadius",
+          "label": "rendinstDamageRadius",
+          "value": 0,
+          "type": "number",
+          "key": "rendinstDamageRadius",
+          "displayValue": "0",
+          "unit": ""
+        },
+        {
+          "path": "shotFreqRndK",
+          "label": "shotFreqRndK",
+          "value": 0,
+          "type": "number",
+          "key": "shotFreqRndK",
+          "displayValue": "0",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/startSpeed",
+          "label": "startSpeed",
+          "value": 55,
+          "type": "number",
+          "key": "startSpeed",
+          "displayValue": "55",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/thrustDeviation",
+          "label": "thrustDeviation",
+          "value": 0.01,
+          "type": "number",
+          "key": "thrustDeviation",
+          "displayValue": "0.01",
+          "unit": ""
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/thrustDeviation",
+          "label": "thrustDeviation",
+          "value": 0.01,
+          "type": "number",
+          "key": "thrustDeviation",
+          "displayValue": "0.01",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/useStartSpeed",
+          "label": "useStartSpeed",
+          "value": true,
+          "type": "boolean",
+          "key": "useStartSpeed",
+          "displayValue": "true",
+          "unit": ""
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/useStartSpeed",
+          "label": "useStartSpeed",
+          "value": true,
+          "type": "boolean",
+          "key": "useStartSpeed",
+          "displayValue": "true",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/gungau_19.blkx",
+      "name": "gungau_19",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/gungau_19.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "key": "reloadTime",
+          "label": "装填时间",
+          "value": 0.03,
+          "type": "number",
+          "displayValue": "0.03 s",
+          "unit": "s",
+          "derived": true
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 33.33,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "33.33 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 1500,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "1500 发",
+          "unit": "发"
+        },
+        {
+          "path": "bullet/0/caliber",
+          "label": "口径",
+          "value": 0.0127,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "12.7 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bullet/1/caliber",
+          "label": "口径",
+          "value": 0.0127,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "12.7 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bullet/0/speed",
+          "label": "弹速",
+          "value": 1219.2,
+          "type": "number",
+          "key": "speed",
+          "displayValue": "1219.2 m/s",
+          "unit": "m/s"
+        },
+        {
+          "path": "bullet/1/speed",
+          "label": "弹速",
+          "value": 1173,
+          "type": "number",
+          "key": "speed",
+          "displayValue": "1173 m/s",
+          "unit": "m/s"
+        },
+        {
+          "path": "bullet/0/maxDistance",
+          "label": "最大距离",
+          "value": 3000,
+          "type": "number",
+          "key": "maxDistance",
+          "displayValue": "3000 m",
+          "unit": "m"
+        },
+        {
+          "path": "bullet/1/maxDistance",
+          "label": "最大距离",
+          "value": 3000,
+          "type": "number",
+          "key": "maxDistance",
+          "displayValue": "3000 m",
+          "unit": "m"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 114,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "114 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/0/mass",
+          "label": "质量",
+          "value": 0.023327,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.0233 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/1/mass",
+          "label": "质量",
+          "value": 0.023327,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.0233 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "GAU_19_ground_targets/bullet/0/mass",
+          "label": "质量",
+          "value": 0.023327,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.0233 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/0/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        },
+        {
+          "path": "bullet/1/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        },
+        {
+          "path": "bullet/0/damage/kinetic/demarrePenetrationK",
+          "label": "德马尔穿深系数",
+          "value": 0.85,
+          "type": "number",
+          "key": "demarrePenetrationK",
+          "displayValue": "0.85",
+          "unit": ""
+        },
+        {
+          "path": "bullet/1/damage/kinetic/demarrePenetrationK",
+          "label": "德马尔穿深系数",
+          "value": 0.85,
+          "type": "number",
+          "key": "demarrePenetrationK",
+          "displayValue": "0.85",
+          "unit": ""
+        },
+        {
+          "path": "bullet/0/damage/kinetic/demarreCaliberPow",
+          "label": "德马尔口径指数",
+          "value": 1.07,
+          "type": "number",
+          "key": "demarreCaliberPow",
+          "displayValue": "1.07",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/containers/lau_131aa_olive_us_apkws_m151.blkx",
+      "name": "lau_131aa_olive_us_apkws_m151",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/containers/lau_131aa_olive_us_apkws_m151.blkx",
+      "fields": [
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 7,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "7 发",
+          "unit": "发"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 34,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "34 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "dragCx",
+          "label": "dragCx",
+          "value": 0.005,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.005",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/containers/lau_131aa_olive_us_apkws_m282.blkx",
+      "name": "lau_131aa_olive_us_apkws_m282",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/containers/lau_131aa_olive_us_apkws_m282.blkx",
+      "fields": [
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 7,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "7 发",
+          "unit": "发"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 34,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "34 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "dragCx",
+          "label": "dragCx",
+          "value": 0.005,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.005",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/containers/lau_131a_olive_hydra_70_m247.blkx",
+      "name": "lau_131a_olive_hydra_70_m247",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/containers/lau_131a_olive_hydra_70_m247.blkx",
+      "fields": [
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 7,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "7 发",
+          "unit": "发"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 30,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "30 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "dragCx",
+          "label": "dragCx",
+          "value": 0.005,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.005",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/containers/m279_hellfire_x2.blkx",
+      "name": "m279_hellfire_x2",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/containers/m279_hellfire_x2.blkx",
+      "fields": [
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 2,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "2 发",
+          "unit": "发"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 38,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "38 kg",
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/containers/m279_hellfire_x2_default.blkx",
+      "name": "m279_hellfire_x2_default",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/containers/m279_hellfire_x2_default.blkx",
+      "fields": [
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 2,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "2 发",
+          "unit": "发"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 38,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "38 kg",
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/containers/m279_hellfire_b_x2_default.blkx",
+      "name": "m279_hellfire_b_x2_default",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/containers/m279_hellfire_b_x2_default.blkx",
+      "fields": [
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 2,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "2 发",
+          "unit": "发"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 38,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "38 kg",
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/containers/atas_2x_stinger.blkx",
+      "name": "atas_2x_stinger",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/containers/atas_2x_stinger.blkx",
+      "fields": [
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 2,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "2 发",
+          "unit": "发"
+        }
+      ]
+    }
+  ]
+}

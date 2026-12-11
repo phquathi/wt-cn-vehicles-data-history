@@ -1,0 +1,3039 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T06:59:09.063Z",
+  "title": "Shared flight-model (FM) dependency history — Chinese-vehicle archive",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "branch": "master",
+  "window": {
+    "since": "2022-01-01T00:00:00Z",
+    "firstPathTouchingCommit": "2022-06-03T16:21:46Z",
+    "lastPathTouchingCommit": "2026-12-04T16:40:42Z"
+  },
+  "inputs": {
+    "manifest": "data/history/shared/flightmodels-paths.json",
+    "manifestPaths": 42,
+    "versionIndex": "data/history/version-index-full.json",
+    "vehicleMappingPolicy": "current-reference — vehicle IDs map a path to the archive current vehicle, they are not proven historical ownership"
+  },
+  "counts": {
+    "paths": 42,
+    "pathsWithChanges": 42,
+    "pathsZeroChanges": 0,
+    "commitRows": 464,
+    "distinctCommits": 128,
+    "blobsRequested": 506,
+    "blobsFetched200": 438,
+    "blobsMissing404": 68,
+    "blobFetchFailures": 0,
+    "presentSnapshots": 438,
+    "absentSnapshots": 68,
+    "unavailableSnapshots": 0,
+    "comparisons": 396,
+    "comparisonsWithChanges": 324,
+    "comparisonsEmpty": 72,
+    "crossChannelComparisons": 170,
+    "withinChannelComparisons": 226,
+    "presenceTransitions": 71,
+    "changes": 20385,
+    "contentChanges": 20200,
+    "formatArtifactChanges": 114,
+    "withinChannelChanges": 11834,
+    "crossChannelChanges": 8509,
+    "presenceChanges": 71,
+    "floatEpsilonSuppressed": 0,
+    "arrayReorders": 0,
+    "unresolvedEntries": 0,
+    "blobsOkPct": 86.56,
+    "sameVersionPairComparisons": 3,
+    "formatConversionComparisons": 42,
+    "lowConfidenceChannelSnapshots": 4,
+    "unresolvedVersionSnapshots": 20,
+    "pathsWithMissingBlobs": 39,
+    "baselineBlobPresentPaths": 3,
+    "reconciliation": {
+      "changes": 20385,
+      "bySeries": 20385,
+      "note": "field-level changes = content + format-artifact-flagged + presence records; presence records (file-created/file-absent) carry the series label too, so bySeries sums with the 42 first-observation records"
+    }
+  },
+  "categories": {
+    "byChangeType": {
+      "added": 9871,
+      "removed": 5234,
+      "modified": 5162,
+      "type-changed": 47,
+      "file-created": 42,
+      "file-absent": 29
+    },
+    "bySection": {
+      "Aerodynamics": 6294,
+      "EngineType0": 3968,
+      "Autopilot": 2333,
+      "Engine0": 2055,
+      "PropellerType0": 835,
+      "Mass": 739,
+      "Gear": 487,
+      "Passport": 441,
+      "Propeller0": 385,
+      "PropellerType1": 383,
+      "Engine1": 332,
+      "Instructor": 330,
+      "Propeller1": 322,
+      "Focus": 215,
+      "AvailableControls": 133,
+      "Areas": 87,
+      "FlyByWire": 81,
+      "(file-level)": 71,
+      "SelfSealingTanks": 62,
+      "flapsLimByIas": 61,
+      "flapsLimByMach": 55,
+      "ArcadeYawMutilpliers": 40,
+      "ArcadeYawModificators": 37,
+      "MomentOfInertia": 30,
+      "Transmission0": 29,
+      "SlatsRelAoa": 25,
+      "ElevatorPowerLoss": 22,
+      "ElevatorMaxDv": 20,
+      "FlapsToSlats": 20,
+      "RudderMaxDv": 20,
+      "AileronMaxDv": 19,
+      "AileronAngles": 18,
+      "ElevatorAngles": 18,
+      "RudderAngles": 18,
+      "ElevatorsEffectiveSpeed": 17,
+      "SpawnSpeed": 17,
+      "ArcadePitchModificators": 16,
+      "AirbrakeLimMaxByMach": 15,
+      "AirbrakeLimMinByMach": 15,
+      "WingSpringDampJointMult": 15,
+      "Length": 10,
+      "chuteRipSpeed": 9,
+      "ArcadeRudderSensMultiplier": 8,
+      "FlapsAngle": 8,
+      "MaxSpeedNearGround": 8,
+      "MouseAim": 8,
+      "Test": 8,
+      "FinHeight": 7,
+      "minChuteSpeed": 7,
+      "SweepWingActuatorSpeed": 7,
+      "VneControl": 7,
+      "Wingspan": 7,
+      "AileronSens": 6,
+      "ElevatorSens": 6,
+      "KeelAngle": 6,
+      "maxChuteSpeed": 6,
+      "RudderSens": 6,
+      "StabAngle": 6,
+      "StabWidth": 6,
+      "SweptWingAngle": 6,
+      "Vne": 6,
+      "VneMach": 6,
+      "WingAngle": 6,
+      "WingTaperRatio": 6,
+      "ConvertAoa": 5,
+      "ElevatorSensMultipler2": 5,
+      "WingWaveMassRel": 5,
+      "AileronPowerLoss": 4,
+      "AllowModsToChangeLongidutialBalance": 4,
+      "ArcadeLimitWepMultiplier": 4,
+      "ArcadeRollCorrectionMultiplier": 4,
+      "CockpitDoorSpeedClose": 4,
+      "ConvertAoaAI": 4,
+      "ElevatorSensMultipler1": 4,
+      "Elevon": 4,
+      "RudderPowerLoss": 4,
+      "AileronEffectiveSpeed": 3,
+      "AileronSensMultipler0": 3,
+      "AileronSensMultipler1": 3,
+      "AileronSensMultipler2": 3,
+      "AileronSensMultipler3": 3,
+      "AileronSensMultipler4": 3,
+      "ArcadeMaxRollCoeff": 3,
+      "BuoyancySpeed": 3,
+      "CockpitDoorSpeedOpen": 3,
+      "CollisionObjectsContinuousCollisionMoveMin": 3,
+      "DisableRendinstCollision": 3,
+      "dvFlapsIn": 3,
+      "dvFlapsOut": 3,
+      "ElevatorSensMultipler0": 3,
+      "ElevatorSensMultipler3": 3,
+      "ElevatorSensMultipler4": 3,
+      "ElevatorSensMultipler5": 3,
+      "ExtThrustBaseMult": 3,
+      "MaxSpeedAtAltitude": 3,
+      "RollLeveling": 3,
+      "AlphaAileronMin": 2,
+      "AlphaRudderMin": 2,
+      "clockWiseStabAOA0": 2,
+      "CockpitDoorBlockSpeed": 2,
+      "Crew": 2,
+      "ElevatorSensCl": 2,
+      "ElevonPitchAngleSens": 2,
+      "RudderEffectiveSpeed": 2,
+      "RudderSensMultipler": 2,
+      "WingActuatorSpeed": 2,
+      "AileronSensMultipler": 1,
+      "AlphaElevatorMin": 1,
+      "ArcadeAileronSensMultiplier": 1,
+      "ArcadeElevatorSensMultiplier": 1,
+      "CockpitOpenedDoorBreakSpeed": 1,
+      "CriticalSpeed": 1,
+      "ElevatorSensMultipler": 1,
+      "IgnoreErrors": 1
+    },
+    "byChannelPair": {
+      "dev->dev": 9114,
+      "dev->live": 6524,
+      "live->live": 2720,
+      "live->dev": 1985,
+      "none->dev": 34,
+      "none->live": 8
+    },
+    "bySeries": {
+      "within-channel": 11834,
+      "cross-channel": 8509,
+      "first-observation": 42
+    },
+    "byNoiseFlag": {
+      "cross-channel-comparison": 8509,
+      "previous-snapshot-format-conversion": 1301,
+      "format-conversion-commit": 86,
+      "same-version-recommit": 40,
+      "file-absent-at-this-build": 29,
+      "scalar-to-pair-format-artifact": 28,
+      "baseline-before-window": 3,
+      "empty-container-format-artifact": 3,
+      "minor-float-change": 1
+    },
+    "byMajorVersion": {
+      "2.19": 3301,
+      "2.18": 2780,
+      "2.25": 2471,
+      "2.58": 2368,
+      "2.30": 1591,
+      "2.34": 1148,
+      "2.31": 1106,
+      "2.21": 974,
+      "2.52": 820,
+      "2.17": 459,
+      "2.62": 450,
+      "2.60": 378,
+      "2.54": 350,
+      "2.53": 292,
+      "2.28": 210,
+      "2.27": 197,
+      "2.44": 188,
+      "2.29": 143,
+      "2.50": 122,
+      "2.36": 106,
+      "2.23": 105,
+      "2.20": 103,
+      "2.40": 102,
+      "2.39": 101,
+      "2.56": 92,
+      "2.61": 65,
+      "2.38": 54,
+      "2.49": 54,
+      "2.35": 45,
+      "2.57": 37,
+      "2.33": 33,
+      "2.47": 29,
+      "2.26": 27,
+      "2.48": 23,
+      "2.43": 20,
+      "2.46": 19,
+      "2.24": 10,
+      "2.55": 5,
+      "2.15": 2,
+      "2.22": 2,
+      "2.16": 1,
+      "2.32": 1,
+      "2.45": 1
+    },
+    "byTargetChannel": {
+      "dev": 11133,
+      "live": 9252
+    },
+    "byVersionBasis": {
+      "tagged-commit-sha": 444,
+      "message-version-index-match": 42,
+      "message-parse-not-in-index": 20
+    },
+    "bySnapshotStatus": {
+      "present": 438,
+      "absent": 68
+    }
+  },
+  "paths": [
+    {
+      "pathHash": "z_9wa_b67b7dd946",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_9wa.blkx",
+      "basename": "z_9wa.blkx",
+      "vehicles": [
+        "2.19-z-9wa"
+      ],
+      "commits": 14,
+      "blobs": 15,
+      "blobs200": 13,
+      "blobs404": 2,
+      "presentSnapshots": 13,
+      "absentSnapshots": 2,
+      "comparisons": 12,
+      "changes": 2826,
+      "contentChanges": 2822,
+      "withinChannelChanges": 51,
+      "crossChannelChanges": 2773,
+      "crossChannelComparisons": 7,
+      "presenceTransitions": 2,
+      "firstCommitDate": "2022-09-07T16:30:59Z",
+      "lastCommitDate": "2025-09-23T05:33:45Z",
+      "channels": {
+        "live": 10,
+        "dev": 5
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          712
+        ],
+        [
+          "Engine0",
+          447
+        ],
+        [
+          "EngineType0",
+          439
+        ],
+        [
+          "Autopilot",
+          250
+        ],
+        [
+          "PropellerType0",
+          170
+        ]
+      ],
+      "changesFile": "changes/z_9wa_b67b7dd946.json"
+    },
+    {
+      "pathHash": "z_11wa_989af80ad0",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_11wa.blkx",
+      "basename": "z_11wa.blkx",
+      "vehicles": [
+        "2.19-z-11wa"
+      ],
+      "commits": 22,
+      "blobs": 23,
+      "blobs200": 16,
+      "blobs404": 7,
+      "presentSnapshots": 16,
+      "absentSnapshots": 7,
+      "comparisons": 15,
+      "changes": 2768,
+      "contentChanges": 2759,
+      "withinChannelChanges": 2756,
+      "crossChannelChanges": 5,
+      "crossChannelComparisons": 5,
+      "presenceTransitions": 7,
+      "firstCommitDate": "2022-09-02T17:24:26Z",
+      "lastCommitDate": "2025-09-23T05:33:45Z",
+      "channels": {
+        "live": 15,
+        "dev": 8
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          712
+        ],
+        [
+          "Engine0",
+          443
+        ],
+        [
+          "EngineType0",
+          439
+        ],
+        [
+          "Autopilot",
+          252
+        ],
+        [
+          "PropellerType0",
+          170
+        ]
+      ],
+      "changesFile": "changes/z_11wa_989af80ad0.json"
+    },
+    {
+      "pathHash": "jh_7a_bac26575c3",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/jh_7a.blkx",
+      "basename": "jh_7a.blkx",
+      "vehicles": [
+        "2.31-jh-7a",
+        "2.51-jh-7a-prototype"
+      ],
+      "commits": 14,
+      "blobs": 15,
+      "blobs200": 14,
+      "blobs404": 1,
+      "presentSnapshots": 14,
+      "absentSnapshots": 1,
+      "comparisons": 13,
+      "changes": 2729,
+      "contentChanges": 2728,
+      "withinChannelChanges": 1614,
+      "crossChannelChanges": 1114,
+      "crossChannelComparisons": 5,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2023-10-24T10:23:52Z",
+      "lastCommitDate": "2026-06-24T06:15:43Z",
+      "channels": {
+        "dev": 10,
+        "live": 5
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          908
+        ],
+        [
+          "EngineType0",
+          839
+        ],
+        [
+          "Autopilot",
+          290
+        ],
+        [
+          "Mass",
+          199
+        ],
+        [
+          "Passport",
+          160
+        ]
+      ],
+      "changesFile": "changes/jh_7a_bac26575c3.json"
+    },
+    {
+      "pathHash": "f-84g_abee4c123f",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f-84g.blkx",
+      "basename": "f-84g.blkx",
+      "vehicles": [
+        "2.25-f-84g-31-re"
+      ],
+      "commits": 12,
+      "blobs": 13,
+      "blobs200": 13,
+      "blobs404": 0,
+      "presentSnapshots": 13,
+      "absentSnapshots": 0,
+      "comparisons": 12,
+      "changes": 2427,
+      "contentChanges": 2412,
+      "withinChannelChanges": 2333,
+      "crossChannelChanges": 93,
+      "crossChannelComparisons": 7,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2022-06-27T13:59:48Z",
+      "lastCommitDate": "2026-09-04T14:39:20Z",
+      "channels": {
+        "live": 7,
+        "dev": 6
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          704
+        ],
+        [
+          "Engine0",
+          542
+        ],
+        [
+          "EngineType0",
+          480
+        ],
+        [
+          "Autopilot",
+          347
+        ],
+        [
+          "Gear",
+          71
+        ]
+      ],
+      "changesFile": "changes/f-84g_abee4c123f.json"
+    },
+    {
+      "pathHash": "d_510_95ce7f8382",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/d_510.blkx",
+      "basename": "d_510.blkx",
+      "vehicles": [
+        "2.17-d-510c"
+      ],
+      "commits": 6,
+      "blobs": 7,
+      "blobs200": 7,
+      "blobs404": 0,
+      "presentSnapshots": 7,
+      "absentSnapshots": 0,
+      "comparisons": 6,
+      "changes": 2123,
+      "contentChanges": 2109,
+      "withinChannelChanges": 2122,
+      "crossChannelChanges": 0,
+      "crossChannelComparisons": 0,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2022-06-27T13:59:48Z",
+      "lastCommitDate": "2024-02-02T12:22:52Z",
+      "channels": {
+        "live": 7
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          687
+        ],
+        [
+          "Engine0",
+          378
+        ],
+        [
+          "Autopilot",
+          314
+        ],
+        [
+          "EngineType0",
+          280
+        ],
+        [
+          "PropellerType0",
+          155
+        ]
+      ],
+      "changesFile": "changes/d_510_95ce7f8382.json"
+    },
+    {
+      "pathHash": "f_5e_aidc_b87a855de1",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+      "basename": "f_5e_aidc.blkx",
+      "vehicles": [
+        "2.17-f-5e"
+      ],
+      "commits": 16,
+      "blobs": 17,
+      "blobs200": 14,
+      "blobs404": 3,
+      "presentSnapshots": 14,
+      "absentSnapshots": 3,
+      "comparisons": 13,
+      "changes": 1439,
+      "contentChanges": 1414,
+      "withinChannelChanges": 45,
+      "crossChannelChanges": 1391,
+      "crossChannelComparisons": 4,
+      "presenceTransitions": 3,
+      "firstCommitDate": "2022-06-03T16:21:46Z",
+      "lastCommitDate": "2026-03-02T10:02:11Z",
+      "channels": {
+        "dev": 9,
+        "live": 8
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          739
+        ],
+        [
+          "EngineType0",
+          233
+        ],
+        [
+          "Autopilot",
+          156
+        ],
+        [
+          "Instructor",
+          53
+        ],
+        [
+          "Focus",
+          45
+        ]
+      ],
+      "changesFile": "changes/f_5e_aidc_b87a855de1.json"
+    },
+    {
+      "pathHash": "q_5l_9f99f57634",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/q_5l.blkx",
+      "basename": "q_5l.blkx",
+      "vehicles": [
+        "2.21-q-5l"
+      ],
+      "commits": 21,
+      "blobs": 22,
+      "blobs200": 18,
+      "blobs404": 4,
+      "presentSnapshots": 18,
+      "absentSnapshots": 4,
+      "comparisons": 17,
+      "changes": 1376,
+      "contentChanges": 1370,
+      "withinChannelChanges": 376,
+      "crossChannelChanges": 996,
+      "crossChannelComparisons": 10,
+      "presenceTransitions": 4,
+      "firstCommitDate": "2022-10-14T18:50:32Z",
+      "lastCommitDate": "2026-10-30T16:26:59Z",
+      "channels": {
+        "dev": 11,
+        "live": 11
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          695
+        ],
+        [
+          "EngineType0",
+          179
+        ],
+        [
+          "Autopilot",
+          101
+        ],
+        [
+          "Gear",
+          60
+        ],
+        [
+          "Instructor",
+          58
+        ]
+      ],
+      "changesFile": "changes/q_5l_9f99f57634.json"
+    },
+    {
+      "pathHash": "z_10_ab203cdeff",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_10.blkx",
+      "basename": "z_10.blkx",
+      "vehicles": [
+        "2.19-z-10"
+      ],
+      "commits": 25,
+      "blobs": 26,
+      "blobs200": 22,
+      "blobs404": 4,
+      "presentSnapshots": 22,
+      "absentSnapshots": 4,
+      "comparisons": 21,
+      "changes": 671,
+      "contentChanges": 667,
+      "withinChannelChanges": 64,
+      "crossChannelChanges": 603,
+      "crossChannelComparisons": 12,
+      "presenceTransitions": 4,
+      "firstCommitDate": "2022-09-06T12:26:24Z",
+      "lastCommitDate": "2026-12-04T16:40:42Z",
+      "channels": {
+        "live": 15,
+        "dev": 11
+      },
+      "topSections": [
+        [
+          "PropellerType0",
+          272
+        ],
+        [
+          "Aerodynamics",
+          117
+        ],
+        [
+          "Autopilot",
+          78
+        ],
+        [
+          "PropellerType1",
+          55
+        ],
+        [
+          "EngineType0",
+          54
+        ]
+      ],
+      "changesFile": "changes/z_10_ab203cdeff.json"
+    },
+    {
+      "pathHash": "f_47n_25_re_china_a884ba2e99",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_47n_25_re_china.blkx",
+      "basename": "f_47n_25_re_china.blkx",
+      "vehicles": [
+        "2.37-f-47n-25-re"
+      ],
+      "commits": 10,
+      "blobs": 11,
+      "blobs200": 10,
+      "blobs404": 1,
+      "presentSnapshots": 10,
+      "absentSnapshots": 1,
+      "comparisons": 9,
+      "changes": 562,
+      "contentChanges": 561,
+      "withinChannelChanges": 561,
+      "crossChannelChanges": 0,
+      "crossChannelComparisons": 0,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2024-06-03T08:58:59Z",
+      "lastCommitDate": "2026-12-04T16:40:42Z",
+      "channels": {
+        "dev": 11
+      },
+      "topSections": [
+        [
+          "Passport",
+          221
+        ],
+        [
+          "Aerodynamics",
+          143
+        ],
+        [
+          "Autopilot",
+          35
+        ],
+        [
+          "EngineType0",
+          33
+        ],
+        [
+          "PropellerType0",
+          31
+        ]
+      ],
+      "changesFile": "changes/f_47n_25_re_china_a884ba2e99.json"
+    },
+    {
+      "pathHash": "f_16a_block_20_mlu_c517ccdaab",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_16a_block_20_mlu.blkx",
+      "basename": "f_16a_block_20_mlu.blkx",
+      "vehicles": [
+        "2.23-f-16a-mlu"
+      ],
+      "commits": 24,
+      "blobs": 25,
+      "blobs200": 24,
+      "blobs404": 1,
+      "presentSnapshots": 24,
+      "absentSnapshots": 1,
+      "comparisons": 23,
+      "changes": 498,
+      "contentChanges": 497,
+      "withinChannelChanges": 97,
+      "crossChannelChanges": 400,
+      "crossChannelComparisons": 10,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2022-12-13T09:54:44Z",
+      "lastCommitDate": "2026-03-02T10:02:11Z",
+      "channels": {
+        "dev": 15,
+        "live": 10
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          202
+        ],
+        [
+          "Autopilot",
+          182
+        ],
+        [
+          "EngineType0",
+          62
+        ],
+        [
+          "Mass",
+          17
+        ],
+        [
+          "Gear",
+          11
+        ]
+      ],
+      "changesFile": "changes/f_16a_block_20_mlu_c517ccdaab.json"
+    },
+    {
+      "pathHash": "j_10c_426370d3af",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_10c.blkx",
+      "basename": "j_10c.blkx",
+      "vehicles": [
+        "2.53-j-10c"
+      ],
+      "commits": 10,
+      "blobs": 11,
+      "blobs200": 10,
+      "blobs404": 1,
+      "presentSnapshots": 10,
+      "absentSnapshots": 1,
+      "comparisons": 9,
+      "changes": 389,
+      "contentChanges": 388,
+      "withinChannelChanges": 366,
+      "crossChannelChanges": 22,
+      "crossChannelComparisons": 3,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2025-12-05T16:11:25Z",
+      "lastCommitDate": "2026-11-11T06:28:11Z",
+      "channels": {
+        "dev": 8,
+        "live": 3
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          336
+        ],
+        [
+          "Aerodynamics",
+          16
+        ],
+        [
+          "Autopilot",
+          13
+        ],
+        [
+          "Instructor",
+          9
+        ],
+        [
+          "Mass",
+          5
+        ]
+      ],
+      "changesFile": "changes/j_10c_426370d3af.json"
+    },
+    {
+      "pathHash": "mi_35m_fb0370d51d",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/mi_35m.blkx",
+      "basename": "mi_35m.blkx",
+      "vehicles": [
+        "2.41-mi-35m"
+      ],
+      "commits": 32,
+      "blobs": 33,
+      "blobs200": 33,
+      "blobs404": 0,
+      "presentSnapshots": 33,
+      "absentSnapshots": 0,
+      "comparisons": 32,
+      "changes": 363,
+      "contentChanges": 343,
+      "withinChannelChanges": 174,
+      "crossChannelChanges": 188,
+      "crossChannelComparisons": 23,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2022-06-27T13:59:48Z",
+      "lastCommitDate": "2025-12-05T16:11:25Z",
+      "channels": {
+        "live": 18,
+        "dev": 15
+      },
+      "topSections": [
+        [
+          "Engine0",
+          119
+        ],
+        [
+          "Engine1",
+          119
+        ],
+        [
+          "Aerodynamics",
+          45
+        ],
+        [
+          "Mass",
+          16
+        ],
+        [
+          "Propeller0",
+          14
+        ]
+      ],
+      "changesFile": "changes/mi_35m_fb0370d51d.json"
+    },
+    {
+      "pathHash": "j_10a_f6d58f5362",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_10a.blkx",
+      "basename": "j_10a.blkx",
+      "vehicles": [
+        "2.39-j-10a"
+      ],
+      "commits": 18,
+      "blobs": 19,
+      "blobs200": 18,
+      "blobs404": 1,
+      "presentSnapshots": 18,
+      "absentSnapshots": 1,
+      "comparisons": 17,
+      "changes": 245,
+      "contentChanges": 238,
+      "withinChannelChanges": 166,
+      "crossChannelChanges": 78,
+      "crossChannelComparisons": 5,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2024-08-30T15:55:11Z",
+      "lastCommitDate": "2026-11-11T06:28:11Z",
+      "channels": {
+        "dev": 13,
+        "live": 6
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          66
+        ],
+        [
+          "EngineType0",
+          54
+        ],
+        [
+          "Autopilot",
+          45
+        ],
+        [
+          "Mass",
+          38
+        ],
+        [
+          "Instructor",
+          16
+        ]
+      ],
+      "changesFile": "changes/j_10a_f6d58f5362.json"
+    },
+    {
+      "pathHash": "j_11_e0a14f66a2",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_11.blkx",
+      "basename": "j_11.blkx",
+      "vehicles": [
+        "2.33-j-11"
+      ],
+      "commits": 18,
+      "blobs": 19,
+      "blobs200": 18,
+      "blobs404": 1,
+      "presentSnapshots": 18,
+      "absentSnapshots": 1,
+      "comparisons": 17,
+      "changes": 233,
+      "contentChanges": 232,
+      "withinChannelChanges": 72,
+      "crossChannelChanges": 160,
+      "crossChannelComparisons": 7,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2023-12-07T17:37:34Z",
+      "lastCommitDate": "2026-11-16T23:02:31Z",
+      "channels": {
+        "dev": 10,
+        "live": 9
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          122
+        ],
+        [
+          "EngineType0",
+          42
+        ],
+        [
+          "Autopilot",
+          36
+        ],
+        [
+          "Instructor",
+          10
+        ],
+        [
+          "flapsLimByIas",
+          5
+        ]
+      ],
+      "changesFile": "changes/j_11_e0a14f66a2.json"
+    },
+    {
+      "pathHash": "j_7d_847dcf3a17",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_7d.blkx",
+      "basename": "j_7d.blkx",
+      "vehicles": [
+        "2.23-j-7d"
+      ],
+      "commits": 16,
+      "blobs": 17,
+      "blobs200": 16,
+      "blobs404": 1,
+      "presentSnapshots": 16,
+      "absentSnapshots": 1,
+      "comparisons": 15,
+      "changes": 204,
+      "contentChanges": 201,
+      "withinChannelChanges": 112,
+      "crossChannelChanges": 91,
+      "crossChannelComparisons": 8,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2022-12-09T17:35:57Z",
+      "lastCommitDate": "2026-06-05T14:59:06Z",
+      "channels": {
+        "dev": 11,
+        "live": 6
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          114
+        ],
+        [
+          "Mass",
+          41
+        ],
+        [
+          "Aerodynamics",
+          19
+        ],
+        [
+          "flapsLimByIas",
+          5
+        ],
+        [
+          "flapsLimByMach",
+          5
+        ]
+      ],
+      "changesFile": "changes/j_7d_847dcf3a17.json"
+    },
+    {
+      "pathHash": "j_11a_0ca2c80db5",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_11a.blkx",
+      "basename": "j_11a.blkx",
+      "vehicles": [
+        "2.37-j-11a"
+      ],
+      "commits": 13,
+      "blobs": 14,
+      "blobs200": 13,
+      "blobs404": 1,
+      "presentSnapshots": 13,
+      "absentSnapshots": 1,
+      "comparisons": 12,
+      "changes": 200,
+      "contentChanges": 199,
+      "withinChannelChanges": 63,
+      "crossChannelChanges": 136,
+      "crossChannelComparisons": 5,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2024-05-31T17:13:47Z",
+      "lastCommitDate": "2026-11-16T23:02:31Z",
+      "channels": {
+        "dev": 9,
+        "live": 5
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          98
+        ],
+        [
+          "EngineType0",
+          38
+        ],
+        [
+          "Autopilot",
+          36
+        ],
+        [
+          "Instructor",
+          7
+        ],
+        [
+          "flapsLimByIas",
+          5
+        ]
+      ],
+      "changesFile": "changes/j_11a_0ca2c80db5.json"
+    },
+    {
+      "pathHash": "j_8f_40731f36b1",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_8f.blkx",
+      "basename": "j_8f.blkx",
+      "vehicles": [
+        "2.27-j-8f"
+      ],
+      "commits": 13,
+      "blobs": 14,
+      "blobs200": 13,
+      "blobs404": 1,
+      "presentSnapshots": 13,
+      "absentSnapshots": 1,
+      "comparisons": 12,
+      "changes": 158,
+      "contentChanges": 157,
+      "withinChannelChanges": 68,
+      "crossChannelChanges": 89,
+      "crossChannelComparisons": 6,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2023-05-19T17:33:29Z",
+      "lastCommitDate": "2026-03-02T10:02:11Z",
+      "channels": {
+        "dev": 9,
+        "live": 5
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          94
+        ],
+        [
+          "Mass",
+          45
+        ],
+        [
+          "Gear",
+          14
+        ],
+        [
+          "SelfSealingTanks",
+          3
+        ],
+        [
+          "(file-level)",
+          1
+        ]
+      ],
+      "changesFile": "changes/j_8f_40731f36b1.json"
+    },
+    {
+      "pathHash": "j_11b_d345078c56",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_11b.blkx",
+      "basename": "j_11b.blkx",
+      "vehicles": [
+        "2.45-j-11b"
+      ],
+      "commits": 10,
+      "blobs": 11,
+      "blobs200": 10,
+      "blobs404": 1,
+      "presentSnapshots": 10,
+      "absentSnapshots": 1,
+      "comparisons": 9,
+      "changes": 129,
+      "contentChanges": 128,
+      "withinChannelChanges": 53,
+      "crossChannelChanges": 75,
+      "crossChannelComparisons": 3,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2025-02-28T16:18:14Z",
+      "lastCommitDate": "2026-11-16T23:02:31Z",
+      "channels": {
+        "dev": 7,
+        "live": 4
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          67
+        ],
+        [
+          "EngineType0",
+          38
+        ],
+        [
+          "Instructor",
+          7
+        ],
+        [
+          "flapsLimByIas",
+          5
+        ],
+        [
+          "flapsLimByMach",
+          5
+        ]
+      ],
+      "changesFile": "changes/j_11b_d345078c56.json"
+    },
+    {
+      "pathHash": "su_30mkk_89b5fa1ad8",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/su_30mkk.blkx",
+      "basename": "su_30mkk.blkx",
+      "vehicles": [
+        "2.53-su-30mkk"
+      ],
+      "commits": 7,
+      "blobs": 8,
+      "blobs200": 7,
+      "blobs404": 1,
+      "presentSnapshots": 7,
+      "absentSnapshots": 1,
+      "comparisons": 6,
+      "changes": 110,
+      "contentChanges": 109,
+      "withinChannelChanges": 34,
+      "crossChannelChanges": 75,
+      "crossChannelComparisons": 3,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2025-12-08T09:24:49Z",
+      "lastCommitDate": "2026-11-16T23:02:31Z",
+      "channels": {
+        "dev": 5,
+        "live": 3
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          68
+        ],
+        [
+          "EngineType0",
+          23
+        ],
+        [
+          "Instructor",
+          7
+        ],
+        [
+          "flapsLimByIas",
+          5
+        ],
+        [
+          "flapsLimByMach",
+          5
+        ]
+      ],
+      "changesFile": "changes/su_30mkk_89b5fa1ad8.json"
+    },
+    {
+      "pathHash": "mi_35m_pakistan_db9eb99752",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/mi_35m_pakistan.blkx",
+      "basename": "mi_35m_pakistan.blkx",
+      "vehicles": [
+        "2.41-mi-35m"
+      ],
+      "commits": 5,
+      "blobs": 6,
+      "blobs200": 5,
+      "blobs404": 1,
+      "presentSnapshots": 5,
+      "absentSnapshots": 1,
+      "comparisons": 4,
+      "changes": 110,
+      "contentChanges": 107,
+      "withinChannelChanges": 107,
+      "crossChannelChanges": 2,
+      "crossChannelComparisons": 2,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2024-11-04T09:13:11Z",
+      "lastCommitDate": "2025-12-05T16:11:25Z",
+      "channels": {
+        "dev": 4,
+        "live": 2
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          43
+        ],
+        [
+          "Mass",
+          14
+        ],
+        [
+          "Engine0",
+          13
+        ],
+        [
+          "Engine1",
+          13
+        ],
+        [
+          "Propeller0",
+          7
+        ]
+      ],
+      "changesFile": "changes/mi_35m_pakistan_db9eb99752.json"
+    },
+    {
+      "pathHash": "sa_342l_china_ee7808634e",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/sa_342l_china.blkx",
+      "basename": "sa_342l_china.blkx",
+      "vehicles": [
+        "2.19-sa-342l-gazelle"
+      ],
+      "commits": 27,
+      "blobs": 28,
+      "blobs200": 21,
+      "blobs404": 7,
+      "presentSnapshots": 21,
+      "absentSnapshots": 7,
+      "comparisons": 20,
+      "changes": 108,
+      "contentChanges": 99,
+      "withinChannelChanges": 75,
+      "crossChannelChanges": 26,
+      "crossChannelComparisons": 8,
+      "presenceTransitions": 7,
+      "firstCommitDate": "2022-09-02T17:24:26Z",
+      "lastCommitDate": "2026-09-09T08:54:54Z",
+      "channels": {
+        "live": 15,
+        "dev": 13
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          44
+        ],
+        [
+          "Propeller0",
+          12
+        ],
+        [
+          "Engine0",
+          11
+        ],
+        [
+          "(file-level)",
+          7
+        ],
+        [
+          "AileronMaxDv",
+          5
+        ]
+      ],
+      "changesFile": "changes/sa_342l_china_ee7808634e.json"
+    },
+    {
+      "pathHash": "z_19e_93d2a21ad4",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_19e.blkx",
+      "basename": "z_19e.blkx",
+      "vehicles": [
+        "2.17-z-19e"
+      ],
+      "commits": 12,
+      "blobs": 13,
+      "blobs200": 12,
+      "blobs404": 1,
+      "presentSnapshots": 12,
+      "absentSnapshots": 1,
+      "comparisons": 11,
+      "changes": 107,
+      "contentChanges": 80,
+      "withinChannelChanges": 95,
+      "crossChannelChanges": 11,
+      "crossChannelComparisons": 4,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2022-06-15T12:04:03Z",
+      "lastCommitDate": "2025-09-23T05:33:45Z",
+      "channels": {
+        "live": 10,
+        "dev": 3
+      },
+      "topSections": [
+        [
+          "Autopilot",
+          56
+        ],
+        [
+          "PropellerType0",
+          14
+        ],
+        [
+          "EngineType0",
+          11
+        ],
+        [
+          "Mass",
+          6
+        ],
+        [
+          "Aerodynamics",
+          5
+        ]
+      ],
+      "changesFile": "changes/z_19e_93d2a21ad4.json"
+    },
+    {
+      "pathHash": "f_100f_f10d2c508d",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_100f.blkx",
+      "basename": "f_100f.blkx",
+      "vehicles": [
+        "2.29-f-100f"
+      ],
+      "commits": 8,
+      "blobs": 9,
+      "blobs200": 8,
+      "blobs404": 1,
+      "presentSnapshots": 8,
+      "absentSnapshots": 1,
+      "comparisons": 7,
+      "changes": 94,
+      "contentChanges": 91,
+      "withinChannelChanges": 29,
+      "crossChannelChanges": 64,
+      "crossChannelComparisons": 1,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2023-09-23T08:22:52Z",
+      "lastCommitDate": "2026-09-09T08:54:54Z",
+      "channels": {
+        "live": 5,
+        "dev": 4
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          52
+        ],
+        [
+          "EngineType0",
+          28
+        ],
+        [
+          "ArcadeYawMutilpliers",
+          4
+        ],
+        [
+          "ArcadeYawModificators",
+          3
+        ],
+        [
+          "AvailableControls",
+          2
+        ]
+      ],
+      "changesFile": "changes/f_100f_f10d2c508d.json"
+    },
+    {
+      "pathHash": "z_19_b83e480406",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_19.blkx",
+      "basename": "z_19.blkx",
+      "vehicles": [
+        "2.19-z-19"
+      ],
+      "commits": 22,
+      "blobs": 23,
+      "blobs200": 16,
+      "blobs404": 7,
+      "presentSnapshots": 16,
+      "absentSnapshots": 7,
+      "comparisons": 15,
+      "changes": 87,
+      "contentChanges": 80,
+      "withinChannelChanges": 51,
+      "crossChannelChanges": 29,
+      "crossChannelComparisons": 5,
+      "presenceTransitions": 7,
+      "firstCommitDate": "2022-09-02T17:24:26Z",
+      "lastCommitDate": "2025-09-23T05:33:45Z",
+      "channels": {
+        "live": 15,
+        "dev": 8
+      },
+      "topSections": [
+        [
+          "Autopilot",
+          48
+        ],
+        [
+          "PropellerType0",
+          12
+        ],
+        [
+          "(file-level)",
+          7
+        ],
+        [
+          "Engine0",
+          4
+        ],
+        [
+          "Engine1",
+          4
+        ]
+      ],
+      "changesFile": "changes/z_19_b83e480406.json"
+    },
+    {
+      "pathHash": "z_9w_081c30182c",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_9w.blkx",
+      "basename": "z_9w.blkx",
+      "vehicles": [
+        "2.19-z-9w"
+      ],
+      "commits": 12,
+      "blobs": 13,
+      "blobs200": 12,
+      "blobs404": 1,
+      "presentSnapshots": 12,
+      "absentSnapshots": 1,
+      "comparisons": 11,
+      "changes": 67,
+      "contentChanges": 66,
+      "withinChannelChanges": 51,
+      "crossChannelChanges": 15,
+      "crossChannelComparisons": 6,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2022-09-14T09:46:05Z",
+      "lastCommitDate": "2025-09-23T05:33:45Z",
+      "channels": {
+        "live": 9,
+        "dev": 4
+      },
+      "topSections": [
+        [
+          "Autopilot",
+          48
+        ],
+        [
+          "Engine0",
+          4
+        ],
+        [
+          "Engine1",
+          4
+        ],
+        [
+          "EngineType0",
+          4
+        ],
+        [
+          "Mass",
+          3
+        ]
+      ],
+      "changesFile": "changes/z_9w_081c30182c.json"
+    },
+    {
+      "pathHash": "j_15t_ef763f2dd6",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_15t.blkx",
+      "basename": "j_15t.blkx",
+      "vehicles": [
+        "2.55-j-15t"
+      ],
+      "commits": 5,
+      "blobs": 6,
+      "blobs200": 5,
+      "blobs404": 1,
+      "presentSnapshots": 5,
+      "absentSnapshots": 1,
+      "comparisons": 4,
+      "changes": 57,
+      "contentChanges": 56,
+      "withinChannelChanges": 55,
+      "crossChannelChanges": 1,
+      "crossChannelComparisons": 1,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2026-03-02T10:02:11Z",
+      "lastCommitDate": "2026-11-16T23:02:31Z",
+      "channels": {
+        "dev": 3,
+        "live": 3
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          35
+        ],
+        [
+          "Gear",
+          9
+        ],
+        [
+          "flapsLimByIas",
+          5
+        ],
+        [
+          "flapsLimByMach",
+          5
+        ],
+        [
+          "(file-level)",
+          1
+        ]
+      ],
+      "changesFile": "changes/j_15t_ef763f2dd6.json"
+    },
+    {
+      "pathHash": "h_75m_china_41fd08e1e3",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/h_75m_china.blkx",
+      "basename": "h_75m_china.blkx",
+      "vehicles": [
+        "2.53-h-75m"
+      ],
+      "commits": 2,
+      "blobs": 3,
+      "blobs200": 2,
+      "blobs404": 1,
+      "presentSnapshots": 2,
+      "absentSnapshots": 1,
+      "comparisons": 1,
+      "changes": 51,
+      "contentChanges": 50,
+      "withinChannelChanges": 50,
+      "crossChannelChanges": 0,
+      "crossChannelComparisons": 0,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2025-12-05T16:11:25Z",
+      "lastCommitDate": "2025-12-13T15:37:30Z",
+      "channels": {
+        "dev": 2,
+        "live": 1
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          36
+        ],
+        [
+          "Mass",
+          5
+        ],
+        [
+          "Aerodynamics",
+          4
+        ],
+        [
+          "ElevatorsEffectiveSpeed",
+          2
+        ],
+        [
+          "PropellerType0",
+          2
+        ]
+      ],
+      "changesFile": "changes/h_75m_china_41fd08e1e3.json"
+    },
+    {
+      "pathHash": "jh_7_47ba727606",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/jh_7.blkx",
+      "basename": "jh_7.blkx",
+      "vehicles": [
+        "2.51-jh-7"
+      ],
+      "commits": 6,
+      "blobs": 7,
+      "blobs200": 6,
+      "blobs404": 1,
+      "presentSnapshots": 6,
+      "absentSnapshots": 1,
+      "comparisons": 5,
+      "changes": 44,
+      "contentChanges": 43,
+      "withinChannelChanges": 42,
+      "crossChannelChanges": 1,
+      "crossChannelComparisons": 1,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2025-10-24T15:14:24Z",
+      "lastCommitDate": "2026-06-24T06:15:43Z",
+      "channels": {
+        "dev": 5,
+        "live": 2
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          25
+        ],
+        [
+          "Autopilot",
+          9
+        ],
+        [
+          "Mass",
+          5
+        ],
+        [
+          "(file-level)",
+          1
+        ],
+        [
+          "AvailableControls",
+          1
+        ]
+      ],
+      "changesFile": "changes/jh_7_47ba727606.json"
+    },
+    {
+      "pathHash": "mirage_2000_5ei_3ffa13c384",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/mirage_2000_5ei.blkx",
+      "basename": "mirage_2000_5ei.blkx",
+      "vehicles": [
+        "2.41-mirage-2000-5ei"
+      ],
+      "commits": 11,
+      "blobs": 12,
+      "blobs200": 11,
+      "blobs404": 1,
+      "presentSnapshots": 11,
+      "absentSnapshots": 1,
+      "comparisons": 10,
+      "changes": 41,
+      "contentChanges": 40,
+      "withinChannelChanges": 33,
+      "crossChannelChanges": 7,
+      "crossChannelComparisons": 2,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2024-10-31T09:59:29Z",
+      "lastCommitDate": "2026-09-09T08:54:54Z",
+      "channels": {
+        "dev": 11,
+        "live": 1
+      },
+      "topSections": [
+        [
+          "Autopilot",
+          14
+        ],
+        [
+          "Mass",
+          13
+        ],
+        [
+          "Instructor",
+          6
+        ],
+        [
+          "Aerodynamics",
+          3
+        ],
+        [
+          "AvailableControls",
+          2
+        ]
+      ],
+      "changesFile": "changes/mirage_2000_5ei_3ffa13c384.json"
+    },
+    {
+      "pathHash": "j_16_8abb356de2",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_16.blkx",
+      "basename": "j_16.blkx",
+      "vehicles": [
+        "2.59-j-16"
+      ],
+      "commits": 3,
+      "blobs": 4,
+      "blobs200": 3,
+      "blobs404": 1,
+      "presentSnapshots": 3,
+      "absentSnapshots": 1,
+      "comparisons": 2,
+      "changes": 39,
+      "contentChanges": 38,
+      "withinChannelChanges": 28,
+      "crossChannelChanges": 10,
+      "crossChannelComparisons": 1,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2026-09-04T14:39:20Z",
+      "lastCommitDate": "2026-11-16T23:02:31Z",
+      "channels": {
+        "dev": 2,
+        "live": 2
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          27
+        ],
+        [
+          "flapsLimByIas",
+          5
+        ],
+        [
+          "flapsLimByMach",
+          5
+        ],
+        [
+          "(file-level)",
+          1
+        ],
+        [
+          "Mass",
+          1
+        ]
+      ],
+      "changesFile": "changes/j_16_8abb356de2.json"
+    },
+    {
+      "pathHash": "oh_58d_eb6d9bd37e",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+      "basename": "oh_58d.blkx",
+      "vehicles": [
+        "2.29-oh-58d"
+      ],
+      "commits": 12,
+      "blobs": 13,
+      "blobs200": 10,
+      "blobs404": 3,
+      "presentSnapshots": 10,
+      "absentSnapshots": 3,
+      "comparisons": 9,
+      "changes": 30,
+      "contentChanges": 27,
+      "withinChannelChanges": 18,
+      "crossChannelChanges": 9,
+      "crossChannelComparisons": 4,
+      "presenceTransitions": 3,
+      "firstCommitDate": "2023-09-01T17:48:28Z",
+      "lastCommitDate": "2025-10-24T15:14:24Z",
+      "channels": {
+        "dev": 7,
+        "live": 6
+      },
+      "topSections": [
+        [
+          "Gear",
+          13
+        ],
+        [
+          "Engine0",
+          5
+        ],
+        [
+          "(file-level)",
+          3
+        ],
+        [
+          "Autopilot",
+          3
+        ],
+        [
+          "Mass",
+          3
+        ]
+      ],
+      "changesFile": "changes/oh_58d_eb6d9bd37e.json"
+    },
+    {
+      "pathHash": "jf_17_95d8e52301",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/jf_17.blkx",
+      "basename": "jf_17.blkx",
+      "vehicles": [
+        "2.39-jf-17"
+      ],
+      "commits": 7,
+      "blobs": 8,
+      "blobs200": 7,
+      "blobs404": 1,
+      "presentSnapshots": 7,
+      "absentSnapshots": 1,
+      "comparisons": 6,
+      "changes": 28,
+      "contentChanges": 27,
+      "withinChannelChanges": 21,
+      "crossChannelChanges": 6,
+      "crossChannelComparisons": 4,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2024-08-30T15:55:11Z",
+      "lastCommitDate": "2026-10-30T16:26:59Z",
+      "channels": {
+        "dev": 4,
+        "live": 4
+      },
+      "topSections": [
+        [
+          "Aerodynamics",
+          17
+        ],
+        [
+          "MomentOfInertia",
+          2
+        ],
+        [
+          "(file-level)",
+          1
+        ],
+        [
+          "ArcadeMaxRollCoeff",
+          1
+        ],
+        [
+          "ArcadePitchModificators",
+          1
+        ]
+      ],
+      "changesFile": "changes/jf_17_95d8e52301.json"
+    },
+    {
+      "pathHash": "ah_1w_79da5251c4",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/ah_1w.blkx",
+      "basename": "ah_1w.blkx",
+      "vehicles": [
+        "2.35-ah-1w"
+      ],
+      "commits": 5,
+      "blobs": 6,
+      "blobs200": 5,
+      "blobs404": 1,
+      "presentSnapshots": 5,
+      "absentSnapshots": 1,
+      "comparisons": 4,
+      "changes": 17,
+      "contentChanges": 16,
+      "withinChannelChanges": 13,
+      "crossChannelChanges": 3,
+      "crossChannelComparisons": 2,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2024-03-01T16:20:08Z",
+      "lastCommitDate": "2025-12-05T16:11:25Z",
+      "channels": {
+        "dev": 4,
+        "live": 2
+      },
+      "topSections": [
+        [
+          "PropellerType1",
+          6
+        ],
+        [
+          "PropellerType0",
+          3
+        ],
+        [
+          "Engine0",
+          2
+        ],
+        [
+          "Engine1",
+          2
+        ],
+        [
+          "Mass",
+          2
+        ]
+      ],
+      "changesFile": "changes/ah_1w_79da5251c4.json"
+    },
+    {
+      "pathHash": "z_10me_8d5cef32b8",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_10me.blkx",
+      "basename": "z_10me.blkx",
+      "vehicles": [
+        "2.47-z-10me"
+      ],
+      "commits": 6,
+      "blobs": 7,
+      "blobs200": 6,
+      "blobs404": 1,
+      "presentSnapshots": 6,
+      "absentSnapshots": 1,
+      "comparisons": 5,
+      "changes": 15,
+      "contentChanges": 14,
+      "withinChannelChanges": 11,
+      "crossChannelChanges": 3,
+      "crossChannelComparisons": 2,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2025-06-06T10:35:54Z",
+      "lastCommitDate": "2026-12-04T16:40:42Z",
+      "channels": {
+        "dev": 5,
+        "live": 2
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          6
+        ],
+        [
+          "Mass",
+          4
+        ],
+        [
+          "PropellerType0",
+          2
+        ],
+        [
+          "(file-level)",
+          1
+        ],
+        [
+          "Aerodynamics",
+          1
+        ]
+      ],
+      "changesFile": "changes/z_10me_8d5cef32b8.json"
+    },
+    {
+      "pathHash": "z_10a_bb15cc9e25",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_10a.blkx",
+      "basename": "z_10a.blkx",
+      "vehicles": [
+        "2.47-z-10a"
+      ],
+      "commits": 6,
+      "blobs": 7,
+      "blobs200": 6,
+      "blobs404": 1,
+      "presentSnapshots": 6,
+      "absentSnapshots": 1,
+      "comparisons": 5,
+      "changes": 15,
+      "contentChanges": 14,
+      "withinChannelChanges": 11,
+      "crossChannelChanges": 3,
+      "crossChannelComparisons": 2,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2025-06-06T10:35:54Z",
+      "lastCommitDate": "2026-12-04T16:40:42Z",
+      "channels": {
+        "dev": 5,
+        "live": 2
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          6
+        ],
+        [
+          "Mass",
+          4
+        ],
+        [
+          "PropellerType0",
+          2
+        ],
+        [
+          "(file-level)",
+          1
+        ],
+        [
+          "Aerodynamics",
+          1
+        ]
+      ],
+      "changesFile": "changes/z_10a_bb15cc9e25.json"
+    },
+    {
+      "pathHash": "ah_64e_d461e617fb",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/ah_64e.blkx",
+      "basename": "ah_64e.blkx",
+      "vehicles": [
+        "2.51-ah-64e"
+      ],
+      "commits": 4,
+      "blobs": 5,
+      "blobs200": 4,
+      "blobs404": 1,
+      "presentSnapshots": 4,
+      "absentSnapshots": 1,
+      "comparisons": 3,
+      "changes": 11,
+      "contentChanges": 10,
+      "withinChannelChanges": 10,
+      "crossChannelChanges": 0,
+      "crossChannelComparisons": 0,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2025-09-05T16:03:30Z",
+      "lastCommitDate": "2026-09-11T15:33:32Z",
+      "channels": {
+        "dev": 4,
+        "live": 1
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          5
+        ],
+        [
+          "Autopilot",
+          3
+        ],
+        [
+          "(file-level)",
+          1
+        ],
+        [
+          "Mass",
+          1
+        ],
+        [
+          "PropellerType0",
+          1
+        ]
+      ],
+      "changesFile": "changes/ah_64e_d461e617fb.json"
+    },
+    {
+      "pathHash": "p-51c-11-nt_china_f9ebafea61",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/p-51c-11-nt_china.blkx",
+      "basename": "p-51c-11-nt_china.blkx",
+      "vehicles": [
+        "2.35-p-51c-11-nt"
+      ],
+      "commits": 3,
+      "blobs": 4,
+      "blobs200": 3,
+      "blobs404": 1,
+      "presentSnapshots": 3,
+      "absentSnapshots": 1,
+      "comparisons": 2,
+      "changes": 5,
+      "contentChanges": 4,
+      "withinChannelChanges": 2,
+      "crossChannelChanges": 2,
+      "crossChannelComparisons": 1,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2024-04-22T10:52:07Z",
+      "lastCommitDate": "2026-06-05T14:59:06Z",
+      "channels": {
+        "dev": 2,
+        "live": 2
+      },
+      "topSections": [
+        [
+          "EngineType0",
+          2
+        ],
+        [
+          "(file-level)",
+          1
+        ],
+        [
+          "dvFlapsIn",
+          1
+        ],
+        [
+          "dvFlapsOut",
+          1
+        ]
+      ],
+      "changesFile": "changes/p-51c-11-nt_china_f9ebafea61.json"
+    },
+    {
+      "pathHash": "f_6c_pakistan_9804983eb2",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "basename": "f_6c_pakistan.blkx",
+      "vehicles": [
+        "2.55-f-6c"
+      ],
+      "commits": 2,
+      "blobs": 3,
+      "blobs200": 2,
+      "blobs404": 1,
+      "presentSnapshots": 2,
+      "absentSnapshots": 1,
+      "comparisons": 1,
+      "changes": 4,
+      "contentChanges": 3,
+      "withinChannelChanges": 3,
+      "crossChannelChanges": 0,
+      "crossChannelComparisons": 0,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2026-04-13T13:12:03Z",
+      "lastCommitDate": "2026-05-14T10:08:52Z",
+      "channels": {
+        "live": 3
+      },
+      "topSections": [
+        [
+          "(file-level)",
+          1
+        ],
+        [
+          "Areas",
+          1
+        ],
+        [
+          "Length",
+          1
+        ],
+        [
+          "Mass",
+          1
+        ]
+      ],
+      "changesFile": "changes/f_6c_pakistan_9804983eb2.json"
+    },
+    {
+      "pathHash": "jh_7a2_26ca265dfd",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/jh_7a2.blkx",
+      "basename": "jh_7a2.blkx",
+      "vehicles": [
+        "2.57-jh-7a2"
+      ],
+      "commits": 2,
+      "blobs": 3,
+      "blobs200": 2,
+      "blobs404": 1,
+      "presentSnapshots": 2,
+      "absentSnapshots": 1,
+      "comparisons": 1,
+      "changes": 2,
+      "contentChanges": 1,
+      "withinChannelChanges": 0,
+      "crossChannelChanges": 1,
+      "crossChannelComparisons": 1,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2026-06-05T14:59:06Z",
+      "lastCommitDate": "2026-06-24T06:15:43Z",
+      "channels": {
+        "live": 2,
+        "dev": 1
+      },
+      "topSections": [
+        [
+          "(file-level)",
+          1
+        ],
+        [
+          "AvailableControls",
+          1
+        ]
+      ],
+      "changesFile": "changes/jh_7a2_26ca265dfd.json"
+    },
+    {
+      "pathHash": "f_16a_block_72v_china_59ec6c8d79",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_16a_block_72v_china.blkx",
+      "basename": "f_16a_block_72v_china.blkx",
+      "vehicles": [
+        "2.57-f-16v"
+      ],
+      "commits": 1,
+      "blobs": 2,
+      "blobs200": 1,
+      "blobs404": 1,
+      "presentSnapshots": 1,
+      "absentSnapshots": 1,
+      "comparisons": 0,
+      "changes": 1,
+      "contentChanges": 0,
+      "withinChannelChanges": 0,
+      "crossChannelChanges": 0,
+      "crossChannelComparisons": 0,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2026-06-05T14:59:06Z",
+      "lastCommitDate": "2026-06-05T14:59:06Z",
+      "channels": {
+        "dev": 1,
+        "live": 1
+      },
+      "topSections": [
+        [
+          "(file-level)",
+          1
+        ]
+      ],
+      "changesFile": "changes/f_16a_block_72v_china_59ec6c8d79.json"
+    },
+    {
+      "pathHash": "quing_6_8101bb22e3",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/quing_6.blkx",
+      "basename": "quing_6.blkx",
+      "vehicles": [
+        "2.49-qing-6"
+      ],
+      "commits": 1,
+      "blobs": 2,
+      "blobs200": 1,
+      "blobs404": 1,
+      "presentSnapshots": 1,
+      "absentSnapshots": 1,
+      "comparisons": 0,
+      "changes": 1,
+      "contentChanges": 0,
+      "withinChannelChanges": 0,
+      "crossChannelChanges": 0,
+      "crossChannelComparisons": 0,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2025-09-05T16:03:30Z",
+      "lastCommitDate": "2025-09-05T16:03:30Z",
+      "channels": {
+        "dev": 1,
+        "live": 1
+      },
+      "topSections": [
+        [
+          "(file-level)",
+          1
+        ]
+      ],
+      "changesFile": "changes/quing_6_8101bb22e3.json"
+    },
+    {
+      "pathHash": "q_5d_61755a6499",
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/q_5d.blkx",
+      "basename": "q_5d.blkx",
+      "vehicles": [
+        "2.61-q-5d"
+      ],
+      "commits": 1,
+      "blobs": 2,
+      "blobs200": 1,
+      "blobs404": 1,
+      "presentSnapshots": 1,
+      "absentSnapshots": 1,
+      "comparisons": 0,
+      "changes": 1,
+      "contentChanges": 0,
+      "withinChannelChanges": 0,
+      "crossChannelChanges": 0,
+      "crossChannelComparisons": 0,
+      "presenceTransitions": 1,
+      "firstCommitDate": "2026-10-30T16:26:59Z",
+      "lastCommitDate": "2026-10-30T16:26:59Z",
+      "channels": {
+        "dev": 1,
+        "live": 1
+      },
+      "topSections": [
+        [
+          "(file-level)",
+          1
+        ]
+      ],
+      "changesFile": "changes/q_5d_61755a6499.json"
+    }
+  ],
+  "missingBlobs": {
+    "total": 68,
+    "note": "HTTP 404 at raw.githubusercontent.com for the exact path at that commit. The datamine master branch alternates dev-build and live-build commits, so a dev-only FM file is legitimately absent from a live build. Recorded as explicit absence, never as a fetch failure.",
+    "byPath": [
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_19.blkx",
+        "pathHash": "z_19_b83e480406",
+        "count": 7,
+        "shas": [
+          "1aa2b9ea7c7791471dba12b8c229fff606eb674e",
+          "3b01a095a9285858add0985662de69a683c05a5e",
+          "2f420195e208c29a79a5e7f394f5a320db235167",
+          "83afc7e29289ed7818be6e1b6fc6ee5f1f6aa7f8",
+          "0e0d2084aea1ced12ed8cb699ace51094c9d2d54",
+          "3e0afb72289707ae08c1b42bbb5853dc46aa333c",
+          "717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b"
+        ],
+        "roles": [
+          "baseline",
+          "commit",
+          "commit",
+          "commit",
+          "commit",
+          "commit",
+          "commit"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/sa_342l_china.blkx",
+        "pathHash": "sa_342l_china_ee7808634e",
+        "count": 7,
+        "shas": [
+          "1aa2b9ea7c7791471dba12b8c229fff606eb674e",
+          "3b01a095a9285858add0985662de69a683c05a5e",
+          "2f420195e208c29a79a5e7f394f5a320db235167",
+          "83afc7e29289ed7818be6e1b6fc6ee5f1f6aa7f8",
+          "0e0d2084aea1ced12ed8cb699ace51094c9d2d54",
+          "3e0afb72289707ae08c1b42bbb5853dc46aa333c",
+          "717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b"
+        ],
+        "roles": [
+          "baseline",
+          "commit",
+          "commit",
+          "commit",
+          "commit",
+          "commit",
+          "commit"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_11wa.blkx",
+        "pathHash": "z_11wa_989af80ad0",
+        "count": 7,
+        "shas": [
+          "1aa2b9ea7c7791471dba12b8c229fff606eb674e",
+          "3b01a095a9285858add0985662de69a683c05a5e",
+          "2f420195e208c29a79a5e7f394f5a320db235167",
+          "83afc7e29289ed7818be6e1b6fc6ee5f1f6aa7f8",
+          "0e0d2084aea1ced12ed8cb699ace51094c9d2d54",
+          "3e0afb72289707ae08c1b42bbb5853dc46aa333c",
+          "717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b"
+        ],
+        "roles": [
+          "baseline",
+          "commit",
+          "commit",
+          "commit",
+          "commit",
+          "commit",
+          "commit"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_10.blkx",
+        "pathHash": "z_10_ab203cdeff",
+        "count": 4,
+        "shas": [
+          "e2ec42c83b53d244dc2e452c8603740e827daba8",
+          "0e0d2084aea1ced12ed8cb699ace51094c9d2d54",
+          "3e0afb72289707ae08c1b42bbb5853dc46aa333c",
+          "717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b"
+        ],
+        "roles": [
+          "baseline",
+          "commit",
+          "commit",
+          "commit"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/q_5l.blkx",
+        "pathHash": "q_5l_9f99f57634",
+        "count": 4,
+        "shas": [
+          "f50bf6c3e95c7db15a414455e45a408c28c6f4fd",
+          "c1fea60f46158f6ae090f3fa590ace921db7c4d2",
+          "4212c9ad81713d9a3b7be300fc9476fb724a53e5",
+          "cc7b3fc2e61db2f69e3ed6c1da77fbe932e1859e"
+        ],
+        "roles": [
+          "baseline",
+          "commit",
+          "commit",
+          "commit"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+        "pathHash": "f_5e_aidc_b87a855de1",
+        "count": 3,
+        "shas": [
+          "b5a7c2c4bdc95eeb91781ecf74f31b2cc9857bac",
+          "298616fa474c447283fac37c5951c343b7f913e6",
+          "a04c98603f8e1ecb9f9a4efb494b0f628e88ba9e"
+        ],
+        "roles": [
+          "baseline",
+          "commit",
+          "commit"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/oh_58d.blkx",
+        "pathHash": "oh_58d_eb6d9bd37e",
+        "count": 3,
+        "shas": [
+          "96dfb0290576a9cd987ffbf4bfc2ba046d8a44f3",
+          "64b715847b28a7d7535e1515ceac52524f306d24",
+          "bc9045781351be3646559214f5192221e80db0be"
+        ],
+        "roles": [
+          "baseline",
+          "commit",
+          "commit"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_9wa.blkx",
+        "pathHash": "z_9wa_b67b7dd946",
+        "count": 2,
+        "shas": [
+          "a0cf5abc21f403e5e0c2f0fe2952270a50fdd2bf",
+          "717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b"
+        ],
+        "roles": [
+          "baseline",
+          "commit"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/jh_7a.blkx",
+        "pathHash": "jh_7a_bac26575c3",
+        "count": 1,
+        "shas": [
+          "6c7abd2d148e829150e52121a6edceb406c6b988"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_16a_block_20_mlu.blkx",
+        "pathHash": "f_16a_block_20_mlu_c517ccdaab",
+        "count": 1,
+        "shas": [
+          "4f6de6c2ef11a0aec61b0181a06becff5ab97aa1"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_19e.blkx",
+        "pathHash": "z_19e_93d2a21ad4",
+        "count": 1,
+        "shas": [
+          "50796f2378e93eefb8e90d904a9af4d119f8536a"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_11.blkx",
+        "pathHash": "j_11_e0a14f66a2",
+        "count": 1,
+        "shas": [
+          "25ba8b85db22a4a4509e5ca3b741f52f173d54c7"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_11a.blkx",
+        "pathHash": "j_11a_0ca2c80db5",
+        "count": 1,
+        "shas": [
+          "246d8663535020979b09f8259ebf0d1db76df73a"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_8f.blkx",
+        "pathHash": "j_8f_40731f36b1",
+        "count": 1,
+        "shas": [
+          "32e68735f893288790d3d172b46585dc87830f47"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_9w.blkx",
+        "pathHash": "z_9w_081c30182c",
+        "count": 1,
+        "shas": [
+          "767206d120b10e6b6bd70398b0b2abeaeeec88f9"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/jf_17.blkx",
+        "pathHash": "jf_17_95d8e52301",
+        "count": 1,
+        "shas": [
+          "146a7bbf624c025800cdf15f77333fe28c2464f1"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_7d.blkx",
+        "pathHash": "j_7d_847dcf3a17",
+        "count": 1,
+        "shas": [
+          "1073186380bb2cae167605f4e70d66529359f896"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_10a.blkx",
+        "pathHash": "j_10a_f6d58f5362",
+        "count": 1,
+        "shas": [
+          "146a7bbf624c025800cdf15f77333fe28c2464f1"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_11b.blkx",
+        "pathHash": "j_11b_d345078c56",
+        "count": 1,
+        "shas": [
+          "672c183a75f46b482e80e8076b3e0b0e4c780991"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/ah_1w.blkx",
+        "pathHash": "ah_1w_79da5251c4",
+        "count": 1,
+        "shas": [
+          "55cedfc96eb727532cb83c854ed9df5cb6d7d41c"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_10c.blkx",
+        "pathHash": "j_10c_426370d3af",
+        "count": 1,
+        "shas": [
+          "ccdf938ccd771cc853f74d6085b67c4b2c4f2c46"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/mirage_2000_5ei.blkx",
+        "pathHash": "mirage_2000_5ei_3ffa13c384",
+        "count": 1,
+        "shas": [
+          "bf318fbdc54ba30799051b33427006e471b8c050"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_15t.blkx",
+        "pathHash": "j_15t_ef763f2dd6",
+        "count": 1,
+        "shas": [
+          "5658dd57408e62b290bb36612baf9b616f51fdfc"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/su_30mkk.blkx",
+        "pathHash": "su_30mkk_89b5fa1ad8",
+        "count": 1,
+        "shas": [
+          "48937cc421507db9d026add107e4f10a6b2b29b4"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_10me.blkx",
+        "pathHash": "z_10me_8d5cef32b8",
+        "count": 1,
+        "shas": [
+          "74e168da90a5395dc6e4d87eb695261affd4c333"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/jh_7.blkx",
+        "pathHash": "jh_7_47ba727606",
+        "count": 1,
+        "shas": [
+          "a51592ba5e4e58c2236e91c25bc85c99a870f3d2"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_100f.blkx",
+        "pathHash": "f_100f_f10d2c508d",
+        "count": 1,
+        "shas": [
+          "79268c52ad0000b648505fe74e504f65ae1a6267"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/ah_64e.blkx",
+        "pathHash": "ah_64e_d461e617fb",
+        "count": 1,
+        "shas": [
+          "768de0c993b959273d0b108831f04305d5144956"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_16.blkx",
+        "pathHash": "j_16_8abb356de2",
+        "count": 1,
+        "shas": [
+          "fe43b1bea2e9432c6ca62e6917d4ae67478db5fa"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_10a.blkx",
+        "pathHash": "z_10a_bb15cc9e25",
+        "count": 1,
+        "shas": [
+          "74e168da90a5395dc6e4d87eb695261affd4c333"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_16a_block_72v_china.blkx",
+        "pathHash": "f_16a_block_72v_china_59ec6c8d79",
+        "count": 1,
+        "shas": [
+          "a3ee0504e5046792ca2b716b40abaa5b797493d6"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/quing_6.blkx",
+        "pathHash": "quing_6_8101bb22e3",
+        "count": 1,
+        "shas": [
+          "768de0c993b959273d0b108831f04305d5144956"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/jh_7a2.blkx",
+        "pathHash": "jh_7a2_26ca265dfd",
+        "count": 1,
+        "shas": [
+          "a3ee0504e5046792ca2b716b40abaa5b797493d6"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_47n_25_re_china.blkx",
+        "pathHash": "f_47n_25_re_china_a884ba2e99",
+        "count": 1,
+        "shas": [
+          "0318335e4da73130bd924f139c22ffa22bbe0577"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/p-51c-11-nt_china.blkx",
+        "pathHash": "p-51c-11-nt_china_f9ebafea61",
+        "count": 1,
+        "shas": [
+          "62e54f721579ae12ba6535846a543227eaa51d9c"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/h_75m_china.blkx",
+        "pathHash": "h_75m_china_41fd08e1e3",
+        "count": 1,
+        "shas": [
+          "ccdf938ccd771cc853f74d6085b67c4b2c4f2c46"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/q_5d.blkx",
+        "pathHash": "q_5d_61755a6499",
+        "count": 1,
+        "shas": [
+          "2423f3099e2a5ec3f31efdce87b9f4380ea761ec"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+        "pathHash": "f_6c_pakistan_9804983eb2",
+        "count": 1,
+        "shas": [
+          "1110a623c432d1f346c2893aa4b2c13862813419"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/mi_35m_pakistan.blkx",
+        "pathHash": "mi_35m_pakistan_db9eb99752",
+        "count": 1,
+        "shas": [
+          "b768cc5b37b60c83e01eb97c38440de4d088411d"
+        ],
+        "roles": [
+          "baseline"
+        ]
+      }
+    ]
+  },
+  "failures": {
+    "commitFetch": [],
+    "blobFetch": [],
+    "jsonParse": [],
+    "changesStage": [],
+    "note": "Populated from stage state files; empty means every request that was attempted returned a usable response."
+  },
+  "unresolved": {
+    "lowConfidenceChannelSnapshots": [
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+        "basename": "f_5e_aidc.blkx",
+        "sha": "b5a7c2c4bdc95eeb91781ecf74f31b2cc9857bac",
+        "version": "2.15.1.141",
+        "channel": "dev",
+        "date": "2022-06-03T10:40:53Z",
+        "presence": "absent",
+        "reason": "odd minor with no official release date in version-index-full.json (major outside index scope)"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+        "basename": "f_5e_aidc.blkx",
+        "sha": "298616fa474c447283fac37c5951c343b7f913e6",
+        "version": "2.15.1.142",
+        "channel": "dev",
+        "date": "2022-06-06T11:07:38Z",
+        "presence": "absent",
+        "reason": "odd minor with no official release date in version-index-full.json (major outside index scope)"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+        "basename": "f_5e_aidc.blkx",
+        "sha": "a04c98603f8e1ecb9f9a4efb494b0f628e88ba9e",
+        "version": "2.15.1.143",
+        "channel": "dev",
+        "date": "2022-06-06T17:45:29Z",
+        "presence": "absent",
+        "reason": "odd minor with no official release date in version-index-full.json (major outside index scope)"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_19e.blkx",
+        "basename": "z_19e.blkx",
+        "sha": "50796f2378e93eefb8e90d904a9af4d119f8536a",
+        "version": "2.15.1.151",
+        "channel": "dev",
+        "date": "2022-06-14T12:20:57Z",
+        "presence": "absent",
+        "reason": "odd minor with no official release date in version-index-full.json (major outside index scope)"
+      }
+    ],
+    "versionsNotInIndex": [
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+        "basename": "f_5e_aidc.blkx",
+        "sha": "b5a7c2c4bdc95eeb91781ecf74f31b2cc9857bac",
+        "version": "2.15.1.141",
+        "date": "2022-06-03T10:40:53Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+        "basename": "f_5e_aidc.blkx",
+        "sha": "4671a87b37a2127a35eb47a35d1a4393cf4cbc6a",
+        "version": "2.16.0.29",
+        "date": "2022-06-03T16:21:46Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+        "basename": "f_5e_aidc.blkx",
+        "sha": "298616fa474c447283fac37c5951c343b7f913e6",
+        "version": "2.15.1.142",
+        "date": "2022-06-06T11:07:38Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+        "basename": "f_5e_aidc.blkx",
+        "sha": "ab65b951106c8f286b6760a6ad5cf4db3eb8e3af",
+        "version": "2.16.0.32",
+        "date": "2022-06-06T14:50:07Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+        "basename": "f_5e_aidc.blkx",
+        "sha": "a04c98603f8e1ecb9f9a4efb494b0f628e88ba9e",
+        "version": "2.15.1.143",
+        "date": "2022-06-06T17:45:29Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_5e_aidc.blkx",
+        "basename": "f_5e_aidc.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_16a_block_20_mlu.blkx",
+        "basename": "f_16a_block_20_mlu.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_19e.blkx",
+        "basename": "z_19e.blkx",
+        "sha": "50796f2378e93eefb8e90d904a9af4d119f8536a",
+        "version": "2.15.1.151",
+        "date": "2022-06-14T12:20:57Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_19e.blkx",
+        "basename": "z_19e.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_10.blkx",
+        "basename": "z_10.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_19.blkx",
+        "basename": "z_19.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_9wa.blkx",
+        "basename": "z_9wa.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/q_5l.blkx",
+        "basename": "q_5l.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_9w.blkx",
+        "basename": "z_9w.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_7d.blkx",
+        "basename": "j_7d.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/sa_342l_china.blkx",
+        "basename": "sa_342l_china.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/z_11wa.blkx",
+        "basename": "z_11wa.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/d_510.blkx",
+        "basename": "d_510.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/mi_35m.blkx",
+        "basename": "mi_35m.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f-84g.blkx",
+        "basename": "f-84g.blkx",
+        "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+        "version": "2.25.1.57",
+        "date": "2023-04-18T12:21:05Z",
+        "basis": "message-parse-not-in-index"
+      }
+    ],
+    "baselineBeforeWindow": [
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/d_510.blkx",
+        "pathHash": "d_510_95ce7f8382",
+        "sha": "3106753b580bbcaf6534c22971b18f1a3aa476af"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/mi_35m.blkx",
+        "pathHash": "mi_35m_fb0370d51d",
+        "sha": "3106753b580bbcaf6534c22971b18f1a3aa476af"
+      },
+      {
+        "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f-84g.blkx",
+        "pathHash": "f-84g_abee4c123f",
+        "sha": "3106753b580bbcaf6534c22971b18f1a3aa476af"
+      }
+    ],
+    "baselineNote": "Paths whose pre-window baseline blob (parent of the oldest in-window commit) exists. Their first comparison starts from a commit before 2022-01-01 and is flagged baseline-before-window."
+  },
+  "artifacts": {
+    "summary": "data/history/shared/flightmodels/summary.json",
+    "report": "data/history/shared/flightmodels/REPORT.md",
+    "changesDir": "data/history/shared/flightmodels/changes/<pathHash>.json",
+    "commitsDir": "data/history/shared/flightmodels/commits/<pathHash>.json",
+    "cacheDir": "data/history/shared/flightmodels/cache/<pathHash>/<sha>.json.gz",
+    "scripts": "data/history/shared/flightmodels/_scripts/",
+    "state": "data/history/shared/flightmodels/_state/",
+    "bytes": {
+      "commitsBytes": 251024,
+      "cacheBytesGzip": 3944960,
+      "changesBytes": 29288649,
+      "totalBytes": 33875682,
+      "cacheBlobFiles": 506
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "vehicleId": "2.61-q-5d",
+  "unitId": "q_5d",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+  "generatedAt": "2026-12-11T06:51:37.423Z",
+  "commitsTotal": 6,
+  "commitsProcessed": 6,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 20,
+  "sameChannelChanges": 16,
+  "crossChannelChanges": 4,
+  "changesByCategory": {
+    "unclassified": 9,
+    "weapons": 11
+  },
+  "changesByChangeType": {
+    "removed": 3,
+    "added": 5,
+    "modified": 12
+  },
+  "changesByChannel": {
+    "dev": 16,
+    "live": 4
+  },
+  "changesByVersion": {
+    "2.60.0.23": 3,
+    "2.60.0.31": 5,
+    "2.60.0.33": 6,
+    "2.60.0.34": 2,
+    "2.61.0.9": 4
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 0,
+  "unclassifiedChanges": 9,
+  "channels": [
+    {
+      "cycle": "dev:2.60",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 5,
+      "changes": 16
+    },
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 1,
+      "changes": 4
+    }
+  ],
+  "firstCommit": "786352eff7590fea784b902487d7389977072964",
+  "lastCommit": "7897e5c17bfb66ed6582772f4bba3ab1db1de9f3",
+  "firstVersion": "2.60.0.20",
+  "lastVersion": "2.61.0.9",
+  "errors": []
+}

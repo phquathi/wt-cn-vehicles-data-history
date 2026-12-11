@@ -1,0 +1,93 @@
+{
+  "vehicleId": "2.57-f-16v",
+  "unitId": "f_16a_block_72v_china",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/f_16a_block_72v_china.blkx",
+  "generatedAt": "2026-12-11T06:51:36.928Z",
+  "commitsTotal": 17,
+  "commitsProcessed": 17,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 538,
+  "sameChannelChanges": 63,
+  "crossChannelChanges": 475,
+  "changesByCategory": {
+    "weapons": 470,
+    "sensors-firecontrol": 17,
+    "unclassified": 21,
+    "protection": 30
+  },
+  "changesByChangeType": {
+    "added": 170,
+    "modified": 219,
+    "removed": 149
+  },
+  "changesByChannel": {
+    "dev": 514,
+    "live": 24
+  },
+  "changesByVersion": {
+    "2.56.0.31": 2,
+    "2.56.0.34": 2,
+    "2.56.0.35": 11,
+    "2.56.0.36": 2,
+    "2.56.0.42": 4,
+    "2.56.0.45": 3,
+    "2.56.0.47": 2,
+    "2.57.0.8": 1,
+    "2.57.0.10": 1,
+    "2.58.0.21": 9,
+    "2.60.0.20": 435,
+    "2.60.0.31": 24,
+    "2.60.0.33": 4,
+    "2.61.0.9": 14,
+    "2.61.0.11": 8,
+    "2.62.0.21": 16
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 0,
+  "unclassifiedChanges": 21,
+  "channels": [
+    {
+      "cycle": "dev:2.56",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 8,
+      "changes": 26
+    },
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 4,
+      "changes": 24
+    },
+    {
+      "cycle": "dev:2.58",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 9
+    },
+    {
+      "cycle": "dev:2.60",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 3,
+      "changes": 463
+    },
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 16
+    }
+  ],
+  "firstCommit": "883950d218ed41c3e5747edf57fc8eefde36335e",
+  "lastCommit": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+  "firstVersion": "2.56.0.28",
+  "lastVersion": "2.62.0.21",
+  "errors": []
+}

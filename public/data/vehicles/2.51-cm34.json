@@ -1,0 +1,1324 @@
+{
+  "id": "2.51-cm34",
+  "name": "CM34",
+  "version": "2.51",
+  "updateName": "Spearhead",
+  "date": "2025-11-11",
+  "category": "ground",
+  "role": "步兵战车",
+  "rank": 6,
+  "acquisition": "研发",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_51"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.51-cm34-142100bc.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "CM34 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/cn_cm_34"
+  },
+  "wiki": {
+    "unitId": "cn_cm_34",
+    "url": "https://wiki.warthunder.com/unit/cn_cm_34",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "CM34",
+    "nation": "Ground Vehicles",
+    "rank": "VI",
+    "br": {
+      "AB": "9.3",
+      "RB": "9.3",
+      "SB": "9.3"
+    },
+    "role": "Light tank",
+    "research": "220,000",
+    "purchase": "620,000",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "survivability-and-armour",
+      "title": "Survivability and armour",
+      "rows": [
+        {
+          "group": "Armour front / side / back",
+          "label": "Hull",
+          "value": "10 / 10 / 10 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "10 / 10 / 10 mm"
+        },
+        {
+          "group": "Armour front / side / back",
+          "label": "Turret",
+          "value": "10 / 10 / 10 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "10 / 10 / 10 mm"
+        },
+        {
+          "group": "",
+          "label": "Visibility",
+          "value": "150 %",
+          "unit": "",
+          "currency": "",
+          "raw": "150 %"
+        },
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "3 persons",
+          "unit": "",
+          "currency": "",
+          "raw": "3 persons"
+        }
+      ],
+      "features": [
+        "LWS",
+        "Smoke grenades",
+        "Dual control"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "mobility",
+      "title": "Mobility",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "Forward",
+          "value": "RB 100 · AB 111 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "100111 km/h"
+        },
+        {
+          "group": "Max speed",
+          "label": "Backward",
+          "value": "RB 40 · AB 44 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "4044 km/h"
+        },
+        {
+          "group": "",
+          "label": "Power-to-weight ratio",
+          "value": "RB 18 / 15.9 · AB 34.4 / 27.9 hp/t",
+          "unit": "hp/t",
+          "currency": "",
+          "raw": "1815.934.427.9 hp/t"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Engine power",
+          "value": "RB 450 / 398 · AB 859 / 697 hp",
+          "unit": "hp",
+          "currency": "",
+          "raw": "450398859697 hp"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Weight",
+          "value": "25 t",
+          "unit": "",
+          "currency": "",
+          "raw": "25 t"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "optics",
+      "title": "Optics",
+      "rows": [],
+      "features": [
+        "Laser rangefinder",
+        "Optical Detection",
+        "Scout UAV"
+      ],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Gunner",
+              "Commander",
+              "Driver"
+            ]
+          ]
+        },
+        {
+          "label": "Optics zoom",
+          "rows": [
+            [
+              "4.0x–12.0x",
+              "4.0x–14.0x",
+              "—"
+            ]
+          ]
+        },
+        {
+          "label": "Optical device",
+          "rows": [
+            [
+              "Thermal imager",
+              "Night vision device",
+              "Night vision device"
+            ]
+          ]
+        }
+      ],
+      "weapons": [],
+      "changeIds": [
+        "c-2-59-2"
+      ]
+    },
+    {
+      "id": "armaments",
+      "title": "Armaments",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "30 mm Bushmaster 2 Mk.44 cannon",
+          "features": [
+            "Two-plane stabilizer"
+          ],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "420 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "420 rounds"
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "70 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "70 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "200 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "200 shots/min"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-10 / 60°",
+              "unit": "",
+              "currency": "",
+              "raw": "-10 / 60°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 39 / 55.7 / 33.1 / 47.3 · AB 73.4 / 104.8 / 53 / 75.8 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "3933.173.453 → 55.747.3104.875.8 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 14 / 20 / 11.2 / 16 · AB 49 / 70 / 31.4 / 44.8 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "1411.24931.4 → 20167044.8 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "APDS",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "87",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "86",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "81",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "75",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "70",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "65",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "MK258",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "APFSDS",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "114",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "113",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "108",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "103",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "97",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "91",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "MK266",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEI-T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "9",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        },
+        {
+          "title": "7.62 mm T74V machine gun (coaxial)",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "4,500 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "4,500 rounds"
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "250 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "250 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "700 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "700 shots/min"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP/AP/T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "13",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "7",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "2",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "0",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        },
+        {
+          "title": "7.62 mm T74 machine gun",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "2,250 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "2,250 rounds"
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "250 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "250 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "700 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "700 shots/min"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-8 / 20°",
+              "unit": "",
+              "currency": "",
+              "raw": "-8 / 20°"
+            },
+            {
+              "group": "",
+              "label": "Horizontal guidance",
+              "value": "-160 / 61°",
+              "unit": "",
+              "currency": "",
+              "raw": "-160 / 61°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 63 / 90 / 53.6 / 76.5 · AB 118.6 / 169.4 / 85.7 / 122.4 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "6353.6118.685.7 → 9076.5169.4122.4 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 63 / 90 / 50.4 / 72 · AB 220.5 / 315 / 141.1 / 201.6 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "6350.4220.5141.1 → 9072315201.6 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP/AP/T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "13",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "7",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "2",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "0",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "3,358 → 5,682 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "3,358 → 5,682"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "3,214 → 5,438 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "3,214 → 5,438"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "4,117 → 6,966 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "4,117 → 6,966"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "175,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "175,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "620,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "620,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "2,100 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,100"
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "1,010,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "1,010,000"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "140 / 170 / 220 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "140 / 170 / 220 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "226 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "226 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "186,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "186,000"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "304,300 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "304,300"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "2,700 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,700"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-59-2",
+      "version": "2.59",
+      "updateName": "Sky Odyssey",
+      "date": "2026-09-16",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1894",
+      "text": "CM34 — an erroneously present thermal imager has been removed from the Scout UAV.",
+      "textZh": "CM34 — 移除了侦察无人机上错误存在的热成像仪。",
+      "tags": [
+        "optics"
+      ]
+    }
+  ],
+  "otherChangeIds": [],
+  "generatedAt": "2026-12-11T05:22:18.797Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.229Z",
+    "official": {
+      "timelineDate": "2025-11-11",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2025-11-11",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2025-11-11",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "cn_cm_34",
+        "versionCount": 3,
+        "firstVersion": "2.51.0.64",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.29",
+        "2.31",
+        "2.33",
+        "2.35",
+        "2.37",
+        "2.39",
+        "2.41",
+        "2.43",
+        "2.45",
+        "2.47",
+        "2.49",
+        "2.53",
+        "2.55",
+        "2.57"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_cm_34",
+        "gameVersion": "2.51.0.64",
+        "major": "2.51",
+        "officialUpdateDate": "2025-11-11",
+        "officialUpdateName": "Spearhead",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 9.3,
+          "realistic_br": 9.3,
+          "realistic_ground_br": 9.3,
+          "simulator_br": 9.3,
+          "simulator_ground_br": 9.3,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 25000,
+          "hull_armor.0": 10,
+          "hull_armor.1": 10,
+          "hull_armor.2": 10,
+          "turret_armor.0": 10,
+          "turret_armor.1": 10,
+          "turret_armor.2": 10,
+          "engine.horse_power_ab": 859,
+          "engine.horse_power_rb_sb": 450,
+          "engine.max_speed_ab": 109,
+          "engine.max_reverse_speed_ab": -44,
+          "engine.max_speed_rb_sb": 99,
+          "engine.max_reverse_speed_rb_sb": -40,
+          "main_gun_ammo_capacity": 420,
+          "gun_depression": -10,
+          "gun_elevation": 60,
+          "turret_traverse_speed": 55.7,
+          "gun_elevation_speed": 20,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 175000,
+          "train2_cost": 620000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1010000,
+          "value": 620000,
+          "req_exp": 220000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.35,
+          "sl_mul_realistic": 1.68,
+          "sl_mul_simulator": 2.17,
+          "exp_mul": 2.26,
+          "repair_cost_arcade": 3358,
+          "repair_cost_realistic": 3214,
+          "repair_cost_simulator": 4117,
+          "repair_cost_full_upgraded_arcade": 5681,
+          "repair_cost_full_upgraded_realistic": 5439,
+          "repair_cost_full_upgraded_simulator": 6966,
+          "modifications.length": 21,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_cm_34",
+        "gameVersion": "2.59.0.94",
+        "major": "2.59",
+        "officialUpdateDate": "2026-09-16",
+        "officialUpdateName": "Sky Odyssey",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 9.3,
+          "realistic_br": 9.3,
+          "realistic_ground_br": 9.3,
+          "simulator_br": 9.3,
+          "simulator_ground_br": 9.3,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 25000,
+          "hull_armor.0": 10,
+          "hull_armor.1": 10,
+          "hull_armor.2": 10,
+          "turret_armor.0": 10,
+          "turret_armor.1": 10,
+          "turret_armor.2": 10,
+          "engine.horse_power_ab": 859,
+          "engine.horse_power_rb_sb": 450,
+          "engine.max_speed_ab": 109,
+          "engine.max_reverse_speed_ab": -44,
+          "engine.max_speed_rb_sb": 99,
+          "engine.max_reverse_speed_rb_sb": -40,
+          "main_gun_ammo_capacity": 420,
+          "gun_depression": -10,
+          "gun_elevation": 60,
+          "turret_traverse_speed": 55.7,
+          "gun_elevation_speed": 20,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 175000,
+          "train2_cost": 620000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1010000,
+          "value": 620000,
+          "req_exp": 220000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.35,
+          "sl_mul_realistic": 1.68,
+          "sl_mul_simulator": 2.17,
+          "exp_mul": 2.26,
+          "repair_cost_arcade": 3358,
+          "repair_cost_realistic": 3214,
+          "repair_cost_simulator": 4117,
+          "repair_cost_full_upgraded_arcade": 5681,
+          "repair_cost_full_upgraded_realistic": 5439,
+          "repair_cost_full_upgraded_simulator": 6966,
+          "modifications.length": 21,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_cm_34",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 9.3,
+          "realistic_br": 9.3,
+          "realistic_ground_br": 9.3,
+          "simulator_br": 9.3,
+          "simulator_ground_br": 9.3,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 25000,
+          "hull_armor.0": 10,
+          "hull_armor.1": 10,
+          "hull_armor.2": 10,
+          "turret_armor.0": 10,
+          "turret_armor.1": 10,
+          "turret_armor.2": 10,
+          "engine.horse_power_ab": 859,
+          "engine.horse_power_rb_sb": 450,
+          "engine.max_speed_ab": 109,
+          "engine.max_reverse_speed_ab": -44,
+          "engine.max_speed_rb_sb": 99,
+          "engine.max_reverse_speed_rb_sb": -40,
+          "main_gun_ammo_capacity": 420,
+          "gun_depression": -10,
+          "gun_elevation": 60,
+          "turret_traverse_speed": 55.7,
+          "gun_elevation_speed": 20,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 175000,
+          "train2_cost": 620000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1010000,
+          "value": 620000,
+          "req_exp": 220000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.35,
+          "sl_mul_realistic": 1.68,
+          "sl_mul_simulator": 2.17,
+          "exp_mul": 2.26,
+          "repair_cost_arcade": 3358,
+          "repair_cost_realistic": 3214,
+          "repair_cost_simulator": 4117,
+          "repair_cost_full_upgraded_arcade": 5681,
+          "repair_cost_full_upgraded_realistic": 5439,
+          "repair_cost_full_upgraded_simulator": 6966,
+          "modifications.length": 21,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      }
+    ],
+    "changes": [],
+    "summary": {
+      "buff": 0,
+      "nerf": 0,
+      "neutral": 0,
+      "unknown": 0
+    }
+  }
+}

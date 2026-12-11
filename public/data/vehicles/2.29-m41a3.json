@@ -1,0 +1,2119 @@
+{
+  "id": "2.29-m41a3",
+  "name": "M41A3",
+  "version": "2.29",
+  "updateName": "Sons of Attila",
+  "date": "2023-09-19",
+  "category": "ground",
+  "role": "轻型坦克",
+  "rank": 3,
+  "acquisition": "金币",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_29"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.29-m41a3-8ebd148a.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "M41A3 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/cn_m41_a3_walker_bulldog"
+  },
+  "wiki": {
+    "unitId": "cn_m41_a3_walker_bulldog",
+    "url": "https://wiki.warthunder.com/unit/cn_m41_a3_walker_bulldog",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "␗M41A3",
+    "nation": "Ground Vehicles",
+    "rank": "III",
+    "br": {
+      "AB": "5.7",
+      "RB": "5.7",
+      "SB": "5.7"
+    },
+    "role": "Light tank",
+    "research": "",
+    "purchase": "2,980",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "survivability-and-armour",
+      "title": "Survivability and armour",
+      "rows": [
+        {
+          "group": "Armour front / side / back",
+          "label": "Hull",
+          "value": "31 / 25 / 19 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "31 / 25 / 19 mm"
+        },
+        {
+          "group": "Armour front / side / back",
+          "label": "Turret",
+          "value": "25 / 25 / 25 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "25 / 25 / 25 mm"
+        },
+        {
+          "group": "",
+          "label": "Visibility",
+          "value": "88 %",
+          "unit": "",
+          "currency": "",
+          "raw": "88 %"
+        },
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "4 persons",
+          "unit": "",
+          "currency": "",
+          "raw": "4 persons"
+        }
+      ],
+      "features": [
+        "Dual control"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "mobility",
+      "title": "Mobility",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "Forward",
+          "value": "RB 72 · AB 80 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "7280 km/h"
+        },
+        {
+          "group": "Max speed",
+          "label": "Backward",
+          "value": "RB 19 · AB 21 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "1921 km/h"
+        },
+        {
+          "group": "",
+          "label": "Power-to-weight ratio",
+          "value": "RB 21.6 / 19.1 · AB 41.3 / 33.5 hp/t",
+          "unit": "hp/t",
+          "currency": "",
+          "raw": "21.619.141.333.5 hp/t"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Engine power",
+          "value": "RB 500 / 442 · AB 954 / 775 hp",
+          "unit": "hp",
+          "currency": "",
+          "raw": "500442954775 hp"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Weight",
+          "value": "23.1 t",
+          "unit": "",
+          "currency": "",
+          "raw": "23.1 t"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [],
+      "changeIds": [
+        "c-2-41-2"
+      ]
+    },
+    {
+      "id": "optics",
+      "title": "Optics",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Gunner",
+              "Commander",
+              "Driver"
+            ]
+          ]
+        },
+        {
+          "label": "Optics zoom",
+          "rows": [
+            [
+              "7.2x–8.0x",
+              "7.2x–8.0x",
+              "—"
+            ]
+          ]
+        },
+        {
+          "label": "Optical device",
+          "rows": [
+            [
+              "—",
+              "—",
+              "Night vision device"
+            ]
+          ]
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": "armaments",
+      "title": "Armaments",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "76 mm M32 cannon",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "65 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "65 rounds"
+            },
+            {
+              "group": "Ammunition",
+              "label": "First-order",
+              "value": "11 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "11 rounds"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-10 / 20°",
+              "unit": "",
+              "currency": "",
+              "raw": "-10 / 20°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 16.8 / 24 / 14.3 / 20.4 · AB 31.6 / 45.2 / 22.8 / 32.6 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "16.814.331.622.8 → 2420.445.232.6 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 2.8 / 4 / 2.2 / 3.2 · AB 9.8 / 14 / 6.3 / 9 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "2.82.29.86.3 → 43.2149 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Ammunition",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Type",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "M339 shot",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "APBC",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "177",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "173",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "159",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "143",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "129",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "116",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "M352 shell",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HE",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "15",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "15",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "14",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "M361",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "Smoke",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        },
+        {
+          "title": "12.7 mm M2HB machine gun",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "2,200 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "2,200 rounds"
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "100 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "100 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "575 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "575 shots/min"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-10 / 70°",
+              "unit": "",
+              "currency": "",
+              "raw": "-10 / 70°"
+            },
+            {
+              "group": "",
+              "label": "Horizontal guidance",
+              "value": "-60 / 60°",
+              "unit": "",
+              "currency": "",
+              "raw": "-60 / 60°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 63 / 90 / 53.6 / 76.5 · AB 118.6 / 169.4 / 85.7 / 122.4 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "6353.6118.685.7 → 9076.5169.4122.4 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 63 / 90 / 50.4 / 72 · AB 220.5 / 315 / 141.1 / 201.6 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "6350.4220.5141.1 → 9072315201.6 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "API-T/I/AP/API-T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "31",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "29",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "21",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "14",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "9",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        },
+        {
+          "title": "7.62 mm M1919A4E1 machine gun (coaxial)",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "5,000 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "5,000 rounds"
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "250 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "250 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "500 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "500 shots/min"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP/T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "13",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "7",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "2",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "0",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost",
+          "label": "AB",
+          "value": "1,173 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "1,173"
+        },
+        {
+          "group": "Repair cost",
+          "label": "RB",
+          "value": "1,361 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "1,361"
+        },
+        {
+          "group": "Repair cost",
+          "label": "SB",
+          "value": "1,721 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "1,721"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "10,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "10,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "250,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "250,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "630 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "630"
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "870,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "870,000"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "2 x (90 / 130 / 175) % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "2 x (90 / 130 / 175) %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "2 x 160 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "2 x 160 %"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-41-2",
+      "version": "2.41",
+      "updateName": "Firebirds",
+      "date": "2024-11-19",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1679",
+      "text": "M41A1, leKPz M41, M41A1 (Japan), M41A3 (China), M41D — a bug that caused sparks under the tracks even though they are rubber pads has been fixed.",
+      "textZh": "M41A1, leKPz M41, M41A1 (Japan), M41A3 (China), M41D — 已修复一个导致履带下方产生火花的漏洞，尽管履带下方有橡胶垫。",
+      "tags": [
+        "mobility"
+      ]
+    },
+    {
+      "id": "c-2-57-6",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "Effects of fabric/tarpaulin and net fluttering from the wind and shots have been added to the following vehicles: IS-1 ('45), Sd.Kfz.234/2 Biene, Pz.Sfl.Ic, Tiger Ost, Tiger West, Ostwind Ost, Leopard 2A4M CAN, Leopard 2A4 (PzBtl 123), Sherman (Hell), Hellcat (Hell), M1 KVT, Firefly (Overlord), Avenger (Overlord), Crusader AA (Overlord), Challenger 2 TES, Challenger 2 OES, Type 16 (FPS), Type 90(B) Fuji, M41A3, PzH2000HU, Ariete Certezza, Vextra 105, Leopard 2 (OTCo), Bkan 1C, Christian II, Merkava Mk.1B, Merkava Mk.2D, Merkava Mk.2B, Ra'am Segol, Merkava Mk.3B.",
+      "textZh": "以下载具已添加了织物/帆布和网在风中和炮击中飘动的效果：IS-1（'45）、Sd.Kfz.234/2 Biene、Pz.Sfl.Ic、虎式（东线）、虎式（西线）、东风（东线）、豹2A4M CAN、豹2A4（第123坦克营）、谢尔曼（地狱）、地狱猫（地狱）、M1 KVT、萤火虫（霸主）、复仇者（霸主）、十字军防空型（霸主）、挑战者2 TES、挑战者2 OES、16式（FPS）、90式（B）富士、M41A3、 PzH2000HU、Ariete Certezza、Vextra 105、豹2（OTCo）、Bkan 1C、克里斯蒂安二世、梅卡瓦Mk.1B、梅卡瓦Mk.2D、梅卡瓦Mk.2B、拉姆·塞戈尔、梅卡瓦Mk.3B。",
+      "tags": [
+        "other"
+      ]
+    }
+  ],
+  "otherChangeIds": [
+    "c-2-57-6"
+  ],
+  "generatedAt": "2026-12-11T05:22:18.138Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.176Z",
+    "official": {
+      "timelineDate": "2023-09-19",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2023-09-19",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2023-09-19",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "versionCount": 5,
+        "firstVersion": "2.31.1.65",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.29",
+        "2.35",
+        "2.37",
+        "2.39",
+        "2.41",
+        "2.43",
+        "2.47",
+        "2.49",
+        "2.51",
+        "2.55",
+        "2.57",
+        "2.59"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "gameVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 5,
+          "realistic_br": 5,
+          "realistic_ground_br": 5,
+          "simulator_br": 5,
+          "simulator_ground_br": 5,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 23100,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 954,
+          "engine.horse_power_rb_sb": 500,
+          "engine.max_speed_ab": 79,
+          "engine.max_reverse_speed_ab": -21,
+          "engine.max_speed_rb_sb": 72,
+          "engine.max_reverse_speed_rb_sb": -19,
+          "main_gun_ammo_capacity": 65,
+          "gun_depression": -10,
+          "gun_elevation": 20,
+          "turret_traverse_speed": 24,
+          "gun_elevation_speed": 4,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 10000,
+          "train2_cost": 250000,
+          "train3_cost_gold": 630,
+          "train3_cost_exp": 870000,
+          "value": 0,
+          "req_exp": 46000,
+          "ge_cost": 2980,
+          "sl_mul_arcade": 1.81,
+          "sl_mul_realistic": 2.59,
+          "sl_mul_simulator": 3.51,
+          "exp_mul": 1.6,
+          "repair_cost_arcade": 1173,
+          "repair_cost_realistic": 1361,
+          "repair_cost_simulator": 1721,
+          "repair_cost_full_upgraded_arcade": 1173,
+          "repair_cost_full_upgraded_realistic": 1361,
+          "repair_cost_full_upgraded_simulator": 1721,
+          "modifications.length": 16,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "gameVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 5.3,
+          "realistic_br": 5.3,
+          "realistic_ground_br": 5.3,
+          "simulator_br": 5.3,
+          "simulator_ground_br": 5.3,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 23100,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 954,
+          "engine.horse_power_rb_sb": 500,
+          "engine.max_speed_ab": 79,
+          "engine.max_reverse_speed_ab": -21,
+          "engine.max_speed_rb_sb": 72,
+          "engine.max_reverse_speed_rb_sb": -19,
+          "main_gun_ammo_capacity": 65,
+          "gun_depression": -10,
+          "gun_elevation": 20,
+          "turret_traverse_speed": 24,
+          "gun_elevation_speed": 4,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 10000,
+          "train2_cost": 250000,
+          "train3_cost_gold": 630,
+          "train3_cost_exp": 870000,
+          "value": 0,
+          "req_exp": 46000,
+          "ge_cost": 2980,
+          "sl_mul_arcade": 1.92,
+          "sl_mul_realistic": 2.68,
+          "sl_mul_simulator": 3.8,
+          "exp_mul": 1.6,
+          "repair_cost_arcade": 1059,
+          "repair_cost_realistic": 1382,
+          "repair_cost_simulator": 1727,
+          "repair_cost_full_upgraded_arcade": 1059,
+          "repair_cost_full_upgraded_realistic": 1382,
+          "repair_cost_full_upgraded_simulator": 1727,
+          "modifications.length": 16,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "gameVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 5.3,
+          "realistic_br": 5.3,
+          "realistic_ground_br": 5.3,
+          "simulator_br": 5.3,
+          "simulator_ground_br": 5.3,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 23100,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 954,
+          "engine.horse_power_rb_sb": 500,
+          "engine.max_speed_ab": 79,
+          "engine.max_reverse_speed_ab": -21,
+          "engine.max_speed_rb_sb": 72,
+          "engine.max_reverse_speed_rb_sb": -19,
+          "main_gun_ammo_capacity": 65,
+          "gun_depression": -10,
+          "gun_elevation": 20,
+          "turret_traverse_speed": 24,
+          "gun_elevation_speed": 4,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 10000,
+          "train2_cost": 250000,
+          "train3_cost_gold": 630,
+          "train3_cost_exp": 870000,
+          "value": 0,
+          "req_exp": 46000,
+          "ge_cost": 2980,
+          "sl_mul_arcade": 1.81,
+          "sl_mul_realistic": 2.59,
+          "sl_mul_simulator": 3.51,
+          "exp_mul": 1.6,
+          "repair_cost_arcade": 1173,
+          "repair_cost_realistic": 1361,
+          "repair_cost_simulator": 1721,
+          "repair_cost_full_upgraded_arcade": 1173,
+          "repair_cost_full_upgraded_realistic": 1361,
+          "repair_cost_full_upgraded_simulator": 1721,
+          "modifications.length": 16,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "gameVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 5.7,
+          "realistic_br": 5.7,
+          "realistic_ground_br": 5.7,
+          "simulator_br": 5.7,
+          "simulator_ground_br": 5.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 23100,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 954,
+          "engine.horse_power_rb_sb": 500,
+          "engine.max_speed_ab": 79,
+          "engine.max_reverse_speed_ab": -21,
+          "engine.max_speed_rb_sb": 72,
+          "engine.max_reverse_speed_rb_sb": -19,
+          "main_gun_ammo_capacity": 65,
+          "gun_depression": -10,
+          "gun_elevation": 20,
+          "turret_traverse_speed": 24,
+          "gun_elevation_speed": 4,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 10000,
+          "train2_cost": 250000,
+          "train3_cost_gold": 630,
+          "train3_cost_exp": 870000,
+          "value": 0,
+          "req_exp": 46000,
+          "ge_cost": 2980,
+          "sl_mul_arcade": 1.81,
+          "sl_mul_realistic": 2.59,
+          "sl_mul_simulator": 3.51,
+          "exp_mul": 1.6,
+          "repair_cost_arcade": 1173,
+          "repair_cost_realistic": 1361,
+          "repair_cost_simulator": 1721,
+          "repair_cost_full_upgraded_arcade": 1173,
+          "repair_cost_full_upgraded_realistic": 1361,
+          "repair_cost_full_upgraded_simulator": 1721,
+          "modifications.length": 16,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 5.7,
+          "realistic_br": 5.7,
+          "realistic_ground_br": 5.7,
+          "simulator_br": 5.7,
+          "simulator_ground_br": 5.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 23100,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 954,
+          "engine.horse_power_rb_sb": 500,
+          "engine.max_speed_ab": 79,
+          "engine.max_reverse_speed_ab": -21,
+          "engine.max_speed_rb_sb": 72,
+          "engine.max_reverse_speed_rb_sb": -19,
+          "main_gun_ammo_capacity": 65,
+          "gun_depression": -10,
+          "gun_elevation": 20,
+          "turret_traverse_speed": 24,
+          "gun_elevation_speed": 4,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 10000,
+          "train2_cost": 250000,
+          "train3_cost_gold": 630,
+          "train3_cost_exp": 870000,
+          "value": 0,
+          "req_exp": 46000,
+          "ge_cost": 2980,
+          "sl_mul_arcade": 1.81,
+          "sl_mul_realistic": 2.59,
+          "sl_mul_simulator": 3.51,
+          "exp_mul": 1.6,
+          "repair_cost_arcade": 1173,
+          "repair_cost_realistic": 1361,
+          "repair_cost_simulator": 1721,
+          "repair_cost_full_upgraded_arcade": 1173,
+          "repair_cost_full_upgraded_realistic": 1361,
+          "repair_cost_full_upgraded_simulator": 1721,
+          "modifications.length": 16,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-arcade_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "arcade_br",
+        "fieldLabel": "街机战斗评分",
+        "unit": "",
+        "oldValue": 5,
+        "newValue": 5.3,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 5,
+        "newValue": 5.3,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 5,
+        "newValue": 5.3,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-simulator_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_br",
+        "fieldLabel": "全真战斗评分",
+        "unit": "",
+        "oldValue": 5,
+        "newValue": 5.3,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-simulator_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_ground_br",
+        "fieldLabel": "全真陆战评分",
+        "unit": "",
+        "oldValue": 5,
+        "newValue": 5.3,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-sl_mul_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_arcade",
+        "fieldLabel": "街机银狮收益",
+        "unit": "×",
+        "oldValue": 1.81,
+        "newValue": 1.92,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-sl_mul_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_realistic",
+        "fieldLabel": "历史银狮收益",
+        "unit": "×",
+        "oldValue": 2.59,
+        "newValue": 2.68,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-sl_mul_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_simulator",
+        "fieldLabel": "全真银狮收益",
+        "unit": "×",
+        "oldValue": 3.51,
+        "newValue": 3.8,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-repair_cost_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_arcade",
+        "fieldLabel": "街机维修费",
+        "unit": "SL",
+        "oldValue": 1173,
+        "newValue": 1059,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-repair_cost_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_realistic",
+        "fieldLabel": "历史维修费",
+        "unit": "SL",
+        "oldValue": 1361,
+        "newValue": 1382,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-repair_cost_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_simulator",
+        "fieldLabel": "全真维修费",
+        "unit": "SL",
+        "oldValue": 1721,
+        "newValue": 1727,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-repair_cost_full_upgraded_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_arcade",
+        "fieldLabel": "街机完全体维修费",
+        "unit": "SL",
+        "oldValue": 1173,
+        "newValue": 1059,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-repair_cost_full_upgraded_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_realistic",
+        "fieldLabel": "历史完全体维修费",
+        "unit": "SL",
+        "oldValue": 1361,
+        "newValue": 1382,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.31.1.65-2.33.0.161-repair_cost_full_upgraded_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_simulator",
+        "fieldLabel": "全真完全体维修费",
+        "unit": "SL",
+        "oldValue": 1721,
+        "newValue": 1727,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.33.0.161",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.33.0.161-2.45.1.111-sl_mul_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_arcade",
+        "fieldLabel": "街机银狮收益",
+        "unit": "×",
+        "oldValue": 1.92,
+        "newValue": 1.81,
+        "fromVersion": "2.33.0.161",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.45.1.111",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.33.0.161-2.45.1.111-sl_mul_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_realistic",
+        "fieldLabel": "历史银狮收益",
+        "unit": "×",
+        "oldValue": 2.68,
+        "newValue": 2.59,
+        "fromVersion": "2.33.0.161",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.45.1.111",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.33.0.161-2.45.1.111-sl_mul_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_simulator",
+        "fieldLabel": "全真银狮收益",
+        "unit": "×",
+        "oldValue": 3.8,
+        "newValue": 3.51,
+        "fromVersion": "2.33.0.161",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.45.1.111",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.33.0.161-2.45.1.111-repair_cost_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_arcade",
+        "fieldLabel": "街机维修费",
+        "unit": "SL",
+        "oldValue": 1059,
+        "newValue": 1173,
+        "fromVersion": "2.33.0.161",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.45.1.111",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.33.0.161-2.45.1.111-repair_cost_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_realistic",
+        "fieldLabel": "历史维修费",
+        "unit": "SL",
+        "oldValue": 1382,
+        "newValue": 1361,
+        "fromVersion": "2.33.0.161",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.45.1.111",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.33.0.161-2.45.1.111-repair_cost_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_simulator",
+        "fieldLabel": "全真维修费",
+        "unit": "SL",
+        "oldValue": 1727,
+        "newValue": 1721,
+        "fromVersion": "2.33.0.161",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.45.1.111",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.33.0.161-2.45.1.111-repair_cost_full_upgraded_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_arcade",
+        "fieldLabel": "街机完全体维修费",
+        "unit": "SL",
+        "oldValue": 1059,
+        "newValue": 1173,
+        "fromVersion": "2.33.0.161",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.45.1.111",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.33.0.161-2.45.1.111-repair_cost_full_upgraded_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_realistic",
+        "fieldLabel": "历史完全体维修费",
+        "unit": "SL",
+        "oldValue": 1382,
+        "newValue": 1361,
+        "fromVersion": "2.33.0.161",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.45.1.111",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.33.0.161-2.45.1.111-repair_cost_full_upgraded_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_simulator",
+        "fieldLabel": "全真完全体维修费",
+        "unit": "SL",
+        "oldValue": 1727,
+        "newValue": 1721,
+        "fromVersion": "2.33.0.161",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.45.1.111",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.45.1.111-2.53.0.109-arcade_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "arcade_br",
+        "fieldLabel": "街机战斗评分",
+        "unit": "",
+        "oldValue": 5.3,
+        "newValue": 5.7,
+        "fromVersion": "2.45.1.111",
+        "toVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.53.0.109",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.45.1.111-2.53.0.109-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 5.3,
+        "newValue": 5.7,
+        "fromVersion": "2.45.1.111",
+        "toVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.53.0.109",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.45.1.111-2.53.0.109-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 5.3,
+        "newValue": 5.7,
+        "fromVersion": "2.45.1.111",
+        "toVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.53.0.109",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.45.1.111-2.53.0.109-simulator_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_br",
+        "fieldLabel": "全真战斗评分",
+        "unit": "",
+        "oldValue": 5.3,
+        "newValue": 5.7,
+        "fromVersion": "2.45.1.111",
+        "toVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.53.0.109",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-m41a3-2.45.1.111-2.53.0.109-simulator_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_ground_br",
+        "fieldLabel": "全真陆战评分",
+        "unit": "",
+        "oldValue": 5.3,
+        "newValue": 5.7,
+        "fromVersion": "2.45.1.111",
+        "toVersion": "2.53.0.109",
+        "major": "2.53",
+        "officialUpdateDate": "2025-12-16",
+        "officialUpdateName": "Line of Contact",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_m41_a3_walker_bulldog?version=2.53.0.109",
+        "apiId": "cn_m41_a3_walker_bulldog",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      }
+    ],
+    "summary": {
+      "buff": 9,
+      "nerf": 19,
+      "neutral": 0,
+      "unknown": 0
+    }
+  }
+}

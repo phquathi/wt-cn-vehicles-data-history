@@ -1,0 +1,597 @@
+1	nightVision|nightVision	传感器与火控	25	added+removed	/nightVision	—→对象（3 个键）
+2	cockpit|sightName	传感器与火控	7	modified	/cockpit/sightName	tsh2_22→tsh2b_41
+3	cockpit|sightInFov	传感器与火控	4	added+modified+removed	/cockpit/sightInFov	50.5→1.5
+4	cockpit|hasAirCannonIlsMode	传感器与火控	3	added	/cockpit/hasAirCannonIlsMode	—→true（是）
+5	cockpit|lightPos3	传感器与火控	2	removed	/cockpit/lightPos3	数组（3 项）→—
+6	cockpit|prop_rpm	传感器与火控	2	added	/cockpit/devices/prop_rpm	—→数组（2 项）
+7	sensors|sensors	传感器与火控	2	added	/sensors	—→对象（1 个键）
+8	cockpit|aviahorizon_roll1	传感器与火控	1	added	/cockpit/devices/aviahorizon_roll1	—→数组（2 项）
+9	cockpit|customRadar	传感器与火控	1	modified	/cockpit/multifunctionDisplays/mfdScreenManager/pages/radar/customRadar	mfdF35Radar→mfdJ35Radar
+10	cockpit|launchLampBlinkingPeriod	传感器与火控	1	added	/cockpit/rwr/modeLamps/launchLampBlinkingPeriod	—→0.25
+11	cockpit|oil_temperature1	传感器与火控	1	added	/cockpit/devices/oil_temperature1	—→数组（2 项）
+12	cockpit|rpm_min	传感器与火控	1	removed	/cockpit/devices/rpm_min	数组（2 项）→—
+13	cockpit|speed_01	传感器与火控	1	removed	/cockpit/devices/speed_01	数组（2 项）→—
+14	cockpit|weapon1	传感器与火控	1	removed	/cockpit/devices/weapon1	数组（2 项）→—
+15	gunConvergence|gunConvergence	传感器与火控	1	added	/gunConvergence	—→对象（5 个键）
+16	nightVision|sightTPodThermal	传感器与火控	1	removed	/nightVision/sightTPodThermal	对象（2 个键）→—
+17	sensors|designationTurretIndex	传感器与火控	1	modified	/sensors/sensor/[]/designationTurretIndex	0→1
+18	Autopilot|Lim[]	飞行模型	159	added+modified	Autopilot.Aim.DriftPID.Lim[],Autopilot.Aim.PitchPID.Lim[],Autopilot.Aim.PitchRatePID.Lim[]	—→-2147440000
+19	Autopilot|Imax	飞行模型	90	added+modified	Autopilot.Aim.DriftPID.Imax,Autopilot.Aim.PitchPID.Imax,Autopilot.Aim.PitchRatePID.Imax	—→0
+20	Autopilot|Lim	飞行模型	52	added	Autopilot.Aim.DriftPID.Lim,Autopilot.Aim.PitchPID.Lim,Autopilot.Aim.PitchRatePID.Lim	—→数组（2 项）
+21	Aerodynamics|ClToCmByMach[]	飞行模型	44	added+modified+removed	Aerodynamics.FuselagePlane.Polar.ClToCmByMach[],Aerodynamics.HorStabPlane.Polar.ClToCmByMach[],Aerodynamics.VerStabPlane.Polar.ClToCmByMach[]	—→0
+22	Aerodynamics|alphaCritLow	飞行模型	42	added+modified+removed	Aerodynamics.Fin.alphaCritLow,Aerodynamics.FullFlaps.alphaCritLow,Aerodynamics.Fuselage.alphaCritLow	-17→—
+23	Aerodynamics|MachCrit6	飞行模型	41	added+modified+removed	Aerodynamics.Fin.MachCrit6,Aerodynamics.Fuselage.MachCrit6,Aerodynamics.FuselagePlane.Polar.MachCrit6	0.75→—
+24	Aerodynamics|MachCrit3	飞行模型	40	added+modified+removed	Aerodynamics.Fin.MachCrit3,Aerodynamics.Fuselage.MachCrit3,Aerodynamics.FuselagePlane.Polar.MachCrit3	0.27→—
+25	Passport|optClimbSpeedNom[][]	飞行模型	38	removed	Passport.Alt.optClimbSpeedNom[][]	0→—
+26	Aerodynamics|MultLineCoeff2	飞行模型	36	added+modified+removed	Aerodynamics.Fin.MultLineCoeff2,Aerodynamics.Fuselage.MultLineCoeff2,Aerodynamics.FuselagePlane.Polar.MultLineCoeff2	-6→—
+27	Aerodynamics|MultLimit3	飞行模型	35	added+modified+removed	Aerodynamics.Fin.MultLimit3,Aerodynamics.Fuselage.MultLimit3,Aerodynamics.FuselagePlane.Polar.MultLimit3	0.25→—
+28	Aerodynamics|AnglesMultiplierPitch[]	飞行模型	33	added+removed	Aerodynamics.Ailerons.AnglesMultiplierPitch[],Aerodynamics.Elevator.AnglesMultiplierPitch[],Aerodynamics.Rudder.AnglesMultiplierPitch[]	—→1
+29	Aerodynamics|ClToCmByMach2[]	飞行模型	32	added+modified	Aerodynamics.WingPlane.FlapsPolar0.ClToCmByMach2[],Aerodynamics.WingPlane.FlapsPolar1.ClToCmByMach2[],Aerodynamics.FuselagePlane.Polar.ClToCmByMach2[]	0.08→0.05
+30	Aerodynamics|MultLimit1	飞行模型	31	added+modified+removed	Aerodynamics.Fin.MultLimit1,Aerodynamics.Fuselage.MultLimit1,Aerodynamics.FuselagePlane.Polar.MultLimit1	1→—
+31	EngineType0|TorqueMultMinRpm	飞行模型	29	added+modified+removed	EngineType0.Main.Mode0.TorqueMultMinRpm,EngineType0.Main.Mode1.TorqueMultMinRpm,EngineType0.Main.Mode2.TorqueMultMinRpm	—→0
+32	Aerodynamics|MultMachMax7	飞行模型	26	added+modified+removed	Aerodynamics.FuselagePlane.Polar.MultMachMax7,Aerodynamics.HorStabPlane.Polar.MultMachMax7,Aerodynamics.VerStabPlane.Polar.MultMachMax7	—→1
+33	EngineType0|toRPM	飞行模型	25	added+modified	EngineType0.Stages.Stage1.toRPM,EngineType0.Stages.Stage2.toRPM,EngineType0.Stages.Stage3.toRPM	—→20
+34	Autopilot|VelMaxMinMult[]	飞行模型	24	added	Autopilot.Pitch.VelMaxMinMult[],Autopilot.Roll.VelMaxMinMult[]	—→0
+35	Passport|maxSpeedWep[]	飞行模型	23	added+removed	Passport.Alt.maxSpeedWep[]	数组（2 项）→—
+36	Aerodynamics|SensitivityCl[]	飞行模型	22	added+modified	Aerodynamics.Ailerons.SensitivityCl[],Aerodynamics.Elevator.SensitivityCl[],Aerodynamics.Rudder.SensitivityCl[]	—→0
+37	Aerodynamics|FlowInertia	飞行模型	20	added+modified	Aerodynamics.HorStabPlane.FlowInertia,Aerodynamics.VerStabPlane.FlowInertia,Aerodynamics.FuselagePlane.FlowInertia	—→0.0300064
+38	Aerodynamics|Angle	飞行模型	19	added+modified	Aerodynamics.FuselagePlane.Angle,Aerodynamics.HorStabPlane.Angle,Aerodynamics.VerStabPlane.Angle	—→0
+39	Autopilot|ClimbMinLimByRAltitude[]	飞行模型	18	added+modified	Autopilot.Throttle.ClimbMinLimByRAltitude[]	—→15
+40	ArcadeYawModificators[]|ArcadeYawModificators[]	飞行模型	17	added+modified	ArcadeYawModificators[]	—→1.2
+41	Autopilot|YawHeadingToYawRateMultByReqRoll[]	飞行模型	16	added+modified	Autopilot.Aim.YawHeadingToYawRateMultByReqRoll[]	—→0
+42	Engine0|Direction[]	飞行模型	15	added+modified+removed	Engine0.Direction[],Engine0.Nozzle0.Direction[]	0→—
+43	Engine0|Type	飞行模型	15	added+removed	Engine0.Afterburner.Type,Engine0.Compressor.Type,Engine0.Main.Type	6→—
+44	Autopilot|YawHeadingToYawRateMultByIas[]	飞行模型	14	added+modified	Autopilot.Aim.YawHeadingToYawRateMultByIas[]	—→0
+45	Aerodynamics|CritOverload[]	飞行模型	13	added+modified	Aerodynamics.WingPlane.Strength.CritOverload[]	—→-68900
+46	Engine0|Altitude	飞行模型	13	removed	Engine0.Temperature.Mode0.Altitude,Engine0.Temperature.Mode1.Altitude,Engine0.Temperature.Mode2.Altitude	1000→—
+47	SpawnSpeed|SpawnSpeed	飞行模型	13	added+modified	SpawnSpeed	900→1050
+48	Aerodynamics|FlapsAnimation	飞行模型	12	added+modified	Aerodynamics.Flaps0.FlapsAnimation,Aerodynamics.Flaps1.FlapsAnimation	—→0
+49	Autopilot|AoaLimitsMult[]	飞行模型	12	added+removed	Autopilot.Aim.AoaLimitsMult[],Autopilot.Pitch.AoaLimitsMult[]	—→1
+50	EngineType0|IsControllable	飞行模型	12	added+modified	EngineType0.Afterburner.IsControllable,EngineType0.Compressor.IsControllable,EngineType0.Mixer.IsControllable	—→true（是）
+51	flapsLimByMach[]|flapsLimByMach[]	飞行模型	12	added	flapsLimByMach[]	—→0.5
+52	Instructor|dirXZFactorPitch0[]	飞行模型	12	added	Instructor.MouseAim.dirXZFactorPitch0[]	—→0.15
+53	Aerodynamics|SensitivityMultiplier	飞行模型	11	added	Aerodynamics.Ailerons.SensitivityMultiplier,Aerodynamics.Elevator.SensitivityMultiplier,Aerodynamics.Rudder.SensitivityMultiplier	—→1
+54	EngineType0|UseTime	飞行模型	11	added+modified	EngineType0.FireExtinguisher.UseTime	—→5
+55	Autopilot|AoaLimitsManeuverabilityMult[]	飞行模型	10	added	Autopilot.Aim.AoaLimitsManeuverabilityMult[],Autopilot.Pitch.AoaLimitsManeuverabilityMult[]	—→1
+56	Engine1|TorqueMult	飞行模型	10	removed	Engine1.Main.Mode0.TorqueMult,Engine1.Main.Mode1.TorqueMult,Engine1.Main.Mode2.TorqueMult	0→—
+57	FlyByWire|VtolMode	飞行模型	10	added	FlyByWire.ModePreset0.VtolMode,FlyByWire.ModePreset1.VtolMode,FlyByWire.ModePreset2.VtolMode	—→Manual
+58	Instructor|overloadTimeRange[]	飞行模型	10	added+removed	Instructor.overloadTimeRange[]	—→0.9
+59	PropellerType0|RollDamping[]	飞行模型	10	added+modified	PropellerType0.Geometry.RollDamping[]	—→0
+60	Aerodynamics|AnglesRoll	飞行模型	9	added	Aerodynamics.Ailerons.AnglesRoll,Aerodynamics.Elevator.AnglesRoll,Aerodynamics.Rudder.AnglesRoll	—→数组（2 项）
+61	Aerodynamics|SensitivityMultiplier4[]	飞行模型	9	added+modified	Aerodynamics.Ailerons.SensitivityMultiplier4[],Aerodynamics.Elevator.SensitivityMultiplier4[]	—→1
+62	Engine0|AileronsToThrust[]	飞行模型	9	added	Engine0.Nozzle0.AileronsToThrust[]	—→0
+63	Engine1|Position[]	飞行模型	9	added+modified	Engine1.Nozzle0.Position[],Engine1.Position[]	—→-3.8
+64	EngineType0|ThrAftMaxCoeff_1_6	飞行模型	9	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_1_6	—→1
+65	EngineType0|ThrottleRPMAuto2[]	飞行模型	9	added+modified+removed	EngineType0.Main.ThrottleRPMAuto2[]	—→0.8
+66	Focus|LeftStab[]	飞行模型	9	removed	Focus.LeftStab[]	-4.5→—
+67	Mass|tank9_priority	飞行模型	9	added+modified+removed	Mass.Parts.tank9_priority	—→0
+68	Aerodynamics|AnglesMultiplierPitch2D11[]	飞行模型	8	added	Aerodynamics.Elevator.AnglesMultiplierPitch2D11[]	—→500
+69	Aerodynamics|ClockWiseAOA	飞行模型	8	added+modified	Aerodynamics.HorStabPlane.ClockWiseAOA,Aerodynamics.FuselagePlane.ClockWiseAOA	—→false（否）
+70	Aerodynamics|SensitivityMultiplier0[]	飞行模型	8	modified+removed	Aerodynamics.Ailerons.SensitivityMultiplier0[],Aerodynamics.Elevator.SensitivityMultiplier0[],Aerodynamics.Rudder.SensitivityMultiplier0[]	0.1→1
+71	ElevatorMaxDv|ElevatorMaxDv	飞行模型	8	added+modified	ElevatorMaxDv	—→7.22222
+72	EngineType0|Ceiling0	飞行模型	8	added+modified	EngineType0.Compressor.Ceiling0	—→6900
+73	EngineType0|ThrAftMaxCoeff_1_3	飞行模型	8	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_1_3	—→1
+74	FlyByWire|RudderMode	飞行模型	8	added+modified	FlyByWire.ModePreset3.RudderMode,FlyByWire.ModePreset0.RudderMode,FlyByWire.ModePreset1.RudderMode	—→Rate
+75	Mass|tank2_priority	飞行模型	8	modified	Mass.Parts.tank2_priority	3→1
+76	Mass|wingcontrol_l_dm	飞行模型	8	added+modified+removed	Mass.Parts.wingcontrol_l_dm,Mass.PartsWithSurface.wingcontrol_l_dm	2.8263→2.82628
+77	PropellerType0|PitchCyclicPitchAngles[]	飞行模型	8	added+modified	PropellerType0.Governor.PitchCyclicPitchAngles[]	—→0
+78	Aerodynamics|VNE	飞行模型	7	added+modified	Aerodynamics.WingPlane.Strength.VNE	—→576
+79	EngineType0|Altitude0	飞行模型	7	added+modified	EngineType0.Compressor.Altitude0	—→2400
+80	EngineType0|ThrAftMaxCoeff_1_2	飞行模型	7	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_1_2	—→1
+81	EngineType0|ThrustMaxCoeff_3_2	飞行模型	7	added+modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_3_2	—→0.43
+82	FlyByWire|Mode	飞行模型	7	added	FlyByWire.ModePreset3.Mode,FlyByWire.ModePreset0.Mode,FlyByWire.ModePreset1.Mode	—→Separate
+83	Mass|tank7_capacity	飞行模型	7	added+modified+type-changed	Mass.Parts.tank7_capacity	635→1115
+84	Aerodynamics|chuteCx	飞行模型	6	added+modified	Aerodynamics.chuteCx	—→0
+85	Aerodynamics|FlapsPolarBlending1	飞行模型	6	removed	Aerodynamics.FlapsPolarBlending1	数组（2 项）→—
+86	Aerodynamics|SineAosMultiplier	飞行模型	6	added+modified	Aerodynamics.WingPlane.Arm.SineAosMultiplier	—→0.21
+87	ArcadeYawMutilpliers|ArcadeYawMutilpliers	飞行模型	6	removed	ArcadeYawMutilpliers	数组（3 项）→—
+88	Autopilot|LoadFactorPidMult	飞行模型	6	added	Autopilot.Pitch.LoadFactorPidMult,Autopilot.Yaw.LoadFactorPidMult	—→对象（6 个键）
+89	AvailableControls|secondaryMechRange[]	飞行模型	6	added	AvailableControls.airbrakeLimits.secondaryMechRange[],AvailableControls.flapsLimits.secondaryMechRange[]	—→0
+90	Engine0|Ailerons	飞行模型	6	added	Engine0.Nozzle0.NozzleAnglesAxesWeights.Horizontal.Ailerons,Engine0.Nozzle0.NozzleAnglesAxesWeights.Vertical.Ailerons	—→1
+91	Engine0|Position	飞行模型	6	added+removed	Engine0.Nozzle0.Position,Engine0.Position	—→数组（3 项）
+92	Engine0|RPMAmplitude1[]	飞行模型	6	removed	Engine0.Main.RPMAmplitude1[]	0→—
+93	Engine0|Vertical[]	飞行模型	6	added	Engine0.Nozzle0.NozzleAnglesRanges.Vertical[]	—→-180
+94	Engine1|Direction2[]	飞行模型	6	added+removed	Engine1.Nozzle0.Direction2[]	—→-90
+95	EngineType0|EngineInertiaMoment	飞行模型	6	added+modified	EngineType0.Main.EngineInertiaMoment	—→1
+96	EngineType0|StandbyFriction	飞行模型	6	added+modified	EngineType0.Main.StandbyFriction	—→0.055
+97	EngineType0|ThrAftMaxCoeff_2_1	飞行模型	6	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_2_1	—→1
+98	EngineType0|ThrAftMaxCoeff_3_2	飞行模型	6	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_3_2	—→1
+99	EngineType0|ThrottleRPMAuto4[]	飞行模型	6	added+removed	EngineType0.Main.ThrottleRPMAuto4[]	—→1.1
+100	EngineType0|ThrustMaxCoeff_5_0	飞行模型	6	added+modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_5_0	—→0.32
+101	EngineType0|TorqueMaxCoeff_5_0	飞行模型	6	added+modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_5_0	—→0.32
+102	Mass|tank4_priority	飞行模型	6	added+modified	Mass.Parts.tank4_priority	—→0
+103	Passport|maxRollRateLeft[]	飞行模型	6	added	Passport.IAS.maxRollRateLeft[]	—→数组（2 项）
+104	Propeller0|AirFlow4[]	飞行模型	6	added+removed	Propeller0.Geometry.AirFlow4[]	—→1
+105	RudderAngles[]|RudderAngles[]	飞行模型	6	removed	RudderAngles[]	30→—
+106	Aerodynamics|ClToCmByMach3	飞行模型	5	added	Aerodynamics.WingPlane.FlapsPolar0.ClToCmByMach3,Aerodynamics.WingPlane.FlapsPolar1.ClToCmByMach3,Aerodynamics.FuselagePlane.Polar.ClToCmByMach3	—→数组（3 项）
+107	Aerodynamics|LeftMid	飞行模型	5	added+modified	Aerodynamics.WingPlane.Areas.LeftMid	—→3
+108	ArcadeRudderSensMultiplier|ArcadeRudderSensMultiplier	飞行模型	5	added+removed	ArcadeRudderSensMultiplier	—→1.4
+109	Autopilot|AosTimeMult	飞行模型	5	added+modified	Autopilot.Yaw.AosTimeMult	—→1
+110	Autopilot|RateMaxLoadFactorMax	飞行模型	5	added	Autopilot.Pitch.RateMaxLoadFactorMax,Autopilot.Aim.RateMaxLoadFactorMax	—→数组（2 项）
+111	dvFlapsIn[]|dvFlapsIn[]	飞行模型	5	modified	dvFlapsIn[]	0.18→0.15
+112	Engine0|Mode0	飞行模型	5	removed	Engine0.Temperature.Mode0,Engine0.Main.Mode0	对象（5 个键）→—
+113	Engine1|Direction[]	飞行模型	5	added+modified	Engine1.Nozzle0.Direction[],Engine1.Direction[]	—→-2
+114	EngineType0|ContorllerDTau	飞行模型	5	added+modified	EngineType0.AutoThrottle.ContorllerDTau	—→0.0208333
+115	EngineType0|FuelConsumptionOnHalfThr	飞行模型	5	added+modified	EngineType0.Main.FuelConsumptionOnHalfThr	—→0.23
+116	EngineType0|Mode2	飞行模型	5	added	EngineType0.Temperature.Mode2,EngineType0.Main.Mode2	—→对象（5 个键）
+117	EngineType0|RadiatorAuto	飞行模型	5	added+modified	EngineType0.Temperature.RadiatorAuto	—→false（否）
+118	EngineType0|ThrAftMaxCoeff_3_9	飞行模型	5	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_3_9	—→2.2
+119	EngineType0|ThrAftMaxCoeff_5_9	飞行模型	5	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_5_9	—→2.05
+120	EngineType0|ThrustMaxCoeff_0_3	飞行模型	5	added+modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_0_3	—→0.88
+121	EngineType0|ThrustMaxCoeff_3_3	飞行模型	5	added+modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_3_3	—→0.41
+122	EngineType0|ThrustMaxCoeff_5_4	飞行模型	5	added+modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_5_4	—→0.29
+123	EngineType0|ThrustMaxCoeff_6_3	飞行模型	5	added+modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_6_3	—→0.029
+124	EngineType0|ThrustMaxCoeff_7_2	飞行模型	5	modified+removed	EngineType0.Main.ThrustMax.ThrustMaxCoeff_7_2	0.04→0.02
+125	EngineType0|TorqueMaxCoeff_0_2	飞行模型	5	added+modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_0_2	—→1
+126	EngineType0|TorqueMaxCoeff_2_0	飞行模型	5	added+modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_2_0	—→0.6
+127	EngineType0|TorqueMaxCoeff_5_3	飞行模型	5	added+modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_5_3	—→0.29
+128	EngineType0|TorqueMaxCoeff_6_2	飞行模型	5	added+modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_6_2	—→0.03
+129	EngineType0|TorqueMaxCoeff_7_1	飞行模型	5	modified+removed	EngineType0.Main.ThrustMax.TorqueMaxCoeff_7_1	0.05→0.02
+130	EngineType0|TorqueMaxCoeff_7_7	飞行模型	5	modified+removed	EngineType0.Main.ThrustMax.TorqueMaxCoeff_7_7	0.09→0.04
+131	Instructor|limitOverload	飞行模型	5	added+removed	Instructor.limitOverload	—→true（是）
+132	Length|Length	飞行模型	5	modified	Length	10.274→15.1
+133	Mass|FuelAccumulatorCapacity0	飞行模型	5	modified	Mass.FuelAccumulatorCapacity0	0.2→1
+134	Mass|tank5_system	飞行模型	5	added	Mass.Parts.tank5_system	—→0
+135	Propeller0|Pos[]	飞行模型	5	added+modified	Propeller0.Pos[]	—→1.95
+136	SelfSealingTanks|tank11_dm	飞行模型	5	added+modified	SelfSealingTanks.tank11_dm	—→true（是）
+137	Aerodynamics|AoaShiftAdd2[]	飞行模型	4	added	Aerodynamics.WingPlane.Arm.AoaShiftAdd2[]	—→0
+138	Aerodynamics|SensitivityMultiplier3	飞行模型	4	added	Aerodynamics.Ailerons.SensitivityMultiplier3,Aerodynamics.Elevator.SensitivityMultiplier3	—→数组（2 项）
+139	Autopilot|PosPID	飞行模型	4	added	Autopilot.Pitch.PosPID,Autopilot.Roll.PosPID	—→对象（6 个键）
+140	AvailableControls|hasManeuverabilityMode	飞行模型	4	added	AvailableControls.hasManeuverabilityMode	—→false（否）
+141	Engine0|ManifoldPressure	飞行模型	4	removed	Engine0.Temperature.Mode0.ManifoldPressure,Engine0.Temperature.Mode1.ManifoldPressure,Engine0.Temperature.Mode2.ManifoldPressure	0.6→—
+142	Engine1|AirbrakeToThrust[]	飞行模型	4	added	Engine1.Nozzle0.AirbrakeToThrust[]	—→0
+143	EngineType0|Altitude_2	飞行模型	4	added+modified	EngineType0.Main.ThrustMax.Altitude_2	—→4000
+144	EngineType0|FireExtinguisher	飞行模型	4	added	EngineType0.FireExtinguisher	—→对象（4 个键）
+145	EngineType0|ThrAftMaxCoeff_2_0	飞行模型	4	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_2_0	—→1
+146	EngineType0|ThrAftMaxCoeff_4_9	飞行模型	4	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_4_9	—→2.35
+147	EngineType0|ThrottleRPMAuto2	飞行模型	4	added+removed	EngineType0.Main.ThrottleRPMAuto2	—→数组（2 项）
+148	EngineType0|ThrustMaxCoeff_2_3	飞行模型	4	added+modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_2_3	—→0.51
+149	EngineType0|ThrustMaxCoeff_4_2	飞行模型	4	added+modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_4_2	—→0.28
+150	EngineType0|ThrustMaxCoeff_5_11	飞行模型	4	added+modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_5_11	—→0.26
+151	EngineType0|ThrustMaxCoeff_6_7	飞行模型	4	modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_6_7	0.15→0.004
+152	EngineType0|TorqueMaxCoeff_1_5	飞行模型	4	added+modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_1_5	—→0.88
+153	EngineType0|TorqueMaxCoeff_3_5	飞行模型	4	added+modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_3_5	—→0.45
+154	EngineType0|TorqueMaxCoeff_4_5	飞行模型	4	added+modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_4_5	—→0.3
+155	EngineType0|TorqueMaxCoeff_5_9	飞行模型	4	added+modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_5_9	—→0.3
+156	EngineType0|TurboChargerRPMMax	飞行模型	4	added+modified	EngineType0.Compressor.TurboChargerRPMMax	—→25000
+157	Instructor|constPitchDerrCoeffMultByClLinearRatio	飞行模型	4	added	Instructor.constPitchDerrCoeffMultByClLinearRatio	—→数组（4 项）
+158	Mass|doesPayloadAffectCOG	飞行模型	4	added+modified	Mass.doesPayloadAffectCOG	—→false（否）
+159	Mass|fuse1_dm	飞行模型	4	added+removed	Mass.Parts.fuse1_dm,Mass.PartsWithSurface.fuse1_dm	136.033→—
+160	Mass|spar_l_dm	飞行模型	4	added+removed	Mass.Parts.spar_l_dm,Mass.PartsWithSurface.spar_l_dm	14.3018→—
+161	Mass|tank8_external	飞行模型	4	added+removed	Mass.Parts.tank8_external	—→false（否）
+162	Mass|wing2_r_dm	飞行模型	4	added+removed	Mass.Parts.wing2_r_dm,Mass.PartsWithSurface.wing2_r_dm	43.3204→—
+163	Propeller0|DampingMultByFlow[]	飞行模型	4	removed	Propeller0.Geometry.DampingMultByFlow[]	0→—
+164	Propeller1|DampingMultByFlow[]	飞行模型	4	removed	Propeller1.Geometry.DampingMultByFlow[]	0→—
+165	PropellerType0|BladeAngleMax	飞行模型	4	added+modified	PropellerType0.Geometry.BladeAngleMax	—→0.95
+166	PropellerType0|MultMachMax5	飞行模型	4	added+modified	PropellerType0.Polar.MultMachMax5	—→8
+167	PropellerType1|RollDamping[]	飞行模型	4	added	PropellerType1.Geometry.RollDamping[]	—→10
+168	Aerodynamics|Ailerons	飞行模型	3	added	Aerodynamics.Ailerons	—→对象（12 个键）
+169	Aerodynamics|ElevonShift	飞行模型	3	added	Aerodynamics.WingPlane.Arm.ElevonShift	—→数组（2 项）
+170	Aerodynamics|Fuselage	飞行模型	3	removed	Aerodynamics.Fuselage	对象（44 个键）→—
+171	Aerodynamics|SpinCdLoss	飞行模型	3	removed	Aerodynamics.SpinCdLoss	0.03→—
+172	Aerodynamics|VertStabFlowInertia	飞行模型	3	removed	Aerodynamics.VertStabFlowInertia	0.03→—
+173	AileronSens|AileronSens	飞行模型	3	removed	AileronSens	0.23→—
+174	ArcadeRollCorrectionMultiplier|ArcadeRollCorrectionMultiplier	飞行模型	3	modified	ArcadeRollCorrectionMultiplier	1→20
+175	Areas|Stabilizer	飞行模型	3	removed	Areas.Stabilizer	1.85→—
+176	Areas|WingRightOut	飞行模型	3	removed	Areas.WingRightOut	2.45→—
+177	Autopilot|AoaLimitsMult1	飞行模型	3	added	Autopilot.Pitch.AoaLimitsMult1	—→数组（3 项）
+178	Autopilot|Buoyancy	飞行模型	3	added	Autopilot.Buoyancy	—→对象（0 个键）
+179	Autopilot|HeadingDeadZone	飞行模型	3	removed	Autopilot.Pitch.HeadingDeadZone,Autopilot.Roll.HeadingDeadZone,Autopilot.Yaw.HeadingDeadZone	0→—
+180	Autopilot|RateMax1	飞行模型	3	added	Autopilot.Pitch.RateMax1	—→数组（3 项）
+181	AvailableControls|forcedSecondaryMechValue	飞行模型	3	added	AvailableControls.airbrakeLimits.forcedSecondaryMechValue,AvailableControls.flapsLimits.forcedSecondaryMechValue	—→-1
+182	AvailableControls|Manual	飞行模型	3	added	AvailableControls.HasSweepControlMode.Manual	—→false（否）
+183	BuoyancySpeed|BuoyancySpeed	飞行模型	3	added	BuoyancySpeed	—→0.2
+184	Elevon|Elevon	飞行模型	3	removed	Elevon	false（否）→—
+185	Engine0|AileronsToThrust	飞行模型	3	added	Engine0.Nozzle0.AileronsToThrust	—→数组（3 项）
+186	Engine0|ATA0	飞行模型	3	removed	Engine0.Compressor.ATA0	0.65→—
+187	Engine0|CompressorPressureAtRPM0	飞行模型	3	removed	Engine0.Compressor.CompressorPressureAtRPM0	0.4→—
+188	Engine0|ElevatorToThrust	飞行模型	3	added	Engine0.Nozzle0.ElevatorToThrust	—→数组（3 项）
+189	Engine0|FuelConsumptionOnHalfThr	飞行模型	3	removed	Engine0.Main.FuelConsumptionOnHalfThr	0.23→—
+190	Engine0|hasMagnetoControl	飞行模型	3	removed	Engine0.Controls.hasMagnetoControl	true（是）→—
+191	Engine0|IsWaterCooled	飞行模型	3	removed	Engine0.Main.IsWaterCooled	true（是）→—
+192	Engine0|MaxThrMult	飞行模型	3	removed	Engine0.Main.MaxThrMult	1→—
+193	Engine0|NoIgnitionWaterHeatProducingFactor	飞行模型	3	removed	Engine0.Temperature.NoIgnitionWaterHeatProducingFactor	0.15→—
+194	Engine0|OilBoilingTemperature	飞行模型	3	removed	Engine0.Temperature.OilBoilingTemperature	160→—
+195	Engine0|OilTemperatureInertia	飞行模型	3	removed	Engine0.Temperature.OilTemperatureInertia	3.5→—
+196	Engine0|PowerAtCeiling0	飞行模型	3	removed	Engine0.Compressor.PowerAtCeiling0	500→—
+197	Engine0|RPM0	飞行模型	3	removed	Engine0.Compressor.RPM0	565→—
+198	Engine0|RPMMin	飞行模型	3	removed	Engine0.Main.RPMMin	450→—
+199	Engine0|Stage3	飞行模型	3	removed	Engine0.Stages.Stage3	对象（4 个键）→—
+200	Engine0|ThrottleRPMAuto0	飞行模型	3	removed	Engine0.Propellor.ThrottleRPMAuto0,Engine0.Main.ThrottleRPMAuto0	数组（2 项）→—
+201	Engine0|ThrustMaxCoeff_1_3	飞行模型	3	modified+removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_1_3	0.874→—
+202	Engine0|TorqueMaxCoeff_1_0	飞行模型	3	modified+removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_1_0	0.95→—
+203	Engine0|TorqueMaxCoeff_1_6	飞行模型	3	modified+removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_1_6	0.95→—
+204	Engine0|TurboChargerTimeConst	飞行模型	3	removed	Engine0.Compressor.TurboChargerTimeConst	1→—
+205	EngineType0|AfterburnerBoostTorque	飞行模型	3	added	EngineType0.Main.AfterburnerBoostTorque	—→1
+206	EngineType0|Booster	飞行模型	3	added	EngineType0.Booster	—→false（否）
+207	EngineType0|dvThrustRev	飞行模型	3	added	EngineType0.Controls.dvThrustRev	—→0.2
+208	EngineType0|hasBoosterSwitcher	飞行模型	3	added	EngineType0.Controls.hasBoosterSwitcher	—→false（否）
+209	EngineType0|hasThrottleControl	飞行模型	3	added	EngineType0.Controls.hasThrottleControl	—→true（是）
+210	EngineType0|Load0	飞行模型	3	added	EngineType0.Temperature.Load0	—→对象（2 个键）
+211	EngineType0|MaxThrMult	飞行模型	3	added	EngineType0.Main.MaxThrMult	—→1
+212	EngineType0|OilFlowEffectPower	飞行模型	3	added	EngineType0.Temperature.OilFlowEffectPower	—→4
+213	EngineType0|OilThermalConductionCrossCoeffTable	飞行模型	3	added	EngineType0.Temperature.OilThermalConductionCrossCoeffTable	—→数组（4 项）
+214	EngineType0|ShaftRpmController	飞行模型	3	added	EngineType0.Main.ShaftRpmController	—→false（否）
+215	EngineType0|Stages	飞行模型	3	added	EngineType0.Stages	—→对象（5 个键）
+216	EngineType0|ThrAftMaxCoeff_5_3	飞行模型	3	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_5_3	—→1
+217	EngineType0|ThrAftMaxCoeff_6_3	飞行模型	3	added+modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_6_3	—→1
+218	EngineType0|ThrottleRPMAuto0	飞行模型	3	added	EngineType0.Main.ThrottleRPMAuto0	—→数组（2 项）
+219	EngineType0|ThrustMaxCoeff_7_8	飞行模型	3	modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_7_8	0.1→0.05
+220	EngineType0|TurboChargerTimeConst	飞行模型	3	added	EngineType0.Compressor.TurboChargerTimeConst	—→1
+221	flapsLimByIas|flapsLimByIas	飞行模型	3	added	flapsLimByIas	—→数组（4 项）
+222	Focus|Focus	飞行模型	3	removed	Focus	对象（19 个键）→—
+223	Focus|RightStab	飞行模型	3	removed	Focus.RightStab	数组（3 项）→—
+224	Focus|WingMidFocus	飞行模型	3	removed	Focus.WingMidFocus	2.32→—
+225	Gear|FrontalSpringsCoeff	飞行模型	3	removed	Gear.FrontalSpringsCoeff	190100→—
+226	Gear|TailSpringsCoeff	飞行模型	3	removed	Gear.TailSpringsCoeff	190100→—
+227	Instructor|dirXZFactorPitchMin	飞行模型	3	added	Instructor.MouseAim.dirXZFactorPitchMin	—→0.02
+228	Instructor|MouseAim	飞行模型	3	added	Instructor.MouseAim	—→对象（16 个键）
+229	KeelAngle|KeelAngle	飞行模型	3	removed	KeelAngle	0→—
+230	Mass|GearDestructionIndSpeed	飞行模型	3	modified	Mass.GearDestructionIndSpeed	320→420
+231	Mass|tank10_system	飞行模型	3	added	Mass.Parts.tank10_system	—→0
+232	Passport|speedType0	飞行模型	3	added	Passport.speedType0	—→IAS
+233	Propeller0|PitchCoaxialDiffAngles[]	飞行模型	3	removed	Propeller0.Governor.PitchCoaxialDiffAngles[]	0→—
+234	Propeller1|PitchCyclicPitchAngles[]	飞行模型	3	removed	Propeller1.Governor.PitchCyclicPitchAngles[]	0→—
+235	PropellerType0|BladePitch1	飞行模型	3	added+modified	PropellerType0.Geometry.BladePitch1	—→8.76
+236	PropellerType0|ClCritHigh	飞行模型	3	added+modified	PropellerType0.Polar.ClCritHigh	—→1.27
+237	PropellerType0|lineClCoeff	飞行模型	3	added+modified	PropellerType0.Polar.lineClCoeff	—→0.075
+238	PropellerType0|MultLineCoeff5	飞行模型	3	added+modified	PropellerType0.Polar.MultLineCoeff5	—→1.1
+239	PropellerType0|PitchMin	飞行模型	3	added+modified	PropellerType0.Governor.PitchMin	—→35
+240	RudderPowerLoss|RudderPowerLoss	飞行模型	3	modified	RudderPowerLoss	1.5→1.1
+241	StabWidth|StabWidth	飞行模型	3	removed	StabWidth	3.6→—
+242	WingAngle|WingAngle	飞行模型	3	removed	WingAngle	1→—
+243	Aerodynamics|AnglesMultiplierPitch2D0	飞行模型	2	added	Aerodynamics.Elevator.AnglesMultiplierPitch2D0	—→10000
+244	Aerodynamics|AnglesMultiplierPitch2D1	飞行模型	2	added	Aerodynamics.Elevator.AnglesMultiplierPitch2D1	—→2000
+245	Aerodynamics|AnglesMultiplierPitch2D22[]	飞行模型	2	modified	Aerodynamics.Elevator.AnglesMultiplierPitch2D22[]	0.6→0.65
+246	Aerodynamics|AoaShiftAdd1	飞行模型	2	added	Aerodynamics.WingPlane.Arm.AoaShiftAdd1	—→数组（2 项）
+247	Aerodynamics|GearCentralCd	飞行模型	2	modified	Aerodynamics.GearCentralCd	0.01→0
+248	AlphaElevatorMin|AlphaElevatorMin	飞行模型	2	modified	AlphaElevatorMin	0.001→0.01
+249	Autopilot|AltMax[]	飞行模型	2	removed	Autopilot.Throttle.AltMax[]	-3→—
+250	Autopilot|ClimbMinLimByRAltitude	飞行模型	2	added	Autopilot.Throttle.ClimbMinLimByRAltitude	—→数组（4 项）
+251	Autopilot|Pitch	飞行模型	2	added	Autopilot.Pitch	—→对象（18 个键）
+252	Autopilot|RateMax	飞行模型	2	removed	Autopilot.Pitch.RateMax	数组（2 项）→—
+253	Autopilot|RollPID	飞行模型	2	added	Autopilot.Aim.RollPID	—→对象（6 个键）
+254	Autopilot|Table3[]	飞行模型	2	added	Autopilot.Yaw.Trim.Table3[]	—→-1
+255	Autopilot|YawHeadingToYawRate	飞行模型	2	added	Autopilot.Aim.YawHeadingToYawRate	—→数组（4 项）
+256	AvailableControls|dvElevatorTrim	飞行模型	2	modified	AvailableControls.dvElevatorTrim	0.05→0.125
+257	ConvertAoaAI|ConvertAoaAI	飞行模型	2	added	ConvertAoaAI	—→false（否）
+258	Engine0|AllowAutoProp	飞行模型	2	removed	Engine0.Propellor.AllowAutoProp	false（否）→—
+259	Engine0|Altitude_4	飞行模型	2	removed	Engine0.Main.ThrustMax.Altitude_4	6000→—
+260	Engine0|ClCritLow	飞行模型	2	removed	Engine0.Propellor.Polar.ClCritLow	-0.8→—
+261	Engine0|Diameter	飞行模型	2	removed	Engine0.Propellor.Diameter	3→—
+262	Engine0|GovernorMinParam	飞行模型	2	removed	Engine0.Propellor.GovernorMinParam	1100→—
+263	Engine0|MachCrit1	飞行模型	2	removed	Engine0.Propellor.Polar.MachCrit1	0.79→—
+264	Engine0|MachFactor	飞行模型	2	removed	Engine0.Propellor.Polar.MachFactor	3→—
+265	Engine0|MachMax6	飞行模型	2	removed	Engine0.Propellor.Polar.MachMax6	0→—
+266	Engine0|MultLimit5	飞行模型	2	removed	Engine0.Propellor.Polar.MultLimit5	8→—
+267	Engine0|MultLineCoeff5	飞行模型	2	removed	Engine0.Propellor.Polar.MultLineCoeff5	1.1→—
+268	Engine0|MultMachMax5	飞行模型	2	removed	Engine0.Propellor.Polar.MultMachMax5	8→—
+269	Engine0|PhiAlpha0	飞行模型	2	removed	Engine0.Propellor.PhiAlpha0	12→—
+270	Engine0|PropPhi1	飞行模型	2	removed	Engine0.Propellor.PropPhi1	8.76→—
+271	Engine0|PropWidth2	飞行模型	2	removed	Engine0.Propellor.PropWidth2	0.17→—
+272	Engine0|ThrottleRPMAuto4[]	飞行模型	2	removed	Engine0.Propellor.ThrottleRPMAuto4[]	1.1→—
+273	Engine0|ThrustMaxCoeff_0_5	飞行模型	2	removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_0_5	0.8→—
+274	Engine0|ThrustMaxCoeff_2_4	飞行模型	2	removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_2_4	0.546→—
+275	Engine0|ThrustMaxCoeff_3_3	飞行模型	2	removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_3_3	0.44→—
+276	Engine0|ThrustMaxCoeff_4_2	飞行模型	2	removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_4_2	0.368→—
+277	Engine0|ThrustMaxCoeff_6_1	飞行模型	2	added+removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_6_1	0.031→—
+278	Engine0|TorqueMaxCoeff_0_0	飞行模型	2	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_0_0	1→—
+279	Engine0|TorqueMaxCoeff_0_6	飞行模型	2	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_0_6	1→—
+280	Engine0|TorqueMaxCoeff_2_5	飞行模型	2	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_2_5	0.65→—
+281	Engine0|TorqueMaxCoeff_3_4	飞行模型	2	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_3_4	0.32→—
+282	Engine0|TorqueMaxCoeff_4_3	飞行模型	2	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_4_3	0.05→—
+283	Engine0|TorqueMaxCoeff_6_2	飞行模型	2	added+removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_6_2	0.03→—
+284	Engine0|UseAutoPropInertia	飞行模型	2	removed	Engine0.Propellor.UseAutoPropInertia	false（否）→—
+285	Engine0|Velocity_4	飞行模型	2	removed	Engine0.Main.ThrustMax.Velocity_4	800→—
+286	Engine1|AileronsToThrust	飞行模型	2	added	Engine1.Nozzle0.AileronsToThrust	—→数组（3 项）
+287	Engine1|Elevator	飞行模型	2	added	Engine1.Nozzle0.NozzleAnglesAxesWeights.Horizontal.Elevator,Engine1.Nozzle0.NozzleAnglesAxesWeights.Vertical.Elevator	—→0
+288	Engine1|Horizontal	飞行模型	2	added	Engine1.Nozzle0.NozzleAnglesAxesWeights.Horizontal,Engine1.Nozzle0.NozzleAnglesRanges.Horizontal	—→对象（5 个键）
+289	Engine1|ReverseToThrust	飞行模型	2	added	Engine1.Nozzle0.ReverseToThrust	—→数组（2 项）
+290	Engine1|ThrustMax0	飞行模型	2	modified	Engine1.Main.ThrustMax.ThrustMax0	210→220
+291	Engine1|Vertical[]	飞行模型	2	added	Engine1.Nozzle0.NozzleAnglesRanges.Vertical[]	—→-180
+292	EngineType0|Altitude_8	飞行模型	2	added	EngineType0.Main.ThrustMax.Altitude_8	—→24000
+293	EngineType0|ThrAftMaxCoeff_5_7	飞行模型	2	modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_5_7	1→1.55
+294	EngineType0|ThrAftMaxCoeff_7_7	飞行模型	2	removed	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_7_7	1→—
+295	EngineType0|ThrAftMaxCoeff_8_4	飞行模型	2	added	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_8_4	—→1.3
+296	EngineType0|ThrustMaxCoeff_0_10	飞行模型	2	added	EngineType0.Main.ThrustMax.ThrustMaxCoeff_0_10	—→1.28
+297	EngineType0|ThrustMaxCoeff_1_11	飞行模型	2	added	EngineType0.Main.ThrustMax.ThrustMaxCoeff_1_11	—→0.96
+298	EngineType0|ThrustMaxCoeff_2_7	飞行模型	2	modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_2_7	0.84→0.74
+299	EngineType0|ThrustMaxCoeff_3_8	飞行模型	2	added	EngineType0.Main.ThrustMax.ThrustMaxCoeff_3_8	—→0.54
+300	EngineType0|ThrustMaxCoeff_4_9	飞行模型	2	added	EngineType0.Main.ThrustMax.ThrustMaxCoeff_4_9	—→0.46
+301	EngineType0|ThrustMaxCoeff_8_4	飞行模型	2	added	EngineType0.Main.ThrustMax.ThrustMaxCoeff_8_4	—→0.01
+302	EngineType0|TorqueMaxCoeff_0_10	飞行模型	2	added	EngineType0.Main.ThrustMax.TorqueMaxCoeff_0_10	—→1.28
+303	EngineType0|TorqueMaxCoeff_1_11	飞行模型	2	added	EngineType0.Main.ThrustMax.TorqueMaxCoeff_1_11	—→0.96
+304	EngineType0|TorqueMaxCoeff_2_7	飞行模型	2	modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_2_7	0.84→0.74
+305	EngineType0|TorqueMaxCoeff_3_8	飞行模型	2	added	EngineType0.Main.ThrustMax.TorqueMaxCoeff_3_8	—→0.54
+306	EngineType0|TorqueMaxCoeff_4_9	飞行模型	2	added	EngineType0.Main.ThrustMax.TorqueMaxCoeff_4_9	—→0.46
+307	EngineType0|TorqueMaxCoeff_8_4	飞行模型	2	added	EngineType0.Main.ThrustMax.TorqueMaxCoeff_8_4	—→0.01
+308	EngineType0|TrqAftMaxCoeff_0_0	飞行模型	2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_0_0	—→1
+309	EngineType0|TrqAftMaxCoeff_0_6	飞行模型	2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_0_6	—→1
+310	EngineType0|TrqAftMaxCoeff_1_5	飞行模型	2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_1_5	—→1
+311	EngineType0|TrqAftMaxCoeff_2_4	飞行模型	2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_2_4	—→1
+312	EngineType0|TrqAftMaxCoeff_3_3	飞行模型	2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_3_3	—→1
+313	EngineType0|TrqAftMaxCoeff_4_2	飞行模型	2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_4_2	—→1
+314	EngineType0|TrqAftMaxCoeff_5_1	飞行模型	2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_5_1	—→1
+315	EngineType0|TrqAftMaxCoeff_6_0	飞行模型	2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_6_0	—→1
+316	EngineType0|TrqAftMaxCoeff_6_6	飞行模型	2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_6_6	—→1
+317	EngineType0|Velocity_3	飞行模型	2	added	EngineType0.Main.ThrustMax.Velocity_3	—→600
+318	FlyByWire|FlyByWire	飞行模型	2	added	FlyByWire	—→对象（0 个键）
+319	Gear|SteerableWheel	飞行模型	2	removed	Gear.SteerableWheel	false（否）→—
+320	Mass|FlapsDestructionIndSpeedP4[]	飞行模型	2	removed	Mass.FlapsDestructionIndSpeedP4[]	1→—
+321	Mass|stab1_dm	飞行模型	2	removed	Mass.PartsWithSurface.stab1_dm	55→—
+322	MouseAim|PreciseRotStopDetection	飞行模型	2	added+removed	MouseAim.PreciseRotStopDetection	—→false（否）
+323	Propeller0|AfterCritDeclineCoeff	飞行模型	2	modified+removed	Propeller0.Polar.AfterCritDeclineCoeff	0.00222→—
+324	Propeller1|AfterCritDeclineCoeff	飞行模型	2	modified+removed	Propeller1.Polar.AfterCritDeclineCoeff	0.00222→—
+325	PropellerType0|AirFlow1	飞行模型	2	added	PropellerType0.Geometry.AirFlow1	—→数组（4 项）
+326	PropellerType0|ArcadeAxialAirFlowRange	飞行模型	2	added	PropellerType0.Geometry.ArcadeAxialAirFlowRange	—→数组（2 项）
+327	PropellerType0|CombinedCl	飞行模型	2	added	PropellerType0.Polar.CombinedCl	—→false（否）
+328	PropellerType0|DampingMultByFlow	飞行模型	2	added	PropellerType0.Geometry.DampingMultByFlow	—→数组（4 项）
+329	PropellerType0|Governor	飞行模型	2	added	PropellerType0.Governor	—→对象（14 个键）
+330	PropellerType0|HasManualPitchControl	飞行模型	2	added	PropellerType0.Controls.HasManualPitchControl	—→false（否）
+331	PropellerType0|MachFactor	飞行模型	2	added	PropellerType0.Polar.MachFactor	—→3
+332	PropellerType0|MultLimit1	飞行模型	2	added	PropellerType0.Polar.MultLimit1	—→1
+333	PropellerType0|MultLineCoeff1	飞行模型	2	added	PropellerType0.Polar.MultLineCoeff1	—→-5.2
+334	PropellerType0|MultMachMax6	飞行模型	2	added	PropellerType0.Polar.MultMachMax6	—→0
+335	PropellerType0|PitchCyclicRollAngles	飞行模型	2	added	PropellerType0.Governor.PitchCyclicRollAngles	—→数组（3 项）
+336	PropellerType0|ScreenEffectThrustMultMax	飞行模型	2	added	PropellerType0.Geometry.ScreenEffectThrustMultMax	—→0.1
+337	PropellerType1|ClAfterCritHigh	飞行模型	2	added	PropellerType1.Polar.ClAfterCritHigh	—→1
+338	RudderEffectiveSpeed|RudderEffectiveSpeed	飞行模型	2	modified	RudderEffectiveSpeed	500→750
+339	Aerodynamics|AnglesMultiplierPitch2D20[]	飞行模型	1	modified	Aerodynamics.Elevator.AnglesMultiplierPitch2D20[]	1.97→1.2
+340	Autopilot|AltMax	飞行模型	1	removed	Autopilot.Throttle.AltMax	数组（2 项）→—
+341	Autopilot|PitchLimByRaltitude	飞行模型	1	removed	Autopilot.Aim.PitchLimByRaltitude	数组（4 项）→—
+342	AvailableControls|mechLockMachNumber	飞行模型	1	added	AvailableControls.flapsLimits.mechLockMachNumber	—→100
+343	Engine0|ClAfterCrit	飞行模型	1	removed	Engine0.Propellor.Polar.ClAfterCrit	0.85→—
+344	Engine0|HasContorller	飞行模型	1	removed	Engine0.AutoThrottle.HasContorller	true（是）→—
+345	Engine0|NoFlowMode	飞行模型	1	removed	Engine0.Temperature.NoFlowMode	2→—
+346	Engine0|RPM3	飞行模型	1	removed	Engine0.Compressor.RPM3	2400→—
+347	Engine0|ThrottleRPMAuto3	飞行模型	1	removed	Engine0.Propellor.ThrottleRPMAuto3	数组（2 项）→—
+348	Engine0|ThrustMaxCoeff_5_4	飞行模型	1	removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_5_4	0.29→—
+349	Engine0|TorqueMaxCoeff_5_3	飞行模型	1	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_5_3	0.29→—
+350	Engine0|WaterMinRadiatorThermalConductionCoeff	飞行模型	1	removed	Engine0.Temperature.WaterMinRadiatorThermalConductionCoeff	0.707→—
+351	Engine0|WaterThermostatSetPoint	飞行模型	1	removed	Engine0.Temperature.WaterThermostatSetPoint	45→—
+352	Engine1|ContorllerKp	飞行模型	1	modified	Engine1.AutoThrottle.ContorllerKp	0→0.000005
+353	Engine1|Num	飞行模型	1	added	Engine1.FireExtinguisher.Num	—→0
+354	Engine1|ThrustMaxCoeff_1_3	飞行模型	1	modified	Engine1.Main.ThrustMax.ThrustMaxCoeff_1_3	0.77→0.86
+355	Engine1|TorqueMaxCoeff_1_3	飞行模型	1	modified	Engine1.Main.ThrustMax.TorqueMaxCoeff_1_3	0.85→0.96
+356	EngineType0|AfterburnerPressureBoost1	飞行模型	1	removed	EngineType0.Compressor.AfterburnerPressureBoost1	1→—
+357	EngineType0|ATA5	飞行模型	1	modified	EngineType0.Compressor.ATA5	1.821→1.805
+358	EngineType0|Mode9	飞行模型	1	added	EngineType0.Main.Mode9	—→对象（7 个键）
+359	EngineType0|PowerConstRPMCurvature1	飞行模型	1	removed	EngineType0.Compressor.PowerConstRPMCurvature1	1→—
+360	EngineType0|ThrAftMaxCoeff_5_0	飞行模型	1	added	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_5_0	—→1
+361	EngineType0|ThrustMaxCoeff_9_4	飞行模型	1	modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_9_4	0.15→0.015
+362	EngineType0|TorqueMaxCoeff_9_0	飞行模型	1	modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_9_0	0.125→0.0125
+363	EngineType0|TorqueMaxCoeff_9_6	飞行模型	1	modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_9_6	0.16→0.016
+364	EngineType0|TrqAftMaxCoeff_0_9	飞行模型	1	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_0_9	—→1
+365	EngineType0|TrqAftMaxCoeff_2_9	飞行模型	1	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_2_9	—→1
+366	EngineType0|TrqAftMaxCoeff_4_9	飞行模型	1	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_4_9	—→1
+367	EngineType0|TrqAftMaxCoeff_6_9	飞行模型	1	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_6_9	—→1
+368	EngineType0|TrqAftMaxCoeff_7_5	飞行模型	1	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_7_5	—→1
+369	EngineType0|WaterMinLevelThermalConductionCoeff	飞行模型	1	added	EngineType0.Temperature.WaterMinLevelThermalConductionCoeff	—→0.2
+370	EngineType0|WaterThermostatInertia	飞行模型	1	added	EngineType0.Temperature.WaterThermostatInertia	—→20
+371	Gear|StrutC2	飞行模型	1	added	Gear.StrutC2	—→对象（11 个键）
+372	Mass|cockpit_control1_dm	飞行模型	1	added	Mass.PartsWithSurface.cockpit_control1_dm	—→87.8821
+373	Mass|gun3_dm	飞行模型	1	removed	Mass.PartsWithSurface.gun3_dm	6.22872→—
+374	Mass|PartsWithSurface	飞行模型	1	type-changed	Mass.PartsWithSurface	数组（0 项）→对象（0 个键）
+375	Mass|tank11_external	飞行模型	1	added	Mass.Parts.tank11_external	—→true（是）
+376	Mass|tank12_system	飞行模型	1	added	Mass.Parts.tank12_system	—→0
+377	Passport|Alt	飞行模型	1	added	Passport.Alt	—→对象（0 个键）
+378	Passport|minClimbTimeWep	飞行模型	1	added	Passport.Alt.minClimbTimeWep	—→数组（2 项）
+379	Passport|speedMax3	飞行模型	1	added	Passport.speedMax3	—→155.347
+380	Passport|speedWEP3	飞行模型	1	added	Passport.speedWEP3	—→158.454
+381	Propeller0|AirFlow3	飞行模型	1	removed	Propeller0.Geometry.AirFlow3	数组（3 项）→—
+382	Propeller0|AlwaysEnableTorqueAndGyro	飞行模型	1	removed	Propeller0.Governor.AlwaysEnableTorqueAndGyro	true（是）→—
+383	Propeller0|BladePitch0	飞行模型	1	removed	Propeller0.Geometry.BladePitch0	6→—
+384	Propeller0|BladeWidth1	飞行模型	1	removed	Propeller0.Geometry.BladeWidth1	0.057→—
+385	Propeller0|ClCritLow	飞行模型	1	removed	Propeller0.Polar.ClCritLow	-0.85→—
+386	Propeller0|CyclicPitchAxisDirectionPitch	飞行模型	1	added	Propeller0.CyclicPitchAxisDirectionPitch	—→数组（2 项）
+387	Propeller0|FlyBarAngleMax	飞行模型	1	removed	Propeller0.Geometry.FlyBarAngleMax	45→—
+388	Propeller0|GovernorFast	飞行模型	1	removed	Propeller0.Governor.GovernorFast	false（否）→—
+389	Propeller0|HasCyclicPitchControl	飞行模型	1	removed	Propeller0.Controls.HasCyclicPitchControl	true（是）→—
+390	Propeller0|MachCrit1	飞行模型	1	removed	Propeller0.Polar.MachCrit1	0.79→—
+391	Propeller0|MachCrit7	飞行模型	1	removed	Propeller0.Polar.MachCrit7	0→—
+392	Propeller0|MachMax5	飞行模型	1	removed	Propeller0.Polar.MachMax5	0.6→—
+393	Propeller0|MultLimit4	飞行模型	1	removed	Propeller0.Polar.MultLimit4	0.7→—
+394	Propeller0|MultLineCoeff3	飞行模型	1	removed	Propeller0.Polar.MultLineCoeff3	-0.2→—
+395	Propeller0|MultMachMax2	飞行模型	1	removed	Propeller0.Polar.MultMachMax2	1.1→—
+396	Propeller0|NonAxialFlowShakeRange	飞行模型	1	removed	Propeller0.Geometry.NonAxialFlowShakeRange	数组（4 项）→—
+397	Propeller0|PitchDamping	飞行模型	1	removed	Propeller0.Geometry.PitchDamping	数组（4 项）→—
+398	Propeller0|Radius	飞行模型	1	removed	Propeller0.Geometry.Radius	5.25→—
+399	Propeller0|VortexRingVFlowMult	飞行模型	1	removed	Propeller0.Geometry.VortexRingVFlowMult	数组（2 项）→—
+400	Propeller1|AirFlow3	飞行模型	1	removed	Propeller1.Geometry.AirFlow3	数组（4 项）→—
+401	Propeller1|Aoa0	飞行模型	1	removed	Propeller1.Governor.Aoa0	7.5→—
+402	Propeller1|BladePitch2	飞行模型	1	removed	Propeller1.Geometry.BladePitch2	-8→—
+403	Propeller1|BladeWidth3	飞行模型	1	removed	Propeller1.Geometry.BladeWidth3	0.2→—
+404	Propeller1|CombinedCl	飞行模型	1	removed	Propeller1.Polar.CombinedCl	false（否）→—
+405	Propeller1|DamagedFrictionAccel	飞行模型	1	removed	Propeller1.Damage.DamagedFrictionAccel	2→—
+406	Propeller1|Governor	飞行模型	1	removed	Propeller1.Governor	对象（14 个键）→—
+407	Propeller1|GovernorType	飞行模型	1	removed	Propeller1.Governor.GovernorType	9→—
+408	Propeller1|InertiaMomentCoeff	飞行模型	1	removed	Propeller1.Mass.InertiaMomentCoeff	1→—
+409	Propeller1|MachCrit5	飞行模型	1	removed	Propeller1.Polar.MachCrit5	0.01→—
+410	Propeller1|MachMax3	飞行模型	1	removed	Propeller1.Polar.MachMax3	1.1→—
+411	Propeller1|MultLimit2	飞行模型	1	removed	Propeller1.Polar.MultLimit2	0→—
+412	Propeller1|MultLineCoeff1	飞行模型	1	removed	Propeller1.Polar.MultLineCoeff1	-3→—
+413	Propeller1|MultLineCoeff7	飞行模型	1	removed	Propeller1.Polar.MultLineCoeff7	0→—
+414	Propeller1|MultMachMax6	飞行模型	1	removed	Propeller1.Polar.MultMachMax6	0→—
+415	Propeller1|PitchCyclicRollAngles	飞行模型	1	removed	Propeller1.Governor.PitchCyclicRollAngles	数组（3 项）→—
+416	Propeller1|RollDamping	飞行模型	1	removed	Propeller1.Geometry.RollDamping	数组（4 项）→—
+417	Propeller1|VortexRingVFlowMult	飞行模型	1	removed	Propeller1.Geometry.VortexRingVFlowMult	数组（2 项）→—
+418	PropellerType1|AfterCritMaxDistanceAngle	飞行模型	1	added	PropellerType1.Polar.AfterCritMaxDistanceAngle	—→35
+419	PropellerType1|alphaCritHigh	飞行模型	1	added	PropellerType1.Polar.alphaCritHigh	—→22
+420	PropellerType1|ArcadeTangAirFlowMin	飞行模型	1	added	PropellerType1.Geometry.ArcadeTangAirFlowMin	—→0
+421	PropellerType1|BladeToShaftTorqueMult	飞行模型	1	added	PropellerType1.Geometry.BladeToShaftTorqueMult	—→1
+422	PropellerType1|Cl0	飞行模型	1	added	PropellerType1.Polar.Cl0	—→0
+423	PropellerType1|Controls	飞行模型	1	added	PropellerType1.Controls	—→对象（5 个键）
+424	PropellerType1|Diameter	飞行模型	1	added	PropellerType1.Mass.Diameter	—→0.93
+425	PropellerType1|Governor	飞行模型	1	added	PropellerType1.Governor	—→对象（14 个键）
+426	PropellerType1|GovernorType	飞行模型	1	added	PropellerType1.Governor.GovernorType	—→9
+427	PropellerType1|InertiaMomentCoeff	飞行模型	1	added	PropellerType1.Mass.InertiaMomentCoeff	—→1
+428	PropellerType1|MachCrit5	飞行模型	1	added	PropellerType1.Polar.MachCrit5	—→0.01
+429	PropellerType1|MachMax3	飞行模型	1	added	PropellerType1.Polar.MachMax3	—→1.1
+430	PropellerType1|MultLimit2	飞行模型	1	added	PropellerType1.Polar.MultLimit2	—→0
+431	PropellerType1|MultLineCoeff1	飞行模型	1	added	PropellerType1.Polar.MultLineCoeff1	—→-3
+432	PropellerType1|MultLineCoeff7	飞行模型	1	added	PropellerType1.Polar.MultLineCoeff7	—→0
+433	PropellerType1|MultMachMax6	飞行模型	1	added	PropellerType1.Polar.MultMachMax6	—→0
+434	PropellerType1|PitchCyclicPitchAngles	飞行模型	1	added	PropellerType1.Governor.PitchCyclicPitchAngles	—→数组（3 项）
+435	PropellerType1|PropellerType1	飞行模型	1	added	PropellerType1	—→对象（6 个键）
+436	PropellerType1|VortexRingVFlowMult	飞行模型	1	added	PropellerType1.Geometry.VortexRingVFlowMult	—→数组（2 项）
+437	Transmission0|AxisPitch0	飞行模型	1	added	Transmission0.AxisPitch0	—→数组（3 项）
+438	Transmission0|PropellerPitchSource0	飞行模型	1	added	Transmission0.PropellerPitchSource0	—→pitch
+439	modifications|tier	改装件与进度	31	added+modified	/modifications/night_vision_system/tier,/modifications/cd_98_main_rotor/tier,/modifications/cn_hf7d/tier	4→2
+440	modifications|speedYaw	改装件与进度	9	modified	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/speedYaw	15 °/s→20 °/s
+441	modifications|blk	改装件与进度	6	modified	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/blk	gameData/Weapons/groundModels_weapons/125mm_ZPT_98_user_cannon.blk→gameData/Weapons/groundModels_weapons/125mm_ZPT_98_vt4b_user_cannon.blk
+442	modifications|cn_glide_bomb_ir	改装件与进度	5	added	/modifications/cn_glide_bomb_ir	—→对象（3 个键）
+443	modifications|errMeasureVelFwdShift	改装件与进度	5	added+modified+removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/errMeasureVelFwdShift	0→1.5
+444	modifications|cn_pl5e2	改装件与进度	4	added	/modifications/cn_pl5e2	—→对象（2 个键）
+445	modifications|gunStabilizer	改装件与进度	4	added+removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/gunStabilizer	对象（10 个键）→—
+446	modifications|salvo	改装件与进度	4	added+modified+removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/salvo	5→2
+447	modifications|triggerGroup	改装件与进度	4	added+modified+removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/triggerGroup	primary→—
+448	modifications|gun	改装件与进度	3	modified	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/turret/gun	bone_commander_sight_v→bone_grenade
+449	modifications|weaponType	改装件与进度	3	added+removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/weaponType	rockets→—
+450	modifications|barrelDP	改装件与进度	2	modified+removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/barrelDP	gun_barrel_05_dm→—
+451	modifications|createGunEffects	改装件与进度	2	added+removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/createGunEffects	—→true（是）
+452	modifications|errExplTime	改装件与进度	2	added+removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/errExplTime	—→0
+453	modifications|fireConeAngle	改装件与进度	2	added+removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/fireConeAngle	—→数组（2 项）
+454	modifications|linkShellCasingToGun	改装件与进度	2	added+modified	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/linkShellCasingToGun	true（是）→false（否）
+455	modifications|recoilOffset	改装件与进度	2	added+modified	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/recoilOffset	—→0
+456	modifications|tank_bulldozer_blade	改装件与进度	2	added+removed	/modifications/tank_bulldozer_blade	对象（2 个键）→—
+457	modifications|105mm_china_DTW_APDS_FS_ammo_pack	改装件与进度	1	added	/modifications/105mm_china_DTW_APDS_FS_ammo_pack	—→对象（1 个键）
+458	modifications|atgm_spike_nlos_mitl	改装件与进度	1	added	/modifications/atgm_spike_nlos_mitl	—→对象（6 个键）
+459	modifications|cn_fire_snake_70a	改装件与进度	1	added	/modifications/cn_fire_snake_70a	—→对象（3 个键）
+460	modifications|cn_pl8b	改装件与进度	1	added	/modifications/cn_pl8b	—→对象（3 个键）
+461	modifications|f_4c_g_suit	改装件与进度	1	added	/modifications/f_4c_g_suit	—→对象（3 个键）
+462	modifications|isBulletBelt	改装件与进度	1	removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/isBulletBelt	true（是）→—
+463	modifications|mi_24_s8_block	改装件与进度	1	removed	/modifications/mi_24_s8_block	对象（2 个键）→—
+464	modifications|qjk_99_belt_pack	改装件与进度	1	added	/modifications/qjk_99_belt_pack	—→对象（1 个键）
+465	modifications|su_17_s25	改装件与进度	1	removed	/modifications/su_17_s25	对象（3 个键）→—
+466	modifications|targetPriority	改装件与进度	1	added	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/targetPriority	—→数组（5 项）
+467	modifications|us_500lb_mk82	改装件与进度	1	removed	/modifications/us_500lb_mk82	对象（2 个键）→—
+468	modifications|us_gbu_laser	改装件与进度	1	added	/modifications/us_gbu_laser	—→对象（3 个键）
+469	VehiclePhys|horsePowers	机动与物理	6	modified	/VehiclePhys/engine/horsePowers	840→780
+470	VehiclePhys|frontBackGearRadius	机动与物理	2	modified	/VehiclePhys/suspension/frontBackGearRadius	0.27→0.3
+471	mass|mass	机动与物理	1	modified	/mass	54,000 kg→48,000 kg
+472	VehiclePhys|maxRPM	机动与物理	1	modified	/VehiclePhys/engine/maxRPM	2,500→2,600
+473	VehiclePhys|trackStartOffset	机动与物理	1	modified	/VehiclePhys/tracks/trackStartOffset	0.001→0.09
+474	VehiclePhys|wheel_r_02	机动与物理	1	modified	/VehiclePhys/suspension/wheelsDamageWeight/wheel_r_02	0.05→0.15
+475	ActiveProtectionSystem|[]	未分类	36	added+removed	/ActiveProtectionSystem/LeftModule/ammo/damage/shatter/segment/[],/ActiveProtectionSystem/RightModule/ammo/damage/shatter/segment/[]	对象（5 个键）→—
+476	gunnerOpticFps|[]	未分类	14	modified	/gunnerOpticFps/angularLimits/[],/gunnerOpticFps/pos/[],/gunnerOpticFps/Target/pos/[]	-60→-115
+477	hasHmdGunControl|hasHmdGunControl	未分类	5	removed	/hasHmdGunControl	true（是）→—
+478	bladeAnimVar|bladeAnimVar	未分类	4	added+modified	/bladeAnimVar	mbt2000_sm_ling_dozer_blade_action→mbt2000_dozer_blade_action
+479	default_skin|[]	未分类	4	added+removed	/default_skin/replace_tex/[]	对象（2 个键）→—
+480	AfterBurner0|colorOverRadiusFadeOverHeight	未分类	3	modified	/AfterBurner0/volumetricAfterBurner/colorOverRadiusFadeOverHeight	1→2
+481	fuelDumpingSettings|fuelDumpingSettings	未分类	3	added	/fuelDumpingSettings	—→对象（13 个键）
+482	hasPointOfInterestMemory|hasPointOfInterestMemory	未分类	3	added	/hasPointOfInterestMemory	—→false（否）
+483	ActiveProtectionSystem|countPortion	未分类	2	modified	/ActiveProtectionSystem/LeftModule/ammo/damage/shatter/countPortion,/ActiveProtectionSystem/RightModule/ammo/damage/shatter/countPortion	0.15→0.505
+484	AfterBurner0|name	未分类	2	modified	/AfterBurner0/volumetricAfterBurner/name	_jet_su_27sm_al_31f_m1→_jet_j_16_ws_10b3
+485	chinaLang|chinaLang	未分类	2	added	/chinaLang	—→true（是）
+486	gunnerFps|gunnerFps	未分类	2	added	/gunnerFps	—→对象（2 个键）
+487	helmetDesignatorZone3|helmetDesignatorZone3	未分类	2	added	/helmetDesignatorZone3	—→数组（3 项）
+488	ircmProjector|ircmProjector	未分类	2	added	/ircmProjector	—→对象（6 个键）
+489	needTpsNightVision|needTpsNightVision	未分类	2	added	/needTpsNightVision	—→true（是）
+490	AfterBurner0|lengthNoiseStrength	未分类	1	modified	/AfterBurner0/volumetricAfterBurner/NozzleFlames/lengthNoiseStrength	0.3→0.4
+491	attach|pilot1	未分类	1	modified	/attach/pilot1	pilot_china_500→pilot_it_late_500
+492	customSnapshot|customSnapshot	未分类	1	added	/customSnapshot	—→crew_processing_off
+493	default_skin|default_skin	未分类	1	added	/default_skin	—→对象（2 个键）
+494	fuelTanks|fuelTanks	未分类	1	added	/fuelTanks	—→对象（2 个键）
+495	hasAutomaticBayDoor|hasAutomaticBayDoor	未分类	1	removed	/hasAutomaticBayDoor	true（是）→—
+496	hmdSuraZoom|hmdSuraZoom	未分类	1	added	/hmdSuraZoom	—→true（是）
+497	laserDesignator|laserDesignator	未分类	1	added	/laserDesignator	—→true（是）
+498	submodule|submodule	未分类	1	added	/submodule	—→对象（4 个键）
+499	wiki|wiki	未分类	1	removed	/wiki	对象（2 个键）→—
+500	WeaponSlots|node	武器与弹药	150	modified+type_changed	/WeaponSlots/WeaponSlot/[]/WeaponPreset/[]/ShowNodes/node,/WeaponSlots/WeaponSlot/[]/WeaponPreset/[]/ShowDmParts/node,/WeaponSlots/WeaponSlot/[]/WeaponPreset/[]/sensors/sensor/node	pylon_rocket_l→pylon_rocket_r
+501	WeaponSlots|WeaponPreset	武器与弹药	28	added+type_changed	/WeaponSlots/WeaponSlot/[]/WeaponPreset	对象（已截断，800 字符预览）→对象（3 个键）
+502	commonWeapons|bullets	武器与弹药	13	modified	/commonWeapons/Weapon/[]/bullets	41 发→40 发
+503	ammoStowages|count	武器与弹药	7	modified	/ammoStowages/ammo1/shells/ammo_turret_dm/count,/ammoStowages/ammo1/shells/ammo_body_01_dm/count,/ammoStowages/ammo1/shells/ammo_body_04_dm/count	200→100
+504	commonWeapons|shootingDmPart	武器与弹药	5	removed+type_changed	/commonWeapons/Weapon/[]/turret/shootingDmPart	fire_control_system_dm→数组（2 项）
+505	commonWeapons|maxSpeedForFire	武器与弹药	4	added+modified+removed	/commonWeapons/Weapon/[]/maxSpeedForFire	5→6
+506	commonWeapons|accuracyLight	武器与弹药	3	added	/commonWeapons/Weapon/[]/accuracyLight,/commonWeapons/Weapon/accuracyLight	—→0
+507	WeaponSlots|maxloadMass	武器与弹药	3	modified	/WeaponSlots/maxloadMass	2,906→2,000
+508	commonWeapons|flash	武器与弹药	2	modified	/commonWeapons/Weapon/[]/flash	emtr_gun_flame_01→emtr_gun_flame
+509	commonWeapons|linkShellCasingToGun	武器与弹药	2	added+modified	/commonWeapons/Weapon/[]/linkShellCasingToGun	true（是）→false（否）
+510	commonWeapons|shellCasingEmitter	武器与弹药	2	added	/commonWeapons/Weapon/[]/shellCasingEmitter	—→emtr_shell
+511	WeaponSlots|bullets	武器与弹药	2	modified	/WeaponSlots/WeaponSlot/[]/WeaponPreset/[]/Weapon/bullets	400 发→1,000 发
+512	ammoStowages|ammo_body_01_dm	武器与弹药	1	added	/ammoStowages/ammo1/shells/ammo_body_01_dm	—→对象（1 个键）
+513	ammoStowages|ammo_body_30_dm	武器与弹药	1	added	/ammoStowages/ammo1/charges/ammo_body_30_dm	—→对象（1 个键）
+514	ammoStowages|ammo_turret_30_dm	武器与弹药	1	added	/ammoStowages/ammo1/shells/ammo_turret_30_dm	—→对象（1 个键）
+515	ammoStowages|shells	武器与弹药	1	type_changed	/ammoStowages/ammo2/shells	对象（34 个键）→对象（已截断，800 字符预览）
+516	commonWeapons|brokenBarrelAllowShoot	武器与弹药	1	added	/commonWeapons/Weapon/[]/brokenBarrelAllowShoot	—→false（否）
+517	commonWeapons|isUnit	武器与弹药	1	removed	/commonWeapons/Weapon/threatShellPriority/isUnit	false（否）→—
+518	commonWeapons|priority	武器与弹药	1	removed	/commonWeapons/Weapon/threatShellPriority/priority	1,000→—
+519	commonWeapons|targetPriorityMin	武器与弹药	1	added	/commonWeapons/Weapon/[]/targetPriorityMin	—→1
+520	WeaponSlots|externalSensorIndex	武器与弹药	1	added	/WeaponSlots/WeaponSlot/[]/WeaponPreset/Weapon/externalSensorIndex	—→1
+521	MetaParts|[]	装甲与损伤模型	6829	modified+removed	/MetaParts/closed_fightning_compartment/part/[]	machine_gunner_dm→cannon_breech_dm
+522	DamageParts|turret_hydraulics_02_dm	装甲与损伤模型	45	added+removed	/DamageParts/equipment_body_turret/turret_hydraulics_02_dm	—→对象（2 个键）
+523	DamageParts|armorClass	装甲与损伤模型	23	added+modified+removed	/DamageParts/hull/turret_02_bottom_dm/armorClass,/DamageParts/armor_al_7039/turret_05_side_dm/armorClass,/DamageParts/front_turret_era/armorClass	CHA_tank→—
+524	DamageEffects|onKill	装甲与损伤模型	19	added+type_changed	/DamageEffects/part/[]/onKill	—→数组（5 项）
+525	DamageParts|power_system_01_dm	装甲与损伤模型	10	removed	/DamageParts/equipment_body_turret/power_system_01_dm	对象（2 个键）→—
+526	DamageParts|gear_c_dm	装甲与损伤模型	8	added+removed	/DamageParts/armor10/gear_c_dm,/DamageParts/steel/gear_c_dm	对象（1 个键）→—
+527	xray_viewer_data|layer	装甲与损伤模型	7	type_changed	/xray_viewer_data/armorArrayHull/armorArrayText/layer,/xray_viewer_data/armorArrayTurretFrontL/armorArrayText/layer,/xray_viewer_data/armorArrayTurretFrontR/armorArrayText/layer	数组（3 项）→对象（1 个键）
+528	DamageParts|cockpit_control2_dm	装甲与损伤模型	5	added	/DamageParts/dural5/cockpit_control2_dm	—→对象（1 个键）
+529	DamageParts|tank4_dm	装甲与损伤模型	5	added+removed	/DamageParts/steel/tank4_dm,/DamageParts/steel_tank_s/tank4_dm	对象（1 个键）→—
+530	DamageParts|wingcontrol_r_dm	装甲与损伤模型	5	added+removed	/DamageParts/armor10/wingcontrol_r_dm,/DamageParts/protected_controls/wingcontrol_r_dm	对象（1 个键）→—
+531	DamageParts|airbrake_l3_dm	装甲与损伤模型	4	added+removed	/DamageParts/steel/airbrake_l3_dm	对象（1 个键）→—
+532	DamageParts|airbrake_r4_dm	装甲与损伤模型	4	added+removed	/DamageParts/steel/airbrake_r4_dm	对象（1 个键）→—
+533	DamageParts|airbrake1_r_dm	装甲与损伤模型	4	added+removed	/DamageParts/steel/airbrake1_r_dm	对象（1 个键）→—
+534	DamageParts|body_shield_dm	装甲与损伤模型	4	added+removed	/DamageParts/additional_armor/body_shield_dm,/DamageParts/main_hull_turret_armor/body_shield_dm	—→对象（1 个键）
+535	DamageParts|cannon7_dm	装甲与损伤模型	4	added+removed	/DamageParts/armor10/cannon7_dm	对象（1 个键）→—
+536	DamageParts|cover12_dm	装甲与损伤模型	4	added+removed	/DamageParts/steel/cover12_dm	对象（1 个键）→—
+537	DamageParts|cover3_dm	装甲与损伤模型	4	added+removed	/DamageParts/steel/cover3_dm	对象（1 个键）→—
+538	DamageParts|cover9_dm	装甲与损伤模型	4	added+removed	/DamageParts/steel/cover9_dm	对象（1 个键）→—
+539	DamageParts|flap1_l_dm	装甲与损伤模型	4	added+removed	/DamageParts/steel/flap1_l_dm	对象（1 个键）→—
+540	DamageParts|gear_1l_dm	装甲与损伤模型	4	added+removed	/DamageParts/armor10/gear_1l_dm	对象（1 个键）→—
+541	DamageParts|gunner4_dm	装甲与损伤模型	4	added+removed	/DamageParts/armor10/gunner4_dm	对象（1 个键）→—
+542	DamageParts|mgun10_dm	装甲与损伤模型	4	added+removed	/DamageParts/armor10/mgun10_dm	对象（1 个键）→—
+543	DamageParts|mgun3_dm	装甲与损伤模型	4	added+removed	/DamageParts/armor10/mgun3_dm	对象（1 个键）→—
+544	DamageParts|mgun9_dm	装甲与损伤模型	4	added+removed	/DamageParts/armor10/mgun9_dm	对象（1 个键）→—
+545	DamageParts|radar1_dm	装甲与损伤模型	4	added+removed	/DamageParts/steel/radar1_dm	对象（1 个键）→—
+546	DamageParts|spar_l_dm	装甲与损伤模型	4	added+removed	/DamageParts/armor10/spar_l_dm	对象（1 个键）→—
+547	DamageParts|steel_pilot	装甲与损伤模型	4	added+removed	/DamageParts/steel_pilot	—→对象（1 个键）
+548	DamageParts|tank6_dm	装甲与损伤模型	4	added+removed	/DamageParts/steel/tank6_dm	对象（1 个键）→—
+549	DamageParts|turret_back_dm	装甲与损伤模型	4	added+removed	/DamageParts/turret/turret_back_dm,/DamageParts/turret_composite_armor/turret_back_dm,/DamageParts/hull/turret_back_dm	对象（1 个键）→—
+550	DamageParts|water5_dm	装甲与损伤模型	4	added+removed	/DamageParts/steel/water5_dm	对象（1 个键）→—
+551	DamageParts|c_dural7	装甲与损伤模型	3	added+removed	/DamageParts/c_dural7	—→对象（9 个键）
+552	DamageParts|ex_armor_body_01_dm	装甲与损伤模型	3	added+removed	/DamageParts/hull/ex_armor_body_01_dm,/DamageParts/chassis/submodule/ex_armor_body_01_dm	—→对象（1 个键）
+553	DamageParts|turret_01_back_dm	装甲与损伤模型	3	added+removed	/DamageParts/CHA_armor/turret_01_back_dm,/DamageParts/hull/turret_01_back_dm	对象（1 个键）→—
+554	DamageParts|turret_04_top_dm	装甲与损伤模型	3	added+removed	/DamageParts/hull_composite_armor/turret_04_top_dm,/DamageParts/turret/turret_04_top_dm	—→对象（5 个键）
+555	DamageEffects|defaultEffectPart	装甲与损伤模型	2	added	/DamageEffects/part/[]/defaultEffectPart	—→spar_l_dm
+556	DamageParts|composite_armor_hull_01_dm	装甲与损伤模型	2	added	/DamageParts/hull_composite_armor/composite_armor_hull_01_dm,/DamageParts/hull/composite_armor_hull_01_dm	—→对象（2 个键）
+557	DamageParts|ex_armor_turret_r_01_dm	装甲与损伤模型	2	added+removed	/DamageParts/hull/ex_armor_turret_r_01_dm,/DamageParts/chassis/submodule/ex_armor_turret_r_01_dm	对象（2 个键）→—
+558	DamageParts|gun_barrel_02_dm	装甲与损伤模型	2	removed	/DamageParts/gun/gun_barrel_02_dm	对象（3 个键）→—
+559	DamageParts|hull	装甲与损伤模型	2	added	/DamageParts/hull	—→对象（18 个键）
+560	DamageParts|optic_turret_dm	装甲与损伤模型	2	added+removed	/DamageParts/optics/optic_turret_dm	对象（2 个键）→—
+561	DamageParts|superstructure_bottom_dm	装甲与损伤模型	2	added+removed	/DamageParts/hull/superstructure_bottom_dm	对象（2 个键）→—
+562	DamageParts|turret_02_front_dm	装甲与损伤模型	2	added+removed	/DamageParts/armor_al_5083/turret_02_front_dm,/DamageParts/turret/turret_02_front_dm	对象（1 个键）→—
+563	DamageParts|turret_06_top_dm	装甲与损伤模型	2	removed	/DamageParts/hull/turret_06_top_dm,/DamageParts/turret/turret_06_top_dm	对象（1 个键）→—
+564	DamageParts|turret_side_dm	装甲与损伤模型	2	added+removed	/DamageParts/hull/turret_side_dm,/DamageParts/turret/turret_side_dm	对象（1 个键）→—
+565	damagePartsToWeaponsMapBlk|damagePartsToWeaponsMapBlk	装甲与损伤模型	2	modified	/damagePartsToWeaponsMapBlk	gameData/FlightModels/DM/dm_parts_to_weapons_map.blk→gameData/FlightModels/DM/dm_parts_to_weapons_map_jac.blk
+566	attachables|ex_armor_10_dm	装甲与损伤模型	1	added	/attachables/ex_armor_10_dm	—→true（是）
+567	attachables|ex_armor_turret_02_dm	装甲与损伤模型	1	removed	/attachables/ex_armor_turret_02_dm	true（是）→—
+568	DamageParts|additional_armor_plate	装甲与损伤模型	1	added	/DamageParts/additional_armor_plate	—→对象（5 个键）
+569	DamageParts|armor_al_5083	装甲与损伤模型	1	removed	/DamageParts/armor_al_5083	对象（11 个键）→—
+570	DamageParts|armor16	装甲与损伤模型	1	added	/DamageParts/armor16	—→对象（6 个键）
+571	DamageParts|composite_armor_hull_04_dm	装甲与损伤模型	1	added	/DamageParts/main_hull_turret_armor/composite_armor_hull_04_dm	—→对象（3 个键）
+572	DamageParts|engine_shaft1_dm	装甲与损伤模型	1	removed	/DamageParts/steel/engine_shaft1_dm	对象（1 个键）→—
+573	DamageParts|era_turret_hull	装甲与损伤模型	1	removed	/DamageParts/era_turret_hull	对象（23 个键）→—
+574	DamageParts|ex_armor_body_l_06_dm	装甲与损伤模型	1	removed	/DamageParts/body_shields/ex_armor_body_l_06_dm	对象（2 个键）→—
+575	DamageParts|ex_armor_l_01_dm	装甲与损伤模型	1	removed	/DamageParts/side_skirts/ex_armor_l_01_dm	对象（4 个键）→—
+576	DamageParts|ex_armor_r_04_dm	装甲与损伤模型	1	removed	/DamageParts/side_skirts/ex_armor_r_04_dm	对象（4 个键）→—
+577	DamageParts|ex_decor_r_07_dm	装甲与损伤模型	1	added	/DamageParts/body_shields/ex_decor_r_07_dm	—→对象（1 个键）
+578	DamageParts|ex_era_hull_77_dm	装甲与损伤模型	1	added	/DamageParts/body_shields/ex_era_hull_77_dm	—→对象（1 个键）
+579	DamageParts|ex_skirt_composite_armor_05_dm	装甲与损伤模型	1	added	/DamageParts/side_skirts/ex_skirt_composite_armor_05_dm	—→对象（4 个键）
+580	DamageParts|fireParamsPreset	装甲与损伤模型	1	added	/DamageParts/fuel_tanks/fireParamsPreset	—→fuel_internal
+581	DamageParts|fuse_dm	装甲与损伤模型	1	removed	/DamageParts/steel/fuse_dm	对象（1 个键）→—
+582	DamageParts|gun_barrel_04_dm	装甲与损伤模型	1	removed	/DamageParts/gun/gun_barrel_04_dm	对象（3 个键）→—
+583	DamageParts|gun_mask_02_dm	装甲与损伤模型	1	removed	/DamageParts/turret/gun_mask_02_dm	对象（1 个键）→—
+584	DamageParts|mgun15_dm	装甲与损伤模型	1	removed	/DamageParts/armor10/mgun15_dm	对象（1 个键）→—
+585	DamageParts|oil3_dm	装甲与损伤模型	1	removed	/DamageParts/steel/oil3_dm	对象（1 个键）→—
+586	DamageParts|optic_body_01_dm	装甲与损伤模型	1	removed	/DamageParts/optics/optic_body_01_dm	对象（2 个键）→—
+587	DamageParts|power_system_dm	装甲与损伤模型	1	removed	/DamageParts/equipment_body_turret/power_system_dm	对象（2 个键）→—
+588	DamageParts|propeller_shaft6_dm	装甲与损伤模型	1	removed	/DamageParts/steel/propeller_shaft6_dm	对象（1 个键）→—
+589	DamageParts|rudder2_dm	装甲与损伤模型	1	removed	/DamageParts/steel/rudder2_dm	对象（1 个键）→—
+590	DamageParts|superstructure_back_dm	装甲与损伤模型	1	removed	/DamageParts/hull/superstructure_back_dm	对象（1 个键）→—
+591	DamageParts|tank14_dm	装甲与损伤模型	1	removed	/DamageParts/steel_tank_armor/tank14_dm	对象（1 个键）→—
+592	DamageParts|turret_05_top_dm	装甲与损伤模型	1	removed	/DamageParts/turret/turret_05_top_dm	对象（1 个键）→—
+593	DamageParts|turret_08_front_dm	装甲与损伤模型	1	removed	/DamageParts/turret/turret_08_front_dm	对象（3 个键）→—
+594	DamageParts|wing_l_dm	装甲与损伤模型	1	removed	/DamageParts/steel/wing_l_dm	对象（1 个键）→—
+595	damagePartsDependencyMap|damagePartsDependencyMap	装甲与损伤模型	1	removed	/damagePartsDependencyMap	对象（1 个键）→—
+596	xray_viewer_data|armorArrayHull	装甲与损伤模型	1	type_changed	/xray_viewer_data/armorArrayHull	对象（2 个键）→数组（3 项）
+597	xray_viewer_data|xrayDmPart	装甲与损伤模型	1	modified	/xray_viewer_data/armorArrayHull/xrayDmPart	composite_armor_hull_02_dm→composite_armor_hull_01_dm

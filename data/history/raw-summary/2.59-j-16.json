@@ -1,0 +1,89 @@
+{
+  "vehicleId": "2.59-j-16",
+  "unitId": "j_16",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/j_16.blkx",
+  "generatedAt": "2026-12-11T06:51:37.279Z",
+  "commitsTotal": 18,
+  "commitsProcessed": 18,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 1856,
+  "sameChannelChanges": 312,
+  "crossChannelChanges": 1544,
+  "changesByCategory": {
+    "unclassified": 136,
+    "weapons": 1664,
+    "protection": 31,
+    "sensors-firecontrol": 22,
+    "progression": 3
+  },
+  "changesByChangeType": {
+    "modified": 1053,
+    "removed": 95,
+    "added": 616,
+    "type_changed": 92
+  },
+  "changesByChannel": {
+    "dev": 1663,
+    "live": 193
+  },
+  "changesByVersion": {
+    "2.58.0.27": 31,
+    "2.58.0.28": 140,
+    "2.58.0.31": 63,
+    "2.58.0.35": 22,
+    "2.58.0.36": 4,
+    "2.59.0.7": 180,
+    "2.59.0.76": 3,
+    "2.60.0.20": 398,
+    "2.60.0.21": 1,
+    "2.60.0.31": 11,
+    "2.60.0.33": 6,
+    "2.60.0.35": 2,
+    "2.61.0.9": 10,
+    "2.62.0.21": 956,
+    "2.62.0.27": 4,
+    "2.62.0.29": 20,
+    "2.62.0.33": 5
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 0,
+  "unclassifiedChanges": 136,
+  "channels": [
+    {
+      "cycle": "dev:2.58",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 6,
+      "changes": 260
+    },
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 3,
+      "changes": 193
+    },
+    {
+      "cycle": "dev:2.60",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 5,
+      "changes": 418
+    },
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 4,
+      "changes": 985
+    }
+  ],
+  "firstCommit": "3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+  "lastCommit": "a2a85fba1af5a8e87add679b812b76c53346c6db",
+  "firstVersion": "2.58.0.21",
+  "lastVersion": "2.62.0.33",
+  "errors": []
+}

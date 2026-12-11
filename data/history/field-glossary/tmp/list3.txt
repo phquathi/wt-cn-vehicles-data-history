@@ -1,0 +1,1194 @@
+#0	sensors|[]	count=35	added/removed	/sensors/sensor/[]
+   samples: removed: 对象（1 个键） -> — | added: — -> 对象（1 个键）
+#1	commanderView|[]	count=8	modified	/commanderView/sightSize/[]
+   samples: modified: 0.74 -> 0.23 | modified: 0.52 -> 0.16
+#2	cockpit|hasAAMRocketMode	count=4	added	/cockpit/hasAAMRocketMode
+   samples: added: — -> true（是） | added: — -> true（是）
+#3	cockpit|cockpit	count=3	added	/cockpit
+   samples: added: — -> 对象（已截断，800 字符预览） | added: — -> 对象（已截断，800 字符预览）
+#4	cockpit|lightColor3	count=2	removed	/cockpit/lightColor3
+   samples: removed: 数组（3 项） -> — | removed: 数组（3 项） -> —
+#5	cockpit|multifunctionDisplays	count=2	added/removed	/cockpit/devices/multifunctionDisplays;/cockpit/multifunctionDisplays
+   samples: removed: 对象（已截断，800 字符预览） -> — | added: — -> 对象（已截断，800 字符预览）
+#6	nightVision|sightThermal	count=2	added	/nightVision/sightThermal
+   samples: added: — -> 对象（3 个键） | added: — -> 对象（3 个键）
+#7	cockpit|aviahorizon_pitch1	count=1	added	/cockpit/devices/aviahorizon_pitch1
+   samples: added: — -> 数组（2 项）
+#8	cockpit|controlsPage	count=1	added	/cockpit/multifunctionDisplays/mfdScreenManager/controlsPage
+   samples: added: — -> j35Controls
+#9	cockpit|hmdScreenBlockRad	count=1	modified	/cockpit/hmdScreenBlockRad
+   samples: modified: 0.06 -> 0.04
+#10	cockpit|oil_pressure1	count=1	added	/cockpit/devices/oil_pressure1
+   samples: added: — -> 数组（2 项）
+#11	cockpit|rpm_hour	count=1	removed	/cockpit/devices/rpm_hour
+   samples: removed: 数组（2 项） -> —
+#12	cockpit|rwr	count=1	removed	/cockpit/rwr
+   samples: removed: 对象（已截断，800 字符预览） -> —
+#13	cockpit|water_temperature1	count=1	added	/cockpit/devices/water_temperature1
+   samples: added: — -> 数组（2 项）
+#14	gunConvergence|defaultDistance	count=1	modified	/gunConvergence/defaultDistance
+   samples: modified: 1,200 -> 1,000
+#15	nightVision|noiseFactor	count=1	modified	/nightVision/sightTPodThermal/noiseFactor
+   samples: modified: 0.05 -> 0.04
+#16	sensors|blk	count=1	modified	/sensors/sensor/blk
+   samples: modified: gameData/sensors/su_spo-2.blk -> gamedata/sensors/su_spo-2.blk
+#17	Autopilot|dTau	count=223	added/modified/removed	Autopilot.Pitch.AnglePID.dTau;Autopilot.Pitch.AoaPidMult.dTau;Autopilot.Pitch.PosPID.dTau
+   samples: modified: 0.0208 -> 0.0208333 | modified: 0.0208 -> 0.0208333
+#18	Autopilot|Kd	count=93	added/modified	Autopilot.Aim.DriftPID.Kd;Autopilot.Aim.PitchPID.Kd;Autopilot.Aim.PitchRatePID.Kd
+   samples: added: — -> 0 | added: — -> 0
+#19	Aerodynamics|CdMin	count=56	added/modified/removed	Aerodynamics.Fin.CdMin;Aerodynamics.FullFlaps.CdMin;Aerodynamics.Fuselage.CdMin
+   samples: removed: 0.012 -> — | removed: 0.044 -> —
+#20	Aerodynamics|ClCritHigh	count=44	added/modified/removed	Aerodynamics.Fin.ClCritHigh;Aerodynamics.FullFlaps.ClCritHigh;Aerodynamics.Fuselage.ClCritHigh
+   samples: removed: 0.85 -> — | removed: 1.47 -> —
+#21	Aerodynamics|MachMax6	count=43	added/modified/removed	Aerodynamics.Fin.MachMax6;Aerodynamics.Fuselage.MachMax6;Aerodynamics.FuselagePlane.Polar.MachMax6
+   samples: removed: 1 -> — | removed: 1 -> —
+#22	Aerodynamics|Flaps	count=41	added/modified	Aerodynamics.Flaps0.Flaps;Aerodynamics.Flaps1.Flaps;Aerodynamics.FlapsAxis.Combat.Flaps
+   samples: added: — -> 0 | added: — -> 1
+#23	Aerodynamics|MachCrit2	count=40	added/modified/removed	Aerodynamics.Fin.MachCrit2;Aerodynamics.Fuselage.MachCrit2;Aerodynamics.FuselagePlane.Polar.MachCrit2
+   samples: removed: 0.75 -> — | removed: 0.68 -> —
+#24	Aerodynamics|MultLimit6	count=38	added/modified/removed	Aerodynamics.Fin.MultLimit6;Aerodynamics.Fuselage.MultLimit6;Aerodynamics.FuselagePlane.Polar.MultLimit6
+   samples: removed: 4.05 -> — | removed: 4.05 -> —
+#25	Aerodynamics|MachMax5	count=36	added/modified/removed	Aerodynamics.Fin.MachMax5;Aerodynamics.Fuselage.MachMax5;Aerodynamics.FuselagePlane.Polar.MachMax5
+   samples: removed: 1.5 -> — | removed: 1.5 -> —
+#26	Aerodynamics|MultLimit2	count=35	added/modified/removed	Aerodynamics.Fin.MultLimit2;Aerodynamics.Fuselage.MultLimit2;Aerodynamics.FuselagePlane.Polar.MultLimit2
+   samples: removed: 1 -> — | removed: 1 -> —
+#27	Passport|minClimbTimeWep[][]	count=34	added/modified/removed	Passport.Alt.minClimbTimeWep[][]
+   samples: added: — -> 0 | added: — -> 0.020833
+#28	EngineType0|TurbineTimeConstantMult	count=33	added/modified/removed	EngineType0.Main.Mode0.TurbineTimeConstantMult;EngineType0.Main.Mode1.TurbineTimeConstantMult;EngineType0.Main.Mode2.TurbineTimeConstantMult
+   samples: added: — -> 20 | added: — -> 20
+#29	Aerodynamics|ClToCmByMach3[]	count=31	added/modified	Aerodynamics.WingPlane.FlapsPolar0.ClToCmByMach3[];Aerodynamics.WingPlane.FlapsPolar1.ClToCmByMach3[];Aerodynamics.FuselagePlane.Polar.ClToCmByMach3[]
+   samples: added: — -> 0.97 | added: — -> 0
+#30	EngineType0|TorqueMultMaxRpm	count=29	added/modified/removed	EngineType0.Main.Mode0.TorqueMultMaxRpm;EngineType0.Main.Mode1.TorqueMultMaxRpm;EngineType0.Main.Mode2.TorqueMultMaxRpm
+   samples: added: — -> 0 | added: — -> 0
+#31	Aerodynamics|ClToCmByMach0[]	count=26	added/modified/removed	Aerodynamics.WingPlane.FlapsPolar0.ClToCmByMach0[];Aerodynamics.WingPlane.FlapsPolar1.ClToCmByMach0[];Aerodynamics.FuselagePlane.Polar.ClToCmByMach0[]
+   samples: modified: -0.03 -> -0.06 | modified: -0.03 -> -0.06
+#32	EngineType0|minTime	count=25	added/modified	EngineType0.Stages.Stage1.minTime;EngineType0.Stages.Stage2.minTime;EngineType0.Stages.Stage3.minTime
+   samples: added: — -> 0.5 | added: — -> 2
+#33	Aerodynamics|Span	count=24	added/modified	Aerodynamics.FuselagePlane.Span;Aerodynamics.HorStabPlane.Span;Aerodynamics.VerStabPlane.Span
+   samples: added: — -> 12.092 | added: — -> 3.6
+#34	Passport|maxSpeedNom[]	count=23	added/removed	Passport.Alt.maxSpeedNom[]
+   samples: removed: 数组（2 项） -> — | removed: 数组（2 项） -> —
+#35	Aerodynamics|SensitivityCd[]	count=22	added/modified	Aerodynamics.Ailerons.SensitivityCd[];Aerodynamics.Elevator.SensitivityCd[];Aerodynamics.Rudder.SensitivityCd[]
+   samples: added: — -> 0.015 | added: — -> 0.0027
+#36	Aerodynamics|CxAfterCoeff	count=20	added/modified/removed	Aerodynamics.FuselagePlane.Polar.CxAfterCoeff;Aerodynamics.HorStabPlane.Polar.CxAfterCoeff;Aerodynamics.VerStabPlane.Polar.CxAfterCoeff
+   samples: added: — -> 0.01 | added: — -> 0.01
+#37	MomentOfInertia[]|MomentOfInertia[]	count=20	added/modified/removed	MomentOfInertia[]
+   samples: modified: 4500 -> 4900 | modified: 15500 -> 17500
+#38	Autopilot|ClimbMinLimByHorSpeed[]	count=18	added/modified	Autopilot.Throttle.ClimbMinLimByHorSpeed[]
+   samples: added: — -> 40 | added: — -> -3
+#39	Aerodynamics|Sensitivity	count=17	added/modified	Aerodynamics.Ailerons.Sensitivity;Aerodynamics.Elevator.Sensitivity;Aerodynamics.Rudder.Sensitivity
+   samples: added: — -> 0.23 | added: — -> 0.35
+#40	PropellerType0|AirFlow1[]	count=17	added/modified/removed	PropellerType0.Geometry.AirFlow1[]
+   samples: added: — -> -1000 | added: — -> 0
+#41	Engine0|ConsumptionMult	count=15	removed	Engine0.Main.Mode0.ConsumptionMult;Engine0.Main.Mode1.ConsumptionMult;Engine0.Main.Mode2.ConsumptionMult
+   samples: removed: 1.8 -> — | removed: 1.8 -> —
+#42	Engine0|toRPM	count=15	removed	Engine0.Stages.Stage1.toRPM;Engine0.Stages.Stage2.toRPM;Engine0.Stages.Stage3.toRPM
+   samples: removed: 20 -> — | removed: 35 -> —
+#43	Autopilot|AoaLimiterPushBackRateMult[]	count=14	added/modified	Autopilot.Aim.AoaLimiterPushBackRateMult[];Autopilot.Pitch.AoaLimiterPushBackRateMult[]
+   samples: added: — -> 0 | added: — -> 0
+#44	PropellerType0|AirFlow5[]	count=14	added/modified	PropellerType0.Geometry.AirFlow5[]
+   samples: modified: 0.9 -> 0.4 | modified: 0.3 -> 0.2
+#45	Autopilot|YawHeadingToYawRate[]	count=13	added/modified	Autopilot.Aim.YawHeadingToYawRate[]
+   samples: added: — -> 0 | added: — -> 0
+#46	Gear|Retractable	count=13	added/modified	Gear.StrutC.Retractable;Gear.StrutL.Retractable;Gear.StrutR.Retractable
+   samples: added: — -> false（否） | added: — -> true（是）
+#47	Aerodynamics|CockpitDoorCd	count=12	modified	Aerodynamics.CockpitDoorCd
+   samples: modified: 0.007 -> 0.05321 | modified: 0.007 -> 0.05321
+#48	AirbrakeLimMinByMach[]|AirbrakeLimMinByMach[]	count=12	added	AirbrakeLimMinByMach[]
+   samples: added: — -> 0 | added: — -> 1
+#49	EngineType0|iasToVtolLim[]	count=12	added	EngineType0.Controls.iasToVtolLim[]
+   samples: added: — -> 0 | added: — -> 1
+#50	EngineType0|vtolToThrottleLim[]	count=12	added	EngineType0.Controls.vtolToThrottleLim[]
+   samples: added: — -> 0 | added: — -> 1.1
+#51	Instructor|critMult[]	count=12	added/modified	Instructor.critMult[]
+   samples: added: — -> -1 | added: — -> -1
+#52	Aerodynamics|AnglesMultiplierRoll	count=11	added/removed	Aerodynamics.Ailerons.AnglesMultiplierRoll;Aerodynamics.Elevator.AnglesMultiplierRoll;Aerodynamics.Rudder.AnglesMultiplierRoll
+   samples: added: — -> 数组（3 项） | added: — -> 数组（3 项）
+#53	EngineType0|RPMMax	count=11	added/modified	EngineType0.Main.RPMMax
+   samples: added: — -> 2401 | added: — -> 6100
+#54	Aerodynamics|SpinClloss	count=10	added/modified	Aerodynamics.WingPlane.SpinClloss
+   samples: added: — -> 0.05 | added: — -> 0
+#55	Engine0|TurbineTimeConstantMult	count=10	removed	Engine0.Main.Mode0.TurbineTimeConstantMult;Engine0.Main.Mode1.TurbineTimeConstantMult;Engine0.Main.Mode2.TurbineTimeConstantMult
+   samples: removed: 20 -> — | removed: 20 -> —
+#56	FlyByWire|PropulsorMode	count=10	added	FlyByWire.ModePreset0.PropulsorMode;FlyByWire.ModePreset1.PropulsorMode;FlyByWire.ModePreset2.PropulsorMode
+   samples: added: — -> Manual | added: — -> Manual
+#57	Instructor|loadFactorLimit[]	count=10	added/removed	Instructor.loadFactorLimit[]
+   samples: added: — -> -5 | added: — -> 12
+#58	PropellerType0|AirFlow4[]	count=10	added/modified	PropellerType0.Geometry.AirFlow4[]
+   samples: modified: 9 -> 6 | modified: 5 -> -10
+#59	Aerodynamics|AnglesPitch	count=9	added	Aerodynamics.Ailerons.AnglesPitch;Aerodynamics.Elevator.AnglesPitch;Aerodynamics.Rudder.AnglesPitch
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#60	Aerodynamics|SensitivityCl	count=9	added	Aerodynamics.Ailerons.SensitivityCl;Aerodynamics.Elevator.SensitivityCl;Aerodynamics.Rudder.SensitivityCl
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#61	Autopilot|ClimbMax[]	count=9	added/modified	Autopilot.Throttle.ClimbMax[]
+   samples: added: — -> 0 | added: — -> 0
+#62	Engine0|RudderToThrustDeflection[]	count=9	added	Engine0.Nozzle0.RudderToThrustDeflection[]
+   samples: added: — -> 0 | added: — -> 0
+#63	EngineType0|ThrAftMaxCoeff_1_4	count=9	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_1_4
+   samples: added: — -> 1 | added: — -> 1
+#64	EngineType0|ThrAftMaxCoeff_3_6	count=9	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_3_6
+   samples: added: — -> 1 | added: — -> 1
+#65	Focus|Fuselage[]	count=9	removed	Focus.Fuselage[]
+   samples: removed: 0.1 -> — | removed: -0.2 -> —
+#66	Mass|tank9_capacity	count=9	added/modified/removed	Mass.Parts.tank9_capacity
+   samples: added: — -> 1136 | added: — -> 0.1
+#67	Aerodynamics|AnglesMultiplierPitch2D05[]	count=8	added	Aerodynamics.Elevator.AnglesMultiplierPitch2D05[]
+   samples: added: — -> 1900 | added: — -> 0.4
+#68	Aerodynamics|AoaShiftAdd5[]	count=8	added/modified	Aerodynamics.WingPlane.Arm.AoaShiftAdd5[]
+   samples: added: — -> 50 | added: — -> -0.1
+#69	Aerodynamics|Rudder	count=8	added/modified	Aerodynamics.Rudder;Aerodynamics.VerStabPlane.Areas.Rudder
+   samples: added: — -> 对象（12 个键） | added: — -> 0.8
+#70	Autopilot|VelMax[]	count=8	added	Autopilot.Pitch.VelMax[];Autopilot.Roll.VelMax[]
+   samples: added: — -> 0 | added: — -> 0
+#71	EngineType0|AfterburnerBoost	count=8	added/modified	EngineType0.Main.AfterburnerBoost
+   samples: added: — -> 1.09 | added: — -> 1
+#72	EngineType0|ThrAftMaxCoeff_0_1	count=8	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_0_1
+   samples: added: — -> 1 | added: — -> 1
+#73	FlyByWire|ElevatorMode	count=8	added/modified	FlyByWire.ModePreset2.ElevatorMode;FlyByWire.ModePreset3.ElevatorMode;FlyByWire.ModePreset0.ElevatorMode
+   samples: modified: Vel -> Angle | added: — -> Pos
+#74	Mass|hasFuelDumping	count=8	added/modified	Mass.hasFuelDumping
+   samples: added: — -> false（否） | added: — -> false（否）
+#75	Mass|tank9_system	count=8	added/removed	Mass.Parts.tank9_system
+   samples: added: — -> 0 | added: — -> 0
+#76	PropellerType0|NonAxialFlowShakeRange[]	count=8	added	PropellerType0.Geometry.NonAxialFlowShakeRange[]
+   samples: added: — -> 0 | added: — -> 0
+#77	Aerodynamics|SpinCdloss	count=7	added/modified	Aerodynamics.WingPlane.SpinCdloss
+   samples: added: — -> 0.03 | added: — -> 0
+#78	AvailableControls|hasChutes	count=7	added/modified	AvailableControls.hasChutes
+   samples: added: — -> false（否） | added: — -> false（否）
+#79	EngineType0|ThrAftMaxCoeff_0_7	count=7	modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_0_7
+   samples: modified: 1 -> 1.45 | modified: 1.32 -> 1.31
+#80	EngineType0|ThrustMaxCoeff_2_4	count=7	added/modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_2_4
+   samples: added: — -> 0.48 | added: — -> 0.75
+#81	FlyByWire|allowOverrideByForcedStabilization	count=7	added	FlyByWire.ModePreset3.allowOverrideByForcedStabilization;FlyByWire.ModePreset0.allowOverrideByForcedStabilization;FlyByWire.ModePreset1.allowOverrideByForcedStabilization
+   samples: added: — -> false（否） | added: — -> true（是）
+#82	Mass|tank3_priority	count=7	added/modified	Mass.Parts.tank3_priority
+   samples: added: — -> 0 | modified: 2 -> 1
+#83	Aerodynamics|AileronCd[]	count=6	removed	Aerodynamics.AileronCd[]
+   samples: removed: 0.015 -> — | removed: 0.0027 -> —
+#84	Aerodynamics|ElevonShift[]	count=6	added	Aerodynamics.WingPlane.Arm.ElevonShift[]
+   samples: added: — -> 0 | added: — -> 0
+#85	Aerodynamics|RightOut	count=6	added/modified	Aerodynamics.WingPlane.Areas.RightOut
+   samples: added: — -> 2.45 | added: — -> 0.2
+#86	ArcadeYawModificators|ArcadeYawModificators	count=6	added	ArcadeYawModificators
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#87	Autopilot|DriftControlByRoll[]	count=6	added	Autopilot.Aim.DriftControlByRoll[]
+   samples: added: — -> 0 | added: — -> 0
+#88	AvailableControls|secondaryMechDependentRange[]	count=6	added	AvailableControls.airbrakeLimits.secondaryMechDependentRange[];AvailableControls.flapsLimits.secondaryMechDependentRange[]
+   samples: added: — -> 0 | added: — -> 0
+#89	ElevatorsEffectiveSpeed|ElevatorsEffectiveSpeed	count=6	type-changed	ElevatorsEffectiveSpeed
+   samples: type-changed: 360 -> 数组（2 项） | type-changed: 500 -> 数组（2 项）
+#90	Engine0|Horizontal[]	count=6	added	Engine0.Nozzle0.NozzleAnglesRanges.Horizontal[]
+   samples: added: — -> -180 | added: — -> 180
+#91	Engine0|RPMAmplitude0[]	count=6	removed	Engine0.Main.RPMAmplitude0[]
+   samples: removed: 2400 -> — | removed: 0 -> —
+#92	Engine0|Vertical	count=6	added	Engine0.Nozzle0.NozzleAnglesAxesWeights.Vertical;Engine0.Nozzle0.NozzleAnglesRanges.Vertical
+   samples: added: — -> 对象（5 个键） | added: — -> 数组（2 项）
+#93	Engine1|AileronsToThrustDeflection[]	count=6	added	Engine1.Nozzle0.AileronsToThrustDeflection[]
+   samples: added: — -> 0 | added: — -> 0
+#94	EngineType0|AfterburnerManifoldPressure	count=6	added/modified	EngineType0.Compressor.AfterburnerManifoldPressure
+   samples: added: — -> 1.263 | added: — -> 2
+#95	EngineType0|RPM1	count=6	added/modified	EngineType0.Compressor.RPM1
+   samples: added: — -> 1100 | added: — -> 6100
+#96	EngineType0|ThrAftMaxCoeff_1_9	count=6	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_1_9
+   samples: added: — -> 1.7 | modified: 1.4 -> 1.46
+#97	EngineType0|ThrAftMaxCoeff_3_11	count=6	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_3_11
+   samples: modified: 2.4 -> 2.6 | added: — -> 2.8
+#98	EngineType0|ThrAftMaxCoeff_4_8	count=6	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_4_8
+   samples: added: — -> 2 | added: — -> 2
+#99	EngineType0|ThrustMaxCoeff_3_1	count=6	added/modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_3_1
+   samples: added: — -> 0.45 | added: — -> 0.58
+#100	EngineType0|TorqueMaxCoeff_3_1	count=6	added/modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_3_1
+   samples: added: — -> 0.45 | added: — -> 0.58
+#101	Mass|tank2_capacity	count=6	modified	Mass.Parts.tank2_capacity
+   samples: modified: 578.7 -> 287 | modified: 200 -> 752
+#102	minChuteSpeed|minChuteSpeed	count=6	added/modified	minChuteSpeed
+   samples: added: — -> 0 | added: — -> 0
+#103	Propeller0|AirFlow3[]	count=6	added/removed	Propeller0.Geometry.AirFlow3[]
+   samples: added: — -> 1 | removed: 0 -> —
+#104	PropellerType0|PitchCyclicRollAngles[]	count=6	added	PropellerType0.Governor.PitchCyclicRollAngles[]
+   samples: added: — -> 0 | added: — -> 0
+#105	Aerodynamics|AoaShiftAdd3[]	count=5	added/modified	Aerodynamics.WingPlane.Arm.AoaShiftAdd3[]
+   samples: added: — -> 10 | added: — -> -0.06
+#106	Aerodynamics|Landing	count=5	added	Aerodynamics.FlapsAxis.Landing
+   samples: added: — -> 对象（2 个键） | added: — -> 对象（2 个键）
+#107	Aerodynamics|VAngle	count=5	added/modified	Aerodynamics.WingPlane.VAngle
+   samples: added: — -> 4 | added: — -> -1
+#108	Autopilot|AoaTimeMult	count=5	added/modified	Autopilot.Pitch.AoaTimeMult
+   samples: added: — -> 1 | added: — -> 1
+#109	Autopilot|PropTorqueAxis	count=5	added	Autopilot.Propulsor.Trim.PropTorqueAxis;Autopilot.Yaw.Trim.PropTorqueAxis
+   samples: added: — -> 数组（3 项） | added: — -> 数组（3 项）
+#110	AvailableControls|hasTakeoffFlapsPosition	count=5	removed	AvailableControls.hasTakeoffFlapsPosition
+   samples: removed: false（否） -> — | removed: false（否） -> —
+#111	Engine0|Mass	count=5	removed	Engine0.Main.Mass;Engine0.Propellor.Mass
+   samples: removed: 500 -> — | removed: 99.5 -> —
+#112	Engine0|toSuperchargerRPM	count=5	removed	Engine0.Stages.Stage1.toSuperchargerRPM;Engine0.Stages.Stage2.toSuperchargerRPM;Engine0.Stages.Stage3.toSuperchargerRPM
+   samples: removed: 0 -> — | removed: 0 -> —
+#113	EngineType0|CompressorPressureAtRPM0	count=5	added/modified	EngineType0.Compressor.CompressorPressureAtRPM0
+   samples: added: — -> 0.4 | added: — -> 0.3
+#114	EngineType0|FuelConsumptionOnFullThr	count=5	added/modified	EngineType0.Main.FuelConsumptionOnFullThr
+   samples: added: — -> 0.27 | added: — -> 1.2
+#115	EngineType0|Mode1	count=5	added	EngineType0.Temperature.Mode1;EngineType0.Main.Mode1
+   samples: added: — -> 对象（5 个键） | added: — -> 对象（7 个键）
+#116	EngineType0|PowerConstRPMCurvature0	count=5	added/modified	EngineType0.Compressor.PowerConstRPMCurvature0
+   samples: added: — -> 1 | added: — -> 0.5
+#117	EngineType0|ThrAftMaxCoeff_3_1	count=5	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_3_1
+   samples: added: — -> 1 | added: — -> 1
+#118	EngineType0|ThrAftMaxCoeff_5_11	count=5	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_5_11
+   samples: added: — -> 2.9 | added: — -> 2.9
+#119	EngineType0|ThrustMaxCoeff_0_2	count=5	added/modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_0_2
+   samples: added: — -> 0.92 | added: — -> 0.88
+#120	EngineType0|ThrustMaxCoeff_2_0	count=5	added/modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_2_0
+   samples: added: — -> 0.6 | added: — -> 0.8
+#121	EngineType0|ThrustMaxCoeff_5_3	count=5	added/modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_5_3
+   samples: added: — -> 0.29 | modified: 0.275 -> 0.15
+#122	EngineType0|ThrustMaxCoeff_6_2	count=5	added/modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_6_2
+   samples: added: — -> 0.03 | modified: 0.12 -> 0.0025
+#123	EngineType0|ThrustMaxCoeff_7_1	count=5	modified/removed	EngineType0.Main.ThrustMax.ThrustMaxCoeff_7_1
+   samples: modified: 0.05 -> 0.02 | removed: 0.013 -> —
+#124	EngineType0|ThrustMaxCoeff_7_7	count=5	modified/removed	EngineType0.Main.ThrustMax.ThrustMaxCoeff_7_7
+   samples: modified: 0.09 -> 0.04 | removed: 0.015 -> —
+#125	EngineType0|TorqueMaxCoeff_1_2	count=5	added/modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_1_2
+   samples: added: — -> 0.88 | added: — -> 0.88
+#126	EngineType0|TorqueMaxCoeff_5_2	count=5	added/modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_5_2
+   samples: added: — -> 0.3 | modified: 0.255 -> 0.13
+#127	EngineType0|TorqueMaxCoeff_6_1	count=5	added/modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_6_1
+   samples: added: — -> 0.031 | modified: 0.13 -> 0.003
+#128	EngineType0|TorqueMaxCoeff_7_0	count=5	modified/removed	EngineType0.Main.ThrustMax.TorqueMaxCoeff_7_0
+   samples: modified: 0.06 -> 0.03 | removed: 0.012 -> —
+#129	EngineType0|TorqueMaxCoeff_7_6	count=5	modified/removed	EngineType0.Main.ThrustMax.TorqueMaxCoeff_7_6
+   samples: modified: 0.08 -> 0.04 | removed: 0.0155 -> —
+#130	Instructor|limitLoadfactor	count=5	added/removed	Instructor.limitLoadfactor
+   samples: added: — -> false（否） | added: — -> false（否）
+#131	Instructor|rollTimeMult	count=5	added/modified	Instructor.MouseAim.rollTimeMult
+   samples: added: — -> 0.44 | added: — -> 0.144
+#132	Mass|fin_dm	count=5	added/removed	Mass.PartsWithSurface.fin_dm;Mass.Parts.fin_dm
+   samples: added: — -> 89.8493 | removed: 31.9465 -> —
+#133	Mass|tank5_external	count=5	added	Mass.Parts.tank5_external
+   samples: added: — -> true（是） | added: — -> false（否）
+#134	maxChuteSpeed|maxChuteSpeed	count=5	added/modified	maxChuteSpeed
+   samples: added: — -> 0 | added: — -> 0
+#135	PropellerType1|AirFlow3[]	count=5	added	PropellerType1.Geometry.AirFlow3[]
+   samples: added: — -> 100 | added: — -> 0
+#136	Aerodynamics|AoaShiftAdd1[]	count=4	added	Aerodynamics.WingPlane.Arm.AoaShiftAdd1[]
+   samples: added: — -> -5 | added: — -> 0
+#137	Aerodynamics|SensitivityMultiplier2	count=4	added	Aerodynamics.Ailerons.SensitivityMultiplier2;Aerodynamics.Elevator.SensitivityMultiplier2
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#138	Autopilot|PosMax[]	count=4	removed	Autopilot.Pitch.PosMax[];Autopilot.Roll.PosMax[]
+   samples: removed: -1000 -> — | removed: 1000 -> —
+#139	Autopilot|VelPID	count=4	added	Autopilot.Pitch.VelPID;Autopilot.Roll.VelPID
+   samples: added: — -> 对象（6 个键） | added: — -> 对象（6 个键）
+#140	Engine0|CarbureutorCapacity	count=4	modified/removed	Engine0.Main.CarbureutorCapacity
+   samples: removed: 0.24 -> — | removed: 4.9 -> —
+#141	Engine0|WaterThermalConductionCrossCoeffTable[]	count=4	removed	Engine0.Temperature.WaterThermalConductionCrossCoeffTable[]
+   samples: removed: 0.4 -> — | removed: 0.2 -> —
+#142	EngineType0|Altitude_1	count=4	added/modified	EngineType0.Main.ThrustMax.Altitude_1
+   samples: added: — -> 2000 | added: — -> 8.51212
+#143	EngineType0|CompressorOmegaFactorSq	count=4	added/modified	EngineType0.Compressor.CompressorOmegaFactorSq
+   samples: added: — -> 0 | added: — -> 0
+#144	EngineType0|ThrAftMaxCoeff_1_8	count=4	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_1_8
+   samples: added: — -> 1.58 | modified: 1.32 -> 1.38
+#145	EngineType0|ThrAftMaxCoeff_4_0	count=4	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_4_0
+   samples: added: — -> 1 | added: — -> 1
+#146	EngineType0|ThrAftMaxCoeff_6_7	count=4	modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_6_7
+   samples: modified: 1.2 -> 1.01 | modified: 1.2 -> 3.2
+#147	EngineType0|ThrustMaxCoeff_2_2	count=4	added/modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_2_2
+   samples: added: — -> 0.54 | added: — -> 0.75
+#148	EngineType0|ThrustMaxCoeff_4_1	count=4	added/modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_4_1
+   samples: added: — -> 0.3 | added: — -> 0.44
+#149	EngineType0|ThrustMaxCoeff_5_10	count=4	added/modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_5_10
+   samples: added: — -> 0.28 | added: — -> 0.28
+#150	EngineType0|ThrustMaxCoeff_6_11	count=4	added/modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_6_11
+   samples: added: — -> 0.004 | added: — -> 0.004
+#151	EngineType0|TorqueMaxCoeff_1_4	count=4	added/modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_1_4
+   samples: added: — -> 0.88 | added: — -> 0.885
+#152	EngineType0|TorqueMaxCoeff_2_6	count=4	added/modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_2_6
+   samples: added: — -> 0.6 | added: — -> 0.8
+#153	EngineType0|TorqueMaxCoeff_4_4	count=4	added/modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_4_4
+   samples: added: — -> 0.3 | added: — -> 0.41
+#154	EngineType0|TorqueMaxCoeff_5_8	count=4	added/modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_5_8
+   samples: added: — -> 0.32 | added: — -> 0.32
+#155	EngineType0|TorqueMaxCoeff_6_9	count=4	added/modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_6_9
+   samples: added: — -> 0.004 | added: — -> 0.004
+#156	Gear|RightWheelRadius	count=4	modified/removed	Gear.RightWheelRadius
+   samples: removed: 0.375 -> — | removed: 0.025 -> —
+#157	Mass|cover2_dm	count=4	added/modified	Mass.PartsWithSurface.cover2_dm
+   samples: modified: 3.4086 -> 3.40859 | added: — -> 3.40859
+#158	Mass|fuse_dm	count=4	added/removed	Mass.Parts.fuse_dm;Mass.PartsWithSurface.fuse_dm
+   samples: removed: 109.244 -> — | added: — -> 382.673
+#159	Mass|rudder_dm	count=4	added/removed	Mass.Parts.rudder_dm;Mass.PartsWithSurface.rudder_dm
+   samples: removed: 19.9619 -> — | added: — -> 48.3938
+#160	Mass|tank7_system	count=4	added/type-changed	Mass.Parts.tank7_system
+   samples: added: — -> 0 | added: — -> 0
+#161	Mass|wing2_l_dm	count=4	added/removed	Mass.Parts.wing2_l_dm;Mass.PartsWithSurface.wing2_l_dm
+   samples: removed: 43.3204 -> — | added: — -> 141.66
+#162	Propeller0|ClAfterCrit	count=4	removed	Propeller0.Polar.ClAfterCrit
+   samples: removed: 1.1 -> — | removed: 1.1 -> —
+#163	Propeller1|ClAfterCrit	count=4	removed	Propeller1.Polar.ClAfterCrit
+   samples: removed: 1 -> — | removed: 1 -> —
+#164	PropellerType0|ArcadeAxialAirFlowRange[]	count=4	added	PropellerType0.Geometry.ArcadeAxialAirFlowRange[]
+   samples: added: — -> -2147440000 | added: — -> 2147440000
+#165	PropellerType0|MultLimit5	count=4	added/modified	PropellerType0.Polar.MultLimit5
+   samples: added: — -> 8 | modified: 4.8 -> 1.1
+#166	PropellerType1|PitchDamping[]	count=4	added	PropellerType1.Geometry.PitchDamping[]
+   samples: added: — -> 0 | added: — -> 0
+#167	Aerodynamics|AileronCd	count=3	removed	Aerodynamics.AileronCd
+   samples: removed: 数组（2 项） -> — | removed: 数组（2 项） -> —
+#168	Aerodynamics|CritOverload	count=3	added	Aerodynamics.WingPlane.Strength.CritOverload
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#169	Aerodynamics|FullFlaps	count=3	removed	Aerodynamics.FullFlaps
+   samples: removed: 对象（6 个键） -> — | removed: 对象（6 个键） -> —
+#170	Aerodynamics|OilRadiatorCd	count=3	modified	Aerodynamics.OilRadiatorCd
+   samples: modified: 0 -> 0.002 | modified: 0.003 -> 0.0025
+#171	Aerodynamics|VerStabPlane	count=3	added	Aerodynamics.VerStabPlane
+   samples: added: — -> 对象（7 个键） | added: — -> 对象（7 个键）
+#172	AileronPowerLoss|AileronPowerLoss	count=3	modified	AileronPowerLoss
+   samples: modified: 2.15 -> 1.95 | modified: 2 -> 1.1
+#173	ArcadePitchModificators|ArcadePitchModificators	count=3	added	ArcadePitchModificators
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#174	Areas|Rudder	count=3	removed	Areas.Rudder
+   samples: removed: 0.8 -> — | removed: 0.05 -> —
+#175	Areas|WingRightMid	count=3	removed	Areas.WingRightMid
+   samples: removed: 3 -> — | removed: 0.1 -> —
+#176	Autopilot|AoaLimitsMult0	count=3	added	Autopilot.Pitch.AoaLimitsMult0
+   samples: added: — -> 数组（3 项） | added: — -> 数组（3 项）
+#177	Autopilot|AutoRatePidMult	count=3	added	Autopilot.Roll.AutoRatePidMult
+   samples: added: — -> 对象（6 个键） | added: — -> 对象（6 个键）
+#178	Autopilot|DriftPID	count=3	added	Autopilot.Aim.DriftPID
+   samples: added: — -> 对象（6 个键） | added: — -> 对象（6 个键）
+#179	Autopilot|RateDeadZone	count=3	removed	Autopilot.Pitch.RateDeadZone;Autopilot.Roll.RateDeadZone;Autopilot.Yaw.RateDeadZone
+   samples: removed: 0 -> — | removed: 0 -> —
+#180	AvailableControls|dvRudderTrim	count=3	modified	AvailableControls.dvRudderTrim
+   samples: modified: 0.0125 -> 0.125 | modified: 0.05 -> 0.125
+#181	AvailableControls|hasThrustVectoringMode	count=3	added	AvailableControls.hasThrustVectoringMode
+   samples: added: — -> false（否） | added: — -> false（否）
+#182	AvailableControls|SemiAuto	count=3	added	AvailableControls.HasSweepControlMode.SemiAuto
+   samples: added: — -> false（否） | added: — -> false（否）
+#183	ElevatorSens|ElevatorSens	count=3	removed	ElevatorSens
+   samples: removed: 0.35 -> — | removed: 0.7 -> —
+#184	Engine0|AfterCritDeclineCoeff	count=3	modified/removed	Engine0.Propellor.Polar.AfterCritDeclineCoeff
+   samples: removed: 0.0222 -> — | removed: 0.0222222 -> —
+#185	Engine0|AltitudeConstRPM0	count=3	removed	Engine0.Compressor.AltitudeConstRPM0
+   samples: removed: 2400 -> — | removed: 18300 -> —
+#186	Engine0|CompressorOmegaFactorSq	count=3	removed	Engine0.Compressor.CompressorOmegaFactorSq
+   samples: removed: 0 -> — | removed: 0 -> —
+#187	Engine0|Direction2	count=3	added	Engine0.Nozzle0.Direction2
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#188	Engine0|FuelConsumptionOnFullThr	count=3	removed	Engine0.Main.FuelConsumptionOnFullThr
+   samples: removed: 0.27 -> — | removed: 1.2 -> —
+#189	Engine0|hasCommonRadiator	count=3	removed	Engine0.Controls.hasCommonRadiator
+   samples: removed: true（是） -> — | removed: true（是） -> —
+#190	Engine0|IsAutonomous	count=3	removed	Engine0.Main.IsAutonomous
+   samples: removed: true（是） -> — | removed: true（是） -> —
+#191	Engine0|Load4	count=3	removed	Engine0.Temperature.Load4
+   samples: removed: 对象（4 个键） -> — | removed: 对象（4 个键） -> —
+#192	Engine0|NoIgnitionOilHeatProducingFactor	count=3	removed	Engine0.Temperature.NoIgnitionOilHeatProducingFactor
+   samples: removed: 0.15 -> — | removed: 0.15 -> —
+#193	Engine0|OilAirDensityPower	count=3	removed	Engine0.Temperature.OilAirDensityPower
+   samples: removed: 0.03 -> — | removed: 0 -> —
+#194	Engine0|OilRadiatorEffectPower	count=3	removed	Engine0.Temperature.OilRadiatorEffectPower
+   samples: removed: 5 -> — | removed: 0 -> —
+#195	Engine0|Power0	count=3	removed	Engine0.Compressor.Power0
+   samples: removed: 880 -> — | removed: 960 -> —
+#196	Engine0|ReverseToThrustDeflection	count=3	added	Engine0.Nozzle0.ReverseToThrustDeflection
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#197	Engine0|RPMMaxAllowed	count=3	removed	Engine0.Main.RPMMaxAllowed
+   samples: removed: 2590 -> — | removed: 44000 -> —
+#198	Engine0|Stage2	count=3	removed	Engine0.Stages.Stage2
+   samples: removed: 对象（4 个键） -> — | removed: 对象（6 个键） -> —
+#199	Engine0|ThrottleBoost	count=3	removed	Engine0.Main.ThrottleBoost
+   samples: removed: 1.0001 -> — | removed: 1 -> —
+#200	Engine0|ThrustMaxCoeff_1_2	count=3	modified/removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_1_2
+   samples: removed: 0.754 -> — | removed: 0.88 -> —
+#201	Engine0|TipPosition	count=3	added	Engine0.Nozzle0.TipPosition
+   samples: added: — -> false（否） | added: — -> false（否）
+#202	Engine0|TorqueMaxCoeff_1_5	count=3	modified/removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_1_5
+   samples: removed: 0.95 -> — | removed: 0.92 -> —
+#203	Engine0|TurboChargerRPMMin	count=3	removed	Engine0.Compressor.TurboChargerRPMMin
+   samples: removed: 0 -> — | removed: 0 -> —
+#204	EngineType0|AfterburnerBoostMul0	count=3	added	EngineType0.Compressor.AfterburnerBoostMul0
+   samples: added: — -> 1 | added: — -> 1
+#205	EngineType0|AutoThrottle	count=3	added	EngineType0.AutoThrottle
+   samples: added: — -> 对象（7 个键） | added: — -> 对象（7 个键）
+#206	EngineType0|DegradationTime_10_5	count=3	added	EngineType0.Temperature.DegradationTime_10_5
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#207	EngineType0|HalfHealthWaterTemperatureToleranceDecrease	count=3	added	EngineType0.Temperature.HalfHealthWaterTemperatureToleranceDecrease
+   samples: added: — -> 10.5 | added: — -> 179.5
+#208	EngineType0|hasRadiatorControl	count=3	added	EngineType0.Controls.hasRadiatorControl
+   samples: added: — -> true（是） | added: — -> false（否）
+#209	EngineType0|IsWaterCooled	count=3	added	EngineType0.Main.IsWaterCooled
+   samples: added: — -> true（是） | added: — -> false（否）
+#210	EngineType0|Main	count=3	added	EngineType0.Main
+   samples: added: — -> 对象（37 个键） | added: — -> {"Type":"TurboProp","Cylinders":12,"Mass":187,"Thrust":8000,"ThrottleBoost":1,"AfterburnerBoost":1,"RPMMin":4600,"RPMMax
+#211	EngineType0|NoIgnitionWaterHeatProducingFactor	count=3	added	EngineType0.Temperature.NoIgnitionWaterHeatProducingFactor
+   samples: added: — -> 0.15 | added: — -> 0.15
+#212	EngineType0|OilRadiatorEffectPower	count=3	added	EngineType0.Temperature.OilRadiatorEffectPower
+   samples: added: — -> 5 | added: — -> 0
+#213	EngineType0|RPMAmplitude1	count=3	added	EngineType0.Main.RPMAmplitude1
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#214	EngineType0|Stage5	count=3	added	EngineType0.Stages.Stage5
+   samples: added: — -> 对象（6 个键） | added: — -> 对象（6 个键）
+#215	EngineType0|ThrAftMaxCoeff_5_2	count=3	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_5_2
+   samples: added: — -> 1 | modified: 1 -> 1.1
+#216	EngineType0|ThrAftMaxCoeff_6_2	count=3	added/modified	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_6_2
+   samples: added: — -> 1 | modified: 1 -> 1.2
+#217	EngineType0|ThrottleOmegaPidInputLim	count=3	added	EngineType0.AutoThrottle.ThrottleOmegaPidInputLim
+   samples: added: — -> 1000000000 | added: — -> 900000
+#218	EngineType0|ThrustMaxCoeff_7_10	count=3	modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_7_10
+   samples: modified: 0.12 -> 0.06 | modified: 0.12 -> 0.06
+#219	EngineType0|TorqueZeroOmegaMult	count=3	added	EngineType0.Main.TorqueZeroOmegaMult
+   samples: added: — -> 3 | added: — -> 1.4
+#220	ExtThrustBaseMult|ExtThrustBaseMult	count=3	added	ExtThrustBaseMult
+   samples: added: — -> 1 | added: — -> 1
+#221	Focus|FlapsShift	count=3	removed	Focus.FlapsShift
+   samples: removed: 0 -> — | removed: 0.13 -> —
+#222	Focus|LeftStab	count=3	removed	Focus.LeftStab
+   samples: removed: 数组（3 项） -> — | removed: 数组（3 项） -> —
+#223	Focus|WingInFocus	count=3	removed	Focus.WingInFocus
+   samples: removed: 0.85 -> — | removed: 0.4 -> —
+#224	Gear|CenterWheelRadius	count=3	removed	Gear.CenterWheelRadius
+   samples: removed: 0.1 -> — | removed: 0.025 -> —
+#225	Gear|StrutR	count=3	added	Gear.StrutR
+   samples: added: — -> 对象（12 个键） | added: — -> 对象（11 个键）
+#226	Instructor|dirXZFactorPitch0	count=3	added	Instructor.MouseAim.dirXZFactorPitch0
+   samples: added: — -> 数组（4 项） | added: — -> 数组（4 项）
+#227	Instructor|localDirYawPitchRotYZMax0	count=3	added	Instructor.MouseAim.localDirYawPitchRotYZMax0
+   samples: added: — -> 0.125 | added: — -> 0.125
+#228	Instructor|rollRateLimToDirXZFactorMin	count=3	added	Instructor.MouseAim.rollRateLimToDirXZFactorMin
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#229	Mass|FuelEngineFlowRate0	count=3	added	Mass.FuelEngineFlowRate0
+   samples: added: — -> 1000000 | added: — -> 1000000
+#230	Mass|tank10_priority	count=3	added	Mass.Parts.tank10_priority
+   samples: added: — -> 0 | added: — -> 0
+#231	Passport|speedMax0	count=3	added/modified	Passport.speedMax0
+   samples: added: — -> 0 | modified: 155 -> 160
+#232	Propeller0|ClAfterCritLow	count=3	added	Propeller0.Polar.ClAfterCritLow
+   samples: added: — -> -1.1 | added: — -> -0.9
+#233	Propeller1|PitchCoaxialDiffAngles[]	count=3	removed	Propeller1.Governor.PitchCoaxialDiffAngles[]
+   samples: removed: 0 -> — | removed: 0 -> —
+#234	PropellerType0|BladePitch0	count=3	added/modified	PropellerType0.Geometry.BladePitch0
+   samples: added: — -> 17.5 | modified: 0 -> 4
+#235	PropellerType0|Cl0	count=3	added/modified	PropellerType0.Polar.Cl0
+   samples: added: — -> 0.15 | added: — -> 0.07
+#236	PropellerType0|GovernorMinParam	count=3	added/modified	PropellerType0.Governor.GovernorMinParam
+   samples: added: — -> 1100 | added: — -> 4000
+#237	PropellerType0|MachMax5	count=3	added/modified	PropellerType0.Polar.MachMax5
+   samples: added: — -> 0.02 | modified: 0.6 -> 0.8
+#238	PropellerType0|OswaldsEfficiencyNumber	count=3	added/modified	PropellerType0.Polar.OswaldsEfficiencyNumber
+   samples: added: — -> 6.549 | added: — -> 0.95
+#239	RudderAngles|RudderAngles	count=3	removed	RudderAngles
+   samples: removed: 数组（2 项） -> — | removed: 数组（2 项） -> —
+#240	StabAngle|StabAngle	count=3	removed	StabAngle
+   samples: removed: 0 -> — | removed: 2 -> —
+#241	VneMach|VneMach	count=3	removed	VneMach
+   samples: removed: 0.67 -> — | removed: 0.6 -> —
+#242	Aerodynamics|AirbrakeCd	count=2	modified	Aerodynamics.AirbrakeCd
+   samples: modified: 0.039 -> 0.06 | modified: 0.039 -> 0.06
+#243	Aerodynamics|AnglesMultiplierPitch2D05	count=2	added	Aerodynamics.Elevator.AnglesMultiplierPitch2D05
+   samples: added: — -> 数组（4 项） | added: — -> 数组（4 项）
+#244	Aerodynamics|AnglesMultiplierPitch2D15	count=2	added	Aerodynamics.Elevator.AnglesMultiplierPitch2D15
+   samples: added: — -> 数组（4 项） | added: — -> 数组（4 项）
+#245	Aerodynamics|AoaShiftAdd0	count=2	added	Aerodynamics.WingPlane.Arm.AoaShiftAdd0
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#246	Aerodynamics|FuseCd	count=2	modified	Aerodynamics.FuseCd
+   samples: modified: 0 -> 0.000001 | modified: 0 -> 0.000001
+#247	AlphaAileronMin|AlphaAileronMin	count=2	modified	AlphaAileronMin
+   samples: modified: 0.001 -> 0.01 | modified: 0.001 -> 0.01
+#248	Autopilot|Aim	count=2	added	Autopilot.Aim
+   samples: added: — -> 对象（18 个键） | added: — -> 对象（18 个键）
+#249	Autopilot|ClimbMinLimByHorSpeed	count=2	added	Autopilot.Throttle.ClimbMinLimByHorSpeed
+   samples: added: — -> 数组（4 项） | added: — -> 数组（4 项）
+#250	Autopilot|Limits	count=2	added	Autopilot.Throttle.Limits
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#251	Autopilot|PosMax	count=2	removed	Autopilot.Pitch.PosMax;Autopilot.Roll.PosMax
+   samples: removed: 数组（2 项） -> — | removed: 数组（2 项） -> —
+#252	Autopilot|Roll	count=2	added	Autopilot.Roll
+   samples: added: — -> 对象（11 个键） | added: — -> 对象（12 个键）
+#253	Autopilot|Table2[]	count=2	added	Autopilot.Yaw.Trim.Table2[]
+   samples: added: — -> -1 | added: — -> 1
+#254	Autopilot|Yaw	count=2	added	Autopilot.Yaw
+   samples: added: — -> 对象（7 个键） | added: — -> 对象（7 个键）
+#255	AvailableControls|dvAileronTrim	count=2	modified	AvailableControls.dvAileronTrim
+   samples: modified: 0.05 -> 0.125 | modified: 0.05 -> 0.125
+#256	CockpitOpenedDoorBreakSpeed|CockpitOpenedDoorBreakSpeed	count=2	modified	CockpitOpenedDoorBreakSpeed
+   samples: modified: 272 -> 450 | modified: 272 -> 450
+#257	Engine0|AfterCritParabAngle	count=2	removed	Engine0.Propellor.Polar.AfterCritParabAngle
+   samples: removed: 3 -> — | removed: 3 -> —
+#258	Engine0|Altitude_3	count=2	removed	Engine0.Main.ThrustMax.Altitude_3
+   samples: removed: 4000 -> — | removed: 6095 -> —
+#259	Engine0|ClCritHigh	count=2	removed	Engine0.Propellor.Polar.ClCritHigh
+   samples: removed: 1.27 -> — | removed: 1.4 -> —
+#260	Engine0|ContorllerKp	count=2	modified/removed	Engine0.AutoThrottle.ContorllerKp
+   samples: removed: 0.000008 -> — | modified: 0 -> 0.000005
+#261	Engine0|GovernorMaxParam	count=2	removed	Engine0.Propellor.GovernorMaxParam
+   samples: removed: 2400 -> — | removed: 7950 -> —
+#262	Engine0|lineClCoeff	count=2	removed	Engine0.Propellor.Polar.lineClCoeff
+   samples: removed: 0.075 -> — | removed: 0.075 -> —
+#263	Engine0|MachCrit6	count=2	removed	Engine0.Propellor.Polar.MachCrit6
+   samples: removed: 0 -> — | removed: 0 -> —
+#264	Engine0|MachMax5	count=2	removed	Engine0.Propellor.Polar.MachMax5
+   samples: removed: 0.02 -> — | removed: 1.5 -> —
+#265	Engine0|MultLimit4	count=2	removed	Engine0.Propellor.Polar.MultLimit4
+   samples: removed: 0.25 -> — | removed: 0.25 -> —
+#266	Engine0|MultLineCoeff4	count=2	removed	Engine0.Propellor.Polar.MultLineCoeff4
+   samples: removed: -0.2 -> — | removed: -0.2 -> —
+#267	Engine0|MultMachMax4	count=2	removed	Engine0.Propellor.Polar.MultMachMax4
+   samples: removed: 0.4 -> — | removed: 0.4 -> —
+#268	Engine0|OilPropFlowSpeedCoeff	count=2	removed	Engine0.Temperature.OilPropFlowSpeedCoeff
+   samples: removed: 0.85 -> — | removed: 1 -> —
+#269	Engine0|PropPhi0	count=2	removed	Engine0.Propellor.PropPhi0
+   samples: removed: 17.5 -> — | removed: 0 -> —
+#270	Engine0|PropWidth1	count=2	removed	Engine0.Propellor.PropWidth1
+   samples: removed: 0.22 -> — | removed: 0 -> —
+#271	Engine0|ThrottleRPMAuto3[]	count=2	removed	Engine0.Propellor.ThrottleRPMAuto3[]
+   samples: removed: 1 -> — | removed: 2400 -> —
+#272	Engine0|ThrustMaxCoeff_0_4	count=2	removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_0_4
+   samples: removed: 0.84 -> — | removed: 0.885 -> —
+#273	Engine0|ThrustMaxCoeff_2_3	count=2	removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_2_3
+   samples: removed: 0.572 -> — | removed: 0.74 -> —
+#274	Engine0|ThrustMaxCoeff_3_2	count=2	removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_3_2
+   samples: removed: 0.46 -> — | removed: 0.56 -> —
+#275	Engine0|ThrustMaxCoeff_4_1	count=2	removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_4_1
+   samples: removed: 0.284 -> — | removed: 0.44 -> —
+#276	Engine0|ThrustMaxCoeff_6_0	count=2	added/removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_6_0
+   samples: removed: 0.032 -> — | added: — -> 0.032
+#277	Engine0|ThrustMaxCoeff_6_6	count=2	added/removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_6_6
+   samples: removed: 0.031 -> — | added: — -> 0.031
+#278	Engine0|TorqueMaxCoeff_0_5	count=2	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_0_5
+   samples: removed: 1 -> — | removed: 0.92 -> —
+#279	Engine0|TorqueMaxCoeff_2_4	count=2	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_2_4
+   samples: removed: 0.65 -> — | removed: 0.75 -> —
+#280	Engine0|TorqueMaxCoeff_3_3	count=2	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_3_3
+   samples: removed: 0.32 -> — | removed: 0.55 -> —
+#281	Engine0|TorqueMaxCoeff_4_2	count=2	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_4_2
+   samples: removed: 0.05 -> — | removed: 0.42 -> —
+#282	Engine0|TorqueMaxCoeff_6_1	count=2	added/removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_6_1
+   samples: removed: 0.031 -> — | added: — -> 0.031
+#283	Engine0|TorqueOmegaMinCoeff	count=2	removed	Engine0.Main.TorqueOmegaMinCoeff
+   samples: removed: 1 -> — | removed: 1 -> —
+#284	Engine0|Velocity_3	count=2	removed	Engine0.Main.ThrustMax.Velocity_3
+   samples: removed: 600 -> — | removed: 600 -> —
+#285	Engine1|Ailerons	count=2	added	Engine1.Nozzle0.NozzleAnglesAxesWeights.Horizontal.Ailerons;Engine1.Nozzle0.NozzleAnglesAxesWeights.Vertical.Ailerons
+   samples: added: — -> 1 | added: — -> 0
+#286	Engine1|Direction2	count=2	added	Engine1.Nozzle0.Direction2
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#287	Engine1|FuelSystemNum	count=2	added	Engine1.Main.FuelSystemNum
+   samples: added: — -> 0 | added: — -> 0
+#288	Engine1|Reverse	count=2	added	Engine1.Nozzle0.NozzleAnglesAxesWeights.Horizontal.Reverse;Engine1.Nozzle0.NozzleAnglesAxesWeights.Vertical.Reverse
+   samples: added: — -> 0 | added: — -> 1
+#289	Engine1|ThrustMax	count=2	added	Engine1.Nozzle0.ThrustMax
+   samples: added: — -> 2147440000 | added: — -> 2147440000
+#290	Engine1|Vertical	count=2	added	Engine1.Nozzle0.NozzleAnglesAxesWeights.Vertical;Engine1.Nozzle0.NozzleAnglesRanges.Vertical
+   samples: added: — -> 对象（5 个键） | added: — -> 数组（2 项）
+#291	EngineType0|Altitude_0	count=2	added	EngineType0.Main.ThrustMax.Altitude_0
+   samples: added: — -> 0 | added: — -> 0
+#292	EngineType0|ThrAftMaxCoeff_3_0	count=2	added	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_3_0
+   samples: added: — -> 1 | added: — -> 1
+#293	EngineType0|ThrAftMaxCoeff_7_6	count=2	removed	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_7_6
+   samples: removed: 1 -> — | removed: 1 -> —
+#294	EngineType0|ThrAftMaxCoeff_8_3	count=2	added	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_8_3
+   samples: added: — -> 1.2 | added: — -> 1.2
+#295	EngineType0|ThrAftMaxCoeff_8_9	count=2	added	EngineType0.Main.ThrustMax.ThrAftMaxCoeff_8_9
+   samples: added: — -> 1.52 | added: — -> 1.52
+#296	EngineType0|ThrustMaxCoeff_1_10	count=2	added	EngineType0.Main.ThrustMax.ThrustMaxCoeff_1_10
+   samples: added: — -> 0.99 | added: — -> 0.99
+#297	EngineType0|ThrustMaxCoeff_2_11	count=2	added	EngineType0.Main.ThrustMax.ThrustMaxCoeff_2_11
+   samples: added: — -> 0.7 | added: — -> 0.7
+#298	EngineType0|ThrustMaxCoeff_3_7	count=2	modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_3_7
+   samples: modified: 0.8 -> 0.52 | modified: 0.8 -> 0.52
+#299	EngineType0|ThrustMaxCoeff_4_8	count=2	added	EngineType0.Main.ThrustMax.ThrustMaxCoeff_4_8
+   samples: added: — -> 0.48 | added: — -> 0.48
+#300	EngineType0|ThrustMaxCoeff_8_3	count=2	added	EngineType0.Main.ThrustMax.ThrustMaxCoeff_8_3
+   samples: added: — -> 0.01 | added: — -> 0.01
+#301	EngineType0|ThrustMaxCoeff_8_9	count=2	added	EngineType0.Main.ThrustMax.ThrustMaxCoeff_8_9
+   samples: added: — -> 0.018 | added: — -> 0.018
+#302	EngineType0|TorqueMaxCoeff_1_10	count=2	added	EngineType0.Main.ThrustMax.TorqueMaxCoeff_1_10
+   samples: added: — -> 0.99 | added: — -> 0.99
+#303	EngineType0|TorqueMaxCoeff_2_11	count=2	added	EngineType0.Main.ThrustMax.TorqueMaxCoeff_2_11
+   samples: added: — -> 0.7 | added: — -> 0.7
+#304	EngineType0|TorqueMaxCoeff_3_7	count=2	modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_3_7
+   samples: modified: 0.8 -> 0.52 | modified: 0.8 -> 0.52
+#305	EngineType0|TorqueMaxCoeff_4_8	count=2	added	EngineType0.Main.ThrustMax.TorqueMaxCoeff_4_8
+   samples: added: — -> 0.48 | added: — -> 0.48
+#306	EngineType0|TorqueMaxCoeff_8_3	count=2	added	EngineType0.Main.ThrustMax.TorqueMaxCoeff_8_3
+   samples: added: — -> 0.01 | added: — -> 0.01
+#307	EngineType0|TorqueMaxCoeff_8_9	count=2	added	EngineType0.Main.ThrustMax.TorqueMaxCoeff_8_9
+   samples: added: — -> 0.018 | added: — -> 0.018
+#308	EngineType0|TrqAftMaxCoeff_0_5	count=2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_0_5
+   samples: added: — -> 1 | added: — -> 1
+#309	EngineType0|TrqAftMaxCoeff_1_4	count=2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_1_4
+   samples: added: — -> 1 | added: — -> 1
+#310	EngineType0|TrqAftMaxCoeff_2_3	count=2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_2_3
+   samples: added: — -> 1 | added: — -> 1
+#311	EngineType0|TrqAftMaxCoeff_3_2	count=2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_3_2
+   samples: added: — -> 1 | added: — -> 1
+#312	EngineType0|TrqAftMaxCoeff_4_1	count=2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_4_1
+   samples: added: — -> 1 | added: — -> 1
+#313	EngineType0|TrqAftMaxCoeff_5_0	count=2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_5_0
+   samples: added: — -> 1 | added: — -> 1
+#314	EngineType0|TrqAftMaxCoeff_5_6	count=2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_5_6
+   samples: added: — -> 1 | added: — -> 1
+#315	EngineType0|TrqAftMaxCoeff_6_5	count=2	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_6_5
+   samples: added: — -> 1 | added: — -> 1
+#316	EngineType0|Velocity_2	count=2	added	EngineType0.Main.ThrustMax.Velocity_2
+   samples: added: — -> 300 | added: — -> 400
+#317	EngineType0|Velocity_9	count=2	added	EngineType0.Main.ThrustMax.Velocity_9
+   samples: added: — -> 1800 | added: — -> 1800
+#318	Gear|SinkFactor	count=2	modified	Gear.SinkFactor
+   samples: modified: 2000 -> 200 | modified: 2000 -> 200
+#319	Mass|FlapsDestructionIndSpeedP1	count=2	removed	Mass.FlapsDestructionIndSpeedP1
+   samples: removed: 数组（2 项） -> — | removed: 数组（2 项） -> —
+#320	Mass|stab_dm	count=2	removed	Mass.Parts.stab_dm;Mass.PartsWithSurface.stab_dm
+   samples: removed: 30 -> — | removed: 70 -> —
+#321	MouseAim|MouseAim	count=2	added/removed	MouseAim
+   samples: added: — -> 对象（1 个键） | removed: 对象（1 个键） -> —
+#322	Passport|minClimbTimeNom[]	count=2	removed	Passport.Alt.minClimbTimeNom[]
+   samples: removed: 数组（2 项） -> — | removed: 数组（2 项） -> —
+#323	Propeller0|VortexRingVFlowMult[]	count=2	removed	Propeller0.Geometry.VortexRingVFlowMult[]
+   samples: removed: 0.4 -> — | removed: 1.9 -> —
+#324	PropellerType0|AfterCritParabAngle	count=2	added	PropellerType0.Polar.AfterCritParabAngle
+   samples: added: — -> 3 | added: — -> 3
+#325	PropellerType0|Aoa0	count=2	added	PropellerType0.Governor.Aoa0
+   samples: added: — -> 12 | added: — -> 12
+#326	PropellerType0|Coaxial	count=2	added	PropellerType0.Geometry.Coaxial
+   samples: added: — -> false（否） | added: — -> false（否）
+#327	PropellerType0|DamagedFrictionAccel	count=2	added	PropellerType0.Damage.DamagedFrictionAccel
+   samples: added: — -> 25 | added: — -> 15
+#328	PropellerType0|Geometry	count=2	added	PropellerType0.Geometry
+   samples: added: — -> 对象（32 个键） | added: — -> 对象（35 个键）
+#329	PropellerType0|HasFeatheringControl	count=2	added	PropellerType0.Controls.HasFeatheringControl
+   samples: added: — -> false（否） | added: — -> false（否）
+#330	PropellerType0|MachCrit7	count=2	added	PropellerType0.Polar.MachCrit7
+   samples: added: — -> 0 | added: — -> 0
+#331	PropellerType0|MachMax7	count=2	added	PropellerType0.Polar.MachMax7
+   samples: added: — -> 1 | added: — -> 1
+#332	PropellerType0|MultLimit7	count=2	added	PropellerType0.Polar.MultLimit7
+   samples: added: — -> 1 | added: — -> 1
+#333	PropellerType0|MultLineCoeff7	count=2	added	PropellerType0.Polar.MultLineCoeff7
+   samples: added: — -> 0 | added: — -> 0
+#334	PropellerType0|PitchCyclicPitchAngles	count=2	added	PropellerType0.Governor.PitchCyclicPitchAngles
+   samples: added: — -> 数组（3 项） | added: — -> 数组（3 项）
+#335	PropellerType0|ScreenEffectThrustMult10Dist	count=2	added	PropellerType0.Geometry.ScreenEffectThrustMult10Dist
+   samples: added: — -> 4.5 | added: — -> 16
+#336	PropellerType1|ArcadeAxialAirFlowRange[]	count=2	added	PropellerType1.Geometry.ArcadeAxialAirFlowRange[]
+   samples: added: — -> -2147440000 | added: — -> 2147440000
+#337	RollLeveling|RollLeveling	count=2	added	RollLeveling
+   samples: added: — -> true（是） | added: — -> true（是）
+#338	WingActuatorSpeed|WingActuatorSpeed	count=2	removed	WingActuatorSpeed
+   samples: removed: 0.1 -> — | removed: 0.1 -> —
+#339	Autopilot|AltHoldClimbTreshold	count=1	removed	Autopilot.Throttle.AltHoldClimbTreshold
+   samples: removed: 0.5 -> —
+#340	Autopilot|HeadingHoldRateTreshold	count=1	removed	Autopilot.Yaw.HeadingHoldRateTreshold
+   samples: removed: 2 -> —
+#341	AvailableControls|mechLockIas	count=1	added	AvailableControls.flapsLimits.mechLockIas
+   samples: added: — -> 320
+#342	Engine0|Booster	count=1	removed	Engine0.Booster
+   samples: removed: false（否） -> —
+#343	Engine0|External	count=1	removed	Engine0.External
+   samples: removed: false（否） -> —
+#344	Engine0|Mode9	count=1	removed	Engine0.Main.Mode9
+   samples: removed: 对象（7 个键） -> —
+#345	Engine0|RPM2	count=1	removed	Engine0.Compressor.RPM2
+   samples: removed: 2100 -> —
+#346	Engine0|ThrottleOmegaPidInputLim	count=1	removed	Engine0.AutoThrottle.ThrottleOmegaPidInputLim
+   samples: removed: 1000000 -> —
+#347	Engine0|ThrustMaxCoeff_5_3	count=1	removed	Engine0.Main.ThrustMax.ThrustMaxCoeff_5_3
+   samples: removed: 0.29 -> —
+#348	Engine0|TorqueMaxCoeff_5_2	count=1	removed	Engine0.Main.ThrustMax.TorqueMaxCoeff_5_2
+   samples: removed: 0.3 -> —
+#349	Engine0|WaterMinLevelThermalConductionCoeff	count=1	removed	Engine0.Temperature.WaterMinLevelThermalConductionCoeff
+   samples: removed: 0.2 -> —
+#350	Engine0|WaterThermostatInertia	count=1	removed	Engine0.Temperature.WaterThermostatInertia
+   samples: removed: 20 -> —
+#351	Engine1|ContorllerKi	count=1	modified	Engine1.AutoThrottle.ContorllerKi
+   samples: modified: 0 -> 1e-7
+#352	Engine1|NozzleAnglesRanges	count=1	added	Engine1.Nozzle0.NozzleAnglesRanges
+   samples: added: — -> 对象（2 个键）
+#353	Engine1|ThrustMaxCoeff_1_2	count=1	modified	Engine1.Main.ThrustMax.ThrustMaxCoeff_1_2
+   samples: modified: 0.78 -> 0.9
+#354	Engine1|TorqueMaxCoeff_1_2	count=1	modified	Engine1.Main.ThrustMax.TorqueMaxCoeff_1_2
+   samples: modified: 0.85 -> 0.96
+#355	EngineType0|AfterburnerBoostMul1	count=1	removed	EngineType0.Compressor.AfterburnerBoostMul1
+   samples: removed: 1 -> —
+#356	EngineType0|ATA3	count=1	added	EngineType0.Compressor.ATA3
+   samples: added: — -> 1.158
+#357	EngineType0|Mode8	count=1	added	EngineType0.Main.Mode8
+   samples: added: — -> 对象（7 个键）
+#358	EngineType0|PowerConstRPM1	count=1	removed	EngineType0.Compressor.PowerConstRPM1
+   samples: removed: 900 -> —
+#359	EngineType0|RPM3	count=1	added	EngineType0.Compressor.RPM3
+   samples: added: — -> 2400
+#360	EngineType0|ThrustMaxCoeff_9_3	count=1	modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_9_3
+   samples: modified: 0.145 -> 0.0145
+#361	EngineType0|ThrustMaxCoeff_9_9	count=1	modified	EngineType0.Main.ThrustMax.ThrustMaxCoeff_9_9
+   samples: modified: 0.14 -> 0.014
+#362	EngineType0|TorqueMaxCoeff_9_5	count=1	modified	EngineType0.Main.ThrustMax.TorqueMaxCoeff_9_5
+   samples: modified: 0.155 -> 0.0155
+#363	EngineType0|TrqAftMaxCoeff_0_8	count=1	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_0_8
+   samples: added: — -> 1
+#364	EngineType0|TrqAftMaxCoeff_2_8	count=1	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_2_8
+   samples: added: — -> 1
+#365	EngineType0|TrqAftMaxCoeff_4_8	count=1	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_4_8
+   samples: added: — -> 1
+#366	EngineType0|TrqAftMaxCoeff_6_8	count=1	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_6_8
+   samples: added: — -> 1
+#367	EngineType0|TrqAftMaxCoeff_7_4	count=1	added	EngineType0.Main.ThrustMax.TrqAftMaxCoeff_7_4
+   samples: added: — -> 1
+#368	EngineType0|WaterBoilingTemperature	count=1	added	EngineType0.Temperature.WaterBoilingTemperature
+   samples: added: — -> 150
+#369	EngineType0|WaterThermalConductionCrossCoeffTable	count=1	added	EngineType0.Temperature.WaterThermalConductionCrossCoeffTable
+   samples: added: — -> 数组（4 项）
+#370	Gear|Height	count=1	modified	Gear.Height
+   samples: modified: 1.6145 -> 1.61454
+#371	Mass|armor3_dm	count=1	added	Mass.PartsWithSurface.armor3_dm
+   samples: added: — -> 49.4213
+#372	Mass|gun2_dm	count=1	removed	Mass.PartsWithSurface.gun2_dm
+   samples: removed: 6.35672 -> —
+#373	Mass|oil4_dm	count=1	removed	Mass.PartsWithSurface.oil4_dm
+   samples: removed: 5.80456 -> —
+#374	Mass|tank11_capacity	count=1	added	Mass.Parts.tank11_capacity
+   samples: added: — -> 396
+#375	Mass|tank12_priority	count=1	added	Mass.Parts.tank12_priority
+   samples: added: — -> 0
+#376	Mass|transmission1_dm	count=1	modified	Mass.PartsWithSurface.transmission1_dm
+   samples: modified: 136.768 -> 46.3223
+#377	Passport|maxRollRateRight	count=1	added	Passport.IAS.maxRollRateRight
+   samples: added: — -> 数组（3 项）
+#378	Passport|speedMax2	count=1	added	Passport.speedMax2
+   samples: added: — -> 158.454
+#379	Passport|speedWEP2	count=1	added	Passport.speedWEP2
+   samples: added: — -> 161.561
+#380	Propeller0|AirFlow2	count=1	removed	Propeller0.Geometry.AirFlow2
+   samples: removed: 数组（3 项） -> —
+#381	Propeller0|AlwaysEnableForce	count=1	removed	Propeller0.Governor.AlwaysEnableForce
+   samples: removed: true（是） -> —
+#382	Propeller0|BladeAngleMax	count=1	removed	Propeller0.Geometry.BladeAngleMax
+   samples: removed: 0.5 -> —
+#383	Propeller0|BladeWidth0	count=1	removed	Propeller0.Geometry.BladeWidth0
+   samples: removed: 0.047 -> —
+#384	Propeller0|ClCritHigh	count=1	removed	Propeller0.Polar.ClCritHigh
+   samples: removed: 1.15 -> —
+#385	Propeller0|CxAfterCoeff	count=1	removed	Propeller0.Polar.CxAfterCoeff
+   samples: removed: 0.1 -> —
+#386	Propeller0|FlapCompensatorEfficiency	count=1	removed	Propeller0.Geometry.FlapCompensatorEfficiency
+   samples: removed: 数组（4 项） -> —
+#387	Propeller0|GovernorAfterburnerParam	count=1	removed	Propeller0.Governor.GovernorAfterburnerParam
+   samples: removed: 5774 -> —
+#388	Propeller0|HasAutoPitchControl	count=1	removed	Propeller0.Controls.HasAutoPitchControl
+   samples: removed: false（否） -> —
+#389	Propeller0|lineClCoeff	count=1	removed	Propeller0.Polar.lineClCoeff
+   samples: removed: 0.071 -> —
+#390	Propeller0|MachCrit6	count=1	removed	Propeller0.Polar.MachCrit6
+   samples: removed: 0 -> —
+#391	Propeller0|MachMax4	count=1	removed	Propeller0.Polar.MachMax4
+   samples: removed: 1.5 -> —
+#392	Propeller0|MultLimit3	count=1	removed	Propeller0.Polar.MultLimit3
+   samples: removed: 0.7 -> —
+#393	Propeller0|MultLineCoeff2	count=1	removed	Propeller0.Polar.MultLineCoeff2
+   samples: removed: -0.1 -> —
+#394	Propeller0|MultMachMax1	count=1	removed	Propeller0.Polar.MultMachMax1
+   samples: removed: 6.5 -> —
+#395	Propeller0|MultMachMax7	count=1	removed	Propeller0.Polar.MultMachMax7
+   samples: removed: 1 -> —
+#396	Propeller0|PitchCyclicRollAngles	count=1	removed	Propeller0.Governor.PitchCyclicRollAngles
+   samples: removed: 数组（3 项） -> —
+#397	Propeller0|Propeller0	count=1	added	Propeller0
+   samples: added: — -> 对象（5 个键）
+#398	Propeller0|ScreenEffectVelMult	count=1	removed	Propeller0.Geometry.ScreenEffectVelMult
+   samples: removed: 0.005 -> —
+#399	Propeller1|AirFlow2	count=1	removed	Propeller1.Geometry.AirFlow2
+   samples: removed: 数组（4 项） -> —
+#400	Propeller1|AlwaysEnableTorqueAndGyro	count=1	removed	Propeller1.Governor.AlwaysEnableTorqueAndGyro
+   samples: removed: true（是） -> —
+#401	Propeller1|BladePitch1	count=1	removed	Propeller1.Geometry.BladePitch1
+   samples: removed: -4 -> —
+#402	Propeller1|BladeWidth2	count=1	removed	Propeller1.Geometry.BladeWidth2
+   samples: removed: 0.2 -> —
+#403	Propeller1|Coaxial	count=1	removed	Propeller1.Geometry.Coaxial
+   samples: removed: false（否） -> —
+#404	Propeller1|Damage	count=1	removed	Propeller1.Damage
+   samples: removed: 对象（2 个键） -> —
+#405	Propeller1|FlyBarToCylicAxes	count=1	removed	Propeller1.Geometry.FlyBarToCylicAxes
+   samples: removed: 0 -> —
+#406	Propeller1|GovernorSpeed	count=1	removed	Propeller1.Governor.GovernorSpeed
+   samples: removed: 0.4 -> —
+#407	Propeller1|HasPitchCoaxialDiffControl	count=1	removed	Propeller1.Controls.HasPitchCoaxialDiffControl
+   samples: removed: false（否） -> —
+#408	Propeller1|MachCrit4	count=1	removed	Propeller1.Polar.MachCrit4
+   samples: removed: 0.25 -> —
+#409	Propeller1|MachMax2	count=1	removed	Propeller1.Polar.MachMax2
+   samples: removed: 0.995 -> —
+#410	Propeller1|MultLimit1	count=1	removed	Propeller1.Polar.MultLimit1
+   samples: removed: 2 -> —
+#411	Propeller1|MultLimit7	count=1	removed	Propeller1.Polar.MultLimit7
+   samples: removed: 1 -> —
+#412	Propeller1|MultLineCoeff6	count=1	removed	Propeller1.Polar.MultLineCoeff6
+   samples: removed: 0 -> —
+#413	Propeller1|MultMachMax5	count=1	removed	Propeller1.Polar.MultMachMax5
+   samples: removed: 1 -> —
+#414	Propeller1|PitchCyclicPitchAngles	count=1	removed	Propeller1.Governor.PitchCyclicPitchAngles
+   samples: removed: 数组（3 项） -> —
+#415	Propeller1|Radius	count=1	removed	Propeller1.Geometry.Radius
+   samples: removed: 0.3475 -> —
+#416	Propeller1|Type	count=1	added	Propeller1.Type
+   samples: added: — -> 1
+#417	PropellerType0|ClAfterCrit	count=1	removed	PropellerType0.Polar.ClAfterCrit
+   samples: removed: 1.1 -> —
+#418	PropellerType1|AirFlowSolver	count=1	added	PropellerType1.Geometry.AirFlowSolver
+   samples: added: — -> true（是）
+#419	PropellerType1|ArcadeAxialAirFlowRange	count=1	added	PropellerType1.Geometry.ArcadeAxialAirFlowRange
+   samples: added: — -> 数组（2 项）
+#420	PropellerType1|BladePitch3	count=1	added	PropellerType1.Geometry.BladePitch3
+   samples: added: — -> 3
+#421	PropellerType1|CdMin	count=1	added	PropellerType1.Polar.CdMin
+   samples: added: — -> 0.006
+#422	PropellerType1|CombinedCl	count=1	added	PropellerType1.Polar.CombinedCl
+   samples: added: — -> false（否）
+#423	PropellerType1|DampingMultByFlow	count=1	added	PropellerType1.Geometry.DampingMultByFlow
+   samples: added: — -> 数组（4 项）
+#424	PropellerType1|Geometry	count=1	added	PropellerType1.Geometry
+   samples: added: — -> 对象（33 个键）
+#425	PropellerType1|GovernorSpeed	count=1	added	PropellerType1.Governor.GovernorSpeed
+   samples: added: — -> 0.4
+#426	PropellerType1|HasPitchCoaxialDiffControl	count=1	added	PropellerType1.Controls.HasPitchCoaxialDiffControl
+   samples: added: — -> false（否）
+#427	PropellerType1|MachCrit4	count=1	added	PropellerType1.Polar.MachCrit4
+   samples: added: — -> 0.25
+#428	PropellerType1|MachMax2	count=1	added	PropellerType1.Polar.MachMax2
+   samples: added: — -> 0.995
+#429	PropellerType1|MultLimit1	count=1	added	PropellerType1.Polar.MultLimit1
+   samples: added: — -> 2
+#430	PropellerType1|MultLimit7	count=1	added	PropellerType1.Polar.MultLimit7
+   samples: added: — -> 1
+#431	PropellerType1|MultLineCoeff6	count=1	added	PropellerType1.Polar.MultLineCoeff6
+   samples: added: — -> 0
+#432	PropellerType1|MultMachMax5	count=1	added	PropellerType1.Polar.MultMachMax5
+   samples: added: — -> 1
+#433	PropellerType1|PitchCoaxialDiffAngles	count=1	added	PropellerType1.Governor.PitchCoaxialDiffAngles
+   samples: added: — -> 数组（3 项）
+#434	PropellerType1|Polar	count=1	added	PropellerType1.Polar
+   samples: added: — -> 对象（51 个键）
+#435	PropellerType1|ScreenEffectVelMult	count=1	added	PropellerType1.Geometry.ScreenEffectVelMult
+   samples: added: — -> 0.005
+#436	Transmission0|AllowDamageAfterLinksDamage	count=1	added	Transmission0.AllowDamageAfterLinksDamage
+   samples: added: — -> true（是）
+#437	Transmission0|Propeller0	count=1	added	Transmission0.Propeller0
+   samples: added: — -> 0
+#438	modifications|image	count=95	modified	/modifications/automatic_air_extinguisher/image;/modifications/tank_medical_kit/image;/modifications/tank_medical_kit_expendable/image
+   samples: modified: #ui/gameuiskin#engine_extinguisher -> !#ui/gameuiskin#engine_extinguisher.avif | modified: #ui/gameuiskin#tank_reinforcement_cn -> !#ui/gameuiskin#tank_reinforcement_cn.avif
+#439	modifications|dmPart	count=10	added/type_changed	/modifications/laser_rangefinder_lws/effects/sensors/sensor/[]/dmPart
+   samples: added: — -> 数组（2 项） | added: — -> 数组（2 项）
+#440	modifications|night_vision_system	count=7	added/removed	/modifications/night_vision_system
+   samples: removed: 对象（2 个键） -> — | removed: 对象（2 个键） -> —
+#441	modifications|modClass	count=6	added/modified	/modifications/tank_smoke_screen_system_mod/modClass;/modifications/air_extinguisher/modClass;/modifications/new_cover/modClass
+   samples: added: — -> protection | modified: weapon -> armor
+#442	modifications|effects	count=5	added/removed	/modifications/countermeasures_belt_pack/effects;/modifications/laser_rangefinder_lws/effects;/modifications/modern_tank_laser_rangefinder/effects
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#443	modifications|cn_ls_1000j	count=4	added/removed	/modifications/cn_ls_1000j
+   samples: removed: 对象（3 个键） -> — | added: — -> 对象（3 个键）
+#444	modifications|gunnerDm	count=4	added/modified/removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/turret/gunnerDm
+   samples: modified: commander_dm -> loader_dm | modified: commander_dm -> loader_dm
+#445	modifications|noiseFactor	count=4	modified	/modifications/heli_night_vision_system/effects/nightVision/sightThermal/noiseFactor;/modifications/night_vision_system/effects/nightVision/gunnerThermal/noiseFactor
+   samples: modified: 0.05 -> 0.04 | modified: 0.05 -> 0.04
+#446	modifications|trigger	count=4	modified	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/trigger
+   samples: modified: gunner1 -> gunner0 | modified: gunner0 -> gunner1
+#447	modifications|cn_q5_hf6	count=3	added/removed	/modifications/cn_q5_hf6
+   samples: removed: 对象（2 个键） -> — | added: — -> 对象（2 个键）
+#448	modifications|stopForFire	count=3	added/removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/stopForFire
+   samples: removed: true（是） -> — | added: — -> true（是）
+#449	modifications|AttackMaxRadius	count=2	modified	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/AttackMaxRadius
+   samples: modified: 1,000 m -> 2,000 m | modified: 1,000 m -> 2,000 m
+#450	modifications|commonWeapons	count=2	removed	/modifications/MAW_system_heli_false_thermal_targets/effects/commonWeapons
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#451	modifications|emitterGenRange	count=2	added/removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/emitterGenRange
+   samples: added: — -> 数组（2 项） | removed: 数组（2 项） -> —
+#452	modifications|errTargettingOn100kmph	count=2	added/removed	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/errTargettingOn100kmph
+   samples: added: — -> 0 | removed: 0 -> —
+#453	modifications|lightMult	count=2	modified	/modifications/night_vision_system/effects/nightVision/driverIr/lightMult
+   samples: modified: 5 -> 7 | modified: 5 -> 7
+#454	modifications|recoilMultiplier	count=2	modified	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/recoilMultiplier
+   samples: modified: 0.1 -> 0 | modified: 0.2 -> 0.5
+#455	modifications|su_arm	count=2	added	/modifications/su_arm
+   samples: added: — -> 对象（3 个键） | added: — -> 对象（2 个键）
+#456	modifications|105mm_china_ATGM_ammo_pack	count=1	added	/modifications/105mm_china_ATGM_ammo_pack
+   samples: added: — -> 对象（1 个键）
+#457	modifications|animatedEmitter	count=1	added	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/animatedEmitter
+   samples: added: — -> bone_commander_sight_v
+#458	modifications|cn_cm_502kg_mitl	count=1	added	/modifications/cn_cm_502kg_mitl
+   samples: added: — -> 对象（6 个键）
+#459	modifications|cn_pl5c	count=1	added	/modifications/cn_pl5c
+   samples: added: — -> 对象（3 个键）
+#460	modifications|f_4c_CdMin_Fuse	count=1	added	/modifications/f_4c_CdMin_Fuse
+   samples: added: — -> 对象（2 个键）
+#461	modifications|improved_optics	count=1	added	/modifications/improved_optics
+   samples: added: — -> 对象（1 个键）
+#462	modifications|maxAdditionalPitch	count=1	added	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/maxAdditionalPitch
+   samples: added: — -> 0
+#463	modifications|mig_29_r_27t1	count=1	removed	/modifications/mig_29_r_27t1
+   samples: removed: 对象（3 个键） -> —
+#464	modifications|shellGroundRangeMax	count=1	modified	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/shellGroundRangeMax
+   samples: modified: 500 -> 1,500
+#465	modifications|targetAngularRateMax	count=1	modified	/modifications/tank_smoke_screen_system_mod/effects/commonWeapons/Weapon/[]/targetAngularRateMax
+   samples: modified: 5 -> 20
+#466	modifications|us_2000lb_mk84	count=1	removed	/modifications/us_2000lb_mk84
+   samples: removed: 对象（4 个键） -> —
+#467	modifications|us_gbu_16	count=1	removed	/modifications/us_gbu_16
+   samples: removed: 对象（3 个键） -> —
+#468	VehiclePhys|sideGearRatio	count=7	modified	/VehiclePhys/mechanics/sideGearRatio
+   samples: modified: 1 -> 0.985 | modified: 1.325 -> 1
+#469	VehiclePhys|defaultGearRadius	count=2	modified	/VehiclePhys/suspension/defaultGearRadius
+   samples: modified: 0.31 -> 0.315 | modified: 0.34 -> 0.3
+#470	VehiclePhys|wheel_r_drive	count=2	modified/removed	/VehiclePhys/suspension/wheel_r_drive;/VehiclePhys/suspension/wheelsDamageWeight/wheel_r_drive
+   samples: modified: 0.29 -> 0.28 | removed: 0.25 -> —
+#471	VehiclePhys|maxBrakeForce	count=1	modified	/VehiclePhys/mechanics/maxBrakeForce
+   samples: modified: 150,000 -> 180,000
+#472	VehiclePhys|trackMass	count=1	modified	/VehiclePhys/Mass/trackMass
+   samples: modified: 2,500 -> 980
+#473	VehiclePhys|wheel_r_01	count=1	modified	/VehiclePhys/suspension/wheelsDamageWeight/wheel_r_01
+   samples: modified: 0.05 -> 0.15
+#474	AfterBurner0|[]	count=55	modified	/AfterBurner0/volumetricAfterBurner/NozzleFlames/FlameMaskTextureOffset/maskTextureOffset/[];/AfterBurner0/volumetricAfterBurner/NozzleFlames/FlameRampTextureOffset/rampTextureOffset/[];/AfterBurner0/volumetricAfterBurner/lightProperties/color/[]
+   samples: modified: 20 -> 61 | modified: 39 -> 61
+#475	ikPilot|[]	count=20	added/removed	/ikPilot/ikNode/[];/ikPilot/[]
+   samples: removed: 对象（8 个键） -> — | removed: 对象（8 个键） -> —
+#476	AfterBurner0|startOffset	count=5	modified	/AfterBurner0/volumetricAfterBurner/NozzleFlames/startOffset
+   samples: modified: 0.1 -> 0.3 | modified: 0.7 -> 0.65
+#477	autoSightDistanceCorrection|autoSightDistanceCorrection	count=4	added/type_changed	/autoSightDistanceCorrection
+   samples: added: — -> true（是） | added: — -> true（是）
+#478	cutting|finCut	count=4	modified	/cutting/finCut
+   samples: modified: false（否） -> true（是） | modified: true（是） -> false（否）
+#479	AfterBurner0|colorOverHeightMult	count=3	modified	/AfterBurner0/volumetricAfterBurner/colorOverHeightMult
+   samples: modified: 1 -> 0 | modified: 0.7 -> 1
+#480	default_skin_tomoe|replace_tex	count=3	type_changed	/default_skin_tomoe/replace_tex
+   samples: type_changed: 数组（2 项） -> 对象（2 个键） | type_changed: 数组（2 项） -> 对象（2 个键）
+#481	hasAimingPointsMemory|hasAimingPointsMemory	count=3	added	/hasAimingPointsMemory
+   samples: added: — -> true（是） | added: — -> true（是）
+#482	tpsCameraTargetOffsetAtZoom|[]	count=3	removed/type_changed	/tpsCameraTargetOffsetAtZoom/[]
+   samples: type_changed: 2 -> 数组（3 项） | type_changed: -2.5 -> 数组（3 项）
+#483	AfterBurner0|minInnerCircleParamMult	count=2	modified	/AfterBurner0/volumetricAfterBurner/NozzleFlames/minInnerCircleParamMult
+   samples: modified: 1.7 -> 1.8 | modified: 1.7 -> 1.8
+#484	bailout|[]	count=2	added	/bailout/wreck/[]
+   samples: added: — -> blister3 | added: — -> blister4
+#485	drowningCheckHeightMultiplier|drowningCheckHeightMultiplier	count=2	added	/drowningCheckHeightMultiplier
+   samples: added: — -> 0.5 | added: — -> 0.3
+#486	helmetDesignatorZone2|helmetDesignatorZone2	count=2	added	/helmetDesignatorZone2
+   samples: added: — -> 数组（3 项） | added: — -> 数组（3 项）
+#487	ilsJ10c|ilsJ10c	count=2	added/removed	/ilsJ10c
+   samples: removed: true（是） -> — | added: — -> true（是）
+#488	model|model	count=2	modified	/model
+   samples: modified: jh_7a -> jh_7 | modified: mbt2000 -> mbt2000_sm_ling
+#489	AfterBurner0|colorOverRadiusMult	count=1	modified	/AfterBurner0/volumetricAfterBurner/colorOverRadiusMult
+   samples: modified: 3 -> 2
+#490	AfterBurner0|ringAngleFadeMult	count=1	modified	/AfterBurner0/volumetricAfterBurner/ringAngleFadeMult
+   samples: modified: 0.7 -> 0.8
+#491	counterMeasures|counterMeasures	count=1	removed	/counterMeasures
+   samples: removed: 对象（1 个键） -> —
+#492	damagedExhaustFx|damagedExhaustFx	count=1	modified	/damagedExhaustFx
+   samples: modified: tank_broken_exhaust -> tank_broken_exhaust_wide
+#493	fmFile|fmFile	count=1	modified	/fmFile
+   samples: modified: fm/mi_35m_pakistan.blk -> fm/mi_35m.blk
+#494	gyroSight|gyroSight	count=1	added	/gyroSight
+   samples: added: — -> true（是）
+#495	hmdShelZoom|hmdShelZoom	count=1	removed	/hmdShelZoom
+   samples: removed: true（是） -> —
+#496	isMetricMfd|isMetricMfd	count=1	added	/isMetricMfd
+   samples: added: — -> true（是）
+#497	stopSignalLights|lightPatternSize	count=1	modified	/stopSignalLights/lightPatternSize
+   samples: modified: 0.4 -> 0.25
+#498	type|type	count=1	modified	/type
+   samples: modified: typeMediumTank -> typeLightTank
+#499	weapon_presets|[]	count=157	added/removed	/weapon_presets/preset/[]
+   samples: removed: 对象（2 个键） -> — | removed: 对象（2 个键） -> —
+#500	WeaponSlots|iconType	count=76	modified	/WeaponSlots/WeaponSlot/[]/WeaponPreset/[]/iconType
+   samples: modified: nar_ap_small -> nar_ap_large | modified: nar_ap_small -> nar_ap_large
+#501	weapon_presets|weaponConfig	count=17	added	/weapon_presets/preset/[]/weaponConfig
+   samples: added: — -> 对象（1 个键） | added: — -> 对象（1 个键）
+#502	WeaponSlots|dragCx	count=8	removed	/WeaponSlots/WeaponSlot/[]/WeaponPreset/[]/Weapon/dragCx
+   samples: removed: 0.01 -> — | removed: 0.01 -> —
+#503	WeaponSlots|slot	count=6	modified	/WeaponSlots/WeaponSlot/[]/WeaponPreset/[]/DependentWeaponPreset/slot
+   samples: modified: 1 -> 2 | modified: 1 -> 2
+#504	commonWeapons|blk	count=4	modified	/commonWeapons/Weapon/[]/blk;/commonWeapons/Weapon/blk
+   samples: modified: gameData/Weapons/groundModels_weapons/125mm_ZPT_98_user_cannon.blk -> gameData/Weapons/groundModels_weapons/125mm_ZPT_98_vt4b_user_cannon.blk | modified: gameData/Weapons/groundModels_weapons/125mm_Type_88C_user_cannon.blk -> gameData/Weapons/groundModels_weapons/105mm_ZPL151A_user_cannon.blk
+#505	WeaponSlots|ShowDmParts	count=4	added	/WeaponSlots/WeaponSlot/[]/WeaponPreset/ShowDmParts;/WeaponSlots/WeaponSlot/[]/WeaponPreset/[]/ShowDmParts
+   samples: added: — -> 对象（1 个键） | added: — -> 对象（1 个键）
+#506	commonWeapons|verDriveDm	count=3	removed/type_changed	/commonWeapons/Weapon/[]/turret/verDriveDm
+   samples: removed: 数组（2 项） -> — | type_changed: drive_turret_v_dm -> 数组（2 项）
+#507	commonWeapons|emitter	count=2	modified	/commonWeapons/Weapon/[]/emitter
+   samples: modified: bone_mg_aa_v_01 -> emtr_mg_flame_02 | modified: bone_mg_aa_v -> bone_mg_aa_v_01
+#508	commonWeapons|hideNodes	count=2	added/removed	/commonWeapons/hideNodes
+   samples: added: — -> 对象（1 个键） | removed: 对象（1 个键） -> —
+#509	commonWeapons|remotelyGuidedWeaponsMax	count=2	added	/commonWeapons/remotelyGuidedWeaponsMax
+   samples: added: — -> 1 | added: — -> 1
+#510	WeaponSlots|BannedWeaponPreset	count=2	added/removed	/WeaponSlots/WeaponSlot/[]/BannedWeaponPreset;/WeaponSlots/WeaponSlot/[]/WeaponPreset/BannedWeaponPreset
+   samples: removed: 数组（8 项） -> — | added: — -> 数组（8 项）
+#511	ammoLoadDistribution|ammoLoadDistribution	count=1	removed	/ammoLoadDistribution
+   samples: removed: 对象（已截断，800 字符预览） -> —
+#512	ammoStowages|ammo_body_29_dm	count=1	added	/ammoStowages/ammo1/charges/ammo_body_29_dm
+   samples: added: — -> 对象（1 个键）
+#513	ammoStowages|ammo_turret_29_dm	count=1	added	/ammoStowages/ammo1/shells/ammo_turret_29_dm
+   samples: added: — -> 对象（1 个键）
+#514	ammoStowages|fireParamsPreset	count=1	added	/ammoStowages/ammo1/shells/fireParamsPreset
+   samples: added: — -> turret_bustle
+#515	commonWeapons|AttackMaxRadius	count=1	modified	/commonWeapons/Weapon/[]/AttackMaxRadius
+   samples: modified: 1,000 m -> 2,000 m
+#516	commonWeapons|isBulletBelt	count=1	removed	/commonWeapons/Weapon/[]/isBulletBelt
+   samples: removed: true（是） -> —
+#517	commonWeapons|node	count=1	type_changed	/commonWeapons/animatedBones/node
+   samples: type_changed: bone_roll_01 -> 数组（2 项）
+#518	commonWeapons|targetPriorityDefault	count=1	added	/commonWeapons/Weapon/[]/targetPriorityDefault
+   samples: added: — -> 0
+#519	WeaponSlots|ai	count=1	added	/WeaponSlots/WeaponSlot/[]/WeaponPreset/[]/sensors/sensor/ai
+   samples: added: — -> true（是）
+#520	WeaponSlots|WeaponSlot	count=1	type_changed	/WeaponSlots/WeaponSlot
+   samples: type_changed: 对象（3 个键） -> 对象（已截断，800 字符预览）
+#521	DamageParts|turret_hydraulics_01_dm	count=45	added/removed	/DamageParts/equipment_body_turret/turret_hydraulics_01_dm
+   samples: added: — -> 对象（2 个键） | removed: 对象（2 个键） -> —
+#522	DamageParts|auxiliary_power_unit	count=25	added	/DamageParts/equipment_body_turret/auxiliary_power_unit
+   samples: added: — -> 对象（2 个键） | added: — -> 对象（2 个键）
+#523	DamageEffects|nothing	count=20	removed	/DamageEffects/part/[]/onKill/nothing
+   samples: removed: 0.3 -> — | removed: 0.3 -> —
+#524	DamageParts|genericEffectiveThicknessMax	count=10	added/modified/removed	/DamageParts/tracks/genericEffectiveThicknessMax;/DamageParts/front_turret_era/genericEffectiveThicknessMax;/DamageParts/side_turret_era/genericEffectiveThicknessMax
+   samples: modified: 15 -> 20 | added: — -> 120
+#525	DamageParts|electronic_block1_dm	count=8	added	/DamageParts/dural5/electronic_block1_dm;/DamageParts/dural/electronic_block1_dm
+   samples: added: — -> 对象（1 个键） | added: — -> 对象（1 个键）
+#526	DamageParts|ignoreSolidDimension	count=7	added/removed	/DamageParts/hull_composite_armor/composite_armor_hull_01_dm/ignoreSolidDimension;/DamageParts/hull_composite_armor/superstructure_front_dm/ignoreSolidDimension;/DamageParts/hull_composite_armor/turret_02_side_dm/ignoreSolidDimension
+   samples: removed: true（是） -> — | removed: true（是） -> —
+#527	DamageParts|armor_jet_engine	count=5	added/removed	/DamageParts/armor_jet_engine
+   samples: added: — -> 对象（2 个键） | added: — -> 对象（2 个键）
+#528	DamageParts|genericDamageMult	count=5	added/modified	/DamageParts/tracks/genericDamageMult;/DamageParts/ammo/genericDamageMult
+   samples: modified: 1.5 -> 1.8 | added: — -> 2
+#529	DamageParts|wingcontrol_l_dm	count=5	added/removed	/DamageParts/armor10/wingcontrol_l_dm;/DamageParts/protected_controls/wingcontrol_l_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#530	DamageParts|airbrake_l2_dm	count=4	added/removed	/DamageParts/steel/airbrake_l2_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#531	DamageParts|airbrake_r3_dm	count=4	added/removed	/DamageParts/steel/airbrake_r3_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#532	DamageParts|airbrake1_l4_dm	count=4	added/removed	/DamageParts/steel/airbrake1_l4_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#533	DamageParts|armor20	count=4	added/removed	/DamageParts/armor20
+   samples: removed: 对象（42 个键） -> — | removed: 对象（42 个键） -> —
+#534	DamageParts|cannon6_dm	count=4	added/removed	/DamageParts/armor10/cannon6_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#535	DamageParts|cover11_dm	count=4	added/removed	/DamageParts/steel/cover11_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#536	DamageParts|cover2_dm	count=4	added/removed	/DamageParts/steel/cover2_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#537	DamageParts|cover8_dm	count=4	added/removed	/DamageParts/steel/cover8_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#538	DamageParts|engine4_dm	count=4	added/removed	/DamageParts/steel/engine4_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#539	DamageParts|flap3_r_dm	count=4	added/removed	/DamageParts/steel/flap3_r_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#540	DamageParts|gunner3_dm	count=4	added/removed	/DamageParts/armor10/gunner3_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#541	DamageParts|mgun1_dm	count=4	added/removed	/DamageParts/armor10/mgun1_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#542	DamageParts|mgun2_dm	count=4	added/removed	/DamageParts/armor10/mgun2_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#543	DamageParts|mgun8_dm	count=4	added/removed	/DamageParts/armor10/mgun8_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#544	DamageParts|radar_dm	count=4	added/removed	/DamageParts/steel/radar_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#545	DamageParts|radar6_dm	count=4	added/removed	/DamageParts/steel/radar6_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#546	DamageParts|spar2_r_dm	count=4	added/removed	/DamageParts/armor10/spar2_r_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#547	DamageParts|tank3_dm	count=4	added/removed	/DamageParts/steel/tank3_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#548	DamageParts|turret_05_side_dm	count=4	removed	/DamageParts/armor_al_7039/turret_05_side_dm;/DamageParts/turret/turret_05_side_dm;/DamageParts/hull_RHA/turret_05_side_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#549	DamageParts|water4_dm	count=4	added/removed	/DamageParts/steel/water4_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（1 个键） -> —
+#550	DamageParts|body_top_dm	count=3	added/removed	/DamageParts/armor_al_7039/body_top_dm;/DamageParts/body_shields/body_top_dm;/DamageParts/hull/body_top_dm
+   samples: added: — -> 对象（1 个键） | removed: 对象（1 个键） -> —
+#551	DamageParts|dural5	count=3	added/removed	/DamageParts/dural5
+   samples: added: — -> 对象（6 个键） | added: — -> 对象（1 个键）
+#552	DamageParts|tank9_dm	count=3	added/removed	/DamageParts/steel_tank_s/tank9_dm;/DamageParts/steel_tank_armor/tank9_dm
+   samples: added: — -> 对象（1 个键） | added: — -> 对象（1 个键）
+#553	DamageParts|turret_04_front_dm	count=3	added/removed	/DamageParts/turret/turret_04_front_dm;/DamageParts/turret_composite_armor/turret_04_front_dm
+   samples: removed: 对象（2 个键） -> — | added: — -> 对象（3 个键）
+#554	attachables|ex_decor_r_06_dm	count=2	added/removed	/attachables/ex_decor_r_06_dm
+   samples: added: — -> true（是） | removed: true（是） -> —
+#555	DamageParts|cannon2_dm	count=2	added/removed	/DamageParts/armor10/cannon2_dm
+   samples: removed: 对象（1 个键） -> — | added: — -> 对象（1 个键）
+#556	DamageParts|ex_armor_turret_l_01_dm	count=2	added/removed	/DamageParts/hull/ex_armor_turret_l_01_dm;/DamageParts/chassis/submodule/ex_armor_turret_l_01_dm
+   samples: removed: 对象（2 个键） -> — | added: — -> 对象（1 个键）
+#557	DamageParts|gun_barrel_01_dm	count=2	removed	/DamageParts/gun/gun_barrel_01_dm
+   samples: removed: 对象（2 个键） -> — | removed: 对象（3 个键） -> —
+#558	DamageParts|hidableInXrayViewer	count=2	added	/DamageParts/hull/composite_armor_hull_01_dm/hidableInXrayViewer;/DamageParts/hull/composite_armor_hull_02_dm/hidableInXrayViewer
+   samples: added: — -> true（是） | added: — -> true（是）
+#559	DamageParts|optic_turret_04_dm	count=2	added/removed	/DamageParts/optics/optic_turret_04_dm
+   samples: added: — -> 对象（2 个键） | removed: 对象（2 个键） -> —
+#560	DamageParts|submodule	count=2	removed	/DamageParts/chassis/submodule
+   samples: removed: 对象（4 个键） -> — | removed: 对象（3 个键） -> —
+#561	DamageParts|turret_02_bottom_dm	count=2	added/removed	/DamageParts/armor_steel/turret_02_bottom_dm;/DamageParts/body_shields/turret_02_bottom_dm
+   samples: added: — -> 对象（1 个键） | removed: 对象（1 个键） -> —
+#562	DamageParts|turret_06_bottom_dm	count=2	removed	/DamageParts/turret/turret_06_bottom_dm
+   samples: removed: 对象（1 个键） -> — | removed: 对象（3 个键） -> —
+#563	DamageParts|turret_grille_armor	count=2	added	/DamageParts/turret_grille_armor
+   samples: added: — -> 对象（8 个键） | added: — -> 对象（4 个键）
+#564	damagePartsToFmPartsMapBlk|damagePartsToFmPartsMapBlk	count=2	modified	/damagePartsToFmPartsMapBlk
+   samples: modified: gameData/FlightModels/DM/dm_parts_to_fm_parts_map.blk -> gameData/FlightModels/DM/dm_parts_to_fm_parts_map_jac.blk | modified: gameData/FlightModels/DM/dm_parts_to_fm_parts_map.blk -> gamedata/flightModels/dm/dm_parts_to_fm_parts_map.blk
+#565	attachables|ex_armor_09_dm	count=1	added	/attachables/ex_armor_09_dm
+   samples: added: — -> true（是）
+#566	attachables|ex_armor_turret_01_dm	count=1	removed	/attachables/ex_armor_turret_01_dm
+   samples: removed: true（是） -> —
+#567	attachables|ex_decor_body_r_01_dm	count=1	added	/attachables/ex_decor_body_r_01_dm
+   samples: added: — -> true（是）
+#568	DamageParts|aileron1_r_dm	count=1	removed	/DamageParts/steel/aileron1_r_dm
+   samples: removed: 对象（1 个键） -> —
+#569	DamageParts|armor12	count=1	added	/DamageParts/armor12
+   samples: added: — -> 对象（2 个键）
+#570	DamageParts|c_dural15	count=1	added	/DamageParts/c_dural15
+   samples: added: — -> 对象（2 个键）
+#571	DamageParts|elevon_r_dm	count=1	removed	/DamageParts/steel/elevon_r_dm
+   samples: removed: 对象（1 个键） -> —
+#572	DamageParts|engine_shaft6_dm	count=1	removed	/DamageParts/steel/engine_shaft6_dm
+   samples: removed: 对象（1 个键） -> —
+#573	DamageParts|ex_armor_body_l_05_dm	count=1	removed	/DamageParts/body_shields/ex_armor_body_l_05_dm
+   samples: removed: 对象（2 个键） -> —
+#574	DamageParts|ex_armor_body_r_07_dm	count=1	removed	/DamageParts/body_shields/ex_armor_body_r_07_dm
+   samples: removed: 对象（2 个键） -> —
+#575	DamageParts|ex_armor_r_03_dm	count=1	removed	/DamageParts/side_skirts/ex_armor_r_03_dm
+   samples: removed: 对象（4 个键） -> —
+#576	DamageParts|ex_decor_r_03_dm	count=1	added	/DamageParts/hull/ex_decor_r_03_dm
+   samples: added: — -> 对象（1 个键）
+#577	DamageParts|ex_era_hull_76_dm	count=1	added	/DamageParts/body_shields/ex_era_hull_76_dm
+   samples: added: — -> 对象（1 个键）
+#578	DamageParts|ex_skirt_composite_armor_04_dm	count=1	added	/DamageParts/side_skirts/ex_skirt_composite_armor_04_dm
+   samples: added: — -> 对象（4 个键）
+#579	DamageParts|fire_control_system_dm	count=1	removed	/DamageParts/equipment_body_turret/fire_control_system_dm
+   samples: removed: 对象（2 个键） -> —
+#580	DamageParts|front_turret_era	count=1	added	/DamageParts/front_turret_era
+   samples: added: — -> 对象（15 个键）
+#581	DamageParts|glass65	count=1	added	/DamageParts/glass65
+   samples: added: — -> 对象（1 个键）
+#582	DamageParts|gun_barrel_armor_dm	count=1	removed	/DamageParts/turret/gun_barrel_armor_dm
+   samples: removed: 对象（1 个键） -> —
+#583	DamageParts|hull_turret_spaced_armor	count=1	removed	/DamageParts/hull_turret_spaced_armor
+   samples: removed: 对象（4 个键） -> —
+#584	DamageParts|oil2_dm	count=1	removed	/DamageParts/steel/oil2_dm
+   samples: removed: 对象（1 个键） -> —
+#585	DamageParts|oil8_dm	count=1	removed	/DamageParts/steel/oil8_dm
+   samples: removed: 对象（1 个键） -> —
+#586	DamageParts|optic_turret_06_dm	count=1	removed	/DamageParts/optics/optic_turret_06_dm
+   samples: removed: 对象（2 个键） -> —
+#587	DamageParts|propeller_shaft5_dm	count=1	removed	/DamageParts/steel/propeller_shaft5_dm
+   samples: removed: 对象（1 个键） -> —
+#588	DamageParts|rudder1_dm	count=1	removed	/DamageParts/steel/rudder1_dm
+   samples: removed: 对象（1 个键） -> —
+#589	DamageParts|stopChanceOnDeadPart	count=1	added	/DamageParts/fuel_tanks/stopChanceOnDeadPart
+   samples: added: — -> 0
+#590	DamageParts|tank13_dm	count=1	removed	/DamageParts/steel_tank_armor/tank13_dm
+   samples: removed: 对象（1 个键） -> —
+#591	DamageParts|turret_02_back_dm	count=1	added	/DamageParts/turret/turret_02_back_dm
+   samples: added: — -> 对象（1 个键）
+#592	DamageParts|turret_07_side_dm	count=1	removed	/DamageParts/hull_RHA/turret_07_side_dm
+   samples: removed: 对象（1 个键） -> —
+#593	DamageParts|ufp_era_top	count=1	added	/DamageParts/ufp_era_top
+   samples: added: — -> 对象（22 个键）
+#594	DamageParts|wing2_r_dm	count=1	removed	/DamageParts/steel/wing2_r_dm
+   samples: removed: 对象（1 个键） -> —
+#595	damagePartsToVisualEffectsMapBlk|damagePartsToVisualEffectsMapBlk	count=1	modified	/damagePartsToVisualEffectsMapBlk
+   samples: modified: gameData/FlightModels/DM/dm_parts_to_visual_effects_map.blk -> gamedata/flightModels/dm/dm_parts_to_visual_effects_map.blk
+#596	xray_viewer_data|xray_viewer_data	count=1	added	/xray_viewer_data
+   samples: added: — -> 对象（已截断，800 字符预览）

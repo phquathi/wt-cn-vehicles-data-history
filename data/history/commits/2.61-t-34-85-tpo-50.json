@@ -1,0 +1,41 @@
+{
+  "vehicleId": "2.61-t-34-85-tpo-50",
+  "unitId": "cn_t_34_85_tpo_50",
+  "path": "aces.vromfs.bin_u/gamedata/units/tankmodels/cn_t_34_85_tpo_50.blkx",
+  "since": "2022-01-01T00:00:00Z",
+  "fetchedAt": "2026-12-11T06:38:37.154Z",
+  "complete": true,
+  "pageCount": 1,
+  "commits": [
+    {
+      "sha": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+      "parents": [
+        "872142b06588d682128b64f4edc4732cda8ead30"
+      ],
+      "authorDate": "2026-12-04T16:40:42Z",
+      "committerDate": "2026-12-04T16:40:42Z",
+      "message": "2.62.0.21",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/12e6e3d4acbb5c4218aeb4c37e52a177e99b123f"
+    },
+    {
+      "sha": "f35cb120151fa8fc65dc9b257ba06fb76b7cf52f",
+      "parents": [
+        "b6336660458b326209f1985134ccb2576042f16e"
+      ],
+      "authorDate": "2026-11-30T15:35:05Z",
+      "committerDate": "2026-11-30T15:35:05Z",
+      "message": "2.61.0.54",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/f35cb120151fa8fc65dc9b257ba06fb76b7cf52f"
+    },
+    {
+      "sha": "b6336660458b326209f1985134ccb2576042f16e",
+      "parents": [
+        "408b4301dfa1ca9735c4f1b3a94cb491187e0591"
+      ],
+      "authorDate": "2026-11-30T14:19:38Z",
+      "committerDate": "2026-11-30T14:19:38Z",
+      "message": "2.61.0.53",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/b6336660458b326209f1985134ccb2576042f16e"
+    }
+  ]
+}

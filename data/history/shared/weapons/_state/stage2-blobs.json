@@ -1,0 +1,1322 @@
+{
+  "stage": "blobs",
+  "generatedAt": "2026-12-11T08:28:07.397Z",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "concurrency": 6,
+  "paths": {
+    "dm_parts_to_weapons_map_edafca32be": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/dm/dm_parts_to_weapons_map.blkx",
+      "blobs": 5,
+      "ok": 5,
+      "missing404": 0,
+      "failed": 0
+    },
+    "f_5e_aidc_default_a1bfdb4680": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_5e_aidc_default.blkx",
+      "blobs": 6,
+      "ok": 4,
+      "missing404": 2,
+      "failed": 0
+    },
+    "f_5e_aidc_gau_5a_a23f70cc53": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_5e_aidc_gau_5a.blkx",
+      "blobs": 6,
+      "ok": 4,
+      "missing404": 2,
+      "failed": 0
+    },
+    "f_5e_aidc_aim_9p_e8294a18e4": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_5e_aidc_aim_9p.blkx",
+      "blobs": 7,
+      "ok": 5,
+      "missing404": 2,
+      "failed": 0
+    },
+    "7_62mm_type_59_user_machinegun_45e73fc752": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/7_62mm_type_59_user_machinegun.blkx",
+      "blobs": 26,
+      "ok": 25,
+      "missing404": 1,
+      "failed": 0
+    },
+    "12_7mm_type_54_user_machinegun_7d384632b6": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/12_7mm_type_54_user_machinegun.blkx",
+      "blobs": 27,
+      "ok": 26,
+      "missing404": 1,
+      "failed": 0
+    },
+    "z_19e_default_4bb8d8f5a0": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_19e_default.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "gunmac34_72bacd9133": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/gunmac34.blkx",
+      "blobs": 35,
+      "ok": 35,
+      "missing404": 0,
+      "failed": 0
+    },
+    "z_19e_hf7d_58faad503e": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_19e_hf7d.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "120mm_302_atgm_rocket_launcher_b8caac0f9a": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/120mm_302_atgm_rocket_launcher.blkx",
+      "blobs": 36,
+      "ok": 35,
+      "missing404": 1,
+      "failed": 0
+    },
+    "z_19e_ba_9_67c0d1950b": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_19e_ba_9.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "dummy_weapon_29facc9293": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/dummy_weapon.blkx",
+      "blobs": 2,
+      "ok": 2,
+      "missing404": 0,
+      "failed": 0
+    },
+    "120mm_122tm_user_cannon_3ab3fc819d": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/120mm_122tm_user_cannon.blkx",
+      "blobs": 48,
+      "ok": 47,
+      "missing404": 1,
+      "failed": 0
+    },
+    "sa_342l_china_default_0020512280": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/sa_342l_china_default.blkx",
+      "blobs": 16,
+      "ok": 9,
+      "missing404": 7,
+      "failed": 0
+    },
+    "5_8mm_qjt_user_machinegun_da733c5be8": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/5_8mm_qjt_user_machinegun.blkx",
+      "blobs": 36,
+      "ok": 36,
+      "missing404": 0,
+      "failed": 0
+    },
+    "12_7mm_qjc_88a_user_machinegun_dbf895e1c3": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/12_7mm_qjc_88a_user_machinegun.blkx",
+      "blobs": 37,
+      "ok": 37,
+      "missing404": 0,
+      "failed": 0
+    },
+    "cannonhispano404_ad2ada8dd4": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/cannonhispano404.blkx",
+      "blobs": 74,
+      "ok": 74,
+      "missing404": 0,
+      "failed": 0
+    },
+    "sa_342l_china_hf_27_1fc803fd1d": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/sa_342l_china_hf_27.blkx",
+      "blobs": 16,
+      "ok": 9,
+      "missing404": 7,
+      "failed": 0
+    },
+    "z_10_default_8dde938d27": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_10_default.blkx",
+      "blobs": 8,
+      "ok": 4,
+      "missing404": 4,
+      "failed": 0
+    },
+    "sa_342l_china_hj_8_375b1e9833": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/sa_342l_china_hj_8.blkx",
+      "blobs": 17,
+      "ok": 10,
+      "missing404": 7,
+      "failed": 0
+    },
+    "z_10_akd_9_default_5c6ef8b863": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_10_akd_9_default.blkx",
+      "blobs": 10,
+      "ok": 6,
+      "missing404": 4,
+      "failed": 0
+    },
+    "152mm_hj_9_launcher_user_cannon_be605ca01b": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/152mm_hj_9_launcher_user_cannon.blkx",
+      "blobs": 52,
+      "ok": 45,
+      "missing404": 7,
+      "failed": 0
+    },
+    "z_10_akd_9_b5cca538bb": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_10_akd_9.blkx",
+      "blobs": 10,
+      "ok": 6,
+      "missing404": 4,
+      "failed": 0
+    },
+    "z_11wa_default_a3b4c82e3e": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_11wa_default.blkx",
+      "blobs": 16,
+      "ok": 9,
+      "missing404": 7,
+      "failed": 0
+    },
+    "z_11wa_hf_27_ebe7817f3c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_11wa_hf_27.blkx",
+      "blobs": 16,
+      "ok": 9,
+      "missing404": 7,
+      "failed": 0
+    },
+    "125mm_type_99a_user_cannon_21d0776677": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/125mm_type_99a_user_cannon.blkx",
+      "blobs": 71,
+      "ok": 69,
+      "missing404": 2,
+      "failed": 0
+    },
+    "z_19_akd_9_default_b34b800ba2": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_19_akd_9_default.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "z_11wa_hj_8_2b1fcb0a20": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_11wa_hj_8.blkx",
+      "blobs": 17,
+      "ok": 10,
+      "missing404": 7,
+      "failed": 0
+    },
+    "z_19_default_e8cbe2ee2c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_19_default.blkx",
+      "blobs": 16,
+      "ok": 9,
+      "missing404": 7,
+      "failed": 0
+    },
+    "z_9w_default_891076b56a": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_9w_default.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "z_9w_gun_pod_4a56cb57af": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_9w_gun_pod.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "z_9w_hf_6_5c0f6030f9": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_9w_hf_6.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "z_9wa_hj_8e_default_6bdd651908": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_9wa_hj_8e_default.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "z_9wa_gun_pod_baa75dea0b": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_9wa_gun_pod.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "z_9wa_default_51eb3f2e54": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_9wa_default.blkx",
+      "blobs": 6,
+      "ok": 4,
+      "missing404": 2,
+      "failed": 0
+    },
+    "q_5l_default_0ba7a3b7d3": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/q_5l_default.blkx",
+      "blobs": 8,
+      "ok": 4,
+      "missing404": 4,
+      "failed": 0
+    },
+    "z_19_hf7d_4e3c32a9ab": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/z_19_hf7d.blkx",
+      "blobs": 16,
+      "ok": 9,
+      "missing404": 7,
+      "failed": 0
+    },
+    "q_5l_hf6_rockets_8dbd6ee53c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/q_5l_hf6_rockets.blkx",
+      "blobs": 9,
+      "ok": 6,
+      "missing404": 3,
+      "failed": 0
+    },
+    "q_5l_hf14_rockets_cc2ecc4c0e": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/q_5l_hf14_rockets.blkx",
+      "blobs": 9,
+      "ok": 6,
+      "missing404": 3,
+      "failed": 0
+    },
+    "j_7d_default_045731314c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_7d_default.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_16a_block_20_mlu_aim_9p_9fb261a271": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_16a_block_20_mlu_aim_9p.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_16a_block_20_mlu_default_f12bb355e6": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_16a_block_20_mlu_default.blkx",
+      "blobs": 8,
+      "ok": 7,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_7d_4x_pl2_abe1e61065": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_7d_4x_pl2.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_16a_block_20_mlu_aim_9p_default_d63d4d4e42": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_16a_block_20_mlu_aim_9p_default.blkx",
+      "blobs": 10,
+      "ok": 9,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_7d_4x_pl5b_91b3437a53": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_7d_4x_pl5b.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_84g_default_4f1aff85eb": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_84g_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_84g_24hvar_4a5bb9522a": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_84g_24hvar.blkx",
+      "blobs": 5,
+      "ok": 5,
+      "missing404": 0,
+      "failed": 0
+    },
+    "f_84g_32hvar_aa6815e8d6": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_84g_32hvar.blkx",
+      "blobs": 5,
+      "ok": 5,
+      "missing404": 0,
+      "failed": 0
+    },
+    "100mm_type69_ii_user_cannon_06d88f4acb": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/100mm_type69_ii_user_cannon.blkx",
+      "blobs": 72,
+      "ok": 72,
+      "missing404": 0,
+      "failed": 0
+    },
+    "14_5mm_qjg02_user_machinegun_e1e4017791": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/14_5mm_qjg02_user_machinegun.blkx",
+      "blobs": 28,
+      "ok": 27,
+      "missing404": 1,
+      "failed": 0
+    },
+    "7_62mm_type86_user_machinegun_bb4644933a": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/7_62mm_type86_user_machinegun.blkx",
+      "blobs": 36,
+      "ok": 36,
+      "missing404": 0,
+      "failed": 0
+    },
+    "239mm_9m331_user_cannon_171a4fdcd5": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/239mm_9m331_user_cannon.blkx",
+      "blobs": 57,
+      "ok": 53,
+      "missing404": 4,
+      "failed": 0
+    },
+    "30mm_zpz02_user_cannon_c560c6b58e": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/30mm_zpz02_user_cannon.blkx",
+      "blobs": 38,
+      "ok": 37,
+      "missing404": 1,
+      "failed": 0
+    },
+    "70mm_qn201dd_rocket_launcher_682ca48d1c": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/70mm_qn201dd_rocket_launcher.blkx",
+      "blobs": 34,
+      "ok": 33,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_8f_default_768c395239": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_8f_default.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "125mm_l54_cn_user_cannon_8e147357d0": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/125mm_l54_cn_user_cannon.blkx",
+      "blobs": 54,
+      "ok": 53,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_8f_2x_pl5b_default_4dc497969a": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_8f_2x_pl5b_default.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_8f_6x_pl5b_3c799468b0": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_8f_6x_pl5b.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "151mm_qn502cdd_rocket_launcher_faf7fccb75": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/151mm_qn502cdd_rocket_launcher.blkx",
+      "blobs": 42,
+      "ok": 41,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_100f_default_162b15ed0f": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_100f_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_100f_default_2x_aim9b_3acf64d1ad": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_100f_default_2x_aim9b.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "20mm_kwk30_222_user_cannon_55e8a35b3c": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/20mm_kwk30_222_user_cannon.blkx",
+      "blobs": 32,
+      "ok": 31,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_100f_2xaim9b_a705764972": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_100f_2xaim9b.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "7_62mm_m1919a4e1_user_machinegun_0b78f389f1": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/7_62mm_m1919a4e1_user_machinegun.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "85mm_type_63_user_cannon_fb085e32bb": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/85mm_type_63_user_cannon.blkx",
+      "blobs": 39,
+      "ok": 38,
+      "missing404": 1,
+      "failed": 0
+    },
+    "7_92mm_mg13_dreyse_user_machinegun_2d6b5e1dc4": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/7_92mm_mg13_dreyse_user_machinegun.blkx",
+      "blobs": 46,
+      "ok": 46,
+      "missing404": 0,
+      "failed": 0
+    },
+    "105mm_88b_105t_user_cannon_3a9f16ef1d": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/105mm_88b_105t_user_cannon.blkx",
+      "blobs": 32,
+      "ok": 31,
+      "missing404": 1,
+      "failed": 0
+    },
+    "oh_58d_default_e9525674e5": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/oh_58d_default.blkx",
+      "blobs": 6,
+      "ok": 3,
+      "missing404": 3,
+      "failed": 0
+    },
+    "oh_58d_gau19_2260f95756": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/oh_58d_gau19.blkx",
+      "blobs": 6,
+      "ok": 3,
+      "missing404": 3,
+      "failed": 0
+    },
+    "jh_7a_default_baa8148860": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7a_default.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "oh_58d_hellfire_defult_643dcc8ce5": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/oh_58d_hellfire_defult.blkx",
+      "blobs": 7,
+      "ok": 4,
+      "missing404": 3,
+      "failed": 0
+    },
+    "jh_7a_4x_pl5e2_98e904e301": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7a_4x_pl5e2.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jh_7a_2x_pl5c_default_0760e84548": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7a_2x_pl5c_default.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_11_default_40bc26e2e8": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_11_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_11_r73e_default_9213270a3e": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_11_r73e_default.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_11_r73e_b86b61957d": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_11_r73e.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "12_7mm_m2_hb_user_machinegun_a127731bef": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/12_7mm_m2_hb_user_machinegun.blkx",
+      "blobs": 39,
+      "ok": 39,
+      "missing404": 0,
+      "failed": 0
+    },
+    "85mm_type_62_85_tc_user_cannon_714097df53": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/85mm_type_62_85_tc_user_cannon.blkx",
+      "blobs": 61,
+      "ok": 61,
+      "missing404": 0,
+      "failed": 0
+    },
+    "ah_1w_default_0f1bd1f835": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/ah_1w_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "125mm_zpt_98_vt4b_user_cannon_ed33cb62a8": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/125mm_zpt_98_vt4b_user_cannon.blkx",
+      "blobs": 7,
+      "ok": 6,
+      "missing404": 1,
+      "failed": 0
+    },
+    "ah_1w_aim_9_8ba2b61045": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/ah_1w_aim_9.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "152mm_pl_66_gai_user_cannon_1528edc99f": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/152mm_pl_66_gai_user_cannon.blkx",
+      "blobs": 20,
+      "ok": 19,
+      "missing404": 1,
+      "failed": 0
+    },
+    "ah_1w_agm_122_58c91cdd9c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/ah_1w_agm_122.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "p-51c-11-nt_china_default_cf6c88baf7": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/p-51c-11-nt_china_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "p-51c-11-nt_china_2x100lbs_d8b72fa06e": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/p-51c-11-nt_china_2x100lbs.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "p-51c-11-nt_china_2x250lbs_edd170c0b3": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/p-51c-11-nt_china_2x250lbs.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_47n_25_re_china_default_82917e9282": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_47n_25_re_china_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_47n_25_re_china_hvar_rockets_a0bf5a1636": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_47n_25_re_china_hvar_rockets.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_47n_25_re_china_500lbs_bombs_0f0fa08db9": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_47n_25_re_china_500lbs_bombs.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_11a_default_8ccc1506a5": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_11a_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "76mm_m32_user_cannon_3f667661da": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/76mm_m32_user_cannon.blkx",
+      "blobs": 62,
+      "ok": 62,
+      "missing404": 0,
+      "failed": 0
+    },
+    "j_11a_r73e_a186c15071": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_11a_r73e.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_11a_r73e_default_1bd07fcd0d": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_11a_r73e_default.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "130mm_pl_59a_gai_user_cannon_95c4e523a1": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/130mm_pl_59a_gai_user_cannon.blkx",
+      "blobs": 22,
+      "ok": 21,
+      "missing404": 1,
+      "failed": 0
+    },
+    "dm_parts_to_weapons_map_jac_2c90154193": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/dm/dm_parts_to_weapons_map_jac.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "30mm_zpt_99_user_cannon_8afafb8c13": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/30mm_zpt_99_user_cannon.blkx",
+      "blobs": 20,
+      "ok": 19,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_10a_default_2f85ef0d48": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_10a_default.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_10a_pl5e2_pl12_default_5d95dd1ff6": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_10a_pl5e2_pl12_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "100mm_2a70_zbd_user_cannon_3f6a0f47f3": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/100mm_2a70_zbd_user_cannon.blkx",
+      "blobs": 28,
+      "ok": 27,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_10a_pl5e2_70691237c2": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_10a_pl5e2.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jf_17_default_3cdad5f99c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jf_17_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "25mm_zpt90_user_cannon_65b1b50b06": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/25mm_zpt90_user_cannon.blkx",
+      "blobs": 17,
+      "ok": 16,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jf_17_pl5_sd10_default_9a0d9ac9a1": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jf_17_pl5_sd10_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jf_17_pl5_55594b126d": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jf_17_pl5.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "mirage_2000_5f_default_d707ca7c26": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/mirage_2000_5f_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "mirage_2000_5f_r_550_magic_2_9f852ca41d": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/mirage_2000_5f_r_550_magic_2.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "mirage_2000_5f_r_550_magic_2_default_5e2a9ebac4": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/mirage_2000_5f_r_550_magic_2_default.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "127mm_tc_1l_rocket_launcher_user_cannon_2a9dad9d3f": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/127mm_tc_1l_rocket_launcher_user_cannon.blkx",
+      "blobs": 29,
+      "ok": 28,
+      "missing404": 1,
+      "failed": 0
+    },
+    "countermeasure_split_launcher_jet_01fe74ec34": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/rocketguns/countermeasure_split_launcher_jet.blkx",
+      "blobs": 16,
+      "ok": 15,
+      "missing404": 1,
+      "failed": 0
+    },
+    "125mm_zpt_98_user_cannon_42d2eb633e": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/125mm_zpt_98_user_cannon.blkx",
+      "blobs": 81,
+      "ok": 81,
+      "missing404": 0,
+      "failed": 0
+    },
+    "155mm_pl05_user_cannon_9a297951ce": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_pl05_user_cannon.blkx",
+      "blobs": 18,
+      "ok": 17,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_11b_default_9a86f7a90a": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_11b_default.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_11b_pl_8b_a7e403d9f6": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_11b_pl_8b.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_11b_pl_12_daf7ce49ac": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_11b_pl_12.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "239mm_hq_17_user_cannon_7877eaf80f": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/239mm_hq_17_user_cannon.blkx",
+      "blobs": 28,
+      "ok": 27,
+      "missing404": 1,
+      "failed": 0
+    },
+    "125mm_2a46_m1_t_80ud_user_cannon_95b08d67a0": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/125mm_2a46_m1_t_80ud_user_cannon.blkx",
+      "blobs": 30,
+      "ok": 29,
+      "missing404": 1,
+      "failed": 0
+    },
+    "30mm_pgz_625_user_cannon_667d60237f": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/30mm_pgz_625_user_cannon.blkx",
+      "blobs": 15,
+      "ok": 14,
+      "missing404": 1,
+      "failed": 0
+    },
+    "7_62mm_pkt_user_machinegun_c7c857118e": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/7_62mm_pkt_user_machinegun.blkx",
+      "blobs": 36,
+      "ok": 36,
+      "missing404": 0,
+      "failed": 0
+    },
+    "12_7mm_nsv_user_cannon_1d5544bce1": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/12_7mm_nsv_user_cannon.blkx",
+      "blobs": 36,
+      "ok": 36,
+      "missing404": 0,
+      "failed": 0
+    },
+    "105mm_zpl151a_user_cannon_3b686ca616": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/105mm_zpl151a_user_cannon.blkx",
+      "blobs": 22,
+      "ok": 21,
+      "missing404": 1,
+      "failed": 0
+    },
+    "quing_6_fab250_1f32564b28": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/quing_6_fab250.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "105mm_type_75_user_cannon_9827ef85bf": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/105mm_type_75_user_cannon.blkx",
+      "blobs": 9,
+      "ok": 8,
+      "missing404": 1,
+      "failed": 0
+    },
+    "quing_6_fab250_incendiary_2b1573d3d7": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/quing_6_fab250_incendiary.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "quing_6_fab500_1013b8899c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/quing_6_fab500.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "203mm_m47_user_cannon_ec56276a0f": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/203mm_m47_user_cannon.blkx",
+      "blobs": 8,
+      "ok": 7,
+      "missing404": 1,
+      "failed": 0
+    },
+    "ah_64e_china_stinger_ac8e73c85c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/ah_64e_china_stinger.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "12_7mm_type_77_user_machinegun_be8960d367": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/12_7mm_type_77_user_machinegun.blkx",
+      "blobs": 10,
+      "ok": 9,
+      "missing404": 1,
+      "failed": 0
+    },
+    "ah_64e_china_default_00c78721f8": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/ah_64e_china_default.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "30mm_bushmaster_2_mk_44_cm34_user_cannon_63bba02c18": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/30mm_bushmaster_2_mk_44_cm34_user_cannon.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "ah_64e_china_hydra_70_m247_630bf6d6b6": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/ah_64e_china_hydra_70_m247.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "cannongsh_23l_c5b7959ced": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/cannongsh_23l.blkx",
+      "blobs": 64,
+      "ok": 64,
+      "missing404": 0,
+      "failed": 0
+    },
+    "jh_7_default_37409ad16d": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jh_7_bomb250_gp_default_f6a451c82c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7_bomb250_gp_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jh_7_pl5c_197ddfc162": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7_pl5c.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jh_7a_prototype_default_2d710070aa": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7a_prototype_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "7_62mm_t74v_user_machinegun_1639407c5b": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/7_62mm_t74v_user_machinegun.blkx",
+      "blobs": 7,
+      "ok": 6,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jh_7a_prototype_4x_pl5b_744bf9b4c4": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7a_prototype_4x_pl5b.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jh_7a_prototype_4x_pl5c_69ca936b53": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7a_prototype_4x_pl5c.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "7_62mm_t74_user_machinegun_0622d37c8c": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/7_62mm_t74_user_machinegun.blkx",
+      "blobs": 7,
+      "ok": 6,
+      "missing404": 1,
+      "failed": 0
+    },
+    "130mm_fb_10_rocket_launcher_e208537531": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/130mm_fb_10_rocket_launcher.blkx",
+      "blobs": 27,
+      "ok": 26,
+      "missing404": 1,
+      "failed": 0
+    },
+    "12_7mm_kt_user_cannon_b1369bb808": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/12_7mm_kt_user_cannon.blkx",
+      "blobs": 8,
+      "ok": 7,
+      "missing404": 1,
+      "failed": 0
+    },
+    "7_62mm_kt_user_machinegun_9d4ce7a6da": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/7_62mm_kt_user_machinegun.blkx",
+      "blobs": 9,
+      "ok": 8,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_10c_default_40d4b31aaa": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_10c_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_10c_pl8_b2108ac7c6": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_10c_pl8.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_10c_pl8_pl12_default_e89d5d9d79": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_10c_pl8_pl12_default.blkx",
+      "blobs": 4,
+      "ok": 3,
+      "missing404": 1,
+      "failed": 0
+    },
+    "125mm_kba_3_user_cannon_2654c5e7cf": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/125mm_kba_3_user_cannon.blkx",
+      "blobs": 16,
+      "ok": 15,
+      "missing404": 1,
+      "failed": 0
+    },
+    "250mm_fm_3000_user_cannon_5e9eb05b2b": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/250mm_fm_3000_user_cannon.blkx",
+      "blobs": 13,
+      "ok": 12,
+      "missing404": 1,
+      "failed": 0
+    },
+    "120mm_m256_m1a2t_user_cannon_2e915214bf": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/120mm_m256_m1a2t_user_cannon.blkx",
+      "blobs": 6,
+      "ok": 5,
+      "missing404": 1,
+      "failed": 0
+    },
+    "su_30mkk_default_b2c07d6185": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/su_30mkk_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "su_30mkk_r73_dfd51a8603": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/su_30mkk_r73.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "su_30mkk_r77_6cf3a15743": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/su_30mkk_r77.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_6c_pakistan_default_c8917533ad": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_6c_pakistan_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_6c_pakistan_aim9_f483803d5c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_6c_pakistan_aim9.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_6c_pakistan_oro57_e8d772bb85": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_6c_pakistan_oro57.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_15t_pl8b_3789b10469": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_15t_pl8b.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_15t_pl10_701c0f69f3": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_15t_pl10.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_15t_default_d9a333e4f7": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_15t_default.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_16a_block_72v_china_default_1763200190": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_16a_block_72v_china_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_16a_block_72v_china_aim_9m_default_fbc4b7fcf9": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_16a_block_72v_china_aim_9m_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "f_16a_block_72v_china_aim_9m_731e5d7157": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_16a_block_72v_china_aim_9m.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jh_7a2_default_2a639ea882": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7a2_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jh_7a2_2x_pl5c_default_1b8e27cf22": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7a2_2x_pl5c_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "jh_7a2_4x_pl5b_4f8dd1a769": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/jh_7a2_4x_pl5b.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_16_default_d053faee99": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_16_default.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "37mm_type_76_user_cannon_93fb16f113": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/37mm_type_76_user_cannon.blkx",
+      "blobs": 5,
+      "ok": 4,
+      "missing404": 1,
+      "failed": 0
+    },
+    "180mm_fk_2000_rocket_launcher_13808be5a6": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/180mm_fk_2000_rocket_launcher.blkx",
+      "blobs": 6,
+      "ok": 5,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_16_pl8b_0af11ee5b8": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_16_pl8b.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_16_pl10_2ec4906841": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_16_pl10.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "q_5d_default_1bb28ef40d": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/q_5d_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "155mm_plz45_user_cannon_f1f697e724": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "q_5d_fuel_tanks_859b63e960": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/q_5d_fuel_tanks.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "q_5d_4x250kg_3_bombs_dbf9823f37": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/q_5d_4x250kg_3_bombs.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "gunbrowning30_usaaf_48e28a1e16": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/gunbrowning30_usaaf.blkx",
+      "blobs": 38,
+      "ok": 38,
+      "missing404": 0,
+      "failed": 0
+    },
+    "tpo_50_flamethrower_e139fc5f8e": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/tpo_50_flamethrower.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "gunbrowning50_early_3026c5b83a": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/gunbrowning50_early.blkx",
+      "blobs": 40,
+      "ok": 40,
+      "missing404": 0,
+      "failed": 0
+    },
+    "j_15_default_bc6c93c82c": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_15_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "30mm_zpt_02_zbd_04_user_cannon_a8b36bc441": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/30mm_zpt_02_zbd_04_user_cannon.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_15_pl8b_e85c4d3e8f": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_15_pl8b.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_15_pl12_ae54418848": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_15_pl12.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_35_default_a6e2d8dcd5": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_35_default.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_35_pl12a_e7086ebf52": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_35_pl12a.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "j_35_pl12a_beast_mode_9748e97c92": {
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_35_pl12a_beast_mode.blkx",
+      "blobs": 2,
+      "ok": 1,
+      "missing404": 1,
+      "failed": 0
+    },
+    "7_62mm_m240_user_machinegun_4e1769d6b6": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/7_62mm_m240_user_machinegun.blkx",
+      "blobs": 36,
+      "ok": 36,
+      "missing404": 0,
+      "failed": 0
+    },
+    "140mm_red_arrow_12_rocket_launchr_user_cannon_a57b2757eb": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/140mm_red_arrow_12_rocket_launchr_user_cannon.blkx",
+      "blobs": 3,
+      "ok": 2,
+      "missing404": 1,
+      "failed": 0
+    },
+    "7_62mm_dt_user_machinegun_549e0db34f": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/7_62mm_dt_user_machinegun.blkx",
+      "blobs": 36,
+      "ok": 36,
+      "missing404": 0,
+      "failed": 0
+    },
+    "85mm_zis_s_53_user_cannon_251ca26a83": {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/85mm_zis_s_53_user_cannon.blkx",
+      "blobs": 60,
+      "ok": 60,
+      "missing404": 0,
+      "failed": 0
+    }
+  },
+  "failures": [],
+  "totals": {
+    "requested": 2478,
+    "fetched": 2231,
+    "missing404": 247,
+    "failed": 0,
+    "skippedCached": 0,
+    "bytes": 117736209,
+    "gzBytes": 9231344
+  },
+  "elapsedMs": 175186,
+  "pathCount": 186
+}

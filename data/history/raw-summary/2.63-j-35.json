@@ -1,0 +1,55 @@
+{
+  "vehicleId": "2.63-j-35",
+  "unitId": "j_35",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/j_35.blkx",
+  "generatedAt": "2026-12-11T06:51:37.488Z",
+  "commitsTotal": 5,
+  "commitsProcessed": 5,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 763,
+  "sameChannelChanges": 763,
+  "crossChannelChanges": 0,
+  "changesByCategory": {
+    "audio": 1,
+    "sensors-firecontrol": 65,
+    "progression": 11,
+    "unclassified": 41,
+    "weapons": 582,
+    "protection": 63
+  },
+  "changesByChangeType": {
+    "modified": 360,
+    "removed": 87,
+    "added": 310,
+    "type_changed": 6
+  },
+  "changesByChannel": {
+    "dev": 763
+  },
+  "changesByVersion": {
+    "2.62.0.25": 65,
+    "2.62.0.27": 5,
+    "2.62.0.29": 177,
+    "2.62.0.33": 516
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 0,
+  "unclassifiedChanges": 41,
+  "channels": [
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 5,
+      "changes": 763
+    }
+  ],
+  "firstCommit": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+  "lastCommit": "a2a85fba1af5a8e87add679b812b76c53346c6db",
+  "firstVersion": "2.62.0.21",
+  "lastVersion": "2.62.0.33",
+  "errors": []
+}

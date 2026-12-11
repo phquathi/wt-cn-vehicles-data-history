@@ -1,0 +1,56 @@
+{
+  "vehicleId": "2.61-t-34-85-tpo-50",
+  "unitId": "cn_t_34_85_tpo_50",
+  "path": "aces.vromfs.bin_u/gamedata/units/tankmodels/cn_t_34_85_tpo_50.blkx",
+  "generatedAt": "2026-12-11T06:51:37.441Z",
+  "commitsTotal": 3,
+  "commitsProcessed": 3,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 8,
+  "sameChannelChanges": 6,
+  "crossChannelChanges": 2,
+  "changesByCategory": {
+    "protection": 3,
+    "weapons": 5
+  },
+  "changesByChangeType": {
+    "added": 6,
+    "modified": 1,
+    "removed": 1
+  },
+  "changesByChannel": {
+    "live": 6,
+    "dev": 2
+  },
+  "changesByVersion": {
+    "2.61.0.54": 6,
+    "2.62.0.21": 2
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 0,
+  "unclassifiedChanges": 0,
+  "channels": [
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 2,
+      "changes": 6
+    },
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 2
+    }
+  ],
+  "firstCommit": "b6336660458b326209f1985134ccb2576042f16e",
+  "lastCommit": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+  "firstVersion": "2.61.0.53",
+  "lastVersion": "2.62.0.21",
+  "errors": []
+}

@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T08:31:58.413Z",
+  "pathHash": "155mm_plz45_user_cannon_f1f697e724",
+  "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+  "basename": "155mm_plz45_user_cannon.blkx",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "branch": "master",
+  "windowSince": "2022-01-01T00:00:00Z",
+  "vehicles": [
+    "2.59-plz45"
+  ],
+  "vehicleMapping": {
+    "basis": "data/history/shared/weapons-paths.json",
+    "policy": "current-reference",
+    "note": "Vehicle IDs are the archive current mapping of this file path; they are NOT proven historical ownership. A file can be shared, renamed, or repurposed across versions (see REPORT.md caveats)."
+  },
+  "channelRules": {
+    "evenMinor": "dev",
+    "oddMinor": "live when commit date >= official release date of that major, otherwise dev",
+    "source": "data/history/version-index-full.json",
+    "crossChannelPolicy": "Comparisons across a channel boundary are labelled cross-channel-comparison and are not evidence of a continuous live-server change."
+  },
+  "importanceModel": {
+    "source": "field-name + value-type heuristic (lib.classifyWeaponField); raw changes are never filtered out",
+    "high": [
+      "fire-rate",
+      "burst-salvo",
+      "dispersion",
+      "missile",
+      "ballistics-ammo",
+      "sensor"
+    ],
+    "medium": [
+      "other-numeric"
+    ],
+    "low": [
+      "reference",
+      "text",
+      "structure",
+      "presence"
+    ],
+    "none": [
+      "cosmetic"
+    ],
+    "note": "importanceCategory is a triage label, not proof of gameplay effect; cosmetic changes carry the cosmetic-field noise flag."
+  },
+  "coverage": {
+    "commitCount": 2,
+    "snapshots": 3,
+    "present": 2,
+    "empty": 0,
+    "absent": 1,
+    "unavailable": 0,
+    "comparisons": 1,
+    "presenceTransitions": 1,
+    "firstCommitDate": "2026-09-04T14:39:20Z",
+    "lastCommitDate": "2026-10-30T16:26:59Z"
+  },
+  "stats": {
+    "changes": 4,
+    "contentChanges": 3,
+    "formatArtifactChanges": 0,
+    "withinChannelChanges": 3,
+    "crossChannelChanges": 0,
+    "importantChanges": 2,
+    "importantContentChanges": 2,
+    "cosmeticChanges": 1,
+    "gameplayRelevantChanges": 3,
+    "floatEpsilonSuppressed": 0,
+    "arrayReorders": 0,
+    "crossChannelComparisons": 0,
+    "comparisons": 1,
+    "byChangeType": {
+      "modified": 3,
+      "file-created": 1
+    },
+    "bySection": {
+      "152mm_china_HE_VT": 1,
+      "bullet": 1,
+      "fxWaterShockWave": 1
+    },
+    "byChannelPair": {
+      "dev->dev": 3
+    },
+    "bySeries": {
+      "within-channel": 3
+    },
+    "byNoiseFlag": {
+      "cosmetic-field": 1
+    },
+    "byMajor": {
+      "2.60": 3
+    },
+    "byImportance": {
+      "high": 2,
+      "low": 1,
+      "none": 1
+    },
+    "byImportanceCategory": {
+      "ballistics-ammo": 2,
+      "cosmetic": 1,
+      "presence": 1
+    },
+    "byImportanceDomain": {
+      "firepower": 2,
+      "structure": 1,
+      "visual": 1
+    }
+  },
+  "unresolved": [],
+  "snapshots": [
+    {
+      "sha": "fe43b1bea2e9432c6ca62e6917d4ae67478db5fa",
+      "role": "baseline",
+      "presence": "absent",
+      "httpStatus": 404,
+      "date": "2026-09-03T11:13:11Z",
+      "version": "2.57.1.132",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "live",
+      "channelCycle": "live",
+      "officialMajorDate": "2026-06-24",
+      "channelRule": "odd-minor-on-or-after-official-release-date",
+      "channelConfidence": "high",
+      "channelCaveat": null,
+      "parents": [
+        "39e444ecc92139fde7fbe3f67ba21c0625be90f3"
+      ],
+      "message": "2.57.1.132",
+      "preWindow": true,
+      "bytes": 0,
+      "sha256": null,
+      "format": null,
+      "topLevelKeys": null,
+      "normalization": null,
+      "reason": "raw-404-not-found-at-this-sha",
+      "sourceUrl": null,
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/fe43b1bea2e9432c6ca62e6917d4ae67478db5fa",
+      "cacheFile": "cache/155mm_plz45_user_cannon_f1f697e724/fe43b1bea2e9432c6ca62e6917d4ae67478db5fa.json.gz"
+    },
+    {
+      "sha": "3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+      "role": "commit",
+      "presence": "present",
+      "httpStatus": 200,
+      "date": "2026-09-04T14:39:20Z",
+      "version": "2.58.0.21",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "dev",
+      "channelCycle": "dev:2.58",
+      "officialMajorDate": null,
+      "channelRule": "even-minor",
+      "channelConfidence": "high",
+      "channelCaveat": null,
+      "parents": [
+        "fe43b1bea2e9432c6ca62e6917d4ae67478db5fa"
+      ],
+      "message": "2.58.0.21",
+      "preWindow": false,
+      "bytes": 45541,
+      "sha256": "eba13a425416baa1d69067962a69361d6e987b8709ed7823fa6151e7f84ca4d8",
+      "format": "modern-object",
+      "topLevelKeys": 36,
+      "normalization": {
+        "rootWasArray": false,
+        "mergesApplied": 0,
+        "topLevelKeys": 36
+      },
+      "reason": null,
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+      "cacheFile": "cache/155mm_plz45_user_cannon_f1f697e724/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03.json.gz"
+    },
+    {
+      "sha": "786352eff7590fea784b902487d7389977072964",
+      "role": "commit",
+      "presence": "present",
+      "httpStatus": 200,
+      "date": "2026-10-30T16:26:59Z",
+      "version": "2.60.0.20",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "dev",
+      "channelCycle": "dev:2.60",
+      "officialMajorDate": null,
+      "channelRule": "even-minor",
+      "channelConfidence": "high",
+      "channelCaveat": null,
+      "parents": [
+        "2423f3099e2a5ec3f31efdce87b9f4380ea761ec"
+      ],
+      "message": "2.60.0.20",
+      "preWindow": false,
+      "bytes": 45541,
+      "sha256": "0cd082fd34b965129cf72c7991271950ce0a429bcf1e983fc8e21fb9d27dcb25",
+      "format": "modern-object",
+      "topLevelKeys": 36,
+      "normalization": {
+        "rootWasArray": false,
+        "mergesApplied": 0,
+        "topLevelKeys": 36
+      },
+      "reason": null,
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/786352eff7590fea784b902487d7389977072964/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/786352eff7590fea784b902487d7389977072964",
+      "cacheFile": "cache/155mm_plz45_user_cannon_f1f697e724/786352eff7590fea784b902487d7389977072964.json.gz"
+    }
+  ],
+  "comparisons": [
+    {
+      "i": 0,
+      "fromSha": "3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+      "toSha": "786352eff7590fea784b902487d7389977072964",
+      "fromRole": "commit",
+      "toRole": "commit",
+      "fromVersion": "2.58.0.21",
+      "toVersion": "2.60.0.20",
+      "fromChannel": "dev",
+      "toChannel": "dev",
+      "channelPair": "dev->dev",
+      "channelCyclePair": "dev:2.58->dev:2.60",
+      "crossChannel": false,
+      "series": "within-channel",
+      "sameVersionPair": false,
+      "formatConversion": false,
+      "previousSnapshotFormatConversion": false,
+      "fromDate": "2026-09-04T14:39:20Z",
+      "toDate": "2026-10-30T16:26:59Z",
+      "fromMessage": "2.58.0.21",
+      "toMessage": "2.60.0.20",
+      "toParents": [
+        "2423f3099e2a5ec3f31efdce87b9f4380ea761ec"
+      ],
+      "interveningAbsent": [],
+      "fromFormat": "modern-object",
+      "toFormat": "modern-object",
+      "sourceUrls": {
+        "commit": "https://github.com/gszabi99/War-Thunder-Datamine/commit/786352eff7590fea784b902487d7389977072964",
+        "rawFrom": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+        "rawTo": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/786352eff7590fea784b902487d7389977072964/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx"
+      },
+      "counts": {
+        "changes": 3,
+        "floatEpsilonSuppressed": 0,
+        "arrayReorders": 0,
+        "crossChannel": false,
+        "artifactFlagged": 0
+      }
+    }
+  ],
+  "changes": [
+    {
+      "seq": 1,
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "field": "",
+      "changeType": "file-created",
+      "oldType": "absent",
+      "newType": "absent",
+      "oldValue": {
+        "present": false
+      },
+      "newValue": {
+        "present": true,
+        "sha": "3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+        "sha256": "eba13a425416baa1d69067962a69361d6e987b8709ed7823fa6151e7f84ca4d8",
+        "bytes": 45541,
+        "version": "2.58.0.21",
+        "channel": "dev",
+        "format": "modern-object",
+        "topLevelKeys": 36
+      },
+      "noiseFlags": [],
+      "importanceCategory": "presence",
+      "importanceDomain": "structure",
+      "importance": "low",
+      "importanceReason": "file-presence-transition",
+      "cosmetic": false,
+      "commitSha": "3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+      "commitParents": [
+        "fe43b1bea2e9432c6ca62e6917d4ae67478db5fa"
+      ],
+      "version": "2.58.0.21",
+      "channel": "dev",
+      "date": "2026-09-04T14:39:20Z",
+      "fromSha": null,
+      "fromVersion": null,
+      "fromChannel": null,
+      "fromDate": null,
+      "channelPair": "none->dev",
+      "crossChannel": false,
+      "series": "first-observation",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "rawFromUrl": null
+    },
+    {
+      "seq": 1,
+      "field": "152mm_china_HE_VT.bullet.explosiveMass",
+      "changeType": "modified",
+      "oldType": "number",
+      "newType": "number",
+      "oldValue": 8.02,
+      "newValue": 8.2,
+      "noiseFlags": [],
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "commitSha": "786352eff7590fea784b902487d7389977072964",
+      "commitParents": [
+        "2423f3099e2a5ec3f31efdce87b9f4380ea761ec"
+      ],
+      "version": "2.60.0.20",
+      "channel": "dev",
+      "date": "2026-10-30T16:26:59Z",
+      "fromSha": "3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+      "fromVersion": "2.58.0.21",
+      "fromChannel": "dev",
+      "fromDate": "2026-09-04T14:39:20Z",
+      "channelPair": "dev->dev",
+      "crossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/786352eff7590fea784b902487d7389977072964",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/786352eff7590fea784b902487d7389977072964/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "rawFromUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "comparison": 0,
+      "series": "within-channel",
+      "importanceCategory": "ballistics-ammo",
+      "importanceDomain": "firepower",
+      "importance": "high",
+      "importanceReason": "ballistics-key:explosiveMass",
+      "cosmetic": false
+    },
+    {
+      "seq": 2,
+      "field": "bullet.explosiveMass",
+      "changeType": "modified",
+      "oldType": "number",
+      "newType": "number",
+      "oldValue": 8.02,
+      "newValue": 8.2,
+      "noiseFlags": [],
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "commitSha": "786352eff7590fea784b902487d7389977072964",
+      "commitParents": [
+        "2423f3099e2a5ec3f31efdce87b9f4380ea761ec"
+      ],
+      "version": "2.60.0.20",
+      "channel": "dev",
+      "date": "2026-10-30T16:26:59Z",
+      "fromSha": "3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+      "fromVersion": "2.58.0.21",
+      "fromChannel": "dev",
+      "fromDate": "2026-09-04T14:39:20Z",
+      "channelPair": "dev->dev",
+      "crossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/786352eff7590fea784b902487d7389977072964",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/786352eff7590fea784b902487d7389977072964/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "rawFromUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "comparison": 0,
+      "series": "within-channel",
+      "importanceCategory": "ballistics-ammo",
+      "importanceDomain": "firepower",
+      "importance": "high",
+      "importanceReason": "ballistics-key:explosiveMass",
+      "cosmetic": false
+    },
+    {
+      "seq": 3,
+      "field": "fxWaterShockWave",
+      "changeType": "modified",
+      "oldType": "string",
+      "newType": "string",
+      "oldValue": "dust_waterwave_big",
+      "newValue": "dust_waterwave_small",
+      "noiseFlags": [
+        "cosmetic-field"
+      ],
+      "path": "aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "commitSha": "786352eff7590fea784b902487d7389977072964",
+      "commitParents": [
+        "2423f3099e2a5ec3f31efdce87b9f4380ea761ec"
+      ],
+      "version": "2.60.0.20",
+      "channel": "dev",
+      "date": "2026-10-30T16:26:59Z",
+      "fromSha": "3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+      "fromVersion": "2.58.0.21",
+      "fromChannel": "dev",
+      "fromDate": "2026-09-04T14:39:20Z",
+      "channelPair": "dev->dev",
+      "crossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/786352eff7590fea784b902487d7389977072964",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/786352eff7590fea784b902487d7389977072964/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "rawFromUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/155mm_plz45_user_cannon.blkx",
+      "comparison": 0,
+      "series": "within-channel",
+      "importanceCategory": "cosmetic",
+      "importanceDomain": "visual",
+      "importance": "none",
+      "importanceReason": "cosmetic-key:fxWaterShockWave",
+      "cosmetic": true
+    }
+  ]
+}

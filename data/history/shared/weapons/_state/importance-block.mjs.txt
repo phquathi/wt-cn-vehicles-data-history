@@ -1,0 +1,80 @@
+// ---------------------------------------------------------------- weapon importance
+
+/** Leaf key of a normalized field path: last object key, dropping array indices. */
+export function leafKey(field) {
+  const cleaned = String(field || '').replace(/\[\d+\]/g, '');
+  const parts = cleaned.split(/[./]/).filter(Boolean);
+  return parts.length ? parts[parts.length - 1] : '';
+}
+
+/** Path segments that make a whole subtree presentational (fx/sound/model/collision effects). */
+const COSMETIC_CONTEXT = /^(visual|visuals|fx|sfx|sound|sounds|audio|anim|animation|animations|effect|effects|tracer|trail|smoke|decal|decals|texture|textures|tex|model|models|mesh|material|materials|shader|particles|particle|muzzleflash|collisions?|ricochet\w*|icons?|camo|skin)$/i;
+const COSMETIC_LEAF = /^(sfx\w*|sound\w*|audio\w*|fx\w*|effect\w*|visual\w*|anim\w*|animation\w*|model\w*|mesh\w*|tex\w*|texture\w*|skin\w*|camo\w*|icon\w*|image\w*|mat\w*|material\w*|shader\w*|decal\w*|particle\w*|light\w*|emissive\w*|emit\w*|uv\w*|node\w*|bone\w*|rig\w*|skeleton\w*|muzzleflash\w*|smoke\w*|spark\w*|tracer?\w*|trail\w*|color\w*|colour\w*|rgb\w*|alpha\w*|casing\w*|shellcasing\w*|hide\w*|show\w*|fresnel\w*|glow\w*|flash\w*)$/i;
+const COSMETIC_SUFFIX = /(sound|sfx|fx|effect|visual|model|texture|animation|anim|color|colour|shader|icon|decal|material|mesh|skin|camo)$/i;
+const TEXT_LEAF = /^(name|desc|description|text|title|hint|tooltip|shortname|fullname|localization|locname|username|displayname|string|label|comment)$/i;
+const TEXT_SUFFIX = /(name|desc|text)$/i;
+const SENSOR_LEAF = /(radar|irst|rwr|sensor|thermal|detection|tracking|scan|band|frequency|wavelength|azimuth|elevation|fieldofview|^fov$|magnification|zoom|laser|rangefinder|designator|warning|ecm|rcs|signature)/i;
+const FIRE_RATE_LEAF = /^(shotfreq\w*|firerate\w*|fire_rate\w*|reload\w*|rof|rateoffire|cycletime|roundsperminute|rpm|autoreload\w*|shotinterval|shotdelay)$/i;
+const DISPERSION_LEAF = /^(dispersion\w*|accuracy\w*|spread\w*|deviation\w*|scatter\w*|convergence\w*|recoil\w*|stabiliz\w*|stability\w*|stab\w*|overheat\w*|maxdeltaangle\w*|mindeltaangle\w*|deltaangle\w*|aimtime|aimspeed|traversespeed|elevationspeed|rotationspeed)$/i;
+const MISSILE_PATH = /(missile|rocket|atgm|aatgm|bomb|torpedo|guided|agm|aam|airtoair|air_to_air)/i;
+const MISSILE_LEAF = /(guidance\w*|seeker\w*|homing\w*|booster\w*|motor\w*|thrust\w*|burntime|sustainer\w*|warhead\w*|overload\w*|glimit|maxg|glos|loft\w*|navtype|proportional\w*|lock\w*|trackrate|launch\w*|proximity\w*|^mach$)/i;
+const BURST_LEAF = /^(bullets?\w*|bulletcount\w*|burst\w*|salvo\w*|ammo\w*|ammunition\w*|belt\w*|cartridge\w*|magazine\w*|clip\w*|rounds?\w*|shots?\w*|shellcount\w*|countper\w*)$/i;
+const BALLISTICS_LEAF = /(caliber|calibre|penetration|armorpower|armorpierce|armornp|hitpower|damage|explosive|explod|pressure|shatter|breach|fuse|fuze|demarre|kinetic|projectile|bullettype|shelltype|damagetype|relativevel|effectivedistance|rendinst|maxdistance|mindistance|armdistance|^range|range_|^mach$|maxspeed|speed|velocity|mass|weight|^aim|fragment|spall)/i;
+const REFERENCE_LEAF = /(path|blk|file|url|href|template|preset|dm|animvar|nodename|bonename|damagepart|tag|^id$|_id$|rendinstname|modelname)$/i;
+
+const CATEGORY_META = {
+  'fire-rate': { domain: 'firepower', importance: 'high' },
+  'burst-salvo': { domain: 'firepower', importance: 'high' },
+  dispersion: { domain: 'firepower', importance: 'high' },
+  missile: { domain: 'firepower', importance: 'high' },
+  'ballistics-ammo': { domain: 'firepower', importance: 'high' },
+  sensor: { domain: 'sensor', importance: 'high' },
+  'other-numeric': { domain: 'other', importance: 'medium' },
+  reference: { domain: 'reference', importance: 'low' },
+  text: { domain: 'text', importance: 'low' },
+  structure: { domain: 'structure', importance: 'low' },
+  cosmetic: { domain: 'visual', importance: 'none' },
+};
+
+/**
+ * Classify a field-level weapon change for importance triage.
+ * High covers the requested gameplay families: shotFreq/reload, bullets/burst/salvo,
+ * dispersion, missile range/speed/overload/guidance/seeker/warhead/booster/launch limits,
+ * gun/ammo caliber/mass/speed/penetration/damage/explosive, and sensors/radar/IRST/RWR.
+ * Unclassified numerics stay medium (retained for review); presentational subtrees
+ * (visual/fx/sound/model/collision effects) are cosmetic and flagged, never dropped.
+ */
+export function classifyWeaponField(field, oldValue, newValue, changeType, opts = {}) {
+  const leaf = leafKey(field);
+  const segments = String(field || '').replace(/\[\d+\]/g, '').split(/[./]/).filter(Boolean);
+  const parentSegments = segments.slice(0, -1);
+  const isContainer = Boolean(opts.containerSummary);
+  const t = opts.valueType || (newValue === undefined ? typeOf(oldValue) : typeOf(newValue));
+  const numeric = t === 'number';
+  const flag = (category, reason, override) => {
+    const meta = CATEGORY_META[category] || CATEGORY_META['other-numeric'];
+    return {
+      category,
+      domain: meta.domain,
+      importance: override || meta.importance,
+      reason,
+      cosmetic: category === 'cosmetic',
+    };
+  };
+  if (isContainer) return flag('structure', 'container-summary-record', 'low');
+  if (COSMETIC_LEAF.test(leaf) || COSMETIC_SUFFIX.test(leaf)) return flag('cosmetic', `cosmetic-key:${leaf}`);
+  const cosmeticParent = parentSegments.find(s => COSMETIC_CONTEXT.test(s));
+  if (cosmeticParent) return flag('cosmetic', `cosmetic-context:${cosmeticParent}`);
+  if (TEXT_LEAF.test(leaf) || TEXT_SUFFIX.test(leaf)) return flag('text', `text-key:${leaf}`);
+  if (SENSOR_LEAF.test(leaf)) return flag('sensor', `sensor-key:${leaf}`);
+  if (FIRE_RATE_LEAF.test(leaf)) return flag('fire-rate', `fire-rate-key:${leaf}`);
+  if (DISPERSION_LEAF.test(leaf)) return flag('dispersion', `dispersion-stability-key:${leaf}`);
+  if (MISSILE_PATH.test(String(field || '')) || MISSILE_LEAF.test(leaf)) return flag('missile', `missile-key:${leaf}`);
+  if (BURST_LEAF.test(leaf)) return flag('burst-salvo', `ammo-burst-key:${leaf}`);
+  if (BALLISTICS_LEAF.test(leaf)) return flag('ballistics-ammo', `ballistics-key:${leaf}`);
+  if (REFERENCE_LEAF.test(leaf)) return flag('reference', `reference-key:${leaf}`);
+  if (numeric) return flag('other-numeric', `unclassified-numeric:${leaf}`);
+  return flag('text', `unclassified-non-numeric:${leaf}`, 'low');
+}
+
+export const IMPORTANCE_CATEGORIES = Object.keys(CATEGORY_META);

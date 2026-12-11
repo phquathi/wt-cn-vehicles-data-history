@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "sa_342l_china_ee7808634e",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/sa_342l_china.blkx",
+  "fetchedAt": "2026-12-11T06:53:35.098Z",
+  "commitCount": 27,
+  "baselineSha": "1aa2b9ea7c7791471dba12b8c229fff606eb674e",
+  "order": [
+    {
+      "sha": "1aa2b9ea7c7791471dba12b8c229fff606eb674e",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/1aa2b9ea7c7791471dba12b8c229fff606eb674e.json.gz",
+      "gzBytes": 309
+    },
+    {
+      "sha": "8cee52c1452638d7dbc1265eb096120f2cc4e96e",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/8cee52c1452638d7dbc1265eb096120f2cc4e96e.json.gz",
+      "bytes": 43188,
+      "gzBytes": 7968,
+      "sha256": "bedf901e42de7d68b6f228ae6b61136e37634103bbf579d1105bb23294a1cbda"
+    },
+    {
+      "sha": "3b01a095a9285858add0985662de69a683c05a5e",
+      "role": "commit",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/3b01a095a9285858add0985662de69a683c05a5e.json.gz",
+      "gzBytes": 306
+    },
+    {
+      "sha": "71b7ab7dcc3426bd1927ef50a77ffd48908aebf5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/71b7ab7dcc3426bd1927ef50a77ffd48908aebf5.json.gz",
+      "bytes": 43188,
+      "gzBytes": 7970,
+      "sha256": "bedf901e42de7d68b6f228ae6b61136e37634103bbf579d1105bb23294a1cbda"
+    },
+    {
+      "sha": "2f420195e208c29a79a5e7f394f5a320db235167",
+      "role": "commit",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/2f420195e208c29a79a5e7f394f5a320db235167.json.gz",
+      "gzBytes": 309
+    },
+    {
+      "sha": "d2bf907f5d7e470c476be35b64ac1873a2f5d0d3",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/d2bf907f5d7e470c476be35b64ac1873a2f5d0d3.json.gz",
+      "bytes": 43188,
+      "gzBytes": 7970,
+      "sha256": "bedf901e42de7d68b6f228ae6b61136e37634103bbf579d1105bb23294a1cbda"
+    },
+    {
+      "sha": "83afc7e29289ed7818be6e1b6fc6ee5f1f6aa7f8",
+      "role": "commit",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/83afc7e29289ed7818be6e1b6fc6ee5f1f6aa7f8.json.gz",
+      "gzBytes": 308
+    },
+    {
+      "sha": "b6a3580f1d06f48ccdfd9759836b0d815f91334e",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/b6a3580f1d06f48ccdfd9759836b0d815f91334e.json.gz",
+      "bytes": 43188,
+      "gzBytes": 7965,
+      "sha256": "bedf901e42de7d68b6f228ae6b61136e37634103bbf579d1105bb23294a1cbda"
+    },
+    {
+      "sha": "0e0d2084aea1ced12ed8cb699ace51094c9d2d54",
+      "role": "commit",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/0e0d2084aea1ced12ed8cb699ace51094c9d2d54.json.gz",
+      "gzBytes": 307
+    },
+    {
+      "sha": "f37554a6370a36bbdd24787ca907571f500cf9eb",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/f37554a6370a36bbdd24787ca907571f500cf9eb.json.gz",
+      "bytes": 43188,
+      "gzBytes": 7970,
+      "sha256": "bedf901e42de7d68b6f228ae6b61136e37634103bbf579d1105bb23294a1cbda"
+    },
+    {
+      "sha": "3e0afb72289707ae08c1b42bbb5853dc46aa333c",
+      "role": "commit",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/3e0afb72289707ae08c1b42bbb5853dc46aa333c.json.gz",
+      "gzBytes": 309
+    },
+    {
+      "sha": "4cabc88b2796ba04a7384804d320da1854ef1bbf",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/4cabc88b2796ba04a7384804d320da1854ef1bbf.json.gz",
+      "bytes": 43188,
+      "gzBytes": 7970,
+      "sha256": "bedf901e42de7d68b6f228ae6b61136e37634103bbf579d1105bb23294a1cbda"
+    },
+    {
+      "sha": "717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b",
+      "role": "commit",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b.json.gz",
+      "gzBytes": 309
+    },
+    {
+      "sha": "1e9cacf9002f2b8081259de792ae5fa63a531dd6",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/1e9cacf9002f2b8081259de792ae5fa63a531dd6.json.gz",
+      "bytes": 43188,
+      "gzBytes": 7968,
+      "sha256": "bedf901e42de7d68b6f228ae6b61136e37634103bbf579d1105bb23294a1cbda"
+    },
+    {
+      "sha": "691be797fdfaffc725f62dbdadf18ca6d727866c",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/691be797fdfaffc725f62dbdadf18ca6d727866c.json.gz",
+      "bytes": 43190,
+      "gzBytes": 7971,
+      "sha256": "7159b7fa4a04d84616b17f8160037e675436ddbf76beae414f66a801bbe68547"
+    },
+    {
+      "sha": "c542b78b2fac9e06da3283627ad05a66dc4c03f9",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/c542b78b2fac9e06da3283627ad05a66dc4c03f9.json.gz",
+      "bytes": 45184,
+      "gzBytes": 8046,
+      "sha256": "8822d279935668669b2fe3b00e3444b3076e6d4ea84c0300e1229d073c6db71a"
+    },
+    {
+      "sha": "30e74aa70de15856654e74eadb1131e6928b019e",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/30e74aa70de15856654e74eadb1131e6928b019e.json.gz",
+      "bytes": 45259,
+      "gzBytes": 8066,
+      "sha256": "8dc9f92e5610a611c4c8856d7e32e548c6cb2b688ec1c2c24fed04e64afdc0bb"
+    },
+    {
+      "sha": "64b715847b28a7d7535e1515ceac52524f306d24",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/64b715847b28a7d7535e1515ceac52524f306d24.json.gz",
+      "bytes": 45184,
+      "gzBytes": 8047,
+      "sha256": "8822d279935668669b2fe3b00e3444b3076e6d4ea84c0300e1229d073c6db71a"
+    },
+    {
+      "sha": "ddb3975860ef59336d157552d45e48509f7b9c24",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/ddb3975860ef59336d157552d45e48509f7b9c24.json.gz",
+      "bytes": 45259,
+      "gzBytes": 8070,
+      "sha256": "8dc9f92e5610a611c4c8856d7e32e548c6cb2b688ec1c2c24fed04e64afdc0bb"
+    },
+    {
+      "sha": "bc9045781351be3646559214f5192221e80db0be",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/bc9045781351be3646559214f5192221e80db0be.json.gz",
+      "bytes": 45184,
+      "gzBytes": 8046,
+      "sha256": "8822d279935668669b2fe3b00e3444b3076e6d4ea84c0300e1229d073c6db71a"
+    },
+    {
+      "sha": "ea1b407906380d315a59c79f68c397775728d423",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/ea1b407906380d315a59c79f68c397775728d423.json.gz",
+      "bytes": 45259,
+      "gzBytes": 8069,
+      "sha256": "8dc9f92e5610a611c4c8856d7e32e548c6cb2b688ec1c2c24fed04e64afdc0bb"
+    },
+    {
+      "sha": "c58417e6a504cf4ea62271eb9780ff9f5f2e36f9",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/c58417e6a504cf4ea62271eb9780ff9f5f2e36f9.json.gz",
+      "bytes": 45259,
+      "gzBytes": 8066,
+      "sha256": "a837349bdeb5cd553f467a8e12e5d4da65569272f8bb076221fe4e11ba31dd61"
+    },
+    {
+      "sha": "0f6b1a055884d6d776349b715dce7cf67ed2d2a8",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/0f6b1a055884d6d776349b715dce7cf67ed2d2a8.json.gz",
+      "bytes": 43262,
+      "gzBytes": 7980,
+      "sha256": "02afc86abc53879dd0023af3e825128ee06a9a01a088c0bcd40b54e5c3598907"
+    },
+    {
+      "sha": "5cdd8e5b8bab22d2c9c5b97f49a5090da55ec2fb",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/5cdd8e5b8bab22d2c9c5b97f49a5090da55ec2fb.json.gz",
+      "bytes": 43291,
+      "gzBytes": 7972,
+      "sha256": "489c70271a4e7c607f6f101e76c605ebb9402371db16711e2774a4f749f24e1f"
+    },
+    {
+      "sha": "ee1327983275cf2ad8f08279786fd5061b4d1a78",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/ee1327983275cf2ad8f08279786fd5061b4d1a78.json.gz",
+      "bytes": 43291,
+      "gzBytes": 7971,
+      "sha256": "a897e3b5970ed075d4cfd5ec40872abe126110366a59b6faf4ae8ff128f6fcdb"
+    },
+    {
+      "sha": "4809ab181ae19bb2ad7f24a297a3b5d810f9db68",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/4809ab181ae19bb2ad7f24a297a3b5d810f9db68.json.gz",
+      "bytes": 43291,
+      "gzBytes": 7974,
+      "sha256": "498cd407dcc260a8886a3369689d543fe181bca769fc786496b6dc60fbf6731a"
+    },
+    {
+      "sha": "acf7092e1bd88712e3a932bfadfd2644f26053f5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/acf7092e1bd88712e3a932bfadfd2644f26053f5.json.gz",
+      "bytes": 44043,
+      "gzBytes": 8089,
+      "sha256": "e7f9b8f952561a4735cec37d5c6d5858202b93904a712a007426ca94bfb1fbb3"
+    },
+    {
+      "sha": "5b801b3384d3220aa1a8f7d917425aad770fc2bf",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/sa_342l_china_ee7808634e/5b801b3384d3220aa1a8f7d917425aad770fc2bf.json.gz",
+      "bytes": 44131,
+      "gzBytes": 8113,
+      "sha256": "736f704ef7bfc8bd1acd4a580ebcc1b6f814fcc0fa67cd972fc933509c26f195"
+    }
+  ],
+  "counts": {
+    "blobs": 28,
+    "ok": 21,
+    "missing404": 7,
+    "failed": 0
+  }
+}

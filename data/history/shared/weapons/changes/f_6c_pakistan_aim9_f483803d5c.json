@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T08:31:57.036Z",
+  "pathHash": "f_6c_pakistan_aim9_f483803d5c",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_6c_pakistan_aim9.blkx",
+  "basename": "f_6c_pakistan_aim9.blkx",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "branch": "master",
+  "windowSince": "2022-01-01T00:00:00Z",
+  "vehicles": [
+    "2.55-f-6c"
+  ],
+  "vehicleMapping": {
+    "basis": "data/history/shared/weapons-paths.json",
+    "policy": "current-reference",
+    "note": "Vehicle IDs are the archive current mapping of this file path; they are NOT proven historical ownership. A file can be shared, renamed, or repurposed across versions (see REPORT.md caveats)."
+  },
+  "channelRules": {
+    "evenMinor": "dev",
+    "oddMinor": "live when commit date >= official release date of that major, otherwise dev",
+    "source": "data/history/version-index-full.json",
+    "crossChannelPolicy": "Comparisons across a channel boundary are labelled cross-channel-comparison and are not evidence of a continuous live-server change."
+  },
+  "importanceModel": {
+    "source": "field-name + value-type heuristic (lib.classifyWeaponField); raw changes are never filtered out",
+    "high": [
+      "fire-rate",
+      "burst-salvo",
+      "dispersion",
+      "missile",
+      "ballistics-ammo",
+      "sensor"
+    ],
+    "medium": [
+      "other-numeric"
+    ],
+    "low": [
+      "reference",
+      "text",
+      "structure",
+      "presence"
+    ],
+    "none": [
+      "cosmetic"
+    ],
+    "note": "importanceCategory is a triage label, not proof of gameplay effect; cosmetic changes carry the cosmetic-field noise flag."
+  },
+  "coverage": {
+    "commitCount": 1,
+    "snapshots": 2,
+    "present": 1,
+    "empty": 0,
+    "absent": 1,
+    "unavailable": 0,
+    "comparisons": 0,
+    "presenceTransitions": 1,
+    "firstCommitDate": "2026-04-13T13:12:03Z",
+    "lastCommitDate": "2026-04-13T13:12:03Z"
+  },
+  "stats": {
+    "changes": 1,
+    "contentChanges": 0,
+    "formatArtifactChanges": 0,
+    "withinChannelChanges": 0,
+    "crossChannelChanges": 0,
+    "importantChanges": 0,
+    "importantContentChanges": 0,
+    "cosmeticChanges": 0,
+    "gameplayRelevantChanges": 1,
+    "floatEpsilonSuppressed": 0,
+    "arrayReorders": 0,
+    "crossChannelComparisons": 0,
+    "comparisons": 0,
+    "byChangeType": {
+      "file-created": 1
+    },
+    "bySection": {},
+    "byChannelPair": {},
+    "bySeries": {},
+    "byNoiseFlag": {},
+    "byMajor": {},
+    "byImportance": {
+      "low": 1
+    },
+    "byImportanceCategory": {
+      "presence": 1
+    },
+    "byImportanceDomain": {
+      "structure": 1
+    }
+  },
+  "unresolved": [],
+  "snapshots": [
+    {
+      "sha": "1110a623c432d1f346c2893aa4b2c13862813419",
+      "role": "baseline",
+      "presence": "absent",
+      "httpStatus": 404,
+      "date": "2026-04-13T08:02:33Z",
+      "version": "2.55.1.54",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "live",
+      "channelCycle": "live",
+      "officialMajorDate": "2026-03-18",
+      "channelRule": "odd-minor-on-or-after-official-release-date",
+      "channelConfidence": "high",
+      "channelCaveat": null,
+      "parents": [
+        "8787d73a714c41db065b1efca32873f8591ac80c"
+      ],
+      "message": "2.55.1.54",
+      "preWindow": true,
+      "bytes": 0,
+      "sha256": null,
+      "format": null,
+      "topLevelKeys": null,
+      "normalization": null,
+      "reason": "raw-404-not-found-at-this-sha",
+      "sourceUrl": null,
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/1110a623c432d1f346c2893aa4b2c13862813419",
+      "cacheFile": "cache/f_6c_pakistan_aim9_f483803d5c/1110a623c432d1f346c2893aa4b2c13862813419.json.gz"
+    },
+    {
+      "sha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+      "role": "commit",
+      "presence": "present",
+      "httpStatus": 200,
+      "date": "2026-04-13T13:12:03Z",
+      "version": "2.55.1.55",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "live",
+      "channelCycle": "live",
+      "officialMajorDate": "2026-03-18",
+      "channelRule": "odd-minor-on-or-after-official-release-date",
+      "channelConfidence": "high",
+      "channelCaveat": null,
+      "parents": [
+        "1110a623c432d1f346c2893aa4b2c13862813419"
+      ],
+      "message": "2.55.1.55",
+      "preWindow": false,
+      "bytes": 126,
+      "sha256": "79b84018ede9980f542b83d3f364635f0b12280d4be31cb3c0bf653a860ad5f1",
+      "format": "modern-object",
+      "topLevelKeys": 1,
+      "normalization": {
+        "rootWasArray": false,
+        "mergesApplied": 0,
+        "topLevelKeys": 1
+      },
+      "reason": null,
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/31282f871f2618eda86946aaa058c40e92fa03e0/aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_6c_pakistan_aim9.blkx",
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/31282f871f2618eda86946aaa058c40e92fa03e0",
+      "cacheFile": "cache/f_6c_pakistan_aim9_f483803d5c/31282f871f2618eda86946aaa058c40e92fa03e0.json.gz"
+    }
+  ],
+  "comparisons": [],
+  "changes": [
+    {
+      "seq": 1,
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_6c_pakistan_aim9.blkx",
+      "field": "",
+      "changeType": "file-created",
+      "oldType": "absent",
+      "newType": "absent",
+      "oldValue": {
+        "present": false
+      },
+      "newValue": {
+        "present": true,
+        "sha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+        "sha256": "79b84018ede9980f542b83d3f364635f0b12280d4be31cb3c0bf653a860ad5f1",
+        "bytes": 126,
+        "version": "2.55.1.55",
+        "channel": "live",
+        "format": "modern-object",
+        "topLevelKeys": 1
+      },
+      "noiseFlags": [],
+      "importanceCategory": "presence",
+      "importanceDomain": "structure",
+      "importance": "low",
+      "importanceReason": "file-presence-transition",
+      "cosmetic": false,
+      "commitSha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+      "commitParents": [
+        "1110a623c432d1f346c2893aa4b2c13862813419"
+      ],
+      "version": "2.55.1.55",
+      "channel": "live",
+      "date": "2026-04-13T13:12:03Z",
+      "fromSha": null,
+      "fromVersion": null,
+      "fromChannel": null,
+      "fromDate": null,
+      "channelPair": "none->live",
+      "crossChannel": false,
+      "series": "first-observation",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/31282f871f2618eda86946aaa058c40e92fa03e0",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/31282f871f2618eda86946aaa058c40e92fa03e0/aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/f_6c_pakistan_aim9.blkx",
+      "rawFromUrl": null
+    }
+  ]
+}

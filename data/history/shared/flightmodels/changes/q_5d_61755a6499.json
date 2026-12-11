@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T06:57:09.550Z",
+  "pathHash": "q_5d_61755a6499",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/q_5d.blkx",
+  "basename": "q_5d.blkx",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "branch": "master",
+  "windowSince": "2022-01-01T00:00:00Z",
+  "vehicles": [
+    "2.61-q-5d"
+  ],
+  "vehicleMapping": {
+    "basis": "data/history/shared/flightmodels-paths.json",
+    "policy": "current-reference",
+    "note": "Vehicle IDs are the archive current mapping of this file path; they are NOT proven historical ownership. A file can be shared, renamed, or repurposed across versions (see basename caveat in REPORT.md)."
+  },
+  "channelRules": {
+    "evenMinor": "dev",
+    "oddMinor": "live when commit date >= official release date of that major, otherwise dev",
+    "source": "data/history/version-index-full.json",
+    "crossChannelPolicy": "Comparisons across a channel boundary are labelled cross-channel-comparison and are not evidence of a continuous live-server change."
+  },
+  "coverage": {
+    "commitCount": 1,
+    "snapshots": 2,
+    "present": 1,
+    "absent": 1,
+    "unavailable": 0,
+    "comparisons": 0,
+    "presenceTransitions": 1,
+    "firstCommitDate": "2026-10-30T16:26:59Z",
+    "lastCommitDate": "2026-10-30T16:26:59Z"
+  },
+  "stats": {
+    "changes": 1,
+    "contentChanges": 0,
+    "formatArtifactChanges": 0,
+    "withinChannelChanges": 0,
+    "crossChannelChanges": 0,
+    "floatEpsilonSuppressed": 0,
+    "arrayReorders": 0,
+    "crossChannelComparisons": 0,
+    "comparisons": 0,
+    "byChangeType": {
+      "file-created": 1
+    },
+    "bySection": {},
+    "byChannelPair": {},
+    "bySeries": {},
+    "byNoiseFlag": {},
+    "byMajor": {}
+  },
+  "unresolved": [],
+  "snapshots": [
+    {
+      "sha": "2423f3099e2a5ec3f31efdce87b9f4380ea761ec",
+      "role": "baseline",
+      "presence": "absent",
+      "httpStatus": 404,
+      "date": "2026-10-30T10:29:55Z",
+      "version": "2.59.0.94",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "live",
+      "channelCycle": "live",
+      "officialMajorDate": "2026-09-16",
+      "parents": [
+        "501af3e34af2cb82d65140297e1b994b444c4b88"
+      ],
+      "message": "2.59.0.94",
+      "preWindow": true,
+      "bytes": 0,
+      "sha256": null,
+      "format": null,
+      "topLevelKeys": null,
+      "normalization": null,
+      "reason": "raw-404-not-found-at-this-sha",
+      "sourceUrl": null,
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/2423f3099e2a5ec3f31efdce87b9f4380ea761ec",
+      "cacheFile": "cache/q_5d_61755a6499/2423f3099e2a5ec3f31efdce87b9f4380ea761ec.json.gz"
+    },
+    {
+      "sha": "786352eff7590fea784b902487d7389977072964",
+      "role": "commit",
+      "presence": "present",
+      "httpStatus": 200,
+      "date": "2026-10-30T16:26:59Z",
+      "version": "2.60.0.20",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "dev",
+      "channelCycle": "dev:2.60",
+      "officialMajorDate": null,
+      "parents": [
+        "2423f3099e2a5ec3f31efdce87b9f4380ea761ec"
+      ],
+      "message": "2.60.0.20",
+      "preWindow": false,
+      "bytes": 59245,
+      "sha256": "df7a4f9f2e573f121c4f1f85b6d5f3d9c0dd7b0627afd4b722985b394d68f5e3",
+      "format": "modern-object",
+      "topLevelKeys": 73,
+      "normalization": {
+        "rootWasArray": false,
+        "mergesApplied": 0,
+        "topLevelKeys": 73
+      },
+      "reason": null,
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/786352eff7590fea784b902487d7389977072964/aces.vromfs.bin_u/gamedata/flightmodels/fm/q_5d.blkx",
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/786352eff7590fea784b902487d7389977072964",
+      "cacheFile": "cache/q_5d_61755a6499/786352eff7590fea784b902487d7389977072964.json.gz"
+    }
+  ],
+  "comparisons": [],
+  "changes": [
+    {
+      "seq": 1,
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/q_5d.blkx",
+      "field": "",
+      "changeType": "file-created",
+      "oldType": "absent",
+      "newType": "absent",
+      "oldValue": {
+        "present": false
+      },
+      "newValue": {
+        "present": true,
+        "sha": "786352eff7590fea784b902487d7389977072964",
+        "sha256": "df7a4f9f2e573f121c4f1f85b6d5f3d9c0dd7b0627afd4b722985b394d68f5e3",
+        "bytes": 59245,
+        "version": "2.60.0.20",
+        "channel": "dev",
+        "format": "modern-object",
+        "topLevelKeys": 73
+      },
+      "noiseFlags": [],
+      "commitSha": "786352eff7590fea784b902487d7389977072964",
+      "commitParents": [
+        "2423f3099e2a5ec3f31efdce87b9f4380ea761ec"
+      ],
+      "version": "2.60.0.20",
+      "channel": "dev",
+      "date": "2026-10-30T16:26:59Z",
+      "fromSha": null,
+      "fromVersion": null,
+      "fromChannel": null,
+      "fromDate": null,
+      "channelPair": "none->dev",
+      "crossChannel": false,
+      "series": "first-observation",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/786352eff7590fea784b902487d7389977072964",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/786352eff7590fea784b902487d7389977072964/aces.vromfs.bin_u/gamedata/flightmodels/fm/q_5d.blkx",
+      "rawFromUrl": null
+    }
+  ]
+}

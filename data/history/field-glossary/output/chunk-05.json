@@ -1,0 +1,4781 @@
+{
+  "chunk": 5,
+  "entries": [
+    {
+      "id": "cockpit|pageName",
+      "label": "多功能显示页标识",
+      "plain": "多功能显示器（MFD）页面（如顶栏、罗盘、燃油页）的页面标识名，用于把页面配置绑定到机型页面。",
+      "effect": "改名会改变页面与机型配置的对应关系，属于界面配置引用变化，通常不直接改变传感器性能。",
+      "impactKind": "reference",
+      "confidence": "high"
+    },
+    {
+      "id": "cockpit|zoomInFov",
+      "label": "座舱放大视场",
+      "plain": "座舱视角放大（变焦）时的视场角。",
+      "effect": "会改变放大画面的视野宽窄与目标占比，具体观感还取决于显示设置。",
+      "impactKind": "sensor",
+      "confidence": "high"
+    },
+    {
+      "id": "cockpit|sightOutFov",
+      "label": "瞄具外视场",
+      "plain": "座舱瞄准具在非放大状态下的视场角。",
+      "effect": "会影响不开镜时的观察范围，具体观感取决于瞄具与显示设置。",
+      "impactKind": "sensor",
+      "confidence": "high"
+    },
+    {
+      "id": "cockpit|targetingPodFov",
+      "label": "瞄准吊舱视场",
+      "plain": "瞄准吊舱（光学/红外）画面的视场角设定，可能是单值或数组。",
+      "effect": "会改变吊舱视野宽窄与搜索/识别取舍，具体效果取决于吊舱档位。",
+      "impactKind": "sensor",
+      "confidence": "high"
+    },
+    {
+      "id": "cockpit|lightRadius",
+      "label": "座舱灯光半径",
+      "plain": "座舱内部灯光或光晕的作用半径。",
+      "effect": "属于表现层照明范围，视觉观感会变，一般不作为性能依据。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    },
+    {
+      "id": "cockpit|rad",
+      "label": "平显显示半径",
+      "plain": "平显/头盔显示块中显示区域的半径参数。",
+      "effect": "会改变显示元素的大小与覆盖范围，属于显示配置，通常不影响飞行性能。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "sensors|sensorsMode",
+      "label": "传感器模式",
+      "plain": "传感器（雷达/光电）工作模式的定义项。",
+      "effect": "会改变可用模式与切换逻辑，具体探测表现取决于传感器参数。",
+      "impactKind": "sensor",
+      "confidence": "high"
+    },
+    {
+      "id": "cockpit|cameraFromShell",
+      "label": "弹体摄像机来源",
+      "plain": "热成像吊舱页面中摄像机画面来源（如取自弹体视角）的开关项。",
+      "effect": "属于画面来源配置变化，通常只影响显示表现。",
+      "impactKind": "sensor",
+      "confidence": "low"
+    },
+    {
+      "id": "cockpit|display",
+      "label": "座舱显示类型",
+      "plain": "座舱多功能显示器设备的显示类型与布局定义。",
+      "effect": "类型变化会改变渲染方式与可用页面，属于界面与配置层变化。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "cockpit|mach1",
+      "label": "马赫数仪表",
+      "plain": "座舱仪表中马赫数指示器的配置项。",
+      "effect": "属于仪表显示配置，除非联动逻辑改变，一般不直接影响飞行模型。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "cockpit|prop_pitch",
+      "label": "桨距指示仪表",
+      "plain": "座舱内螺旋桨桨距指示仪表的配置项。",
+      "effect": "属于仪表显示配置，通常只影响读数显示。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "cockpit|rpm1_hour",
+      "label": "转速计数仪表",
+      "plain": "座舱内发动机转速与工作小时计数仪表的配置项。",
+      "effect": "属于仪表显示配置，通常只影响读数显示。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "cockpit|stick_ailerons1",
+      "label": "副翼杆位置表",
+      "plain": "座舱内副翼操纵杆位置指示的配置项。",
+      "effect": "属于座舱指示配置，通常不影响操纵效率。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "cockpit|weapon2",
+      "label": "第二武器指示",
+      "plain": "座舱内第二武器选择与状态指示的配置项。",
+      "effect": "属于座舱显示配置，通常不影响武器性能。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "gunConvergence|minDistance",
+      "label": "机炮最小交汇距",
+      "plain": "机炮交汇（汇聚）距离的下限设置。",
+      "effect": "会改变可用交汇距离范围，进而影响射击散布与命中习惯，具体还取决于武器布置。",
+      "impactKind": "firepower",
+      "confidence": "high"
+    },
+    {
+      "id": "radarAnimations|radarAnimations",
+      "label": "雷达动画配置",
+      "plain": "雷达天线与显示器动画的参数块。",
+      "effect": "属于表现层动画配置，通常不改变雷达探测性能。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    },
+    {
+      "id": "sensors|radarParkingAzimuth",
+      "label": "雷达归位方位",
+      "plain": "雷达天线收起或归位时的方位角设定。",
+      "effect": "影响天线停放指向与动画，通常不改变探测距离。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|WaterTemperature",
+      "label": "发动机水温",
+      "plain": "发动机冷却液（水）的温度设定。",
+      "effect": "会改变冷却系统的温度基准，实际散热表现还取决于散热器与环境。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Passport|maxSpeedWep[][]",
+      "label": "WEP最大速度表",
+      "plain": "性能档案中按高度与模式给出的加力（WEP）最大速度表。",
+      "effect": "属于档案/数据卡数值，通常用于展示与校验，不必然直接改变飞行模型。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|ClAfterCritHigh",
+      "label": "超临界升力高段",
+      "plain": "该翼面超过临界迎角后高段的升力系数。",
+      "effect": "会改变超临界后的升力保持能力，具体手感取决于整体极曲线。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|MultLineCoeff1",
+      "label": "线性系数1",
+      "plain": "该翼面极曲线第 1 段线性段的斜率系数。",
+      "effect": "会改变该段升力随迎角增长的快慢，实际手感还取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|MachCrit5",
+      "label": "临界马赫数5",
+      "plain": "该翼面极曲线的第 5 个临界马赫数分段点。",
+      "effect": "会移动该段的马赫边界，跨声速区的升阻与操稳随之变化，具体取决于整条极曲线。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|MachMax1",
+      "label": "马赫上限1",
+      "plain": "该翼面极曲线第 1 段的马赫数上限。",
+      "effect": "会改变该段极曲线的有效马赫范围，实际影响取决于相邻分段取值。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|MachCrit4",
+      "label": "临界马赫数4",
+      "plain": "该翼面极曲线的第 4 个临界马赫数分段点。",
+      "effect": "会移动该段的马赫边界，跨声速区的升阻与操稳随之变化，具体取决于整条极曲线。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|ClCritLow",
+      "label": "低段临界升力",
+      "plain": "该翼面低段（小迎角）的临界升力系数。",
+      "effect": "会改变低段升力的转折位置，实际表现取决于整机气动与重量。",
+      "impactKind": "aerodynamics",
+      "confidence": "high"
+    },
+    {
+      "id": "Passport|maxRollRateLeft[][]",
+      "label": "左滚转率表",
+      "plain": "性能档案中按条件给出的最大左滚转率表。",
+      "effect": "属于档案/数据卡数值，通常用于展示与校验，不必然直接改变飞行模型。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|MultLimit4",
+      "label": "极曲线限值4",
+      "plain": "该翼面极曲线第 4 段的限值倍率。",
+      "effect": "会改变该段的升力与力矩限幅，具体表现取决于整体极曲线调校。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|AnglesMultiplierRoll[]",
+      "label": "滚转偏转倍率表",
+      "plain": "操纵面滚转方向偏转的倍率表。",
+      "effect": "会改变滚转操纵效率，具体手感取决于整机气动与惯性。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|OilTemperature",
+      "label": "滑油温度",
+      "plain": "发动机滑油的温度设定。",
+      "effect": "会影响滑油温度的起始或目标值，实际表现取决于散热与工况。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|MachFactor",
+      "label": "马赫修正因子",
+      "plain": "该翼面随马赫数变化的整体修正因子。",
+      "effect": "会整体缩放该部件的马赫效应，具体影响取决于其余分段参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ConsumptionMult",
+      "label": "油耗倍率",
+      "plain": "发动机燃油消耗的倍率系数。",
+      "effect": "会改变同工况下的耗油速度，实际续航还取决于油箱容量与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|MachCrit7",
+      "label": "临界马赫数7",
+      "plain": "该翼面极曲线的第 7 个临界马赫数分段点。",
+      "effect": "会移动该段的马赫边界，跨声速区的升阻与操稳随之变化，具体取决于整条极曲线。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Gear|SpringDampForceMaxMult",
+      "label": "弹簧阻尼力上限",
+      "plain": "起落架支柱弹簧-阻尼系统的最大作用力倍率。",
+      "effect": "影响落地与滑行时的支撑吸能表现，具体还取决于载具重量与下沉率。",
+      "impactKind": "mobility",
+      "confidence": "high"
+    },
+    {
+      "id": "Gear|SpringDampCoeff",
+      "label": "弹簧阻尼系数",
+      "plain": "起落架支柱的弹簧刚度与阻尼系数。",
+      "effect": "会改变接地时的压缩与回弹，具体表现取决于重量与下沉率。",
+      "impactKind": "mobility",
+      "confidence": "high"
+    },
+    {
+      "id": "Aerodynamics|AnglesYaw[]",
+      "label": "偏转偏航角表",
+      "plain": "操纵面偏航方向偏转角的分段表。",
+      "effect": "会改变该操纵面的偏航响应，具体表现取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|HeadingToRoll[]",
+      "label": "航向转滚转表",
+      "plain": "自动驾驶中由航向偏差换算滚转指令的分段表。",
+      "effect": "会改变自动驾驶的转向响应与收敛速度，具体取决于整组控制参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|Presents",
+      "label": "襟翼档位标志",
+      "plain": "襟翼轴某一档位（如格斗、着陆）是否存在/可用的标志。",
+      "effect": "属于档位结构变化，会改变可用襟翼档位。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|EmptyMass",
+      "label": "空载质量",
+      "plain": "载具的空载质量（不含燃料与挂载）。",
+      "effect": "会改变加速、爬升与操控惯性，具体表现还取决于动力与气动。",
+      "impactKind": "mobility",
+      "confidence": "high"
+    },
+    {
+      "id": "Autopilot|HeadingToRollMultByIas[]",
+      "label": "航向滚转随速倍率",
+      "plain": "按指示空速分段的航向转滚转倍率修正表。",
+      "effect": "会改变不同速度下的转向力度，具体取决于整组参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|RateMaxLoadFactorMax[]",
+      "label": "速率过载上限表",
+      "plain": "按条件分段的角速度与最大载荷系数上限表。",
+      "effect": "会限制自动驾驶的机动强度，具体取决于设定分段。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Gear|FullBrakeSlidingFrictionMult",
+      "label": "满刹滑动摩擦",
+      "plain": "完全刹车时轮胎与地面滑动摩擦的倍率。",
+      "effect": "会改变刹车距离与打滑倾向，具体取决于路面与载具重量。",
+      "impactKind": "mobility",
+      "confidence": "high"
+    },
+    {
+      "id": "Engine0|fromRPM",
+      "label": "增压级切换转速",
+      "plain": "切换到该增压级所需的发动机转速。",
+      "effect": "会改变换级时机，实际表现取决于高度与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|fromSuperchargerRPM",
+      "label": "增压级切换转速",
+      "plain": "切换到该增压级所需的增压器转速。",
+      "effect": "会改变换级时机，实际表现取决于高度与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|RPMAmplitude0[]",
+      "label": "转速振幅表0表",
+      "plain": "第 0 组转速振幅（波动）表。",
+      "effect": "会影响转速波动幅度，具体表现取决于整台发动机调校。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|FlapsShift[]",
+      "label": "襟翼位移表",
+      "plain": "放襟翼导致的焦点/升力中心位移表。",
+      "effect": "会改变放襟翼时的配平变化，具体取决于襟翼布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|RecoverTime",
+      "label": "温度恢复时间",
+      "plain": "温度回落到正常区间所需的恢复时间。",
+      "effect": "会影响过热后的恢复节奏，具体取决于散热与工况。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|Areas",
+      "label": "气动面积块",
+      "plain": "各翼面气动面积的配置块。",
+      "effect": "属于子结构增删，会决定面积参数是否参与计算。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|FlapsPolarBlending",
+      "label": "襟翼极曲线混合",
+      "plain": "襟翼极曲线与主翼极曲线的混合系数。",
+      "effect": "会改变放襟翼后的气动过渡，具体表现取决于襟翼档位。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|RateMax3[]",
+      "label": "速率上限表3",
+      "plain": "自动驾驶第 3 组角速度上限分段表。",
+      "effect": "会改变该组通道的角速度上限，具体取决于整组参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|reverseToThrottleLim[]",
+      "label": "反推油门限制表",
+      "plain": "反推状态下油门允许范围的限制表。",
+      "effect": "会限制反推时的可用油门，具体表现取决于反推机构。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "FlapsToSlats[]|FlapsToSlats[]",
+      "label": "襟翼缝翼联动表",
+      "plain": "襟翼与缝翼的联动偏转关系表。",
+      "effect": "会影响放襟翼时缝翼的配合，具体取决于档位设置。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Instructor|dirXZFactorYaw0[]",
+      "label": "偏航方向因子表",
+      "plain": "鼠标瞄准中偏航方向修正因子的第 0 组数组。",
+      "effect": "会影响鼠标瞄准的转向响应，具体手感还取决于整组教官参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|SensitivityMultiplier1[]",
+      "label": "操纵敏感度表1",
+      "plain": "第 1 组操纵敏感度分段表。",
+      "effect": "会改变该档区间的操纵响应，具体手感取决于整组敏感度设定。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Gear|SinkRateMult",
+      "label": "下沉率倍率",
+      "plain": "起落架可承受下沉率（接地垂直速度）的倍率。",
+      "effect": "会影响硬着陆判定与起落架损伤阈值，具体取决于接地姿态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|Limits[]",
+      "label": "自动驾驶限制表",
+      "plain": "自动驾驶（如油门通道）在各条件下的限制分段表。",
+      "effect": "会改变自动驾驶可用的指令范围，具体取决于整组设定。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|TorqueMultMaxRpm",
+      "label": "最大转速扭矩",
+      "plain": "最大转速下的扭矩倍率。",
+      "effect": "会改变高转速时的扭矩输出，实际加速表现还取决于传动与重量。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Gear|LeftBrake",
+      "label": "左刹车配置",
+      "plain": "左侧机轮刹车（左刹车）的参数或开关项。",
+      "effect": "会影响左右刹车分配与地面转向，具体取决于刹车系统。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Instructor|rollRateLimToDirXZFactorMax[]",
+      "label": "滚转限制因子上限",
+      "plain": "滚转速率限制到方向因子的映射上限表。",
+      "effect": "会改变滚转权限的分配，具体取决于整组教官参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "SlatsRelAoa[]|SlatsRelAoa[]",
+      "label": "缝翼相对迎角表",
+      "plain": "缝翼相对机翼迎角的偏转关系表。",
+      "effect": "会影响大迎角下的缝翼展开与失速特性，具体取决于气动布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|AnglesYaw",
+      "label": "偏转偏航角",
+      "plain": "操纵面偏转在偏航方向上的等效角度。",
+      "effect": "会改变该操纵面的偏航分量，具体表现取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|SensitivityWingAoa",
+      "label": "机翼迎角敏感度",
+      "plain": "机翼迎角对操纵输入的敏感度。",
+      "effect": "会影响迎角变化的跟随快慢，具体表现取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|AileronsToThrustDeflection[]",
+      "label": "副翼推力偏转表",
+      "plain": "副翼输入引起的矢量推力偏转量。",
+      "effect": "会改变滚转时的推力矢量参与度，具体取决于喷口配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Mode4",
+      "label": "发动机模式4",
+      "plain": "发动机第 4 号工作模式（如军用推力、加力或特殊状态）的定义块。",
+      "effect": "模式块的增删会改变可用工作模式与参数组合，具体表现取决于该模式下的推力与油耗设定。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_2_6",
+      "label": "加力推力系数2-6",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力推力倍率。",
+      "effect": "会影响该速度与工况下的加力推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_0_0",
+      "label": "推力系数0-0",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格推力倍率。",
+      "effect": "会调整该速度与工况点的推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Focus|RightStab[]",
+      "label": "右平尾焦点",
+      "plain": "气动焦点计算中右平尾的焦点位置或权重表。",
+      "effect": "会改变纵向静稳定裕度，具体表现取决于整机布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|AnglesMultiplierPitch2D01[]",
+      "label": "俯仰偏转2D表01",
+      "plain": "俯仰方向二维偏转映射中的第 01 组表。",
+      "effect": "会改变俯仰操纵的偏转映射，具体表现取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|AnglesMultiplierPitch2D14[]",
+      "label": "俯仰偏转2D表14",
+      "plain": "俯仰方向二维偏转映射中的第 14 组表。",
+      "effect": "会改变俯仰操纵的偏转映射，具体表现取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|DownwashCoeff",
+      "label": "下洗系数",
+      "plain": "机翼对尾翼下洗影响的系数。",
+      "effect": "会改变尾翼有效迎角，具体表现取决于布局与飞行状态。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "ArcadePitchModificators[]|ArcadePitchModificators[]",
+      "label": "街机俯仰修正表",
+      "plain": "街机模式下俯仰操纵的修正系数表。",
+      "effect": "会改变街机模式的俯仰手感，具体取决于模式设定。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "ElevatorPowerLoss[]|ElevatorPowerLoss[]",
+      "label": "升降舵效率损失表",
+      "plain": "升降舵效率随条件损失的表格。",
+      "effect": "会影响高过载或大迎角下的俯仰权限，具体取决于气动布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|MinThrMult",
+      "label": "最小推力倍率",
+      "plain": "油门最小位置时可用推力的倍率。",
+      "effect": "会影响收油门后的残余推力与减速特性，具体取决于整机阻力。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_2_4",
+      "label": "加力推力系数2-4",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力推力倍率。",
+      "effect": "会改变该速度与工况组合下的加力推力输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Instructor|rollRateLimToDirXZFactorMin[]",
+      "label": "滚转限制因子下限",
+      "plain": "滚转速率限制到方向因子的映射下限表。",
+      "effect": "会改变滚转权限的分配，具体取决于整组教官参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|tank3_capacity",
+      "label": "3号油箱容量",
+      "plain": "第 3 号油箱的容量设定。",
+      "effect": "会改变可用燃油量与续航，具体还取决于油耗与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "high"
+    },
+    {
+      "id": "Mass|wingcontrol_r_dm",
+      "label": "机翼操纵右质量",
+      "plain": "质量分配中「机翼操纵右」部件的质量条目。",
+      "effect": "会影响整机重心与转动惯量，实际手感还取决于总重与挂载分布。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "RudderMaxDv|RudderMaxDv",
+      "label": "方向舵最大偏转",
+      "plain": "方向舵的最大偏转角或偏转速率。",
+      "effect": "会影响偏航操纵权限，具体手感取决于气动与惯性。",
+      "impactKind": "aerodynamics",
+      "confidence": "high"
+    },
+    {
+      "id": "AileronMaxDv|AileronMaxDv",
+      "label": "副翼最大偏转",
+      "plain": "副翼的最大偏转角或偏转速率。",
+      "effect": "会影响滚转操纵权限，具体手感取决于气动与惯性。",
+      "impactKind": "aerodynamics",
+      "confidence": "high"
+    },
+    {
+      "id": "EngineType0|Automatic",
+      "label": "灭火器自动",
+      "plain": "灭火系统是否自动触发的开关。",
+      "effect": "会改变灭火触发方式，实际效果取决于灭火剂与火情。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_1_5",
+      "label": "加力推力系数1-5",
+      "plain": "发动机加力推力特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该速度与工况组合下的加力推力输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_2_4",
+      "label": "扭矩系数2-4",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格扭矩倍率。",
+      "effect": "会调整该速度与工况点的扭矩系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "FlyByWire|ThrottleMode",
+      "label": "油门模式",
+      "plain": "电传飞控预设中的油门模式设定。",
+      "effect": "会改变该预设下的油门控制方式，具体取决于飞控逻辑。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|CyclicPitchAxisDirectionPitch[]",
+      "label": "周期变距轴方向表",
+      "plain": "周期变距中俯仰轴方向对应的桨距角表。",
+      "effect": "会改变周期变距的操纵方向与幅度，具体取决于旋翼配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|chutePos[]",
+      "label": "减速伞位置表",
+      "plain": "减速伞连接点位置的坐标表。",
+      "effect": "属于位置配置变化，会影响开伞后的受力与姿态。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|FlapsPolarBlending2",
+      "label": "襟翼极曲线混合2",
+      "plain": "第二组襟翼极曲线混合系数。",
+      "effect": "会改变放襟翼后的气动过渡，具体表现取决于襟翼档位。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|SweptAngle",
+      "label": "机翼后掠角",
+      "plain": "机翼后掠角设定。",
+      "effect": "会影响临界马赫与升阻特性，具体表现取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|AnglePID",
+      "label": "角度PID参数",
+      "plain": "自动驾驶角度控制环的 PID 参数组。",
+      "effect": "会改变角度控制的响应与稳定性，具体表现取决于整组参数。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|RatePID",
+      "label": "速率PID参数",
+      "plain": "自动驾驶角速度控制环的 PID 参数组。",
+      "effect": "会改变角速度控制的响应与稳定性，具体表现取决于整组参数。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "chuteRipSpeed|chuteRipSpeed",
+      "label": "减速伞撕裂速度",
+      "plain": "减速伞发生撕裂或失效的速度阈值。",
+      "effect": "会影响开伞的安全速度区间，具体取决于伞具与结构。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|AirbrakeToThrust[]",
+      "label": "减速板推力偏转表",
+      "plain": "减速板输入与矢量推力偏转的关联表。",
+      "effect": "会改变开减速板时的推力矢量参与度，具体取决于喷口配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|PropPos[]",
+      "label": "螺旋桨位置表",
+      "plain": "多螺旋桨布局中各桨的位置表。",
+      "effect": "属于布局配置增删，会改变桨叶位置与推力轴线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|Rudder",
+      "label": "喷口方向舵权重",
+      "plain": "喷口偏转受方向舵输入影响的权重。",
+      "effect": "会改变偏航时矢量推力的参与度，具体取决于喷口配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|Vtol",
+      "label": "喷口垂直权重",
+      "plain": "喷口偏转对垂直推力贡献的权重。",
+      "effect": "会改变垂直推力分配，具体取决于喷口布局。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|ElevatorToThrust[]",
+      "label": "升降舵推力偏转表",
+      "plain": "升降舵输入与矢量推力的关联表。",
+      "effect": "会改变俯仰时的推力矢量参与度，具体取决于喷口配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Mass",
+      "label": "发动机质量",
+      "plain": "单台发动机的质量。",
+      "effect": "会影响整机重量与重心，具体表现取决于安装位置与总重。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_0_8",
+      "label": "加力推力系数0-8",
+      "plain": "发动机加力推力曲线中该速度与工况网格点的系数。",
+      "effect": "会影响该速度与工况下的加力推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_2_2",
+      "label": "加力推力系数2-2",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力推力倍率。",
+      "effect": "会影响该速度与工况下的加力推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_3_7",
+      "label": "加力推力系数3-7",
+      "plain": "发动机加力推力曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该速度与工况组合下的加力推力输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_0_1",
+      "label": "推力系数0-1",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格推力倍率。",
+      "effect": "会改变该速度与工况组合下的推力输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_0_1",
+      "label": "扭矩系数0-1",
+      "plain": "发动机扭矩曲线中该速度与工况网格点的系数。",
+      "effect": "会影响该速度与工况下的扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Gear|GearOffset",
+      "label": "起落架偏移",
+      "plain": "起落架安装位置的整体偏移量。",
+      "effect": "会改变接地姿态与支撑点，具体表现取决于整机结构。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|tank7_external",
+      "label": "7号外挂油箱",
+      "plain": "第 7 号油箱是否为外挂（可抛放）油箱的设定。",
+      "effect": "会影响外挂油箱的挂载与抛弃逻辑，具体取决于挂载配置。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Passport|maxRollRateRight[]",
+      "label": "右滚转率表",
+      "plain": "性能档案中按条件给出的最大右滚转率表。",
+      "effect": "属于档案/数据卡数值，通常用于展示与校验，不必然直接改变飞行模型。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|AirFlow1[]",
+      "label": "桨叶气流表1",
+      "plain": "桨叶气流模型中第 1 组气流参数表。",
+      "effect": "会改变该组气流下的拉力/阻力计算，具体表现取决于整条曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "WingSpringDampJointMult[]|WingSpringDampJointMult[]",
+      "label": "机翼弹性关节倍率",
+      "plain": "机翼弹性关节的弹簧阻尼倍率表。",
+      "effect": "会影响机翼形变与颤振表现，具体取决于整机结构参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|Combat",
+      "label": "格斗襟翼档",
+      "plain": "襟翼轴上的格斗（combat）档位配置块。",
+      "effect": "属于档位结构增删，会改变可用襟翼档位与其参数。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|Retracted",
+      "label": "收起襟翼档",
+      "plain": "襟翼轴上的收起（retracted）档位配置块。",
+      "effect": "属于档位结构增删，会改变可用襟翼档位与其参数。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|AngleMax",
+      "label": "指令角度上限",
+      "plain": "自动驾驶俯仰或滚转指令角度的上限。",
+      "effect": "会限制自动驾驶的转向幅度，具体取决于飞行状态。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|BalanceLoadFactor",
+      "label": "配平载荷系数",
+      "plain": "自动驾驶配平时使用的目标载荷系数。",
+      "effect": "会影响配平后的过载水平，具体取决于飞行状态。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|Source",
+      "label": "配平来源",
+      "plain": "配平指令来源（自动驾驶或手动）的选择项。",
+      "effect": "属于控制来源配置，会改变配平指令的生成方式。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "dvFlapsOut[]|dvFlapsOut[]",
+      "label": "襟翼放出速度增减",
+      "plain": "放襟翼时允许的速度变化或限速表。",
+      "effect": "会影响放襟翼后的可用速度区间，具体取决于档位与结构限制。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|Mode1",
+      "label": "发动机模式1",
+      "plain": "发动机第 1 号工作模式（如军用推力、加力或特殊状态）的定义块。",
+      "effect": "模式块的增删会改变可用工作模式与参数组合，具体表现取决于该模式下的推力与油耗设定。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Altitude_6",
+      "label": "推力高度档6",
+      "plain": "推力特性表中第 6 个高度分段点的取值。",
+      "effect": "会移动推力随高度衰减的分段边界，实际高空表现取决于整条高度曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ContorllerKd",
+      "label": "自动油门增益",
+      "plain": "自动油门控制器的微分增益（Kd）参数。",
+      "effect": "会改变油门调节的响应与超调，具体取决于整组控制参数。",
+      "impactKind": "mobility",
+      "confidence": "low"
+    },
+    {
+      "id": "EngineType0|FuelConsumptionOnIdle",
+      "label": "怠速油耗",
+      "plain": "怠速状态下的燃油消耗量。",
+      "effect": "会影响地面待机与低速段的耗油，具体取决于使用方式。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Num",
+      "label": "灭火器数量",
+      "plain": "灭火器/灭火瓶的数量。",
+      "effect": "会影响可用的灭火次数，具体表现取决于损伤与火情。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|RPM0",
+      "label": "压气机转速0",
+      "plain": "压气机或增压器第 0 个转速档位的设定值。",
+      "effect": "会改变该档位下的增压与功率输出，实际表现取决于整台发动机调校。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_4_1",
+      "label": "加力推力系数4-1",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力推力倍率。",
+      "effect": "会调整该速度与工况点的加力推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_7_2",
+      "label": "加力推力系数7-2",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力推力倍率。",
+      "effect": "会调整该速度与工况点的加力推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_0_4",
+      "label": "推力系数0-4",
+      "plain": "发动机推力特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会调整该速度与工况点的推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_3_4",
+      "label": "推力系数3-4",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会影响该速度与工况下的推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_5_5",
+      "label": "推力系数5-5",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该网格点上的推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_6_4",
+      "label": "推力系数6-4",
+      "plain": "发动机推力特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该网格点上的推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_7_3",
+      "label": "推力系数7-3",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该网格点上的推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_0_3",
+      "label": "扭矩系数0-3",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格扭矩倍率。",
+      "effect": "会改变该速度与工况组合下的扭矩输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_3_3",
+      "label": "扭矩系数3-3",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会调整该速度与工况点的扭矩系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_5_4",
+      "label": "扭矩系数5-4",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_6_3",
+      "label": "扭矩系数6-3",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格扭矩倍率。",
+      "effect": "会影响该速度与工况下的扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_7_2",
+      "label": "扭矩系数7-2",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "FlapsAngle|FlapsAngle",
+      "label": "襟翼角度表",
+      "plain": "襟翼各档位的角度设定。",
+      "effect": "会改变放襟翼的升力与阻力增量，具体取决于档位与速度。",
+      "impactKind": "aerodynamics",
+      "confidence": "high"
+    },
+    {
+      "id": "Instructor|loadFactorLimit",
+      "label": "载荷系数限制",
+      "plain": "飞行教官辅助允许的载荷系数限制。",
+      "effect": "会影响自动限载的介入时机，具体取决于操控输入。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|cannon1_dm",
+      "label": "机炮1质量",
+      "plain": "质量分配中「机炮1」部件的质量条目。",
+      "effect": "会影响整机重心与转动惯量，实际手感还取决于总重与挂载分布。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|MinimalLoadFactor0",
+      "label": "最小载荷系数",
+      "plain": "允许的最小（负向）载荷系数限制。",
+      "effect": "会影响负过载极限与结构判定，具体取决于机体强度设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|tank6_priority",
+      "label": "6号油箱优先级",
+      "plain": "多油箱供油顺序中第 6 号油箱的优先级。",
+      "effect": "会改变燃油消耗顺序与重心变化过程，具体取决于供油逻辑。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|ClAfterCritHigh",
+      "label": "桨型超临界升力高段",
+      "plain": "该桨型超过临界迎角后高段的升力系数。",
+      "effect": "会改变超临界后的升力保持能力，具体手感取决于整体极曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "SelfSealingTanks|tank12_dm",
+      "label": "自封油箱12损伤件",
+      "plain": "自封油箱 12 的损伤模型部件条目。",
+      "effect": "会影响该油箱被击中后的自封与损伤判定，具体防护还取决于箱体布置。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|ClToCmByMach4",
+      "label": "升力力矩耦合4",
+      "plain": "该翼面第 4 段升力对俯仰力矩的耦合系数。",
+      "effect": "会改变该段升力产生俯仰力矩的比例，具体配平表现取决于整机布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|SensitivityMultiplier4",
+      "label": "操纵敏感度4",
+      "plain": "第 4 档操纵输入的敏感度倍率。",
+      "effect": "会改变该档的操纵响应，具体手感取决于整组敏感度设定。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|RollLimByRaltitude[]",
+      "label": "滚转限制随高度表",
+      "plain": "按相对高度分段的滚转限制表。",
+      "effect": "会改变不同高度下的滚转权限，具体取决于设定分段。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "CockpitDoorSpeedClose[]|CockpitDoorSpeedClose[]",
+      "label": "座舱盖关闭时序",
+      "plain": "座舱盖关闭动作随速度变化的时序或限制表。",
+      "effect": "属于机械动作配置，通常不影响飞行性能。",
+      "impactKind": "structure",
+      "confidence": "low"
+    },
+    {
+      "id": "Engine0|Mode3",
+      "label": "发动机模式3",
+      "plain": "发动机第 3 号工作模式（如军用推力、加力或特殊状态）的定义块。",
+      "effect": "模式块的增删会改变可用工作模式与参数组合，具体表现取决于该模式下的推力与油耗设定。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|ReverseToThrust[]",
+      "label": "反推推力表",
+      "plain": "反推状态下的推力分配表。",
+      "effect": "会影响反推减速效果，具体取决于反推机构与地面状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Altitude_3",
+      "label": "推力高度档3",
+      "plain": "推力特性表中第 3 个高度分段点的取值。",
+      "effect": "会移动推力随高度衰减的分段边界，实际高空表现取决于整条高度曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|HasOil",
+      "label": "滑油系统标志",
+      "plain": "该发动机是否配备滑油系统的标志。",
+      "effect": "会决定是否启用滑油温度与损伤逻辑，具体取决于整机配置。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_2_10",
+      "label": "加力推力系数2-10",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力推力倍率。",
+      "effect": "会改变该网格点上的加力推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_5_6",
+      "label": "加力推力系数5-6",
+      "plain": "发动机加力推力曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该网格点上的加力推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_1_3",
+      "label": "推力系数1-3",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会调整该速度与工况点的推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_2_5",
+      "label": "推力系数2-5",
+      "plain": "发动机推力特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_4_3",
+      "label": "推力系数4-3",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格推力倍率。",
+      "effect": "会影响该速度与工况下的推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_5_7",
+      "label": "推力系数5-7",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会调整该速度与工况点的推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_6_8",
+      "label": "推力系数6-8",
+      "plain": "发动机推力特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该网格点上的推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_1_6",
+      "label": "扭矩系数1-6",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该速度与工况组合下的扭矩输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_3_6",
+      "label": "扭矩系数3-6",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_4_6",
+      "label": "扭矩系数4-6",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格扭矩倍率。",
+      "effect": "会调整该速度与工况点的扭矩系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_6_10",
+      "label": "扭矩系数6-10",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格扭矩倍率。",
+      "effect": "会调整该速度与工况点的扭矩系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TurboChargerRPMMaxAllowed",
+      "label": "涡轮转速上限",
+      "plain": "涡轮增压器允许的最高转速。",
+      "effect": "会影响高负荷下的增压上限，具体表现取决于增压曲线与高度。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Instructor|preciseRotStopDetection",
+      "label": "精确停转检测",
+      "plain": "教官辅助中精确检测旋转停止的开关。",
+      "effect": "属于辅助逻辑开关，会改变停转判定的灵敏度。",
+      "impactKind": "aerodynamics",
+      "confidence": "low"
+    },
+    {
+      "id": "Mass|engine1_dm",
+      "label": "发动机1质量",
+      "plain": "质量分配中「发动机1」部件的质量条目。",
+      "effect": "会改变该部件质量与整机重心分布，进而影响操控惯性，具体取决于总重与载荷。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|gear_l_dm",
+      "label": "起落架左质量",
+      "plain": "质量分配中「起落架左」部件的质量条目。",
+      "effect": "会影响整机重心与转动惯量，实际手感还取决于总重与挂载分布。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|spar_r_dm",
+      "label": "翼梁右质量",
+      "plain": "质量分配表里「翼梁右」这一部件的质量设定。",
+      "effect": "会改变该部件质量与整机重心分布，进而影响操控惯性，具体取决于总重与载荷。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|tank8_priority",
+      "label": "8号油箱优先级",
+      "plain": "多油箱供油顺序中第 8 号油箱的优先级。",
+      "effect": "会改变燃油消耗顺序与重心变化过程，具体取决于供油逻辑。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Passport|climbSpeedNum",
+      "label": "爬升性能数值",
+      "plain": "性能档案中的爬升性能数值（爬升率或爬升速度）。",
+      "effect": "属于档案/数据卡数值，通常用于展示与校验，不必然直接改变飞行模型。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|FlapCompensatorEfficiency[]",
+      "label": "襟翼补偿效率表",
+      "plain": "襟翼对桨叶气流补偿效率的分段表。",
+      "effect": "会改变放襟翼时的拉力损失补偿，具体取决于布局。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|PitchDamping[]",
+      "label": "桨距阻尼表",
+      "plain": "桨距变化的阻尼参数表。",
+      "effect": "会影响变距响应速度与稳定性，具体取决于调速器设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|ClAfterCritLow",
+      "label": "桨型超临界升力低段",
+      "plain": "该桨型超过临界迎角后低段的升力系数。",
+      "effect": "会改变超临界后的升力衰减趋势，具体表现取决于相邻分段。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|VortexRingVFlowMult[]",
+      "label": "涡环流倍率表",
+      "plain": "涡环状态下气流影响的倍率表。",
+      "effect": "会影响大迎角/低速时的气流干扰，具体表现取决于飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "SelfSealingTanks|tank13_dm",
+      "label": "自封油箱13损伤件",
+      "plain": "自封油箱 13 的损伤模型部件条目。",
+      "effect": "会影响该油箱被击中后的自封与损伤判定，具体防护还取决于箱体布置。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|AirbrakesShift",
+      "label": "减速板位移",
+      "plain": "打开减速板引起的气动中心位移。",
+      "effect": "会改变开减速板时的配平变化，具体取决于减速板布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|Fin",
+      "label": "垂直尾翼块",
+      "plain": "垂直尾翼（Fin）的气动参数块。",
+      "effect": "属于子结构增删，会影响航向稳定性相关参数是否生效。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|FuselagePlane",
+      "label": "机身气动块",
+      "plain": "机身作为升力面时的气动参数块。",
+      "effect": "属于子结构增删，会改变机身升力/阻力的建模方式。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|SpinClLoss",
+      "label": "尾旋升力损失",
+      "plain": "进入尾旋状态时的升力损失系数。",
+      "effect": "会影响尾旋中的升力表现，具体取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|VFocusMultiplier",
+      "label": "焦点倍率",
+      "plain": "气动焦点位置的倍率修正。",
+      "effect": "会改变纵向静稳定裕度，具体表现取决于整机布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "AirbrakeLimMaxByMach|AirbrakeLimMaxByMach",
+      "label": "减速板马赫限制",
+      "plain": "减速板按马赫数允许的最大开度限制曲线。",
+      "effect": "会影响高速开减速板的可用范围，具体取决于结构限制。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Areas|Aileron",
+      "label": "副翼面积",
+      "plain": "气动面积分配中副翼的面积。",
+      "effect": "会改变滚转操纵效率，具体取决于整机气动与惯性。",
+      "impactKind": "aerodynamics",
+      "confidence": "high"
+    },
+    {
+      "id": "Areas|WingLeftIn",
+      "label": "左内侧翼面积",
+      "plain": "气动面积分配中左内侧机翼的面积。",
+      "effect": "会影响升力与滚转力矩分配，具体取决于整机布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "high"
+    },
+    {
+      "id": "Autopilot|AoaDiffMax",
+      "label": "迎角偏差上限",
+      "plain": "迎角控制允许的最大偏差。",
+      "effect": "会影响迎角保持的精度，具体取决于控制参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|AoaPidMult",
+      "label": "迎角PID倍率",
+      "plain": "迎角控制环 PID 输出的倍率修正。",
+      "effect": "会改变迎角控制的力度，具体取决于整组参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|ClimbAngleMax",
+      "label": "爬升角上限",
+      "plain": "自动驾驶允许的最大爬升角。",
+      "effect": "会限制爬升姿态，具体取决于动力与飞行状态。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|Horizontal",
+      "label": "水平模式",
+      "plain": "自动驾驶水平（改平）模式的开关或参数。",
+      "effect": "属于模式配置，会改变改平行为的触发方式。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|RollTimeMult",
+      "label": "滚转时间倍率",
+      "plain": "滚转动作时间的倍率修正。",
+      "effect": "会改变滚转完成的快慢，具体取决于整组控制参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "AvailableControls|hasBuoyancyControl",
+      "label": "浮力控制开关",
+      "plain": "是否提供浮力或注排水控制的开关。",
+      "effect": "会决定可用控制项，具体效果取决于载具类型。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "AvailableControls|mechRangeOnGround",
+      "label": "地面机械行程",
+      "plain": "地面状态下机械行程（如减速板、襟翼限位）的设定。",
+      "effect": "会影响地面操作范围，具体取决于限位机构。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "CollisionObjectsContinuousCollisionMoveMin|CollisionObjectsContinuousCollisionMoveMin",
+      "label": "连续碰撞位移",
+      "plain": "连续碰撞检测触发所需的最小位移阈值。",
+      "effect": "属于物理碰撞检测参数，实际表现取决于碰撞体设置。",
+      "impactKind": "unknown",
+      "confidence": "low"
+    },
+    {
+      "id": "Engine0|Afterburner",
+      "label": "加力燃烧室块",
+      "plain": "加力燃烧室（后燃器）的参数块。",
+      "effect": "属于子结构增删，会改变加力相关参数是否生效。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|AileronsToThrustDeflection",
+      "label": "副翼推力偏转",
+      "plain": "副翼输入引起的矢量推力偏转量。",
+      "effect": "会改变滚转时的推力矢量参与度，具体取决于喷口配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ATA1",
+      "label": "增压压力1",
+      "plain": "第 1 增压级的绝对增压压力设定。",
+      "effect": "会影响该级的进气压力与功率，具体表现取决于高度与转速。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ConsumptionOmegaMinCoeff",
+      "label": "最小转速油耗",
+      "plain": "最小转速对应的油耗系数。",
+      "effect": "会改变低转速段的耗油，具体表现取决于整条油耗曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ElevatorToThrustDeflection",
+      "label": "升降舵推力偏转",
+      "plain": "升降舵输入引起的矢量推力偏转量。",
+      "effect": "会改变俯仰时的推力矢量参与度，具体取决于喷口配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|FuelConsumptionOnIdle",
+      "label": "怠速油耗",
+      "plain": "怠速状态下的燃油消耗量。",
+      "effect": "会影响地面待机与低速段的耗油，具体取决于使用方式。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|hasOilRadiatorControl",
+      "label": "滑油散热开关",
+      "plain": "是否提供滑油散热器控制的开关。",
+      "effect": "会改变滑油温度管理方式，具体表现取决于散热能力。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|Load0",
+      "label": "温度负荷段0",
+      "plain": "发动机温度模型中第 0 个负荷段的参数块。",
+      "effect": "会改变升温与散热的计算分段，实际温度表现还取决于冷却设置与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|MinThrMult",
+      "label": "最小推力倍率",
+      "plain": "油门最小位置时可用推力的倍率。",
+      "effect": "会影响收油门后的残余推力与减速特性，具体取决于整机阻力。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|Nozzle0",
+      "label": "喷口配置块0",
+      "plain": "第 0 组矢量喷口的参数块。",
+      "effect": "属于子结构增删，会改变可用喷口通道与联动配置。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|OilMinLevelThermalConductionCoeff",
+      "label": "滑油最低导热",
+      "plain": "滑油处于最低液位时的导热系数。",
+      "effect": "会改变油温传导速度，具体表现取决于整体热模型。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|OilThermalConductionCrossCoeffTable",
+      "label": "滑油交叉导热表",
+      "plain": "滑油与相邻介质交叉导热的系数表。",
+      "effect": "会影响各介质间的热交换，具体温度表现取决于整表取值。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|PowerConstRPM0",
+      "label": "恒功率转速0",
+      "plain": "恒功率段第 0 个转速参考值。",
+      "effect": "会改变功率-转速曲线的拐点，具体表现取决于整台发动机调校。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|RPM1",
+      "label": "压气机转速1",
+      "plain": "压气机或增压器第 1 个转速档位的设定值。",
+      "effect": "会改变该档位下的增压与功率输出，实际表现取决于整台发动机调校。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|RudderToThrust",
+      "label": "方向舵推力偏转",
+      "plain": "方向舵输入引起的矢量推力偏转量。",
+      "effect": "会改变偏航时的推力矢量参与度，具体取决于喷口配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|Stage4",
+      "label": "增压级4",
+      "plain": "多级增压器中第 4 级的参数块。",
+      "effect": "会影响该增压级的工作区间与增压效果，具体取决于整条增压曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ThrottleRPMAuto1",
+      "label": "自动油门转速1",
+      "plain": "自动油门模式下第 1 档目标转速。",
+      "effect": "会改变自动油门的转速目标，实际推力取决于该档设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ThrustMaxCoeff_1_4",
+      "label": "推力系数1-4",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该速度与工况组合下的推力输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|TorqueMaxCoeff_1_1",
+      "label": "扭矩系数1-1",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会调整该速度与工况点的扭矩系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|TorqueZeroOmegaMult",
+      "label": "零转速扭矩",
+      "plain": "转速为零时残余扭矩的倍率。",
+      "effect": "会影响起步与静止状态的受力，具体取决于传动模型。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|VtolToThrust",
+      "label": "垂直推力偏转",
+      "plain": "垂直起降控制引起的推力偏转量。",
+      "effect": "会改变垂直推力分配，具体取决于喷口与重量。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|AllowAutoTurboCharger",
+      "label": "自动增压允许",
+      "plain": "是否允许自动调节涡轮增压的开关。",
+      "effect": "会改变增压控制方式，具体表现取决于驾驶操作。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|CarbueretorType",
+      "label": "化油器类型",
+      "plain": "化油器（供油方式）的类型枚举。",
+      "effect": "会改变供油与负过载表现，具体取决于发动机设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|dvVtol",
+      "label": "垂直起降增量",
+      "plain": "垂直起降（矢量）控制的偏转增量。",
+      "effect": "会改变垂直推力分配，具体取决于喷口布局与重量。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|hasCommonRadiator",
+      "label": "共用散热器开关",
+      "plain": "是否使用共用散热器的开关。",
+      "effect": "会改变散热系统的共用方式，实际表现取决于冷却布局。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|hasThrustReverseControl",
+      "label": "反推控制开关",
+      "plain": "是否提供推力反向控制的开关。",
+      "effect": "会决定能否使用反推，具体效果取决于反推机构。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Load1",
+      "label": "温度负荷段1",
+      "plain": "发动机温度模型中第 1 个负荷段的参数块。",
+      "effect": "会改变升温与散热的计算分段，实际温度表现还取决于冷却设置与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Mixer",
+      "label": "混合气块",
+      "plain": "混合气（油气比）调节的配置块。",
+      "effect": "属于发动机子配置结构，会改变混合比调节逻辑。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|OilMinLevelThermalConductionCoeff",
+      "label": "滑油最低导热",
+      "plain": "滑油处于最低液位时的导热系数。",
+      "effect": "会改变油温传导速度，具体表现取决于整体热模型。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|OilThermostatInertia",
+      "label": "油温节温惯性",
+      "plain": "滑油节温阀的响应惯性参数。",
+      "effect": "会改变油温调节的迟滞，具体表现取决于节温设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Stage1",
+      "label": "增压级1",
+      "plain": "多级增压器中第 1 级的参数块。",
+      "effect": "会影响该增压级的工作区间与增压效果，具体取决于整条增压曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Temperature",
+      "label": "温度模型块",
+      "plain": "发动机温度（水/油/缸温）模型的参数块。",
+      "effect": "属于子结构增删，会决定整套温度逻辑是否启用。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_5_4",
+      "label": "加力推力系数5-4",
+      "plain": "发动机加力推力曲线中该速度与工况网格点的系数。",
+      "effect": "会调整该速度与工况点的加力推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_6_4",
+      "label": "加力推力系数6-4",
+      "plain": "发动机加力推力曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该速度与工况组合下的加力推力输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrottleRPMAuto1",
+      "label": "自动油门转速1",
+      "plain": "自动油门模式下第 1 档目标转速。",
+      "effect": "会改变自动油门的转速目标，实际推力取决于该档设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_7_9",
+      "label": "推力系数7-9",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会调整该速度与工况点的推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|VelocityType",
+      "label": "推力表类型",
+      "plain": "推力-速度表的索引类型（如真空速或马赫数）。",
+      "effect": "会改变推力查表方式，具体影响取决于表格取值。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "flapsLimByMach|flapsLimByMach",
+      "label": "襟翼马赫限制",
+      "plain": "襟翼按马赫数允许的最大偏转限制。",
+      "effect": "会影响高速下可用襟翼档位，具体取决于结构限制。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Focus|FocusOffset",
+      "label": "焦点偏移",
+      "plain": "气动焦点位置的偏移量。",
+      "effect": "会改变静稳定裕度与配平，具体取决于整机布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Focus|Rudder",
+      "label": "方向舵焦点",
+      "plain": "方向舵对应的焦点影响参数。",
+      "effect": "会影响航向稳定性与配平，具体取决于整机布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Focus|WingOutFocus",
+      "label": "外翼焦点",
+      "plain": "外侧机翼的焦点位置参数。",
+      "effect": "会改变滚转与纵向力矩分配，具体取决于整机布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Gear|FrontalSpringsHeight",
+      "label": "前支柱高度",
+      "plain": "前起落架支柱弹簧的高度或行程设定。",
+      "effect": "会改变前部支撑与接地姿态，具体取决于整机重量分布。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Gear|TailSpringsHeight",
+      "label": "尾支柱高度",
+      "plain": "尾起落架支柱弹簧的高度或行程设定。",
+      "effect": "会改变后部支撑与接地姿态，具体取决于整机重量分布。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Instructor|dirXZFactorYaw0",
+      "label": "偏航方向因子",
+      "plain": "鼠标瞄准中偏航方向的修正因子。",
+      "effect": "会影响鼠标瞄准的转向响应，具体手感还取决于整组教官参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Instructor|overloadMult",
+      "label": "过载倍率",
+      "plain": "教官辅助中的过载（载荷）倍率修正。",
+      "effect": "会影响辅助介入时的过载感受，具体取决于整组参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|AdvancedMass",
+      "label": "高级质量配置",
+      "plain": "按部件与载荷细化质量分配的高级配置项。",
+      "effect": "属于质量模型结构开关，会影响整机质量分布的算法。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|oil2_dm",
+      "label": "滑油箱2质量",
+      "plain": "质量分配中「滑油箱2」部件的质量条目。",
+      "effect": "会影响整机重心与转动惯量，实际手感还取决于总重与挂载分布。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|WingCritOverload",
+      "label": "机翼临界过载",
+      "plain": "机翼结构可承受的临界过载值。",
+      "effect": "会影响机翼在过载下的损毁阈值，具体取决于结构参数。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Passport|speedWEP0",
+      "label": "WEP速度档0",
+      "plain": "性能档案中第 0 档的加力（WEP）速度值。",
+      "effect": "属于档案/数据卡数值，通常用于展示与校验，不必然直接改变飞行模型。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|PitchCyclicPitchAngles[]",
+      "label": "周期桨距角表",
+      "plain": "周期变距中桨距角的对应表。",
+      "effect": "会改变周期变距的响应，具体表现取决于旋翼/桨叶配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|PitchCyclicRollAngles[]",
+      "label": "周期滚转桨距表",
+      "plain": "周期变距中滚转方向的桨距角表。",
+      "effect": "会改变滚转操纵的桨距响应，具体取决于旋翼/桨叶配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|BladePitch3",
+      "label": "桨叶桨距3",
+      "plain": "螺旋桨第 3 号桨叶的桨距角设定。",
+      "effect": "会改变该桨叶的迎风角度与效率，具体推力还取决于转速与飞行速度。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|ClCritLow",
+      "label": "桨型低段临界升力",
+      "plain": "该桨型低段（小迎角）的临界升力系数。",
+      "effect": "会改变低段升力的转折位置，实际表现取决于整机气动与重量。",
+      "impactKind": "mobility",
+      "confidence": "high"
+    },
+    {
+      "id": "PropellerType0|MachCrit2",
+      "label": "桨型临界马赫数2",
+      "plain": "该桨型极曲线的第 2 个临界马赫数分段点。",
+      "effect": "会移动该段的马赫边界，跨声速区的升阻与操稳随之变化，具体取决于整条极曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|MultMachMax1",
+      "label": "桨型马赫修正1",
+      "plain": "该桨型第 1 段马赫上限的修正倍率。",
+      "effect": "会微调该段的马赫边界，具体影响取决于相邻分段与当前飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|Radius",
+      "label": "螺旋桨半径",
+      "plain": "螺旋桨的半径（桨叶长度）。",
+      "effect": "会影响桨盘面积与拉力，实际推力还取决于转速与桨距。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "RudderSens|RudderSens",
+      "label": "方向舵灵敏度",
+      "plain": "方向舵操纵输入的灵敏度系数。",
+      "effect": "会改变方向舵响应快慢，具体手感取决于整组操纵设定。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "SweptWingAngle|SweptWingAngle",
+      "label": "机翼后掠角",
+      "plain": "机翼后掠角设定。",
+      "effect": "会影响临界马赫与升阻特性，具体表现取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "high"
+    },
+    {
+      "id": "Wingspan|Wingspan",
+      "label": "机翼展长",
+      "plain": "机翼展长设定。",
+      "effect": "会影响诱导阻力与滚转惯性，具体取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "high"
+    },
+    {
+      "id": "Aerodynamics|AnglesMultiplierPitch2D01",
+      "label": "俯仰偏转2D系数01",
+      "plain": "俯仰方向二维偏转映射中的第 01 组系数。",
+      "effect": "会改变俯仰操纵的偏转映射，具体表现取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|AnglesMultiplierPitch2D11",
+      "label": "俯仰偏转2D系数11",
+      "plain": "俯仰方向二维偏转映射中的第 11 组系数。",
+      "effect": "会改变俯仰操纵的偏转映射，具体表现取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|AnglesMultiplierPitch2D23[]",
+      "label": "俯仰偏转2D表23",
+      "plain": "俯仰方向二维偏转映射中的第 23 组表。",
+      "effect": "会改变俯仰操纵的偏转映射，具体表现取决于整机气动。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|AoaShiftAdd2",
+      "label": "迎角偏移2",
+      "plain": "该翼面第 2 组附加迎角偏移量。",
+      "effect": "会整体平移该组气动曲线的迎角基准，具体影响取决于相邻设定。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Aerodynamics|SensitivityMultiplier0",
+      "label": "操纵敏感度0",
+      "plain": "第 0 档操纵输入的敏感度倍率。",
+      "effect": "会改变该档的操纵响应，具体手感取决于整组敏感度设定。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "AlphaRudderMin|AlphaRudderMin",
+      "label": "方向舵最小迎角",
+      "plain": "方向舵开始生效所需的最小迎角设定。",
+      "effect": "会影响低速大迎角时的方向舵权限，具体取决于气动布局。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|AltPID",
+      "label": "高度PID参数",
+      "plain": "自动驾驶高度控制环的 PID 参数组。",
+      "effect": "会改变高度保持的响应，具体表现取决于整组参数。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|ClimbPID",
+      "label": "爬升PID参数",
+      "plain": "自动驾驶爬升控制环的 PID 参数组。",
+      "effect": "会改变爬升控制的响应，具体表现取决于整组参数。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|PitchPID",
+      "label": "俯仰PID参数",
+      "plain": "自动驾驶俯仰通道的 PID 参数组。",
+      "effect": "会改变俯仰控制的响应，具体表现取决于整组参数。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|RateMax0",
+      "label": "速率上限0",
+      "plain": "自动驾驶第 0 组角速度上限值。",
+      "effect": "会改变该通道的角速度上限，具体取决于整组参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|RollRatePID",
+      "label": "滚转PID参数",
+      "plain": "自动驾驶滚转角速度环的 PID 参数组。",
+      "effect": "会改变滚转控制的响应，具体表现取决于整组参数。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|Table4[]",
+      "label": "自动驾驶表4",
+      "plain": "自动驾驶（偏航配平）的第 4 个分段表。",
+      "effect": "会影响该通道在对应区间的输出，具体取决于整表取值。",
+      "impactKind": "aerodynamics",
+      "confidence": "low"
+    },
+    {
+      "id": "Autopilot|YawHeadingToYawRateMultByIas",
+      "label": "偏航角速度倍率",
+      "plain": "按指示空速修正的航向转偏航角速度倍率。",
+      "effect": "会改变不同速度下的偏航响应，具体取决于整组参数。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "AvailableControls|hasRudderTrimControl",
+      "label": "方向舵配平开关",
+      "plain": "是否提供方向舵配平控制的开关。",
+      "effect": "会决定可用配平项，具体影响取决于配平逻辑。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Crew|Crew",
+      "label": "乘员配置",
+      "plain": "乘员（车组或机组）配置块。",
+      "effect": "会改变乘员数量与分工，进而影响受损后的可用性，具体取决于损伤模型。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|alphaCritHigh",
+      "label": "桨叶高段临界迎角",
+      "plain": "螺旋桨高段工作区的临界迎角。",
+      "effect": "会改变失速开始的迎角，实际手感取决于气动布局与重量。",
+      "impactKind": "mobility",
+      "confidence": "high"
+    },
+    {
+      "id": "Engine0|Altitude_6",
+      "label": "推力高度档6",
+      "plain": "推力特性表中第 6 个高度分段点的取值。",
+      "effect": "会移动推力随高度衰减的分段边界，实际高空表现取决于整条高度曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|CoaxProps",
+      "label": "共轴螺旋桨标志",
+      "plain": "是否为共轴反转螺旋桨的标志。",
+      "effect": "属于螺旋桨结构开关，会改变桨叶配置与效率分配。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|EngineAcceleration",
+      "label": "发动机加速性",
+      "plain": "发动机从低功率到高功率的加速响应参数。",
+      "effect": "会影响油门响应快慢，具体表现取决于转速与增压建立。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|GovernorSpeed",
+      "label": "调速器转速",
+      "plain": "螺旋桨调速器的目标转速。",
+      "effect": "会改变定速桨维持的转速，实际推力取决于桨距与速度。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|MachCrit2",
+      "label": "桨叶临界马赫数2",
+      "plain": "螺旋桨极曲线的第 2 个临界马赫数分段点。",
+      "effect": "会移动该段的马赫边界，跨声速区的升阻与操稳随之变化，具体取决于整条极曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|MachMax1",
+      "label": "桨叶马赫上限1",
+      "plain": "螺旋桨极曲线第 1 段的马赫数上限。",
+      "effect": "会改变该段极曲线的有效马赫范围，实际影响取决于相邻分段取值。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|Mode5",
+      "label": "发动机模式5",
+      "plain": "发动机第 5 号工作模式（如军用推力、加力或特殊状态）的定义块。",
+      "effect": "模式块的增删会改变可用工作模式与参数组合，具体表现取决于该模式下的推力与油耗设定。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|MultLimit6",
+      "label": "桨叶极曲线限值6",
+      "plain": "螺旋桨极曲线第 6 段的限值倍率。",
+      "effect": "会改变该段的升力与力矩限幅，具体表现取决于整体极曲线调校。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|MultLineCoeff6",
+      "label": "桨叶线性系数6",
+      "plain": "螺旋桨极曲线第 6 段线性段的斜率系数。",
+      "effect": "会改变该段升力随迎角增长的快慢，实际手感还取决于整机气动。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|MultMachMax6",
+      "label": "桨叶马赫修正6",
+      "plain": "螺旋桨第 6 段马赫上限的修正倍率。",
+      "effect": "会微调该段的马赫边界，具体影响取决于相邻分段与当前飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|PhiMax",
+      "label": "最大桨距角",
+      "plain": "桨叶可达的最大桨距角。",
+      "effect": "会限制高距位效率，具体表现取决于调速器与飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|PropPhi2",
+      "label": "桨距角2",
+      "plain": "第 2 号桨叶的桨距角设定。",
+      "effect": "会改变该桨叶的迎风角度，具体效率取决于转速与速度。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|PropWidth3",
+      "label": "桨叶宽度3",
+      "plain": "第 3 号桨叶的弦长/宽度设定。",
+      "effect": "会影响该桨叶的拉力与阻力，具体表现取决于整体桨型。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ThrustMaxCoeff_0_0",
+      "label": "推力系数0-0",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格推力倍率。",
+      "effect": "会调整该速度与工况点的推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ThrustMaxCoeff_1_6",
+      "label": "推力系数1-6",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会影响该速度与工况下的推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ThrustMaxCoeff_2_5",
+      "label": "推力系数2-5",
+      "plain": "发动机推力特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ThrustMaxCoeff_3_4",
+      "label": "推力系数3-4",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会影响该速度与工况下的推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ThrustMaxCoeff_4_3",
+      "label": "推力系数4-3",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格推力倍率。",
+      "effect": "会影响该速度与工况下的推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ThrustMaxCoeff_6_2",
+      "label": "推力系数6-2",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格推力倍率。",
+      "effect": "会调整该速度与工况点的推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|TorqueMaxCoeff_0_1",
+      "label": "扭矩系数0-1",
+      "plain": "发动机扭矩曲线中该速度与工况网格点的系数。",
+      "effect": "会影响该速度与工况下的扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|TorqueMaxCoeff_2_0",
+      "label": "扭矩系数2-0",
+      "plain": "发动机扭矩曲线中该速度与工况网格点的系数。",
+      "effect": "会调整该速度与工况点的扭矩系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|TorqueMaxCoeff_2_6",
+      "label": "扭矩系数2-6",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格扭矩倍率。",
+      "effect": "会改变该网格点上的扭矩水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|TorqueMaxCoeff_3_5",
+      "label": "扭矩系数3-5",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该网格点上的扭矩水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|TorqueMaxCoeff_4_4",
+      "label": "扭矩系数4-4",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格扭矩倍率。",
+      "effect": "会改变该网格点上的扭矩水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|TorqueMaxCoeff_6_3",
+      "label": "扭矩系数6-3",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格扭矩倍率。",
+      "effect": "会影响该速度与工况下的扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|UseTime",
+      "label": "灭火时长",
+      "plain": "单次灭火作用持续时间。",
+      "effect": "会影响灭火覆盖时间，具体效果取决于火势与系统设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|Velocity_5",
+      "label": "推力速度档5",
+      "plain": "推力特性表中第 5 个速度分段点的取值。",
+      "effect": "会移动推力随速度变化的分段边界，实际影响取决于整条推力曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|AileronsToThrustDeflection",
+      "label": "副翼推力偏转",
+      "plain": "副翼输入引起的矢量推力偏转量。",
+      "effect": "会改变滚转时的推力矢量参与度，具体取决于喷口配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|ElevatorToThrust",
+      "label": "升降舵推力偏转",
+      "plain": "升降舵输入与矢量推力的关联表。",
+      "effect": "会改变俯仰时的推力矢量参与度，具体取决于喷口配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|Horizontal[]",
+      "label": "喷口水平范围表",
+      "plain": "矢量喷口在水平方向的角度范围表。",
+      "effect": "会改变水平偏转的可用范围，具体取决于喷口结构。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|ReverseToThrustDeflection",
+      "label": "反推偏转",
+      "plain": "反推状态下的喷流偏转设定。",
+      "effect": "会改变反推气流方向，具体效果取决于机构布置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|ThrustMaxCoeff_0_6",
+      "label": "推力系数0-6",
+      "plain": "发动机推力特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该网格点上的推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|Vtol",
+      "label": "喷口垂直权重",
+      "plain": "喷口偏转对垂直推力贡献的权重。",
+      "effect": "会改变垂直推力分配，具体取决于喷口布局。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Load4",
+      "label": "温度负荷段4",
+      "plain": "发动机温度模型中第 4 个负荷段的参数块。",
+      "effect": "会改变升温与散热的计算分段，实际温度表现还取决于冷却设置与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_7_0",
+      "label": "加力推力系数7-0",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力推力倍率。",
+      "effect": "会改变该网格点上的加力推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_8_0",
+      "label": "加力推力系数8-0",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力推力倍率。",
+      "effect": "会影响该速度与工况下的加力推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_8_5",
+      "label": "加力推力系数8-5",
+      "plain": "发动机加力推力曲线中该速度与工况网格点的系数。",
+      "effect": "会调整该速度与工况点的加力推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_0_11",
+      "label": "推力系数0-11",
+      "plain": "发动机推力特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的推力分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_1_7",
+      "label": "推力系数1-7",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会调整该速度与工况点的推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_2_8",
+      "label": "推力系数2-8",
+      "plain": "发动机推力特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该网格点上的推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_3_9",
+      "label": "推力系数3-9",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会调整该速度与工况点的推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_8_0",
+      "label": "推力系数8-0",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格推力倍率。",
+      "effect": "会调整该速度与工况点的推力系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_8_5",
+      "label": "推力系数8-5",
+      "plain": "发动机推力特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该速度与工况组合下的推力输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_0_11",
+      "label": "扭矩系数0-11",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该网格点上的扭矩水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_1_7",
+      "label": "扭矩系数1-7",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该网格点上的扭矩水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_2_8",
+      "label": "扭矩系数2-8",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格扭矩倍率。",
+      "effect": "会调整该速度与工况点的扭矩系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_3_9",
+      "label": "扭矩系数3-9",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该网格点上的扭矩水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_8_0",
+      "label": "扭矩系数8-0",
+      "plain": "发动机扭矩曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该网格点上的扭矩水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_8_5",
+      "label": "扭矩系数8-5",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格扭矩倍率。",
+      "effect": "会影响该速度与工况下的扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_0_1",
+      "label": "加力扭矩系数0-1",
+      "plain": "发动机加力扭矩曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该速度与工况组合下的加力扭矩输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_1_0",
+      "label": "加力扭矩系数1-0",
+      "plain": "发动机加力扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该速度与工况组合下的加力扭矩输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_1_6",
+      "label": "加力扭矩系数1-6",
+      "plain": "发动机加力扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的加力扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_2_5",
+      "label": "加力扭矩系数2-5",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力扭矩倍率。",
+      "effect": "会影响该速度与工况下的加力扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_3_4",
+      "label": "加力扭矩系数3-4",
+      "plain": "发动机加力扭矩曲线中该速度与工况网格点的系数。",
+      "effect": "会影响该速度与工况下的加力扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_4_3",
+      "label": "加力扭矩系数4-3",
+      "plain": "发动机加力扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的加力扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_5_2",
+      "label": "加力扭矩系数5-2",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力扭矩倍率。",
+      "effect": "会影响该速度与工况下的加力扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_6_1",
+      "label": "加力扭矩系数6-1",
+      "plain": "发动机加力扭矩曲线中该速度与工况网格点的系数。",
+      "effect": "会影响该速度与工况下的加力扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Velocity_0",
+      "label": "推力速度档0",
+      "plain": "推力特性表中第 0 个速度分段点的取值。",
+      "effect": "会移动推力随速度变化的分段边界，实际影响取决于整条推力曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Velocity_4",
+      "label": "推力速度档4",
+      "plain": "推力特性表中第 4 个速度分段点的取值。",
+      "effect": "会移动推力随速度变化的分段边界，实际影响取决于整条推力曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "FlyByWire|ModePreset0",
+      "label": "飞控预设0",
+      "plain": "电传飞控第 0 号模式预设块。",
+      "effect": "属于预设结构增删，会改变可用飞控模式及其参数组合。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Gear|WaterRudderSpeedRange[]",
+      "label": "水舵速度范围表",
+      "plain": "水上转向舵（水舵）在各速度下有效范围的分段表。",
+      "effect": "会影响水上转向的有效区间，具体取决于浮航状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|MinimalLoadFactor",
+      "label": "最小载荷系数",
+      "plain": "允许的最小（负向）载荷系数限制。",
+      "effect": "会影响负过载极限与结构判定，具体取决于机体强度设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|stab2_dm",
+      "label": "尾翼2质量",
+      "plain": "质量分配表里「尾翼2」这一部件的质量设定。",
+      "effect": "会影响整机重心与转动惯量，实际手感还取决于总重与挂载分布。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Passport|alt0",
+      "label": "档案高度档0",
+      "plain": "性能档案中第 0 个高度分层值。",
+      "effect": "属于档案/数据卡数值，通常用于展示与校验，不必然直接改变飞行模型。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|ArcadeAxialAirFlowRange[]",
+      "label": "街机轴流范围表",
+      "plain": "街机模式下轴向来流范围的简化表。",
+      "effect": "会改变街机模式的气流建模范围，具体表现取决于模式设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|ForceToBladeAngle",
+      "label": "受力转桨距",
+      "plain": "气动力对桨距（桨叶角）的反馈影响。",
+      "effect": "会改变桨距随受力变化的程度，具体表现取决于调速器。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|AirFlow2",
+      "label": "桨叶气流2",
+      "plain": "桨叶气流模型中第 2 组气流参数。",
+      "effect": "会改变该组气流下的拉力/阻力计算，具体表现取决于整条曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|BladePitch2",
+      "label": "桨叶桨距2",
+      "plain": "第 2 号桨叶的桨距角设定。",
+      "effect": "会改变该桨叶迎风角度，具体效率取决于转速与速度。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|Controls",
+      "label": "螺旋桨控制块",
+      "plain": "螺旋桨控制（桨距/顺桨等）配置块。",
+      "effect": "属于子结构增删，会决定可用控制项。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|FlapCompensatorEfficiency",
+      "label": "襟翼补偿效率",
+      "plain": "襟翼对桨叶气流补偿的效率系数。",
+      "effect": "会改变放襟翼时的拉力损失补偿，具体取决于布局。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|GovernorSpeed",
+      "label": "调速器转速",
+      "plain": "定速桨调速器维持的目标转速。",
+      "effect": "会改变桨叶维持的转速，实际推力取决于桨距与速度。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|HasPitchCoaxialDiffControl",
+      "label": "共轴差动桨距",
+      "plain": "是否支持共轴桨差动桨距的开关。",
+      "effect": "会改变共轴桨的扭矩配平方式，具体取决于控制逻辑。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|MachMax1",
+      "label": "桨型马赫上限1",
+      "plain": "该桨型极曲线第 1 段的马赫数上限。",
+      "effect": "会改变该段极曲线的有效马赫范围，实际影响取决于相邻分段取值。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|MultLimit2",
+      "label": "桨型极曲线限值2",
+      "plain": "该桨型极曲线第 2 段的限值倍率。",
+      "effect": "会改变该段的升力与力矩限幅，具体表现取决于整体极曲线调校。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|MultLineCoeff2",
+      "label": "桨型线性系数2",
+      "plain": "该桨型极曲线第 2 段线性段的斜率系数。",
+      "effect": "会改变该段升力随迎角增长的快慢，实际手感还取决于整机气动。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|MultMachMax7",
+      "label": "桨型马赫修正7",
+      "plain": "该桨型第 7 段马赫上限的修正倍率。",
+      "effect": "会微调该段的马赫边界，具体影响取决于相邻分段与当前飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|PitchDamping",
+      "label": "桨距阻尼",
+      "plain": "桨距变化的阻尼系数。",
+      "effect": "会影响变距响应速度与稳定性，具体取决于调速器设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType0|ScreenEffectVelMult",
+      "label": "遮蔽效应速度倍率",
+      "plain": "机体对桨盘遮蔽效应随速度的倍率。",
+      "effect": "会改变不同速度下的拉力损失，具体取决于布局。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|ClAfterCritLow",
+      "label": "桨型超临界升力低段",
+      "plain": "该桨型超过临界迎角后低段的升力系数。",
+      "effect": "会改变超临界后的升力衰减趋势，具体表现取决于相邻分段。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Test|mass",
+      "label": "测试质量",
+      "plain": "测试（Test）块中的质量参数，字段名不足以确定其正式用途。",
+      "effect": "按原始配置保留，通常不参与正式性能计算。",
+      "impactKind": "unknown",
+      "confidence": "low"
+    },
+    {
+      "id": "Aerodynamics|AoaShiftAdd6",
+      "label": "迎角偏移6",
+      "plain": "该翼面第 6 组附加迎角偏移量。",
+      "effect": "会整体平移该组气动曲线的迎角基准，具体影响取决于相邻设定。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|AoaLimitsManeuverabilityMult0",
+      "label": "迎角限制机动倍率",
+      "plain": "迎角限制下机动性倍率的第 0 档设定。",
+      "effect": "会影响大迎角时的可用机动，具体取决于限制逻辑。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Autopilot|RollLimByRaltitude",
+      "label": "滚转限制随高度",
+      "plain": "按相对高度分段的滚转限制定义项。",
+      "effect": "会改变不同高度下的滚转权限，具体取决于设定分段。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|Altitude_5",
+      "label": "推力高度档5",
+      "plain": "推力特性表中第 5 个高度分段点的取值。",
+      "effect": "会移动推力随高度衰减的分段边界，实际高空表现取决于整条高度曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ClAfterCritHigh",
+      "label": "桨叶超临界升力高段",
+      "plain": "螺旋桨超过临界迎角后高段的升力系数。",
+      "effect": "会改变超临界后的升力保持能力，具体手感取决于整体极曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|Load5",
+      "label": "温度负荷段5",
+      "plain": "发动机温度模型中第 5 个负荷段的参数块。",
+      "effect": "会改变升温与散热的计算分段，实际温度表现还取决于冷却设置与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|OilTemperatureNoFlow",
+      "label": "无流滑油温度",
+      "plain": "无冷却气流状态下的滑油温度设定。",
+      "effect": "会影响停车或低流量状态下的油温表现，具体取决于冷却模型。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|RPMAfterburner",
+      "label": "加力转速",
+      "plain": "加力状态下的目标转速。",
+      "effect": "会改变加力时的转速水平，具体推力取决于加力推力曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ThrottleRPMAuto4",
+      "label": "自动油门转速4",
+      "plain": "自动油门模式下第 4 档目标转速。",
+      "effect": "会改变自动油门的转速目标，实际推力取决于该档设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|ThrustMaxCoeff_5_5",
+      "label": "推力系数5-5",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该网格点上的推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|TorqueMaxCoeff_5_4",
+      "label": "扭矩系数5-4",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine0|WaterMinThermostatThermalConductionCoeff",
+      "label": "节温器最小导热",
+      "plain": "水温节温器在最小开度时的导热系数。",
+      "effect": "会影响暖机与过热的过渡，具体表现取决于冷却循环。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|Altitude_1",
+      "label": "推力高度档1",
+      "plain": "推力特性表中第 1 个高度分段点的取值。",
+      "effect": "会移动推力随高度衰减的分段边界，实际高空表现取决于整条高度曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|ExtinguisherNum",
+      "label": "灭火器数量",
+      "plain": "灭火器/灭火瓶的数量。",
+      "effect": "会影响可用的灭火次数，具体表现取决于损伤与火情。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|Power",
+      "label": "灭火器功率",
+      "plain": "灭火系统的灭火能力参数。",
+      "effect": "会影响灭火成功率倾向，具体取决于火情规模。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|ThrustMaxCoeff_1_4",
+      "label": "推力系数1-4",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该速度与工况组合下的推力输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Engine1|TorqueMaxCoeff_1_4",
+      "label": "扭矩系数1-4",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Altitude_9",
+      "label": "推力高度档9",
+      "plain": "推力特性表中第 9 个高度分段点的取值。",
+      "effect": "会移动推力随高度衰减的分段边界，实际高空表现取决于整条高度曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|Ceiling1",
+      "label": "增压高度上限1",
+      "plain": "压气机第 1 档工作高度上限。",
+      "effect": "会影响该档增压的有效高度范围，具体取决于整条高度曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|NoFlowMode",
+      "label": "无气流模式",
+      "plain": "无冷却气流时的温度处理模式。",
+      "effect": "会影响停车或受损后的升温表现，具体取决于冷却模型。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|RadiatorMode0",
+      "label": "散热器模式0",
+      "plain": "散热器第 0 种工作模式的设定。",
+      "effect": "会改变散热控制逻辑，实际表现取决于冷却需求。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrAftMaxCoeff_6_0",
+      "label": "加力推力系数6-0",
+      "plain": "发动机加力推力曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该速度与工况组合下的加力推力输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|ThrustMaxCoeff_9_5",
+      "label": "推力系数9-5",
+      "plain": "发动机推力曲线中该速度与工况网格点的系数。",
+      "effect": "会改变该网格点上的推力水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_9_1",
+      "label": "扭矩系数9-1",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会调整该速度与工况点的扭矩系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TorqueMaxCoeff_9_7",
+      "label": "扭矩系数9-7",
+      "plain": "发动机扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该网格点上的扭矩水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_1_7",
+      "label": "加力扭矩系数1-7",
+      "plain": "发动机特性表中按速度档与工况档交叉索引的一格加力扭矩倍率。",
+      "effect": "会调整该速度与工况点的加力扭矩系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_3_7",
+      "label": "加力扭矩系数3-7",
+      "plain": "发动机加力扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该网格点上的加力扭矩水平，实际加速与爬升还取决于重量、阻力与当前油门。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_5_7",
+      "label": "加力扭矩系数5-7",
+      "plain": "发动机加力扭矩曲线中该速度与工况网格点的系数。",
+      "effect": "会调整该速度与工况点的加力扭矩系数，具体加速表现取决于重量、阻力与发动机整体曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_7_0",
+      "label": "加力扭矩系数7-0",
+      "plain": "发动机加力扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会影响该速度与工况下的加力扭矩分配，真实表现还取决于整机调校与飞行剖面。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|TrqAftMaxCoeff_7_6",
+      "label": "加力扭矩系数7-6",
+      "plain": "发动机加力扭矩特性表在对应速度档与工况档上的系数取值。",
+      "effect": "会改变该速度与工况组合下的加力扭矩输出，实际加速与爬升表现还取决于整机重量、阻力与油门使用。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|WaterMinRadiatorThermalConductionCoeff",
+      "label": "散热器最小导热",
+      "plain": "散热器在最小流量时的导热系数。",
+      "effect": "会影响散热效率下限，实际表现取决于气流与水温。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "EngineType0|WaterThermostatSetPoint",
+      "label": "水温节温设定",
+      "plain": "水温节温器开始动作的设定温度。",
+      "effect": "会改变冷却系统介入的温度点，具体表现取决于散热能力。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Gear|WaterRudderSpeedRange",
+      "label": "水舵速度范围",
+      "plain": "水上转向舵（水舵）有效速度范围的定义项。",
+      "effect": "会影响水上转向的有效区间，具体取决于浮航状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|FlapsDestructionIndSpeedP0",
+      "label": "襟翼破坏速度",
+      "plain": "襟翼开始被判定破坏的指示空速阈值。",
+      "effect": "会影响放襟翼时的速度上限与破坏判定，具体取决于襟翼档位。",
+      "impactKind": "aerodynamics",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|gun4_dm",
+      "label": "火炮4质量",
+      "plain": "质量分配表里「火炮4」这一部件的质量设定。",
+      "effect": "会影响整机重心与转动惯量，实际手感还取决于总重与挂载分布。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|propeller_shaft2_dm",
+      "label": "螺旋桨轴2质量",
+      "plain": "质量分配表里「螺旋桨轴2」这一部件的质量设定。",
+      "effect": "会改变该部件质量与整机重心分布，进而影响操控惯性，具体取决于总重与载荷。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|tank11_priority",
+      "label": "11号油箱优先级",
+      "plain": "多油箱供油顺序中第 11 号油箱的优先级。",
+      "effect": "会改变燃油消耗顺序与重心变化过程，具体取决于供油逻辑。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Mass|tank3_external",
+      "label": "3号外挂油箱",
+      "plain": "第 3 号油箱是否为外挂（可抛放）油箱的设定。",
+      "effect": "会影响外挂油箱的挂载与抛弃逻辑，具体取决于挂载配置。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Passport|alt1",
+      "label": "档案高度档1",
+      "plain": "性能档案中第 1 个高度分层值。",
+      "effect": "属于档案/数据卡数值，通常用于展示与校验，不必然直接改变飞行模型。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "Passport|minTurnTimeWep",
+      "label": "WEP最小盘旋时间",
+      "plain": "性能档案中加力状态下的最小盘旋（转弯）时间。",
+      "effect": "属于档案/数据卡数值，通常用于展示与校验，不必然直接改变飞行模型。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "Passport|speedType1",
+      "label": "速度类型1",
+      "plain": "性能档案速度值的类型/模式标记。",
+      "effect": "属于档案字段标记变化，通常不影响实际飞行性能。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "Passport|turnTimeFlaps",
+      "label": "襟翼盘旋时间",
+      "plain": "性能档案中放下襟翼时的盘旋时间。",
+      "effect": "属于档案/数据卡数值，通常用于展示与校验，不必然直接改变飞行模型。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|AirFlow4",
+      "label": "桨叶气流4",
+      "plain": "桨叶气流模型中第 4 组气流参数。",
+      "effect": "会改变该组气流下的拉力/阻力计算，具体表现取决于整条曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|Aoa0",
+      "label": "基准迎角",
+      "plain": "桨叶的基准迎角（零升迎角参考）。",
+      "effect": "会改变桨叶受力基准，具体效率取决于转速与速度。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|BladePitch1",
+      "label": "桨叶桨距1",
+      "plain": "螺旋桨第 1 号桨叶的桨距角设定。",
+      "effect": "会改变该桨叶的迎风角度与效率，具体推力还取决于转速与飞行速度。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|BladeWidth2",
+      "label": "桨叶宽度2",
+      "plain": "第 2 号桨叶的弦长/宽度设定。",
+      "effect": "会影响该桨叶的拉力与阻力，具体表现取决于整体桨型。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|Coaxial",
+      "label": "共轴双桨标志",
+      "plain": "是否为共轴双桨结构的标志。",
+      "effect": "属于结构开关，会改变前后桨的相互影响与效率。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|Damage",
+      "label": "螺旋桨损伤块",
+      "plain": "螺旋桨损伤与失效参数块。",
+      "effect": "属于子结构增删，会影响桨叶受损后的表现。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|FlyBarStabilizationMult",
+      "label": "稳定杆增稳倍率",
+      "plain": "稳定杆（飞杆）对桨距的增稳倍率。",
+      "effect": "会影响旋翼/桨叶的稳定性，具体表现取决于操控输入。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|GovernorMaxParam",
+      "label": "调速器上限",
+      "plain": "调速器允许的最大调节参数。",
+      "effect": "会限制变距范围，具体表现取决于桨距设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|HasFeatheringControl",
+      "label": "顺桨控制开关",
+      "plain": "是否具备顺桨（feathering）控制的开关。",
+      "effect": "会影响单发失效后的阻力，具体效果取决于螺旋桨机构。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|MachCrit2",
+      "label": "桨叶临界马赫数2",
+      "plain": "螺旋桨极曲线的第 2 个临界马赫数分段点。",
+      "effect": "会移动该段的马赫边界，跨声速区的升阻与操稳随之变化，具体取决于整条极曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|MachFactor",
+      "label": "桨叶马赫修正因子",
+      "plain": "螺旋桨随马赫数变化的整体修正因子。",
+      "effect": "会整体缩放该部件的马赫效应，具体影响取决于其余分段参数。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|MachMax6",
+      "label": "桨叶马赫上限6",
+      "plain": "螺旋桨极曲线第 6 段的马赫数上限。",
+      "effect": "会改变该段极曲线的有效马赫范围，实际影响取决于相邻分段取值。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|MultLimit5",
+      "label": "桨叶极曲线限值5",
+      "plain": "螺旋桨极曲线第 5 段的限值倍率。",
+      "effect": "会改变该段的升力与力矩限幅，具体表现取决于整体极曲线调校。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|MultLineCoeff4",
+      "label": "桨叶线性系数4",
+      "plain": "螺旋桨极曲线第 4 段线性段的斜率系数。",
+      "effect": "会改变该段升力随迎角增长的快慢，实际手感还取决于整机气动。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|MultMachMax3",
+      "label": "桨叶马赫修正3",
+      "plain": "螺旋桨第 3 段马赫上限的修正倍率。",
+      "effect": "会微调该段的马赫边界，具体影响取决于相邻分段与当前飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|NumBlades",
+      "label": "桨叶数量",
+      "plain": "螺旋桨的桨叶数量。",
+      "effect": "会改变拉力与效率特性，具体表现取决于桨型与转速。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|PitchMax",
+      "label": "最大桨距",
+      "plain": "调速器允许的最大桨距角。",
+      "effect": "会限制高距位拉力，具体表现取决于飞行状态与调速器。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|RollDamping",
+      "label": "滚转阻尼",
+      "plain": "螺旋桨产生的滚转阻尼。",
+      "effect": "会改变滚转惯性感，具体表现取决于桨型与转速。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller0|VortexRingVFlowToReturnDist",
+      "label": "涡环回流距离",
+      "plain": "涡环状态回流影响的距离参数。",
+      "effect": "会影响大迎角/低速时的气流干扰，具体表现取决于飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|AirFlowSolver",
+      "label": "气流求解器",
+      "plain": "桨叶气流解算方式的类型枚举。",
+      "effect": "属于算法选择项，会改变气流建模方式。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|ArcadeTangAirFlowMin",
+      "label": "街机切流下限",
+      "plain": "街机模式下切向气流的下限值。",
+      "effect": "会改变街机模式的桨叶气流简化，具体表现取决于模式设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|BladePitch3",
+      "label": "桨叶桨距3",
+      "plain": "螺旋桨第 3 号桨叶的桨距角设定。",
+      "effect": "会改变该桨叶的迎风角度与效率，具体推力还取决于转速与飞行速度。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|CdMin",
+      "label": "桨叶最小阻力系数",
+      "plain": "螺旋桨极曲线的最小阻力系数。",
+      "effect": "会影响该状态下的阻力水平，实际速度表现还取决于整机阻力与动力。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|Controls",
+      "label": "螺旋桨控制块",
+      "plain": "螺旋桨控制（桨距/顺桨等）配置块。",
+      "effect": "属于子结构增删，会决定可用控制项。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|DampingMultByFlow",
+      "label": "阻尼随流倍率",
+      "plain": "阻尼随气流速度变化的倍率。",
+      "effect": "会改变不同速度下的阻尼表现，具体取决于整条曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|GovernorAfterburnerParam",
+      "label": "调速器加力参数",
+      "plain": "加力状态下调速器的参数修正。",
+      "effect": "会改变加力时的桨距/转速控制，具体取决于整机设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|HasAutoPitchControl",
+      "label": "自动桨距开关",
+      "plain": "是否具备自动桨距控制的开关。",
+      "effect": "会决定能否自动变距，具体表现取决于调速器逻辑。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|lineClCoeff",
+      "label": "桨叶升力线斜率",
+      "plain": "螺旋桨升力线线性段的斜率系数。",
+      "effect": "会改变升力随迎角的增长速率，具体手感取决于整机气动。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|MachCrit6",
+      "label": "桨叶临界马赫数6",
+      "plain": "螺旋桨极曲线的第 6 个临界马赫数分段点。",
+      "effect": "会移动该段的马赫边界，跨声速区的升阻与操稳随之变化，具体取决于整条极曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|MachMax4",
+      "label": "桨叶马赫上限4",
+      "plain": "螺旋桨极曲线第 4 段的马赫数上限。",
+      "effect": "会改变该段极曲线的有效马赫范围，实际影响取决于相邻分段取值。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|MultLimit3",
+      "label": "桨叶极曲线限值3",
+      "plain": "螺旋桨极曲线第 3 段的限值倍率。",
+      "effect": "会改变该段的升力与力矩限幅，具体表现取决于整体极曲线调校。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|MultLineCoeff2",
+      "label": "桨叶线性系数2",
+      "plain": "螺旋桨极曲线第 2 段线性段的斜率系数。",
+      "effect": "会改变该段升力随迎角增长的快慢，实际手感还取决于整机气动。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|MultMachMax1",
+      "label": "桨叶马赫修正1",
+      "plain": "螺旋桨第 1 段马赫上限的修正倍率。",
+      "effect": "会微调该段的马赫边界，具体影响取决于相邻分段与当前飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|MultMachMax7",
+      "label": "桨叶马赫修正7",
+      "plain": "螺旋桨第 7 段马赫上限的修正倍率。",
+      "effect": "会微调该段的马赫边界，具体影响取决于相邻分段与当前飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|PitchDamping",
+      "label": "桨距阻尼",
+      "plain": "桨距变化的阻尼系数。",
+      "effect": "会影响变距响应速度与稳定性，具体取决于调速器设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|RotationToAirflow",
+      "label": "旋转气流耦合",
+      "plain": "螺旋桨旋转对气流方向的耦合系数。",
+      "effect": "会影响桨后气流与机翼干扰，具体表现取决于布局。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Propeller1|VortexRingVFlowToReturnDist",
+      "label": "涡环回流距离",
+      "plain": "涡环状态回流影响的距离参数。",
+      "effect": "会影响大迎角/低速时的气流干扰，具体表现取决于飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|AfterCritParabAngle",
+      "label": "桨型超临界抛物线角",
+      "plain": "该桨型超临界段抛物线拟合的角度参数。",
+      "effect": "会改变超临界升力曲线的弯曲程度，具体表现取决于极曲线拟合。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|alphaCritLow",
+      "label": "桨型低段临界迎角",
+      "plain": "该桨型低段工作区的临界迎角。",
+      "effect": "会改变小迎角段的升力转折，具体表现取决于相邻设定。",
+      "impactKind": "mobility",
+      "confidence": "high"
+    },
+    {
+      "id": "PropellerType1|BladeAngleMax",
+      "label": "桨叶最大角",
+      "plain": "桨叶可达的最大安装角。",
+      "effect": "会限制高距位效率，具体表现取决于调速器与飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|BladeWidth0",
+      "label": "桨叶宽度0",
+      "plain": "第 0 号桨叶的弦长/宽度设定。",
+      "effect": "会影响该桨叶的拉力与阻力，具体表现取决于整体桨型。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|ClAfterCrit",
+      "label": "桨型超临界升力",
+      "plain": "该桨型超过临界迎角后的升力系数设定。",
+      "effect": "会影响失速后的升力水平，具体表现取决于整条极曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|CriticalIas",
+      "label": "临界指示空速",
+      "plain": "螺旋桨受损/失效判定的临界指示空速。",
+      "effect": "会影响该判定发生的速度条件，具体取决于损伤模型。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|FlapCompensatorEfficiency",
+      "label": "襟翼补偿效率",
+      "plain": "襟翼对桨叶气流补偿的效率系数。",
+      "effect": "会改变放襟翼时的拉力损失补偿，具体取决于布局。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|GovernorAfterburnerParam",
+      "label": "调速器加力参数",
+      "plain": "加力状态下调速器的参数修正。",
+      "effect": "会改变加力时的桨距/转速控制，具体取决于整机设定。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|HasAutoPitchControl",
+      "label": "自动桨距开关",
+      "plain": "是否具备自动桨距控制的开关。",
+      "effect": "会决定能否自动变距，具体表现取决于调速器逻辑。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|lineClCoeff",
+      "label": "桨型升力线斜率",
+      "plain": "该桨型升力线线性段的斜率系数。",
+      "effect": "会改变升力随迎角的增长速率，具体手感取决于整机气动。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|MachCrit6",
+      "label": "桨型临界马赫数6",
+      "plain": "该桨型极曲线的第 6 个临界马赫数分段点。",
+      "effect": "会移动该段的马赫边界，跨声速区的升阻与操稳随之变化，具体取决于整条极曲线。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|MachMax4",
+      "label": "桨型马赫上限4",
+      "plain": "该桨型极曲线第 4 段的马赫数上限。",
+      "effect": "会改变该段极曲线的有效马赫范围，实际影响取决于相邻分段取值。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|MultLimit3",
+      "label": "桨型极曲线限值3",
+      "plain": "该桨型极曲线第 3 段的限值倍率。",
+      "effect": "会改变该段的升力与力矩限幅，具体表现取决于整体极曲线调校。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|MultLineCoeff2",
+      "label": "桨型线性系数2",
+      "plain": "该桨型极曲线第 2 段线性段的斜率系数。",
+      "effect": "会改变该段升力随迎角增长的快慢，实际手感还取决于整机气动。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|MultMachMax1",
+      "label": "桨型马赫修正1",
+      "plain": "该桨型第 1 段马赫上限的修正倍率。",
+      "effect": "会微调该段的马赫边界，具体影响取决于相邻分段与当前飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|MultMachMax7",
+      "label": "桨型马赫修正7",
+      "plain": "该桨型第 7 段马赫上限的修正倍率。",
+      "effect": "会微调该段的马赫边界，具体影响取决于相邻分段与当前飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|PitchCyclicRollAngles",
+      "label": "周期滚转桨距表",
+      "plain": "周期变距中滚转方向的桨距角表。",
+      "effect": "会改变滚转操纵的桨距响应，具体取决于旋翼/桨叶配置。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|Radius",
+      "label": "螺旋桨半径",
+      "plain": "螺旋桨的半径（桨叶长度）。",
+      "effect": "会影响桨盘面积与拉力，实际推力还取决于转速与桨距。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "PropellerType1|VortexRingVFlowToReturnDist",
+      "label": "涡环回流距离",
+      "plain": "涡环状态回流影响的距离参数。",
+      "effect": "会影响大迎角/低速时的气流干扰，具体表现取决于飞行状态。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Transmission0|CorrectPropellerToTransmissionLink",
+      "label": "桨-传动校正",
+      "plain": "螺旋桨与传动系统连接方式的校正设置。",
+      "effect": "会影响动力传递与桨叶联动，具体取决于传动布局。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "Transmission0|PropellerReductor1",
+      "label": "螺旋桨减速器1",
+      "plain": "第 1 组螺旋桨减速器（减速比）参数。",
+      "effect": "会改变桨叶转速与扭矩匹配，具体取决于发动机与桨型。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|prevModification",
+      "label": "前置改装件",
+      "plain": "改装件研发树中需先解锁的前置改装件标识。",
+      "effect": "属于研发顺序引用变化，会改变解锁路径与进度展示，通常不影响载具性能。",
+      "impactKind": "progression",
+      "confidence": "high"
+    },
+    {
+      "id": "modifications|rotatedTurret",
+      "label": "炮塔随动开关",
+      "plain": "烟雾弹发射器效果块中炮塔是否随动或旋转的开关项。",
+      "effect": "会改变发射装置与炮塔的联动方式，属于配置行为变化。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|cn_ls_500j",
+      "label": "雷石500J挂载",
+      "plain": "新增或移除的改装件条目，为载具提供雷石500J 制导炸弹挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于挂载物本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|cn_ls_6_250_ir",
+      "label": "雷石250红外挂载",
+      "plain": "新增或移除的改装件条目，提供 6 枚 250kg 红外制导炸弹挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于挂载物本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|horDriveDm",
+      "label": "水平驱动损伤件",
+      "plain": "炮塔水平驱动机构对应的损伤模型部件引用。",
+      "effect": "会影响该机构被命中后的损坏判定与修复表现，具体取决于损伤参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|cn_pl8",
+      "label": "霹雳8挂载",
+      "plain": "新增或移除的改装件条目，提供霹雳 8 空空导弹挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于导弹本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|MAW_system_heli_false_thermal_targets_large",
+      "label": "大型红外诱饵",
+      "plain": "直升机导弹逼近告警系统使用的大型红外诱饵条目。",
+      "effect": "会改变诱饵的数量或类型，具体干扰效果取决于来袭弹的制导方式。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|salvoDelay",
+      "label": "齐射间隔",
+      "plain": "武器齐射或连发之间的延迟时间。",
+      "effect": "会改变连发节奏与投弹间隔，实际命中效果还取决于弹道与目标。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|us_aim_7m",
+      "label": "麻雀导弹挂载",
+      "plain": "新增或移除的改装件条目，提供 AIM-7M 麻雀空空导弹挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于导弹本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|isEnabledByDefaultForAddMrank",
+      "label": "附加等级默认解锁",
+      "plain": "该改装件是否在附加等级（AddMrank）下默认启用的标志。",
+      "effect": "属于解锁与研发配置变化，通常不影响载具性能。",
+      "impactKind": "progression",
+      "confidence": "high"
+    },
+    {
+      "id": "modifications|accuracyAir",
+      "label": "对空射击精度",
+      "plain": "武器对空射击的精度参数。",
+      "effect": "会改变对空散布表现，但不代表确定的命中率提升。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|ch_kd_88a",
+      "label": "KD-88A挂载",
+      "plain": "新增或移除的改装件条目，提供 KD-88A 空地导弹挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于导弹本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|DelayAfterShoot",
+      "label": "射击后延迟",
+      "plain": "射击后到可再次射击或切换武器之间的延迟。",
+      "effect": "会影响连射与切换节奏，具体取决于武器逻辑。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|errMeasureVel",
+      "label": "测速误差",
+      "plain": "火控对目标速度测量的误差参数。",
+      "effect": "会影响提前量解算精度，具体取决于目标运动与射击条件。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|forestallTime",
+      "label": "预置提前时间",
+      "plain": "火控提前量（预判）的时间参数。",
+      "effect": "会改变提前量大小，具体命中效果取决于目标运动。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|MAW_system_heli_false_thermal_targets",
+      "label": "红外诱饵目标",
+      "plain": "直升机导弹逼近告警系统使用的红外诱饵（假热目标）条目。",
+      "effect": "会改变诱饵的数量或类型，具体干扰效果取决于来袭弹的制导方式。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|shellCasingEmitter",
+      "label": "抛壳特效",
+      "plain": "射击时抛壳效果使用的粒子或发射器条目。",
+      "effect": "属于表现层特效变化，通常不影响射击性能。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "modifications|us_1000lb_mk83_ls_6_500",
+      "label": "千磅复合挂载",
+      "plain": "新增或移除的改装件条目，提供 1000 磅 Mk83 与 6×500 磅激光制导炸弹的复合挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于挂载物本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|105mm_china_HE_VT_ammo_pack",
+      "label": "105毫米VT弹包",
+      "plain": "新增或移除的改装件条目，提供 105mm 中国 HE-VT 弹药包。",
+      "effect": "会改变可用弹种与研发项，实际效果取决于弹药本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|autoTargetTracker",
+      "label": "自动目标跟踪",
+      "plain": "光电或激光测距设备是否具备自动目标跟踪的开关。",
+      "effect": "会改变跟踪方式，具体效果取决于传感器与目标特征。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|cn_fire_snake_90a",
+      "label": "火蛇90A火箭",
+      "plain": "新增或移除的改装件条目，提供火蛇 90A 火箭弹挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于火箭弹本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|cn_sns_bomb",
+      "label": "SNS制导炸弹",
+      "plain": "新增或移除的改装件条目，提供 SNS 制导炸弹挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于炸弹本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|flash",
+      "label": "炮口闪光特效",
+      "plain": "射击时炮口闪光效果的定义项。",
+      "effect": "属于表现层特效变化，通常不影响射击性能。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "modifications|lim3",
+      "label": "限制表第三项",
+      "plain": "武器限制表中的第三个限制条目。",
+      "effect": "会改变对应限制条件，具体行为取决于该表定义。",
+      "impactKind": "firepower",
+      "confidence": "low"
+    },
+    {
+      "id": "modifications|mi_28_C13",
+      "label": "C13火箭巢",
+      "plain": "新增或移除的改装件条目，提供 C13 火箭巢挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于火箭弹本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|qjk_99_new_gun",
+      "label": "99式机炮",
+      "plain": "新增或移除的改装件条目，提供 99 式机炮相关改装。",
+      "effect": "会改变可用武器与研发项，实际效果取决于火炮本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|su_25_x29te",
+      "label": "X-29TE挂载",
+      "plain": "新增或移除的改装件条目，提供 X-29TE 导弹挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于导弹本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|targetPriorityDefault",
+      "label": "默认目标优先级",
+      "plain": "炮塔或武器自动选择目标时的默认优先级。",
+      "effect": "会影响自动火控的目标取舍，具体取决于交战环境。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|us_agm_65g",
+      "label": "AGM-65G挂载",
+      "plain": "新增或移除的改装件条目，提供 AGM-65G 小牛导弹挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于导弹本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "modifications|us_hydra_70",
+      "label": "九头蛇火箭弹",
+      "plain": "新增或移除的改装件条目，提供九头蛇 70 毫米火箭弹挂载。",
+      "effect": "会改变可用挂载与研发项，实际效果取决于火箭弹本身的性能数据。",
+      "impactKind": "progression",
+      "confidence": "medium"
+    },
+    {
+      "id": "VehiclePhys|neutralGearRatio",
+      "label": "空挡传动比",
+      "plain": "变速箱空挡位置的传动比设定。",
+      "effect": "会影响空挡滑行与动力衔接，具体表现取决于传动与重量。",
+      "impactKind": "mobility",
+      "confidence": "high"
+    },
+    {
+      "id": "VehiclePhys|Fuel",
+      "label": "燃油质量",
+      "plain": "载具燃料的质量设定。",
+      "effect": "会改变总重与续航，具体表现取决于油耗与行驶剖面。",
+      "impactKind": "mobility",
+      "confidence": "high"
+    },
+    {
+      "id": "PhysSys|PhysSys",
+      "label": "物理系统配置",
+      "plain": "载具物理系统（PhysSys）配置块的引用。",
+      "effect": "属于物理配置结构变化，会影响物理模拟的启用方式。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "VehiclePhys|minRPM",
+      "label": "最低转速",
+      "plain": "发动机怠速或最低稳定转速。",
+      "effect": "会影响怠速与起步表现，具体取决于传动匹配。",
+      "impactKind": "mobility",
+      "confidence": "medium"
+    },
+    {
+      "id": "VehiclePhys|wheel_l_01",
+      "label": "左01轮损伤权重",
+      "plain": "悬挂系统中左 01 号车轮的损伤权重。",
+      "effect": "会影响该车轮受损判定的权重，具体取决于悬挂布局。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "VehiclePhys|wheel_r_03",
+      "label": "右03轮损伤权重",
+      "plain": "悬挂系统中右 03 号车轮的损伤权重。",
+      "effect": "会影响该车轮受损判定的权重，具体取决于悬挂布局。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "lerxVapors|[]",
+      "label": "边条涡流拉烟",
+      "plain": "边条（LERX）涡流拉烟效果列表中的条目。",
+      "effect": "属于表现层特效增删，通常不影响飞行性能。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "stopSignalLights|[]",
+      "label": "刹车灯参数",
+      "plain": "刹车灯（停止信号灯）颜色与光照影响范围数组中的条目。",
+      "effect": "属于表现层灯光配置，通常不影响性能。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "ikPilot|model",
+      "label": "飞行员IK模型",
+      "plain": "飞行员 IK（骨骼）使用的模型引用。",
+      "effect": "属于表现层模型引用变化，通常不影响性能。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    },
+    {
+      "id": "cutting|emtr_break_fin_from",
+      "label": "尾翼断裂起点",
+      "plain": "尾翼折断（切割）线的起点坐标定义。",
+      "effect": "属于结构断裂表现定义，会影响破坏时的断开位置。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "hook|[]",
+      "label": "着舰钩偏转",
+      "plain": "着舰钩（钩索装置）偏转角数组中的条目。",
+      "effect": "属于机械偏转配置，会影响钩索动作的朝向。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "AfterBurner0|minStartingRingHeight",
+      "label": "尾焰起始高度",
+      "plain": "加力尾焰体积效果的最小起始环高度。",
+      "effect": "属于表现层特效范围，通常不影响推力。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "gunnerOpticFps|gunnerOpticFps",
+      "label": "炮手光学视角",
+      "plain": "炮手光学瞄具第一人称视角配置块。",
+      "effect": "属于视角与瞄具配置，会影响观瞄体验，不直接改变穿深或射速。",
+      "impactKind": "sensor",
+      "confidence": "high"
+    },
+    {
+      "id": "ilsJ8HK|ilsJ8HK",
+      "label": "仪表着陆配置",
+      "plain": "仪表着陆系统（ILS）引导配置块（按机型命名）。",
+      "effect": "属于导航辅助配置，会影响进近引导，不直接改变飞行性能。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "ActiveProtectionSystem|realShattersSplicing",
+      "label": "拦截弹破片拼接",
+      "plain": "主动防护系统拦截弹的破片拼接参数。",
+      "effect": "会影响拦截弹的毁伤表现，具体取决于拦截逻辑与弹种。",
+      "impactKind": "armor",
+      "confidence": "low"
+    },
+    {
+      "id": "AfterBurner0|radiusNoiseSpeed",
+      "label": "尾焰半径噪声",
+      "plain": "加力尾焰半径随机噪声的变化速度。",
+      "effect": "属于表现层特效参数，通常不影响推力。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "cutting|_emtr_break_wing0_l_from",
+      "label": "左翼断裂起点",
+      "plain": "左翼折断（切割）线的起点坐标定义（带下划线前缀的变体）。",
+      "effect": "属于结构断裂表现定义，会影响破坏时的断开位置。",
+      "impactKind": "structure",
+      "confidence": "low"
+    },
+    {
+      "id": "gunnerOpticFps|nvIndex",
+      "label": "夜视档位索引",
+      "plain": "炮手光学设备夜视或热像档位的索引。",
+      "effect": "会改变可用的夜视档位，具体成像效果取决于设备参数。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "helmetDesignatorZone4|helmetDesignatorZone4",
+      "label": "头盔瞄准区4",
+      "plain": "头盔瞄准具第 4 个指示区域的配置。",
+      "effect": "会影响头盔瞄准的可用范围与显示，具体取决于瞄准具逻辑。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "isBwOpticSight|isBwOpticSight",
+      "label": "黑白光学瞄具",
+      "plain": "是否为黑白（单色）光学瞄具的标志。",
+      "effect": "会改变瞄具成像风格，通常不影响命中判定。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "stopSignalLights|stopSignalLights",
+      "label": "刹车灯配置块",
+      "plain": "刹车灯（停止信号灯）配置块本身。",
+      "effect": "属于表现层灯光结构变化，通常不影响性能。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "AfterBurner0|maxBaseRadius",
+      "label": "尾焰基础半径",
+      "plain": "加力尾焰体积效果的最大基础半径。",
+      "effect": "属于表现层特效范围，通常不影响推力。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "chainIK|chainIK",
+      "label": "链式IK配置",
+      "plain": "链式 IK（骨骼链）配置块。",
+      "effect": "属于表现层骨骼配置，通常不影响性能。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    },
+    {
+      "id": "cutting|emtr_break_wing0_l_from",
+      "label": "左翼断裂起点",
+      "plain": "左翼折断（切割）线的起点坐标定义。",
+      "effect": "属于结构断裂表现定义，会影响破坏时的断开位置。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "default_skin|replace_tex",
+      "label": "默认涂装贴图",
+      "plain": "默认涂装中替换贴图的条目。",
+      "effect": "属于表现层贴图引用变化，通常不影响性能。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "gunnerOpticFps|turretNo",
+      "label": "关联炮塔编号",
+      "plain": "该光学视角关联的炮塔编号。",
+      "effect": "属于引用变化，会改变视角与炮塔的对应关系。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "haveCCRPForGun|haveCCRPForGun",
+      "label": "机炮连续瞄准",
+      "plain": "机炮是否具备 CCRP（连续计算投放点）式瞄准辅助的开关。",
+      "effect": "会改变对地射击辅助方式，具体精度取决于火控与目标。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "ils28K|ils28K",
+      "label": "仪表着陆配置",
+      "plain": "仪表着陆系统（ILS）引导配置块（按机型命名）。",
+      "effect": "属于导航辅助配置，会影响进近引导，不直接改变飞行性能。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "onWaterExhausts|onWaterExhausts",
+      "label": "水面排气特效",
+      "plain": "水上行驶时排气或水花效果的配置。",
+      "effect": "属于表现层特效，通常不影响性能。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    },
+    {
+      "id": "support_unit_class|support_unit_class",
+      "label": "支援单位类别",
+      "plain": "支援单位（如侦察、维修支援）的类别引用。",
+      "effect": "属于引用变化，会影响支援单位归属，通常不直接改变载具性能。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "wingVapors|vorticesIntensityMult",
+      "label": "翼尖涡强度",
+      "plain": "翼尖涡流拉烟强度的倍率。",
+      "effect": "属于表现层特效强度，通常不影响飞行性能。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "WeaponSlots|machLimit",
+      "label": "挂载马赫限制",
+      "plain": "该武器挂载允许的最大马赫数限制。",
+      "effect": "超出限制可能影响挂载可用性或投放条件，具体以游戏内挂载规则为准。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "WeaponSlots|DependentWeaponPreset",
+      "label": "依赖挂载预设",
+      "plain": "该挂载预设所依赖的另一个预设（同时选择或前置条件）。",
+      "effect": "属于挂载组合引用变化，会改变可选搭配。",
+      "impactKind": "reference",
+      "confidence": "high"
+    },
+    {
+      "id": "WeaponSlots|remotelyGuidedWeaponsMax",
+      "label": "遥控武器上限",
+      "plain": "可同时使用的遥控或电视制导武器数量上限。",
+      "effect": "会改变可同时挂载或引导的制导武器数量，具体取决于制导方式。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "commonWeapons|speedYaw",
+      "label": "炮塔偏航速度",
+      "plain": "武器或炮塔在偏航方向的转动速度。",
+      "effect": "会改变瞄准跟随速度，具体手感还取决于驱动与稳定器。",
+      "impactKind": "firepower",
+      "confidence": "high"
+    },
+    {
+      "id": "commonWeapons|speedPitch",
+      "label": "炮塔俯仰速度",
+      "plain": "武器或炮塔在俯仰方向的转动速度。",
+      "effect": "会改变高低向瞄准速度，具体手感还取决于驱动与稳定器。",
+      "impactKind": "firepower",
+      "confidence": "high"
+    },
+    {
+      "id": "commonWeapons|shotFreq",
+      "label": "武器射速",
+      "plain": "武器的理论射速（发射间隔或每分钟发数）。",
+      "effect": "会影响持续火力密度，但不直接等同于命中或毁伤效果。",
+      "impactKind": "firepower",
+      "confidence": "high"
+    },
+    {
+      "id": "commonWeapons|errMeasureVelFwdShift",
+      "label": "测速前向偏移",
+      "plain": "测速误差沿前向的偏移修正量。",
+      "effect": "会影响对运动目标的提前量精度，具体取决于目标与射击条件。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "WeaponSlots|maxloadMassLeftConsoles",
+      "label": "剩余挂点载重",
+      "plain": "剩余挂点或控制台可承载的最大挂载质量。",
+      "effect": "会影响可挂载组合与配重，具体还取决于机体限制。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "commonWeapons|gun",
+      "label": "火炮引用",
+      "plain": "炮塔所使用火炮（武器条目）的引用。",
+      "effect": "属于引用变化，会切换实际使用的火炮数据。",
+      "impactKind": "reference",
+      "confidence": "high"
+    },
+    {
+      "id": "commonWeapons|maxAdditionalPitch",
+      "label": "附加俯仰上限",
+      "plain": "在基础俯仰范围之外允许的附加俯仰角。",
+      "effect": "会改变仰角可用范围，具体取决于炮塔结构限制。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "commonWeapons|shellCasingImpulse",
+      "label": "抛壳冲量",
+      "plain": "抛壳动作施加的冲量参数。",
+      "effect": "主要影响抛壳表现，通常不改变射击性能。",
+      "impactKind": "visual",
+      "confidence": "low"
+    },
+    {
+      "id": "WeaponSlots|maxDisbalance",
+      "label": "最大不平衡度",
+      "plain": "挂载左右不平衡允许的最大值。",
+      "effect": "会影响非对称挂载的允许范围与配平，具体表现取决于挂载分布。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "ammoStowages|ammo_body_10_dm",
+      "label": "车体弹药10损伤件",
+      "plain": "弹药架里「车体弹药10」这一油液或弹药容器的条目。",
+      "effect": "会影响该容器被命中后的泄漏或殉爆倾向，具体取决于装填与邻近部件。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "ammoStowages|ammo_turret_25_dm",
+      "label": "炮塔弹药25损伤件",
+      "plain": "弹药架中「炮塔弹药25」容器部件（油液或弹药）的定义条目。",
+      "effect": "条目增删会改变该容器的泄漏或殉爆判定，具体取决于装填与周围防护。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "ammoStowages|explosionEvent",
+      "label": "爆炸事件",
+      "plain": "弹药架被击穿或殉爆时触发的爆炸事件条目。",
+      "effect": "属于事件引用变化，会影响爆炸表现与伤害事件，具体以事件定义为准。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "ammoStowages|wreckedPartId",
+      "label": "残骸部件标识",
+      "plain": "弹药架被摧毁后关联或替换的残骸部件标识。",
+      "effect": "属于引用变化，会影响残骸显示与后续判定。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "commonWeapons|ChainfireTime",
+      "label": "链式开火时间",
+      "plain": "链式（顺序）开火一轮所需的时间。",
+      "effect": "会改变多管或多炮依次射击的节奏，具体取决于武器数量。",
+      "impactKind": "firepower",
+      "confidence": "medium"
+    },
+    {
+      "id": "commonWeapons|lim3",
+      "label": "限制表第三项",
+      "plain": "武器限制表中的第三个限制条目。",
+      "effect": "会改变对应限制条件，具体行为取决于该表定义。",
+      "impactKind": "firepower",
+      "confidence": "low"
+    },
+    {
+      "id": "commonWeapons|secondGunnerDm",
+      "label": "第二炮手损伤件",
+      "plain": "炮塔第二炮手的损伤模型部件引用。",
+      "effect": "会影响该乘员被命中后的伤亡判定，具体取决于乘员舱布置。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "commonWeapons|threatShellPriority",
+      "label": "威胁弹种优先级",
+      "plain": "对来袭弹药进行威胁判定的优先级设置。",
+      "effect": "会影响告警或拦截的目标排序，具体取决于系统逻辑。",
+      "impactKind": "sensor",
+      "confidence": "medium"
+    },
+    {
+      "id": "WeaponSlots|HideDmParts",
+      "label": "隐藏损伤部件",
+      "plain": "挂载时隐藏的损伤模型部件列表。",
+      "effect": "属于损伤模型显示与引用配置变化。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageEffects|[]",
+      "label": "命中击毁特效",
+      "plain": "损伤特效列表中的具体特效项（命中或击毁时播放的粒子、音效或事件）。",
+      "effect": "属于表现层配置增删，通常不作为性能强弱依据。",
+      "impactKind": "visual",
+      "confidence": "high"
+    },
+    {
+      "id": "DamageParts|genericArmorQuality",
+      "label": "通用装甲质量",
+      "plain": "该部件采用通用装甲质量系数（相当于等效钢质）的设定。",
+      "effect": "变化会影响该部件的等效防护，实际效果还受倾角、厚度与覆盖影响。",
+      "impactKind": "armor",
+      "confidence": "high"
+    },
+    {
+      "id": "DamageParts|electronic_equipment_01_dm",
+      "label": "电子设备01损伤件",
+      "plain": "损伤模型里「电子设备01」这类功能件的条目定义。",
+      "effect": "会影响该部件受损后的功能失效判定，具体表现取决于其损伤参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageEffects|notDamageType",
+      "label": "排除损伤类型",
+      "plain": "击毁特效中排除的损伤类型条件。",
+      "effect": "属于特效触发条件变化，会影响何时播放该效果。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|armorEffectiveThicknessMax",
+      "label": "等效厚度上限",
+      "plain": "装甲等效厚度计算的上限值。",
+      "effect": "会影响穿深判定时的厚度封顶，具体取决于弹种与命中角度。",
+      "impactKind": "armor",
+      "confidence": "high"
+    },
+    {
+      "id": "DamageParts|gear_l_dm",
+      "label": "起落架左损伤件",
+      "plain": "损伤模型里「起落架左」这类功能件的条目定义。",
+      "effect": "会影响该部件受损后的功能失效判定，具体表现取决于其损伤参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|electronic_block3_dm",
+      "label": "电子设备组3损伤件",
+      "plain": "损伤模型里「电子设备组3」这类功能件的条目定义。",
+      "effect": "条目增删会改变该部件被命中后的功能损坏判定，具体表现取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|cumulativeDamageMult",
+      "label": "累积伤害倍率",
+      "plain": "对累积型（多次命中累计）伤害的倍率系数。",
+      "effect": "会改变该类伤害累计的快慢，具体取决于命中部位与弹种。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|tank5_dm",
+      "label": "油箱5损伤件",
+      "plain": "损伤模型里「油箱5」这一油液或弹药容器的条目。",
+      "effect": "会影响该容器被命中后的泄漏或殉爆倾向，具体取决于装填与邻近部件。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageEffects|leak_oil",
+      "label": "漏油特效",
+      "plain": "击毁或命中时触发漏油表现的特效条目。",
+      "effect": "属于表现层配置，通常不作为性能强弱依据。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|airbrake_l4_dm",
+      "label": "减速板左4损伤件",
+      "plain": "损伤模型里「减速板左4」这类功能件的条目定义。",
+      "effect": "条目增删会改变该部件被命中后的功能损坏判定，具体表现取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|airbrake1_l_dm",
+      "label": "减速板1左损伤件",
+      "plain": "损伤模型中「减速板1左」功能或机械部件的定义条目。",
+      "effect": "会影响该部件受损后的功能失效判定，具体表现取决于其损伤参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|airbrake1_r1_dm",
+      "label": "减速板1右1损伤件",
+      "plain": "损伤模型中「减速板1右1」功能或机械部件的定义条目。",
+      "effect": "会影响该部件受损后的功能失效判定，具体表现取决于其损伤参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|bomb1_dm",
+      "label": "炸弹1损伤件",
+      "plain": "损伤模型中「炸弹1」容器部件（油液或弹药）的定义条目。",
+      "effect": "会影响该容器被命中后的泄漏或殉爆倾向，具体取决于装填与邻近部件。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|cannon8_dm",
+      "label": "机炮8损伤件",
+      "plain": "损伤模型中「机炮8」功能或机械部件的定义条目。",
+      "effect": "会影响该部件受损后的功能失效判定，具体表现取决于其损伤参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|cover13_dm",
+      "label": "盖板13损伤件",
+      "plain": "损伤模型里「盖板13」这一结构部位的条目定义。",
+      "effect": "会影响该部位的断裂与结构损伤判定，具体取决于结构参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|cover4_dm",
+      "label": "盖板4损伤件",
+      "plain": "损伤模型中「盖板4」结构部件的定义条目。",
+      "effect": "条目增删会改变该部位的结构完整性与断裂判定，具体取决于结构参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|dural",
+      "label": "硬铝装甲分组",
+      "plain": "损伤模型中的硬铝材质分组定义。",
+      "effect": "属于装甲分组结构变化，会影响归属该分组的部件的材质与防护基准。",
+      "impactKind": "armor",
+      "confidence": "high"
+    },
+    {
+      "id": "DamageParts|flap1_r_dm",
+      "label": "襟翼1右损伤件",
+      "plain": "损伤模型中「襟翼1右」结构部件的定义条目。",
+      "effect": "条目增删会改变该部位的结构完整性与断裂判定，具体取决于结构参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|gear_1r_dm",
+      "label": "起落架1右损伤件",
+      "plain": "损伤模型里「起落架1右」这类功能件的条目定义。",
+      "effect": "会影响该部件受损后的功能失效判定，具体表现取决于其损伤参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|gunner5_dm",
+      "label": "炮手5损伤件",
+      "plain": "损伤模型中「炮手5」乘员部件的定义条目。",
+      "effect": "条目增删会改变该乘员是否参与伤亡判定，具体效果取决于乘员舱布置。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|mgun11_dm",
+      "label": "机枪11损伤件",
+      "plain": "损伤模型里「机枪11」这类功能件的条目定义。",
+      "effect": "条目增删会改变该部件被命中后的功能损坏判定，具体表现取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|mgun4_dm",
+      "label": "机枪4损伤件",
+      "plain": "损伤模型里「机枪4」这类功能件的条目定义。",
+      "effect": "会改变该功能件是否参与损坏计算，实际效果取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|pilot_dm",
+      "label": "飞行员损伤件",
+      "plain": "损伤模型中「飞行员」乘员部件的定义条目。",
+      "effect": "条目增删会改变该乘员是否参与伤亡判定，具体效果取决于乘员舱布置。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|radar2_dm",
+      "label": "雷达2损伤件",
+      "plain": "损伤模型中「雷达2」功能或机械部件的定义条目。",
+      "effect": "会改变该功能件是否参与损坏计算，实际效果取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|spar_r_dm",
+      "label": "翼梁右损伤件",
+      "plain": "损伤模型中「翼梁右」结构部件的定义条目。",
+      "effect": "会影响该部位的断裂与结构损伤判定，具体取决于结构参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|steel_tank_s",
+      "label": "钢制车体分组",
+      "plain": "损伤模型中的钢制车体材质分组定义。",
+      "effect": "属于装甲分组结构变化，会影响归属该分组的部件的材质与防护基准。",
+      "impactKind": "armor",
+      "confidence": "high"
+    },
+    {
+      "id": "DamageParts|tank7_dm",
+      "label": "油箱7损伤件",
+      "plain": "损伤模型里「油箱7」这一油液或弹药容器的条目。",
+      "effect": "会影响该容器被命中后的泄漏或殉爆倾向，具体取决于装填与邻近部件。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|turret_hydraulics_dm",
+      "label": "炮塔液压损伤件",
+      "plain": "损伤模型里「炮塔液压」这类功能件的条目定义。",
+      "effect": "会改变该功能件是否参与损坏计算，实际效果取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|water6_dm",
+      "label": "水箱6损伤件",
+      "plain": "损伤模型中「水箱6」容器部件（油液或弹药）的定义条目。",
+      "effect": "会影响该容器被命中后的泄漏或殉爆倾向，具体取决于装填与邻近部件。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|cannon3_dm",
+      "label": "机炮3损伤件",
+      "plain": "损伤模型中「机炮3」功能或机械部件的定义条目。",
+      "effect": "会改变该功能件是否参与损坏计算，实际效果取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|flap_c_dm",
+      "label": "襟翼中损伤件",
+      "plain": "损伤模型里「襟翼中」这一结构部位的条目定义。",
+      "effect": "会影响该部位的断裂与结构损伤判定，具体取决于结构参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|turret_02_side_dm",
+      "label": "炮塔02侧面损伤件",
+      "plain": "损伤模型里「炮塔02侧面」这一结构部位的条目定义。",
+      "effect": "条目增删会改变该部位的结构完整性与断裂判定，具体取决于结构参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|turret_05_bottom_dm",
+      "label": "炮塔05底面损伤件",
+      "plain": "损伤模型里「炮塔05底面」这一结构部位的条目定义。",
+      "effect": "条目增删会改变该部位的结构完整性与断裂判定，具体取决于结构参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|armorThrough",
+      "label": "可穿透标志",
+      "plain": "该部件是否允许被击穿或参与穿透判定的开关。",
+      "effect": "会影响命中后的穿透与后效判定，具体取决于弹道与部件。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|composite_armor_turret_02_dm",
+      "label": "炮塔复合装甲02损伤件",
+      "plain": "损伤模型里「炮塔复合装甲02」装甲部位的条目定义。",
+      "effect": "条目增删会改变该部位是否参与装甲与命中判定，具体防护仍取决于厚度、材质与覆盖。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|ex_decor_l_07_dm",
+      "label": "外挂装饰左07损伤件",
+      "plain": "损伤模型里「外挂装饰左07」这一装饰件的条目。",
+      "effect": "会影响该装饰件的显示与损伤表现，通常不作为防护依据。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|gun_barrel_03_dm",
+      "label": "炮管03损伤件",
+      "plain": "损伤模型里「炮管03」这类功能件的条目定义。",
+      "effect": "条目增删会改变该部件被命中后的功能损坏判定，具体表现取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|hull_composite_armor",
+      "label": "车体复合装甲组",
+      "plain": "损伤模型中的车体复合装甲分组定义。",
+      "effect": "属于装甲分组结构变化，会影响归属该分组的部件的防护基准。",
+      "impactKind": "armor",
+      "confidence": "high"
+    },
+    {
+      "id": "DamageParts|side_turret_era",
+      "label": "炮塔侧反应装甲",
+      "plain": "损伤模型中的炮塔侧面反应装甲分组定义。",
+      "effect": "属于装甲分组结构变化，会影响归属该分组的反应装甲部件的判定。",
+      "impactKind": "armor",
+      "confidence": "high"
+    },
+    {
+      "id": "DamageParts|timber",
+      "label": "木质装甲分组",
+      "plain": "损伤模型中的木质（timber）材质分组定义。",
+      "effect": "属于装甲分组结构变化，会影响归属该分组的木质部件的防护基准。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|turret_02_top_dm",
+      "label": "炮塔02顶面损伤件",
+      "plain": "损伤模型中「炮塔02顶面」结构部件的定义条目。",
+      "effect": "会改变该结构部位是否参与断裂计算，实际表现取决于结构设定。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|turret_08_back_dm",
+      "label": "炮塔08后部损伤件",
+      "plain": "损伤模型中「炮塔08后部」结构部件的定义条目。",
+      "effect": "条目增删会改变该部位的结构完整性与断裂判定，具体取决于结构参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|turret_top_dm",
+      "label": "炮塔顶面损伤件",
+      "plain": "损伤模型里「炮塔顶面」这一结构部位的条目定义。",
+      "effect": "会改变该结构部位是否参与断裂计算，实际表现取决于结构设定。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "MetaPartsBlk|MetaPartsBlk",
+      "label": "元部件块",
+      "plain": "载具元部件（MetaParts）定义块的引用。",
+      "effect": "属于结构引用变化，会影响元部件列表的构成。",
+      "impactKind": "structure",
+      "confidence": "medium"
+    },
+    {
+      "id": "attachables|ex_armor_11_dm",
+      "label": "外挂装甲11",
+      "plain": "可附加外挂件列表里「外挂装甲11」装甲部位的条目定义。",
+      "effect": "条目增删会改变该部位是否参与装甲与命中判定，具体防护仍取决于厚度、材质与覆盖。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "attachables|ex_decor_04_dm",
+      "label": "外挂装饰04",
+      "plain": "可附加外挂件列表中「外挂装饰04」装饰件的定义条目。",
+      "effect": "会影响该装饰件的显示与损伤表现，通常不作为防护依据。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|additional_special_armor",
+      "label": "附加特种装甲",
+      "plain": "损伤模型中附加特种装甲的定义条目。",
+      "effect": "条目增删会改变该附加装甲是否参与防护计算，具体取决于其材质与覆盖。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|armor_al_7039",
+      "label": "铝装甲7039",
+      "plain": "损伤模型中 7039 铝合金装甲的定义条目。",
+      "effect": "条目增删会改变该装甲是否参与防护计算，具体防护取决于厚度与倾角。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|body_back_dm",
+      "label": "车体后部损伤件",
+      "plain": "损伤模型里「车体后部」这一结构部位的条目定义。",
+      "effect": "会改变该结构部位是否参与断裂计算，实际表现取决于结构设定。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|composite_armor_hull_05_dm",
+      "label": "车体复合装甲05损伤件",
+      "plain": "损伤模型中「车体复合装甲05」装甲部件的定义条目。",
+      "effect": "会改变该部位在装甲判定中的归属，真实防护还取决于材质与覆盖。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|engine_shaft2_dm",
+      "label": "发动机轴2损伤件",
+      "plain": "损伤模型中「发动机轴2」功能或机械部件的定义条目。",
+      "effect": "会影响该部件受损后的功能失效判定，具体表现取决于其损伤参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|ex_armor_10_dm",
+      "label": "外挂装甲10损伤件",
+      "plain": "损伤模型中「外挂装甲10」装甲部件的定义条目。",
+      "effect": "会改变该部位在装甲判定中的归属，真实防护还取决于材质与覆盖。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|ex_armor_body_l_07_dm",
+      "label": "车体外挂装甲左07损伤件",
+      "plain": "损伤模型里「车体外挂装甲左07」装甲部位的条目定义。",
+      "effect": "条目增删会改变该部位是否参与装甲与命中判定，具体防护仍取决于厚度、材质与覆盖。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|ex_armor_l_02_dm",
+      "label": "外挂装甲左02损伤件",
+      "plain": "损伤模型里「外挂装甲左02」装甲部位的条目定义。",
+      "effect": "会影响该部位的防护与命中计算，实际效果仍取决于厚度、倾角与覆盖。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|ex_armor_r_08_dm",
+      "label": "外挂装甲右08损伤件",
+      "plain": "损伤模型中「外挂装甲右08」装甲部件的定义条目。",
+      "effect": "条目增删会改变该部位是否参与装甲与命中判定，具体防护仍取决于厚度、材质与覆盖。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|ex_era_hull_72_dm",
+      "label": "车体反应装甲72损伤件",
+      "plain": "损伤模型里「车体反应装甲72」装甲部位的条目定义。",
+      "effect": "会影响该部位的防护与命中计算，实际效果仍取决于厚度、倾角与覆盖。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|ex_lantern_01_dm",
+      "label": "外挂灯01损伤件",
+      "plain": "损伤模型中「外挂灯01」装饰件的定义条目。",
+      "effect": "会影响该装饰件的显示与损伤表现，通常不作为防护依据。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|ex_skirt_composite_armor_06_dm",
+      "label": "裙板复合装甲06损伤件",
+      "plain": "损伤模型里「裙板复合装甲06」装甲部位的条目定义。",
+      "effect": "条目增删会改变该部位是否参与装甲与命中判定，具体防护仍取决于厚度、材质与覆盖。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|fireProtectionHp",
+      "label": "防火抑爆耐久",
+      "plain": "油箱防火或抑爆系统的耐久值。",
+      "effect": "会改变油箱被击中后起火或殉爆的倾向，具体取决于命中方式。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|fuse2_dm",
+      "label": "引信2损伤件",
+      "plain": "损伤模型里「引信2」这类功能件的条目定义。",
+      "effect": "条目增删会改变该部件被命中后的功能损坏判定，具体表现取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|gun_barrel_05_dm",
+      "label": "炮管05损伤件",
+      "plain": "损伤模型中「炮管05」功能或机械部件的定义条目。",
+      "effect": "会改变该功能件是否参与损坏计算，实际效果取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|gun_mask_05_dm",
+      "label": "炮盾05损伤件",
+      "plain": "损伤模型中「炮盾05」功能或机械部件的定义条目。",
+      "effect": "会影响该部件受损后的功能失效判定，具体表现取决于其损伤参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|mgun16_dm",
+      "label": "机枪16损伤件",
+      "plain": "损伤模型中「机枪16」功能或机械部件的定义条目。",
+      "effect": "会改变该功能件是否参与损坏计算，实际效果取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|oil4_dm",
+      "label": "滑油箱4损伤件",
+      "plain": "损伤模型里「滑油箱4」这一油液或弹药容器的条目。",
+      "effect": "会影响该容器被命中后的泄漏或殉爆倾向，具体取决于装填与邻近部件。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|optic_body_02_dm",
+      "label": "光学设备体02损伤件",
+      "plain": "损伤模型里「光学设备体02」这类功能件的条目定义。",
+      "effect": "会改变该功能件是否参与损坏计算，实际效果取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|propeller_shaft1_dm",
+      "label": "螺旋桨轴1损伤件",
+      "plain": "损伤模型里「螺旋桨轴1」这类功能件的条目定义。",
+      "effect": "会改变该功能件是否参与损坏计算，实际效果取决于损伤模型。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|rotor1_1_dm",
+      "label": "旋翼1-1损伤件",
+      "plain": "损伤模型中「旋翼1-1」功能或机械部件的定义条目。",
+      "effect": "会影响该部件受损后的功能失效判定，具体表现取决于其损伤参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|secondaryShatterArmorQuality",
+      "label": "二次破片质量",
+      "plain": "产生二次破片时使用的装甲质量系数。",
+      "effect": "会影响破片后效，具体取决于弹种与命中部位。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|superstructure_front_dm",
+      "label": "上层结构前部损伤件",
+      "plain": "损伤模型里「上层结构前部」这一结构部位的条目定义。",
+      "effect": "条目增删会改变该部位的结构完整性与断裂判定，具体取决于结构参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|tracks_ext",
+      "label": "履带外部件",
+      "plain": "损伤模型中履带外部件的定义条目。",
+      "effect": "条目增删会改变该部位是否参与命中与损伤判定，具体取决于履带结构。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|turret_06_front_dm",
+      "label": "炮塔06前部损伤件",
+      "plain": "损伤模型里「炮塔06前部」这一结构部位的条目定义。",
+      "effect": "会改变该结构部位是否参与断裂计算，实际表现取决于结构设定。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|turret_09_front_dm",
+      "label": "炮塔09前部损伤件",
+      "plain": "损伤模型里「炮塔09前部」这一结构部位的条目定义。",
+      "effect": "会改变该结构部位是否参与断裂计算，实际表现取决于结构设定。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "DamageParts|wing_r_dm",
+      "label": "机翼右损伤件",
+      "plain": "损伤模型里「机翼右」这一结构部位的条目定义。",
+      "effect": "会影响该部位的断裂与结构损伤判定，具体取决于结构参数。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "damagePartsExcludeFromHoleBlk|damagePartsExcludeFromHoleBlk",
+      "label": "破洞计算排除件",
+      "plain": "不参与破洞或穿透孔洞计算的损伤部件列表。",
+      "effect": "属于列表引用变化，会影响哪些部件被排除在破洞计算之外。",
+      "impactKind": "reference",
+      "confidence": "medium"
+    },
+    {
+      "id": "xray_viewer_data|armorArrayHullFront",
+      "label": "车体前装甲阵列",
+      "plain": "X 射线视图数据中车体前部的装甲层数组。",
+      "effect": "主要影响 X 射线防护展示与对应装甲层读取，实际防护仍以损伤模型为准。",
+      "impactKind": "armor",
+      "confidence": "medium"
+    },
+    {
+      "id": "xray_viewer_data|xrayTextThickness",
+      "label": "X射线厚度文字",
+      "plain": "X 射线视图中装甲层厚度文字的显示项。",
+      "effect": "属于展示层数据，一般不改变实际装甲数值。",
+      "impactKind": "visual",
+      "confidence": "medium"
+    }
+  ]
+}

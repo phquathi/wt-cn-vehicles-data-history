@@ -1,0 +1,2445 @@
+{
+  "id": "2.17-object-122mt-mc",
+  "name": "Object 122MT \"MC\"",
+  "version": "2.17",
+  "updateName": "Danger Zone",
+  "date": "2022-08-18",
+  "category": "ground",
+  "role": "中型坦克",
+  "rank": 6,
+  "acquisition": "联队",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://warthunder.com/en/news/7809-development-squadron-vehicles-object-122tm-en"
+    },
+    {
+      "label": "来源2",
+      "url": "https://warthunder.com/en/game/changelog?page=41"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.17-object-122mt-mc-7efe3e73.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "Object 122MT \"MC\" 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/cn_object_122tm"
+  },
+  "wiki": {
+    "unitId": "cn_object_122tm",
+    "url": "https://wiki.warthunder.com/unit/cn_object_122tm",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "Object 122MT \"MC\"",
+    "nation": "Ground Vehicles",
+    "rank": "VI",
+    "br": {
+      "AB": "8.7",
+      "RB": "8.7",
+      "SB": "8.7"
+    },
+    "role": "Medium tank",
+    "research": "400,000",
+    "purchase": "450,000",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "survivability-and-armour",
+      "title": "Survivability and armour",
+      "rows": [
+        {
+          "group": "Armour front / side / back",
+          "label": "Hull",
+          "value": "100 / 80 / 45 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "100 / 80 / 45 mm"
+        },
+        {
+          "group": "Armour front / side / back",
+          "label": "Turret",
+          "value": "214 / 165 / 65 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "214 / 165 / 65 mm"
+        },
+        {
+          "group": "",
+          "label": "Visibility",
+          "value": "83 %",
+          "unit": "",
+          "currency": "",
+          "raw": "83 %"
+        },
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "4 persons",
+          "unit": "",
+          "currency": "",
+          "raw": "4 persons"
+        }
+      ],
+      "features": [
+        "ESS"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "mobility",
+      "title": "Mobility",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "Forward",
+          "value": "RB 55 · AB 61 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "5561 km/h"
+        },
+        {
+          "group": "Max speed",
+          "label": "Backward",
+          "value": "RB 7 · AB 8 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "78 km/h"
+        },
+        {
+          "group": "",
+          "label": "Power-to-weight ratio",
+          "value": "RB 17.3 / 15.3 · AB 33.1 / 26.9 hp/t",
+          "unit": "hp/t",
+          "currency": "",
+          "raw": "17.315.333.126.9 hp/t"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Engine power",
+          "value": "RB 650 / 575 · AB 1,240 / 1,007 hp",
+          "unit": "hp",
+          "currency": "",
+          "raw": "6505751,2401,007 hp"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Weight",
+          "value": "37.5 t",
+          "unit": "",
+          "currency": "",
+          "raw": "37.5 t"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [],
+      "changeIds": [
+        "c-2-61-3"
+      ]
+    },
+    {
+      "id": "optics",
+      "title": "Optics",
+      "rows": [],
+      "features": [
+        "Laser rangefinder"
+      ],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Gunner",
+              "Commander",
+              "Driver"
+            ]
+          ]
+        },
+        {
+          "label": "Optics zoom",
+          "rows": [
+            [
+              "3.5x–7.0x",
+              "1.0x–5.0x",
+              "—"
+            ]
+          ]
+        },
+        {
+          "label": "Optical device",
+          "rows": [
+            [
+              "Night vision device",
+              "Night vision device",
+              "Night vision device"
+            ]
+          ]
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": "armaments",
+      "title": "Armaments",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "302 Anti-tank Missile",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "4 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "4 rounds"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-6 / 25°",
+              "unit": "",
+              "currency": "",
+              "raw": "-6 / 25°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 4.9 / 7 / 3.9 / 5.6 · AB 17.1 / 24.5 / 11 / 15.7 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "4.93.917.111 → 75.624.515.7 °/s"
+            },
+            {
+              "group": "",
+              "label": "Fire on the move",
+              "value": "up to 5 km/h",
+              "unit": "",
+              "currency": "",
+              "raw": "up to 5 km/h"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Ammunition",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Type",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "302 anti-tank guided missile",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "ATGM",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        },
+        {
+          "title": "120mm Cannon Type 71",
+          "features": [
+            "Two-plane stabilizer"
+          ],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "40 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "40 rounds"
+            },
+            {
+              "group": "Ammunition",
+              "label": "First-order",
+              "value": "14 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "14 rounds"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-6 / 18°",
+              "unit": "",
+              "currency": "",
+              "raw": "-6 / 18°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 14 / 20 / 11.9 / 17 · AB 26.4 / 37.6 / 19 / 27.2 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "1411.926.419 → 201737.627.2 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 3.5 / 5 / 2.8 / 4 · AB 12.2 / 17.5 / 7.8 / 11.2 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "3.52.812.27.8 → 5417.511.2 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Ammunition",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Type",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "120-I",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "APFSDS",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "280",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "277",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "261",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "242",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "222",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "203",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "120-HE",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HE",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "33",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "33",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "33",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "33",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "33",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "33",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "120-II",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "APFSDS",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "350",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "347",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "322",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "300",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "283",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "270",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "120-HEAT",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEATFS",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "470",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "470",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "470",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "470",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "470",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "470",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        },
+        {
+          "title": "12.7 mm Type 54 machine gun",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "500 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "500 rounds"
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "50 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "50 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "600 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "600 shots/min"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-4 / 82°",
+              "unit": "",
+              "currency": "",
+              "raw": "-4 / 82°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 63 / 90 / 53.6 / 76.5 · AB 118.6 / 169.4 / 85.7 / 122.4 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "6353.6118.685.7 → 9076.5169.4122.4 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 63 / 90 / 50.4 / 72 · AB 220.5 / 315 / 141.1 / 201.6 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "6350.4220.5141.1 → 9072315201.6 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "API-T/IAI/API-T/AP-I(c)",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "32",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "24",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "17",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        },
+        {
+          "title": "7.62 mm Type 59 machine gun (coaxial)",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "3,000 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "3,000 rounds"
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "250 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "250 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "600 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "600 shots/min"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP-I/API-T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "13",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "7",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "2",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "0",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ],
+      "changeIds": [
+        "c-2-57-5"
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "4,484 → 6,188 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "4,484 → 6,188"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "4,879 → 6,733 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "4,879 → 6,733"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "6,235 → 8,604 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "6,235 → 8,604"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "130,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "130,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "450,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "450,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "2,000 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "890,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "890,000"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "140 / 200 / 240 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "140 / 200 / 240 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "214 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "214 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "132,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "132,000"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "225,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "225,000"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "2,400 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,400"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-57-5",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "Object 122MT \"MC\" — the explosive type in the 302 Anti-Tank Missile has been corrected from Type 88 to DHL-1.",
+      "textZh": "Object 122MT \"MC\" — 302反坦克导弹的炸药类型已从88式更正为DHL-1。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-61-3",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "Object 122MT \"MC\", PGZ88, QN506, Type 59, ZTZ59D1, Type 69-IIa, T-69 II G, Type 69, WZ305, ZTZ59A, ZTZ88 (all variants), BMP-1 (all variants), BMP-2 (all variants), IS-3, IT-1, SU-122-54, T-54 (all variants), T-55 (all variants), T-62 (all variants), ZTZ96 (all variants), 2S1, 2S3M, Strela-10M2, Shturm-S, ASU-85, IS-1, IS-2 (all variants), IS-6, IS-7, ISU-152, Object 140, Object 248, ZSU-23-4 (all variants), ZSU-57-2, IS-4M, Object 268, Object 279, T-10 (all variants), Chi-Nu II, Chi-To, Chi-To Late, Chi-Ri, Chi-Nu, Ho-Ro, Ho-Ni I, Ho-Ni III, Chi-Ha LG, Chi-Ha Short Gun, Chi-Ha Kai, Chi-Ha, Chi-He, Chi-He (5th Regiment), Ho-I, I-Go Ko, Ka-Chi, SUB-I-II, Type 61, ST-A3, Type 61 (B), Type 60, Type 60 ATM, Type 75 MLRS — planetary (epicyclic) steering mechanism has been added.",
+      "textZh": "Object 122MT \"MC\", PGZ88, QN506, Type 59, ZTZ59D1, Type 69-IIa, T-69 II G, Type 69, WZ305, ZTZ59A, ZTZ88 (all variants), BMP-1 (all variants), BMP-2 (all variants), IS-3, IT-1, SU-122-54, T-54 (all variants), T-55 (all variants), T-62 (all variants), ZTZ96 (all variants), 2S1, 2S3M, Strela-10M2, Shturm-S, ASU-85, IS-1, IS-2 (all variants), IS-6, IS-7, ISU-152, Object 140, Object 248, ZSU-23-4 (all variants), ZSU-57-2, IS-4M, Object 268, Object 279, T-10 (all variants), Chi-Nu II, Chi-To, Chi-To Late, Chi-Ri, Chi-Nu, Ho-Ro, Ho-Ni I, Ho-Ni III, Chi-Ha LG, Chi-Ha Short Gun, Chi-Ha Kai, Chi-Ha, Chi-He, Chi-He (5th Regiment), Ho-I, I-Go Ko, Ka-Chi, SUB-I-II, Type 61, ST-A3, Type 61 (B), Type 60, Type 60 ATM, Type 75 MLRS — 已添加行星（差动）转向机构。",
+      "tags": [
+        "mobility",
+        "armaments"
+      ]
+    }
+  ],
+  "otherChangeIds": [],
+  "generatedAt": "2026-12-11T05:22:17.718Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.125Z",
+    "official": {
+      "timelineDate": "2022-08-18",
+      "dateType": "独立更新",
+      "dateTypeKey": "independent",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": null,
+      "eventOpenDate": null,
+      "apiReleaseDate": "2022-08-18",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "cn_object_122tm",
+        "versionCount": 8,
+        "firstVersion": "2.27.2.59",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": true,
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "snapshotCount": 10,
+        "firstCommitDate": "2022-09-08T09:20:37Z",
+        "lastCommitDate": "2023-05-30T14:04:29Z",
+        "firstGameVersion": "2.17.0.187",
+        "lastGameVersion": "2.26.0.34",
+        "covers217": true,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": true
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": true
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": true
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": true
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": true
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.35",
+        "2.37",
+        "2.41",
+        "2.43",
+        "2.47",
+        "2.49",
+        "2.51",
+        "2.53",
+        "2.57",
+        "2.59"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b",
+        "commitDate": "2022-09-08T09:20:37Z",
+        "commitMessage": "2.17.0.187",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/717d0f4cb3c00bcbb7e4f13fe35353de139e6c3b/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_object_122tm.blkx",
+        "gameVersion": "2.17.0.187",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "major": "2.17",
+        "officialUpdateDate": "2022-06-15",
+        "officialUpdateName": "Danger Zone",
+        "fields": {
+          "mass": 35500,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 5,
+          "firstWeaponBullets": 40,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 20,
+          "firstWeaponSpeedPitch": 5,
+          "hullArmorMax": 160,
+          "turretArmorMax": null,
+          "hullArmorParts": 26,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "4cabc88b2796ba04a7384804d320da1854ef1bbf",
+        "commitDate": "2022-09-07T16:30:59Z",
+        "commitMessage": "2.18.0.25",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/4cabc88b2796ba04a7384804d320da1854ef1bbf",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/4cabc88b2796ba04a7384804d320da1854ef1bbf/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_object_122tm.blkx",
+        "gameVersion": "2.18.0.25",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "major": "2.18",
+        "officialUpdateDate": null,
+        "officialUpdateName": null,
+        "fields": {
+          "mass": 35500,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 5,
+          "firstWeaponBullets": 40,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 20,
+          "firstWeaponSpeedPitch": 5,
+          "hullArmorMax": 160,
+          "turretArmorMax": null,
+          "hullArmorParts": 26,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "cc7b3fc2e61db2f69e3ed6c1da77fbe932e1859e",
+        "commitDate": "2022-10-18T16:11:42Z",
+        "commitMessage": "2.19.0.82",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/cc7b3fc2e61db2f69e3ed6c1da77fbe932e1859e",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/cc7b3fc2e61db2f69e3ed6c1da77fbe932e1859e/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_object_122tm.blkx",
+        "gameVersion": "2.19.0.82",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "major": "2.19",
+        "officialUpdateDate": "2022-09-14",
+        "officialUpdateName": "Drone Age",
+        "fields": {
+          "mass": 35500,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 5,
+          "firstWeaponBullets": 40,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 20,
+          "firstWeaponSpeedPitch": 5,
+          "hullArmorMax": 160,
+          "turretArmorMax": null,
+          "hullArmorParts": 26,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "8ae0b97eebd923d2d928e41e50bb8d125e2f3ba5",
+        "commitDate": "2022-10-18T09:28:32Z",
+        "commitMessage": "2.20.0.22",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/8ae0b97eebd923d2d928e41e50bb8d125e2f3ba5",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/8ae0b97eebd923d2d928e41e50bb8d125e2f3ba5/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_object_122tm.blkx",
+        "gameVersion": "2.20.0.22",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "major": "2.20",
+        "officialUpdateDate": null,
+        "officialUpdateName": null,
+        "fields": {
+          "mass": 35500,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 5,
+          "firstWeaponBullets": 40,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 20,
+          "firstWeaponSpeedPitch": 5,
+          "hullArmorMax": 160,
+          "turretArmorMax": null,
+          "hullArmorParts": 26,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "16d1763d41b1148d3d002be4ab122e25b37f668f",
+        "commitDate": "2022-11-08T17:59:20Z",
+        "commitMessage": "2.21.1.40",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/16d1763d41b1148d3d002be4ab122e25b37f668f",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/16d1763d41b1148d3d002be4ab122e25b37f668f/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_object_122tm.blkx",
+        "gameVersion": "2.21.1.40",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "major": "2.21",
+        "officialUpdateDate": "2022-10-26",
+        "officialUpdateName": "Fire and Ice",
+        "fields": {
+          "mass": 35500,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 5,
+          "firstWeaponBullets": 40,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 20,
+          "firstWeaponSpeedPitch": 5,
+          "hullArmorMax": 160,
+          "turretArmorMax": null,
+          "hullArmorParts": 26,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "4f6de6c2ef11a0aec61b0181a06becff5ab97aa1",
+        "commitDate": "2022-12-12T11:48:21Z",
+        "commitMessage": "2.22.0.17",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/4f6de6c2ef11a0aec61b0181a06becff5ab97aa1",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/4f6de6c2ef11a0aec61b0181a06becff5ab97aa1/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_object_122tm.blkx",
+        "gameVersion": "2.22.0.17",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "major": "2.22",
+        "officialUpdateDate": null,
+        "officialUpdateName": null,
+        "fields": {
+          "mass": 35500,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 5,
+          "firstWeaponBullets": 40,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 20,
+          "firstWeaponSpeedPitch": 5,
+          "hullArmorMax": 160,
+          "turretArmorMax": null,
+          "hullArmorParts": 26,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "281b7fe09be01c72e861ff7020fad383c782a321",
+        "commitDate": "2022-12-20T08:23:50Z",
+        "commitMessage": "2.23.0.9",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/281b7fe09be01c72e861ff7020fad383c782a321",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/281b7fe09be01c72e861ff7020fad383c782a321/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_object_122tm.blkx",
+        "gameVersion": "2.23.0.9",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "major": "2.23",
+        "officialUpdateDate": "2022-12-20",
+        "officialUpdateName": "Apex Predators",
+        "fields": {
+          "mass": 35500,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 5,
+          "firstWeaponBullets": 40,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 20,
+          "firstWeaponSpeedPitch": 5,
+          "hullArmorMax": 160,
+          "turretArmorMax": null,
+          "hullArmorParts": 26,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "36521b16b1632b2a17bdc9218029dded2ed825f3",
+        "commitDate": "2023-02-25T15:36:31Z",
+        "commitMessage": "2.24.0.20",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/36521b16b1632b2a17bdc9218029dded2ed825f3",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/36521b16b1632b2a17bdc9218029dded2ed825f3/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_object_122tm.blkx",
+        "gameVersion": "2.24.0.20",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "major": "2.24",
+        "officialUpdateDate": null,
+        "officialUpdateName": null,
+        "fields": {
+          "mass": 35500,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 5,
+          "firstWeaponBullets": 40,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 20,
+          "firstWeaponSpeedPitch": 5,
+          "hullArmorMax": 160,
+          "turretArmorMax": null,
+          "hullArmorParts": 26,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "db65e1416670190f96eed1511e2a0f3639130567",
+        "commitDate": "2023-04-25T13:46:55Z",
+        "commitMessage": "2.25.1.76",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/db65e1416670190f96eed1511e2a0f3639130567",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db65e1416670190f96eed1511e2a0f3639130567/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_object_122tm.blkx",
+        "gameVersion": "2.25.1.76",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "major": "2.25",
+        "officialUpdateDate": "2023-03-07",
+        "officialUpdateName": "Sky Guardians",
+        "fields": {
+          "mass": 35500,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 5,
+          "firstWeaponBullets": 40,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 20,
+          "firstWeaponSpeedPitch": 5,
+          "hullArmorMax": 160,
+          "turretArmorMax": null,
+          "hullArmorParts": 26,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "66ca3fd66a2335d3ac0aa5646613ab634cd645b6",
+        "commitDate": "2023-05-30T14:04:29Z",
+        "commitMessage": "2.26.0.34",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/66ca3fd66a2335d3ac0aa5646613ab634cd645b6",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/66ca3fd66a2335d3ac0aa5646613ab634cd645b6/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_object_122tm.blkx",
+        "gameVersion": "2.26.0.34",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_object_122tm.blkx",
+        "major": "2.26",
+        "officialUpdateDate": null,
+        "officialUpdateName": null,
+        "fields": {
+          "mass": 35500,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 5,
+          "firstWeaponBullets": 40,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 20,
+          "firstWeaponSpeedPitch": 5,
+          "hullArmorMax": 160,
+          "turretArmorMax": null,
+          "hullArmorParts": 26,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_object_122tm",
+        "gameVersion": "2.27.2.59",
+        "major": "2.27",
+        "officialUpdateDate": "2023-06-14",
+        "officialUpdateName": "La Royale",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 8.7,
+          "realistic_br": 8.7,
+          "realistic_ground_br": 8.7,
+          "simulator_br": 8.7,
+          "simulator_ground_br": 8.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 37500,
+          "hull_armor.0": 100,
+          "hull_armor.1": 80,
+          "hull_armor.2": 45,
+          "turret_armor.0": 214,
+          "turret_armor.1": 165,
+          "turret_armor.2": 65,
+          "engine.horse_power_ab": 1240,
+          "engine.horse_power_rb_sb": 650,
+          "engine.max_speed_ab": 61,
+          "engine.max_reverse_speed_ab": -9,
+          "engine.max_speed_rb_sb": 55,
+          "engine.max_reverse_speed_rb_sb": -8,
+          "main_gun_ammo_capacity": 40,
+          "gun_depression": -6,
+          "gun_elevation": 18,
+          "turret_traverse_speed": 20,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 140000,
+          "train2_cost": 500000,
+          "train3_cost_gold": 2000,
+          "train3_cost_exp": 890000,
+          "value": 500000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.38,
+          "sl_mul_realistic": 2,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 2.14,
+          "repair_cost_arcade": 4156,
+          "repair_cost_realistic": 4522,
+          "repair_cost_simulator": 5779,
+          "repair_cost_full_upgraded_arcade": 6185,
+          "repair_cost_full_upgraded_realistic": 6729,
+          "repair_cost_full_upgraded_simulator": 8600,
+          "modifications.length": 18,
+          "weapons.length": 4,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_object_122tm",
+        "gameVersion": "2.29.0.111",
+        "major": "2.29",
+        "officialUpdateDate": "2023-09-19",
+        "officialUpdateName": "Sons of Attila",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 8.7,
+          "realistic_br": 8.7,
+          "realistic_ground_br": 8.7,
+          "simulator_br": 8.7,
+          "simulator_ground_br": 8.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 37500,
+          "hull_armor.0": 100,
+          "hull_armor.1": 80,
+          "hull_armor.2": 45,
+          "turret_armor.0": 214,
+          "turret_armor.1": 165,
+          "turret_armor.2": 65,
+          "engine.horse_power_ab": 1240,
+          "engine.horse_power_rb_sb": 650,
+          "engine.max_speed_ab": 61,
+          "engine.max_reverse_speed_ab": -9,
+          "engine.max_speed_rb_sb": 55,
+          "engine.max_reverse_speed_rb_sb": -8,
+          "main_gun_ammo_capacity": 40,
+          "gun_depression": -6,
+          "gun_elevation": 18,
+          "turret_traverse_speed": 20,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 135000,
+          "train2_cost": 470000,
+          "train3_cost_gold": 2000,
+          "train3_cost_exp": 890000,
+          "value": 470000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.38,
+          "sl_mul_realistic": 2,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 2.14,
+          "repair_cost_arcade": 4156,
+          "repair_cost_realistic": 4522,
+          "repair_cost_simulator": 5779,
+          "repair_cost_full_upgraded_arcade": 6185,
+          "repair_cost_full_upgraded_realistic": 6729,
+          "repair_cost_full_upgraded_simulator": 8600,
+          "modifications.length": 18,
+          "weapons.length": 4,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_object_122tm",
+        "gameVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 8.7,
+          "realistic_br": 8.7,
+          "realistic_ground_br": 8.7,
+          "simulator_br": 8.7,
+          "simulator_ground_br": 8.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 37500,
+          "hull_armor.0": 100,
+          "hull_armor.1": 80,
+          "hull_armor.2": 45,
+          "turret_armor.0": 214,
+          "turret_armor.1": 165,
+          "turret_armor.2": 65,
+          "engine.horse_power_ab": 1240,
+          "engine.horse_power_rb_sb": 650,
+          "engine.max_speed_ab": 61,
+          "engine.max_reverse_speed_ab": -9,
+          "engine.max_speed_rb_sb": 55,
+          "engine.max_reverse_speed_rb_sb": -8,
+          "main_gun_ammo_capacity": 40,
+          "gun_depression": -6,
+          "gun_elevation": 18,
+          "turret_traverse_speed": 20,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 135000,
+          "train2_cost": 470000,
+          "train3_cost_gold": 2000,
+          "train3_cost_exp": 890000,
+          "value": 470000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.38,
+          "sl_mul_realistic": 2,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 2.14,
+          "repair_cost_arcade": 4156,
+          "repair_cost_realistic": 4522,
+          "repair_cost_simulator": 5779,
+          "repair_cost_full_upgraded_arcade": 6185,
+          "repair_cost_full_upgraded_realistic": 6729,
+          "repair_cost_full_upgraded_simulator": 8600,
+          "modifications.length": 18,
+          "weapons.length": 4,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_object_122tm",
+        "gameVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 8.7,
+          "realistic_br": 8.7,
+          "realistic_ground_br": 8.7,
+          "simulator_br": 8.7,
+          "simulator_ground_br": 8.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 37500,
+          "hull_armor.0": 100,
+          "hull_armor.1": 80,
+          "hull_armor.2": 45,
+          "turret_armor.0": 214,
+          "turret_armor.1": 165,
+          "turret_armor.2": 65,
+          "engine.horse_power_ab": 1240,
+          "engine.horse_power_rb_sb": 650,
+          "engine.max_speed_ab": 61,
+          "engine.max_reverse_speed_ab": -9,
+          "engine.max_speed_rb_sb": 55,
+          "engine.max_reverse_speed_rb_sb": -8,
+          "main_gun_ammo_capacity": 40,
+          "gun_depression": -6,
+          "gun_elevation": 18,
+          "turret_traverse_speed": 20,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 130000,
+          "train2_cost": 450000,
+          "train3_cost_gold": 2000,
+          "train3_cost_exp": 890000,
+          "value": 450000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.38,
+          "sl_mul_realistic": 2,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 2.14,
+          "repair_cost_arcade": 4156,
+          "repair_cost_realistic": 4522,
+          "repair_cost_simulator": 5779,
+          "repair_cost_full_upgraded_arcade": 6185,
+          "repair_cost_full_upgraded_realistic": 6729,
+          "repair_cost_full_upgraded_simulator": 8600,
+          "modifications.length": 18,
+          "weapons.length": 4,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_object_122tm",
+        "gameVersion": "2.39.0.103",
+        "major": "2.39",
+        "officialUpdateDate": "2024-09-10",
+        "officialUpdateName": "Dance of Dragons",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 8.7,
+          "realistic_br": 8.7,
+          "realistic_ground_br": 8.7,
+          "simulator_br": 8.7,
+          "simulator_ground_br": 8.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 37500,
+          "hull_armor.0": 100,
+          "hull_armor.1": 80,
+          "hull_armor.2": 45,
+          "turret_armor.0": 214,
+          "turret_armor.1": 165,
+          "turret_armor.2": 65,
+          "engine.horse_power_ab": 1240,
+          "engine.horse_power_rb_sb": 650,
+          "engine.max_speed_ab": 61,
+          "engine.max_reverse_speed_ab": -9,
+          "engine.max_speed_rb_sb": 55,
+          "engine.max_reverse_speed_rb_sb": -8,
+          "main_gun_ammo_capacity": 40,
+          "gun_depression": -6,
+          "gun_elevation": 18,
+          "turret_traverse_speed": 20,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 130000,
+          "train2_cost": 450000,
+          "train3_cost_gold": 2000,
+          "train3_cost_exp": 890000,
+          "value": 450000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.38,
+          "sl_mul_realistic": 2,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 2.14,
+          "repair_cost_arcade": 4156,
+          "repair_cost_realistic": 4522,
+          "repair_cost_simulator": 5779,
+          "repair_cost_full_upgraded_arcade": 6185,
+          "repair_cost_full_upgraded_realistic": 6729,
+          "repair_cost_full_upgraded_simulator": 8600,
+          "modifications.length": 18,
+          "weapons.length": 4,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_object_122tm",
+        "gameVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 8.7,
+          "realistic_br": 8.7,
+          "realistic_ground_br": 8.7,
+          "simulator_br": 8.7,
+          "simulator_ground_br": 8.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 37500,
+          "hull_armor.0": 100,
+          "hull_armor.1": 80,
+          "hull_armor.2": 45,
+          "turret_armor.0": 214,
+          "turret_armor.1": 165,
+          "turret_armor.2": 65,
+          "engine.horse_power_ab": 1240,
+          "engine.horse_power_rb_sb": 650,
+          "engine.max_speed_ab": 61,
+          "engine.max_reverse_speed_ab": -9,
+          "engine.max_speed_rb_sb": 55,
+          "engine.max_reverse_speed_rb_sb": -8,
+          "main_gun_ammo_capacity": 40,
+          "gun_depression": -6,
+          "gun_elevation": 18,
+          "turret_traverse_speed": 20,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 130000,
+          "train2_cost": 450000,
+          "train3_cost_gold": 2000,
+          "train3_cost_exp": 890000,
+          "value": 450000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.38,
+          "sl_mul_realistic": 2,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 2.14,
+          "repair_cost_arcade": 4484,
+          "repair_cost_realistic": 4879,
+          "repair_cost_simulator": 6235,
+          "repair_cost_full_upgraded_arcade": 6185,
+          "repair_cost_full_upgraded_realistic": 6729,
+          "repair_cost_full_upgraded_simulator": 8600,
+          "modifications.length": 17,
+          "weapons.length": 4,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_object_122tm",
+        "gameVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 8.7,
+          "realistic_br": 8.7,
+          "realistic_ground_br": 8.7,
+          "simulator_br": 8.7,
+          "simulator_ground_br": 8.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 37500,
+          "hull_armor.0": 100,
+          "hull_armor.1": 80,
+          "hull_armor.2": 45,
+          "turret_armor.0": 214,
+          "turret_armor.1": 165,
+          "turret_armor.2": 65,
+          "engine.horse_power_ab": 1240,
+          "engine.horse_power_rb_sb": 650,
+          "engine.max_speed_ab": 61,
+          "engine.max_reverse_speed_ab": -9,
+          "engine.max_speed_rb_sb": 55,
+          "engine.max_reverse_speed_rb_sb": -8,
+          "main_gun_ammo_capacity": 40,
+          "gun_depression": -6,
+          "gun_elevation": 18,
+          "turret_traverse_speed": 20,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 130000,
+          "train2_cost": 450000,
+          "train3_cost_gold": 2000,
+          "train3_cost_exp": 890000,
+          "value": 450000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.38,
+          "sl_mul_realistic": 2,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 2.14,
+          "repair_cost_arcade": 4484,
+          "repair_cost_realistic": 4879,
+          "repair_cost_simulator": 6235,
+          "repair_cost_full_upgraded_arcade": 6185,
+          "repair_cost_full_upgraded_realistic": 6729,
+          "repair_cost_full_upgraded_simulator": 8600,
+          "modifications.length": 17,
+          "weapons.length": 4,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_object_122tm",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 8.7,
+          "realistic_br": 8.7,
+          "realistic_ground_br": 8.7,
+          "simulator_br": 8.7,
+          "simulator_ground_br": 8.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 37500,
+          "hull_armor.0": 100,
+          "hull_armor.1": 80,
+          "hull_armor.2": 45,
+          "turret_armor.0": 214,
+          "turret_armor.1": 165,
+          "turret_armor.2": 65,
+          "engine.horse_power_ab": 1240,
+          "engine.horse_power_rb_sb": 650,
+          "engine.max_speed_ab": 61,
+          "engine.max_reverse_speed_ab": -9,
+          "engine.max_speed_rb_sb": 55,
+          "engine.max_reverse_speed_rb_sb": -8,
+          "main_gun_ammo_capacity": 40,
+          "gun_depression": -6,
+          "gun_elevation": 18,
+          "turret_traverse_speed": 20,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 130000,
+          "train2_cost": 450000,
+          "train3_cost_gold": 2000,
+          "train3_cost_exp": 890000,
+          "value": 450000,
+          "req_exp": 400000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.38,
+          "sl_mul_realistic": 2,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 2.14,
+          "repair_cost_arcade": 4484,
+          "repair_cost_realistic": 4879,
+          "repair_cost_simulator": 6235,
+          "repair_cost_full_upgraded_arcade": 6185,
+          "repair_cost_full_upgraded_realistic": 6729,
+          "repair_cost_full_upgraded_simulator": 8600,
+          "modifications.length": 17,
+          "weapons.length": 4,
+          "presets.length": 0
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "api-2.17-object-122mt-mc-2.27.2.59-2.29.0.111-train1_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train1_cost",
+        "fieldLabel": "乘员培训费用 1",
+        "unit": "SL",
+        "oldValue": 140000,
+        "newValue": 135000,
+        "fromVersion": "2.27.2.59",
+        "toVersion": "2.29.0.111",
+        "major": "2.29",
+        "officialUpdateDate": "2023-09-19",
+        "officialUpdateName": "Sons of Attila",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_object_122tm?version=2.29.0.111",
+        "apiId": "cn_object_122tm",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-object-122mt-mc-2.27.2.59-2.29.0.111-train2_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train2_cost",
+        "fieldLabel": "乘员培训费用 2",
+        "unit": "SL",
+        "oldValue": 500000,
+        "newValue": 470000,
+        "fromVersion": "2.27.2.59",
+        "toVersion": "2.29.0.111",
+        "major": "2.29",
+        "officialUpdateDate": "2023-09-19",
+        "officialUpdateName": "Sons of Attila",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_object_122tm?version=2.29.0.111",
+        "apiId": "cn_object_122tm",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-object-122mt-mc-2.27.2.59-2.29.0.111-value",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "value",
+        "fieldLabel": "购买费用",
+        "unit": "SL",
+        "oldValue": 500000,
+        "newValue": 470000,
+        "fromVersion": "2.27.2.59",
+        "toVersion": "2.29.0.111",
+        "major": "2.29",
+        "officialUpdateDate": "2023-09-19",
+        "officialUpdateName": "Sons of Attila",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_object_122tm?version=2.29.0.111",
+        "apiId": "cn_object_122tm",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-object-122mt-mc-2.31.1.65-2.33.0.161-train1_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train1_cost",
+        "fieldLabel": "乘员培训费用 1",
+        "unit": "SL",
+        "oldValue": 135000,
+        "newValue": 130000,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_object_122tm?version=2.33.0.161",
+        "apiId": "cn_object_122tm",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-object-122mt-mc-2.31.1.65-2.33.0.161-train2_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train2_cost",
+        "fieldLabel": "乘员培训费用 2",
+        "unit": "SL",
+        "oldValue": 470000,
+        "newValue": 450000,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_object_122tm?version=2.33.0.161",
+        "apiId": "cn_object_122tm",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-object-122mt-mc-2.31.1.65-2.33.0.161-value",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "value",
+        "fieldLabel": "购买费用",
+        "unit": "SL",
+        "oldValue": 470000,
+        "newValue": 450000,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.33.0.161",
+        "major": "2.33",
+        "officialUpdateDate": "2023-12-14",
+        "officialUpdateName": "Air Superiority",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_object_122tm?version=2.33.0.161",
+        "apiId": "cn_object_122tm",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-object-122mt-mc-2.39.0.103-2.45.1.111-repair_cost_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_arcade",
+        "fieldLabel": "街机维修费",
+        "unit": "SL",
+        "oldValue": 4156,
+        "newValue": 4484,
+        "fromVersion": "2.39.0.103",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_object_122tm?version=2.45.1.111",
+        "apiId": "cn_object_122tm",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-object-122mt-mc-2.39.0.103-2.45.1.111-repair_cost_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_realistic",
+        "fieldLabel": "历史维修费",
+        "unit": "SL",
+        "oldValue": 4522,
+        "newValue": 4879,
+        "fromVersion": "2.39.0.103",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_object_122tm?version=2.45.1.111",
+        "apiId": "cn_object_122tm",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-object-122mt-mc-2.39.0.103-2.45.1.111-repair_cost_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_simulator",
+        "fieldLabel": "全真维修费",
+        "unit": "SL",
+        "oldValue": 5779,
+        "newValue": 6235,
+        "fromVersion": "2.39.0.103",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_object_122tm?version=2.45.1.111",
+        "apiId": "cn_object_122tm",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.17-object-122mt-mc-2.39.0.103-2.45.1.111-modifications.length",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "modifications.length",
+        "fieldLabel": "改装件数量",
+        "unit": "",
+        "oldValue": 18,
+        "newValue": 17,
+        "fromVersion": "2.39.0.103",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_object_122tm?version=2.45.1.111",
+        "apiId": "cn_object_122tm",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "neutral",
+        "label": "中性",
+        "interpretation": "该字段变化不直接等同于增强或削弱，需结合具体载具判断。"
+      }
+    ],
+    "summary": {
+      "buff": 6,
+      "nerf": 3,
+      "neutral": 1,
+      "unknown": 0
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "vehicleId": "2.29-m41a3",
+  "unitId": "cn_m41_a3_walker_bulldog",
+  "path": "aces.vromfs.bin_u/gamedata/units/tankmodels/cn_m41_a3_walker_bulldog.blkx",
+  "generatedAt": "2026-12-11T06:51:32.710Z",
+  "commitsTotal": 44,
+  "commitsProcessed": 42,
+  "commitsMissingBlob": 2,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 3,
+  "changesTotal": 1223,
+  "sameChannelChanges": 369,
+  "crossChannelChanges": 854,
+  "changesByCategory": {
+    "protection": 1081,
+    "unclassified": 20,
+    "effects": 86,
+    "mobility": 7,
+    "sensors-firecontrol": 2,
+    "progression": 2,
+    "weapons": 25
+  },
+  "changesByChangeType": {
+    "added": 271,
+    "removed": 135,
+    "modified": 817
+  },
+  "changesByChannel": {
+    "dev": 515,
+    "live": 708
+  },
+  "changesByVersion": {
+    "2.28.0.27": 2,
+    "2.32.0.23": 19,
+    "2.33.0.64": 159,
+    "2.35.0.26": 2,
+    "2.36.0.16": 44,
+    "2.36.0.25": 11,
+    "2.37.0.9": 13,
+    "2.37.0.83": 6,
+    "2.37.5.9": 6,
+    "2.37.0.97": 6,
+    "2.38.0.15": 3,
+    "2.38.0.18": 6,
+    "2.39.0.8": 1,
+    "2.39.0.80": 1,
+    "2.40.0.30": 32,
+    "2.40.0.47": 10,
+    "2.40.0.58": 1,
+    "2.45.0.5": 1,
+    "2.45.1.22": 8,
+    "2.46.0.16": 10,
+    "2.46.0.43": 2,
+    "2.47.0.24": 6,
+    "2.47.0.89": 2,
+    "2.48.0.16": 19,
+    "2.54.0.20": 2,
+    "2.54.0.27": 1,
+    "2.55.1.18": 14,
+    "2.56.0.28": 9,
+    "2.56.0.42": 10,
+    "2.56.0.43": 2,
+    "2.56.0.47": 1,
+    "2.57.0.18": 21,
+    "2.58.0.21": 251,
+    "2.58.0.27": 63,
+    "2.59.0.7": 232,
+    "2.59.0.13": 229,
+    "2.60.0.20": 16,
+    "2.61.0.9": 1,
+    "2.62.0.27": 1
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 64,
+  "unclassifiedChanges": 20,
+  "channels": [
+    {
+      "cycle": "dev:2.28",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 3,
+      "changes": 2
+    },
+    {
+      "cycle": "dev:2.29",
+      "channel": "dev",
+      "evidence": "before-official-major-date",
+      "commits": 1,
+      "changes": 0
+    },
+    {
+      "cycle": "dev:2.32",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 19
+    },
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 17,
+      "changes": 708
+    },
+    {
+      "cycle": "dev:2.36",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 2,
+      "changes": 55
+    },
+    {
+      "cycle": "dev:2.38",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 2,
+      "changes": 9
+    },
+    {
+      "cycle": "dev:2.40",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 3,
+      "changes": 43
+    },
+    {
+      "cycle": "dev:2.46",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 2,
+      "changes": 12
+    },
+    {
+      "cycle": "dev:2.48",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 19
+    },
+    {
+      "cycle": "dev:2.54",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 2,
+      "changes": 3
+    },
+    {
+      "cycle": "dev:2.56",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 4,
+      "changes": 22
+    },
+    {
+      "cycle": "dev:2.58",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 2,
+      "changes": 314
+    },
+    {
+      "cycle": "dev:2.60",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 16
+    },
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 1
+    }
+  ],
+  "firstCommit": "30e74aa70de15856654e74eadb1131e6928b019e",
+  "lastCommit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+  "firstVersion": "2.28.0.21",
+  "lastVersion": "2.62.0.27",
+  "errors": []
+}

@@ -1,0 +1,2752 @@
+{
+  "id": "2.29-mbt-2000",
+  "name": "MBT-2000",
+  "version": "2.29",
+  "updateName": "Sons of Attila",
+  "date": "2023-09-19",
+  "category": "ground",
+  "role": "主战坦克",
+  "rank": 7,
+  "acquisition": "研发",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_29"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.29-mbt-2000-4f5e68ef.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "MBT-2000 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/cn_mbt2000"
+  },
+  "wiki": {
+    "unitId": "cn_mbt2000",
+    "url": "https://wiki.warthunder.com/unit/cn_mbt2000",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "MBT-2000",
+    "nation": "Ground Vehicles",
+    "rank": "VII",
+    "br": {
+      "AB": "11.7",
+      "RB": "11.7",
+      "SB": "11.7"
+    },
+    "role": "Medium tank",
+    "research": "300,000",
+    "purchase": "830,000",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "survivability-and-armour",
+      "title": "Survivability and armour",
+      "rows": [
+        {
+          "group": "Armour front / side / back",
+          "label": "Hull",
+          "value": "100 / 50 / 45 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "100 / 50 / 45 mm"
+        },
+        {
+          "group": "Armour front / side / back",
+          "label": "Turret",
+          "value": "220 / 50 / 20 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "220 / 50 / 20 mm"
+        },
+        {
+          "group": "",
+          "label": "Visibility",
+          "value": "75 %",
+          "unit": "",
+          "currency": "",
+          "raw": "75 %"
+        },
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "3 persons",
+          "unit": "",
+          "currency": "",
+          "raw": "3 persons"
+        }
+      ],
+      "features": [
+        "Composite armour",
+        "ERA",
+        "Smoke grenades",
+        "ESS",
+        "Self-entrenching equipment",
+        "Dual control"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "mobility",
+      "title": "Mobility",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "Forward",
+          "value": "RB 70 · AB 78 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "7078 km/h"
+        },
+        {
+          "group": "Max speed",
+          "label": "Backward",
+          "value": "RB 32 · AB 35 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "3235 km/h"
+        },
+        {
+          "group": "",
+          "label": "Power-to-weight ratio",
+          "value": "RB 25 / 22.1 · AB 47.7 / 38.8 hp/t",
+          "unit": "hp/t",
+          "currency": "",
+          "raw": "2522.147.738.8 hp/t"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Engine power",
+          "value": "RB 1,200 / 1,061 · AB 2,290 / 1,860 hp",
+          "unit": "hp",
+          "currency": "",
+          "raw": "1,2001,0612,2901,860 hp"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Weight",
+          "value": "48 t",
+          "unit": "",
+          "currency": "",
+          "raw": "48 t"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "optics",
+      "title": "Optics",
+      "rows": [],
+      "features": [
+        "Laser rangefinder",
+        "Optical Detection"
+      ],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Gunner",
+              "Commander",
+              "Driver"
+            ]
+          ]
+        },
+        {
+          "label": "Optics zoom",
+          "rows": [
+            [
+              "3.0x–10.0x",
+              "6.0x",
+              "—"
+            ]
+          ]
+        },
+        {
+          "label": "Optical device",
+          "rows": [
+            [
+              "Thermal imager",
+              "Night vision device",
+              "Night vision device"
+            ]
+          ]
+        }
+      ],
+      "weapons": [],
+      "changeIds": [
+        "c-2-49-3"
+      ]
+    },
+    {
+      "id": "armaments",
+      "title": "Armaments",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "125 mm ZPT98 cannon",
+          "features": [
+            "Two-plane stabilizer",
+            "Autoloader"
+          ],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "49 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "49 rounds",
+              "changeIds": [
+                "c-2-57-31"
+              ]
+            },
+            {
+              "group": "Ammunition",
+              "label": "First-order",
+              "value": "22 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "22 rounds"
+            },
+            {
+              "group": "",
+              "label": "Reload",
+              "value": "7 s",
+              "unit": "",
+              "currency": "",
+              "raw": "7 s"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-6 / 14°",
+              "unit": "",
+              "currency": "",
+              "raw": "-6 / 14°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 21 / 30 / 17.9 / 25.5 · AB 39.5 / 56.5 / 28.6 / 40.8 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "2117.939.528.6 → 3025.556.540.8 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 3.5 / 5 / 2.8 / 4 · AB 12.2 / 17.5 / 7.8 / 11.2 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "3.52.812.27.8 → 5417.511.2 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Ammunition",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Type",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "DTP-125",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEATFS",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "480",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "DTB-125",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HE",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "45",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "45",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "45",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "45",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "45",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "45",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Type 1985-I APFSDS",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "APFSDS",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "466",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "465",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "459",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "451",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "443",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "434",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "DTC10-125",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "APFSDS",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "577",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "575",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "566",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "556",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "545",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "534",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "DTB12-125",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HE-VT",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "43",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "43",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "43",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "43",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "43",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "43",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        },
+        {
+          "title": "12.7 mm QJC88A machine gun",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "750 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "750 rounds",
+              "changeIds": [
+                "c-2-57-31"
+              ]
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "150 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "150 rounds",
+              "changeIds": [
+                "c-2-57-31"
+              ]
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "600 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "600 shots/min"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-6 / 85°",
+              "unit": "",
+              "currency": "",
+              "raw": "-6 / 85°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 63 / 90 / 53.6 / 76.5 · AB 118.6 / 169.4 / 85.7 / 122.4 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "6353.6118.685.7 → 9076.5169.4122.4 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 63 / 90 / 50.4 / 72 · AB 220.5 / 315 / 141.1 / 201.6 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "6350.4220.5141.1 → 9072315201.6 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "API-T/IAI/API-T/AP-I(c)",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "32",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "24",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "17",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        },
+        {
+          "title": "7.62 mm Type 86 machine gun (coaxial)",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "4,000 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "4,000 rounds",
+              "changeIds": [
+                "c-2-57-31"
+              ]
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "250 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "250 rounds",
+              "changeIds": [
+                "c-2-57-31"
+              ]
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "700 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "700 shots/min"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP-I/API-T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "13",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "7",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "2",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "0",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "4,056 → 6,640 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "4,056 → 6,640"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "3,990 → 6,532 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "3,990 → 6,532"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "4,693 → 7,682 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "4,693 → 7,682"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "240,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "240,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "830,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "830,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "2,100 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,100"
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "1,140,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "1,140,000"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "150 / 200 / 230 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "150 / 200 / 230 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "238 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "238 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "246,900 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "246,900"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "413,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "413,000"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "2,900 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,900"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-45-6",
+      "version": "2.45",
+      "updateName": "Hornet's Sting",
+      "date": "2025-03-18",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1716",
+      "text": "Al-Khalid-I, MBT-2000 — the material of the front mudguards has been changed from structural steel to rubber-fabric screens.",
+      "textZh": "Al-Khalid-I, MBT-2000 — 前挡泥板的材质已从结构钢改为橡胶织物挡板。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-49-3",
+      "version": "2.49",
+      "updateName": "Tusk Force",
+      "date": "2025-09-23",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1781",
+      "text": "T-72 (all variants), T-80 (all variants), T-90 (all variants), ZTZ96 (all variants), ZTZ99 (all variants), WZ1001(E) LCT, VT4A1, MBT-2000, Al-Khalid-I — new FCS (fire control system) modules have been added, trunnions have been added. Destruction of these modules on these tanks doesn't yet affect the function of the tank systems, just as on other MBTs in the game currently. Later, after these modules have been added to the majority of MBTs in the game, their functionality will be enabled for all at once.",
+      "textZh": "T-72 (all variants), T-80 (all variants), T-90 (all variants), ZTZ96 (all variants), ZTZ99 (all variants), WZ1001(E) LCT, VT4A1, MBT-2000, Al-Khalid-I — 已添加新的FCS（火控系统）模块，已添加炮耳。与目前游戏中的其他主战坦克一样，摧毁这些坦克上的这些模块尚不会影响坦克系统的功能。稍后，在这些模块被添加到游戏中的大多数主战坦克后，它们的功能将一次性全部启用。",
+      "tags": [
+        "optics"
+      ]
+    },
+    {
+      "id": "c-2-57-31",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "Changes in Ground Simulator Battles lineups: 3_1: Added Hummel. Removed Churchill Crocodile and A.C.IV 5_1. Removed M26E1 8_2. Removed CLOVIS (France) and CLOVIS (Germany) 8_2_2. Removed VBC (PT2) and T58. Added Palmaria, Object 120 and Object 906 9_2. Added PGZ88, Leopard 1A5BE (France), M60A1 Predator, F-101C, L-39ZA/ART Albatros (Japan), Mi-24D (Germany), Type 16 (FPS) and VBC (PT2) 10_2. Added J-22M1A, Yak-130, Puma u14, Hunter AFV. Removed AGS and HSTV-L 11_2. Added MBT-2000 (SM), T-90M (Arena-M), MiG-29KR (9-41R), JH-7A2, F-16V (China), F-14D, F-16AM (France), M-346FA, MiG-21 2000 (Israel), AJS37 (Early), Leopard 2 RI, Type 90 (B) (SM), Puma u14, NOMADS, Challenger 2 OES (SM), M1A1 (Britain), M1A2 (Britain), M1A2 (Trophy-HV), M1A2 SEPv3, AGS.",
+      "textZh": "陆战全真模式阵容变动：3_1：新增 Hummel。移除 Churchill Crocodile 和 A.C.IV 5_1。移除 M26E1 8_2。移除 CLOVIS（法国）和 CLOVIS（德国）8_2_2。移除 VBC (PT2) 和 T58。新增 Palmaria、Object 120 和 Object 906 9_2。新增 PGZ88、Leopard 1A5BE（法国）、M60A1 Predator、F-101C、L-39ZA/ART Albatros（日本）、Mi-24D（德国）、Type 16 (FPS) 和 VBC (PT2) 10_2。新增 J-22M1A、Yak-130、Puma u14、Hunter AFV。移除 AGS 和 HSTV-L 11_2。新增 MBT-2000 (SM)、T-90M (Arena-M)、MiG-29KR (9-41R)、JH-7A2、F-16V（中国）、F-14D、F-16AM（法国）、M-346FA、MiG-21 2000（以色列）、AJS37 (Early)、Leopard 2 RI、Type 90 (B) (SM)、Puma u14、NOMADS、Challenger 2 OES (SM)、M1A1（英国）、M1A2（英国）、M1A2 (Trophy-HV)、M1A2 SEPv3、AGS。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-57-33",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "11_2. Added MBT-2000 (SM), T-90M (Arena-M), MiG-29KR (9-41R), JH-7A2, F-16V (China), F-14D, F-16AM (France), M-346FA, MiG-21 2000 (Israel), AJS37 (Early), Leopard 2 RI, Type 90 (B) (SM), Puma u14, NOMADS, Challenger 2 OES (SM), M1A1 (Britain), M1A2 (Britain), M1A2 (Trophy-HV), M1A2 SEPv3, AGS.",
+      "textZh": "11_2。新增 MBT-2000 (SM)、T-90M (Arena-M)、MiG-29KR (9-41R)、JH-7A2、F-16V（中国）、F-14D、F-16AM（法国）、M-346FA、MiG-21 2000（以色列）、AJS37 (Early)、Leopard 2 RI、Type 90 (B) (SM)、Puma u14、NOMADS、Challenger 2 OES (SM)、M1A1（英国）、M1A2（英国）、M1A2 (Trophy-HV)、M1A2 SEPv3、AGS。",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-61-1",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "T-90 (all variants), T-80 (all variants), T-72 (all variants), T-64 (all variants), Object 775, Object 279, Object 292, Object 120, IS-7, PT-76-57, BMP-3, BMD-4M2, 2S25 (all variants), ZTZ99 (all variants), ZTZ96 (all variants), ZBD04A, WZ1001(E) LCT, VT5, VT4 (all variants), PTZ89, MBT-2000, Al-Khalid-I, Strf 9040 (all variants), CT-CV 105HP, AMV (BMP-3), CV90120-T, CV 90105, Type 89, Type 90, TKX (all variants), Type 10, BM Oplot-T, Harimau, MSC, Leclerc (all variants), EMBT (all variants), PT-16/T14 mod., Boxer MGS, Begleitpanzer 57, VCC-80/60, OTOMATIC, Centauro II (P), Sholef — a manual loading mechanic has been added for cases where the autoloader is depleted and/or disabled.",
+      "textZh": "T-90 (all variants), T-80 (all variants), T-72 (all variants), T-64 (all variants), Object 775, Object 279, Object 292, Object 120, IS-7, PT-76-57, BMP-3, BMD-4M2, 2S25 (all variants), ZTZ99 (all variants), ZTZ96 (all variants), ZBD04A, WZ1001(E) LCT, VT5, VT4 (all variants), PTZ89, MBT-2000, Al-Khalid-I, Strf 9040 (all variants), CT-CV 105HP, AMV (BMP-3), CV90120-T, CV 90105, Type 89, Type 90, TKX (all variants), Type 10, BM Oplot-T, Harimau, MSC, Leclerc (all variants), EMBT (all variants), PT-16/T14 mod., Boxer MGS, Begleitpanzer 57, VCC-80/60, OTOMATIC, Centauro II (P), Sholef — 已添加手动装弹机制，适用于自动装弹机耗尽和/或失灵的情况。",
+      "tags": [
+        "other"
+      ]
+    }
+  ],
+  "otherChangeIds": [
+    "c-2-45-6",
+    "c-2-57-33",
+    "c-2-61-1"
+  ],
+  "generatedAt": "2026-12-11T05:22:18.122Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.175Z",
+    "official": {
+      "timelineDate": "2023-09-19",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2023-09-19",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2023-09-19",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "cn_mbt2000",
+        "versionCount": 7,
+        "firstVersion": "2.29.0.111",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.33",
+        "2.35",
+        "2.39",
+        "2.41",
+        "2.43",
+        "2.51",
+        "2.53",
+        "2.55",
+        "2.57",
+        "2.59"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_mbt2000",
+        "gameVersion": "2.29.0.111",
+        "major": "2.29",
+        "officialUpdateDate": "2023-09-19",
+        "officialUpdateName": "Sons of Attila",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 10.7,
+          "realistic_br": 10.7,
+          "realistic_ground_br": 10.7,
+          "simulator_br": 10.7,
+          "simulator_ground_br": 10.7,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 48000,
+          "hull_armor.0": 100,
+          "hull_armor.1": 50,
+          "hull_armor.2": 45,
+          "turret_armor.0": 220,
+          "turret_armor.1": 50,
+          "turret_armor.2": 20,
+          "engine.horse_power_ab": 2290,
+          "engine.horse_power_rb_sb": 1200,
+          "engine.max_speed_ab": 76,
+          "engine.max_reverse_speed_ab": -35,
+          "engine.max_speed_rb_sb": 69,
+          "engine.max_reverse_speed_rb_sb": -32,
+          "main_gun_ammo_capacity": 49,
+          "gun_depression": -6,
+          "gun_elevation": 14,
+          "turret_traverse_speed": 30,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 250000,
+          "train2_cost": 870000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1080000,
+          "value": 870000,
+          "req_exp": 320000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.52,
+          "sl_mul_realistic": 1.95,
+          "sl_mul_simulator": 2.45,
+          "exp_mul": 2.32,
+          "repair_cost_arcade": 4034,
+          "repair_cost_realistic": 3909,
+          "repair_cost_simulator": 4568,
+          "repair_cost_full_upgraded_arcade": 6613,
+          "repair_cost_full_upgraded_realistic": 6409,
+          "repair_cost_full_upgraded_simulator": 7490,
+          "modifications.length": 21,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_mbt2000",
+        "gameVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 10.7,
+          "realistic_br": 10.7,
+          "realistic_ground_br": 10.7,
+          "simulator_br": 10.7,
+          "simulator_ground_br": 10.7,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 48000,
+          "hull_armor.0": 100,
+          "hull_armor.1": 50,
+          "hull_armor.2": 45,
+          "turret_armor.0": 220,
+          "turret_armor.1": 50,
+          "turret_armor.2": 20,
+          "engine.horse_power_ab": 2290,
+          "engine.horse_power_rb_sb": 1200,
+          "engine.max_speed_ab": 76,
+          "engine.max_reverse_speed_ab": -35,
+          "engine.max_speed_rb_sb": 69,
+          "engine.max_reverse_speed_rb_sb": -32,
+          "main_gun_ammo_capacity": 49,
+          "gun_depression": -6,
+          "gun_elevation": 14,
+          "turret_traverse_speed": 30,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 250000,
+          "train2_cost": 870000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1080000,
+          "value": 870000,
+          "req_exp": 320000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.47,
+          "sl_mul_realistic": 1.91,
+          "sl_mul_simulator": 2.29,
+          "exp_mul": 2.32,
+          "repair_cost_arcade": 3973,
+          "repair_cost_realistic": 3912,
+          "repair_cost_simulator": 4600,
+          "repair_cost_full_upgraded_arcade": 6513,
+          "repair_cost_full_upgraded_realistic": 6413,
+          "repair_cost_full_upgraded_simulator": 7542,
+          "modifications.length": 21,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_mbt2000",
+        "gameVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 10.7,
+          "realistic_br": 10.7,
+          "realistic_ground_br": 10.7,
+          "simulator_br": 10.7,
+          "simulator_ground_br": 10.7,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 48000,
+          "hull_armor.0": 100,
+          "hull_armor.1": 50,
+          "hull_armor.2": 45,
+          "turret_armor.0": 220,
+          "turret_armor.1": 50,
+          "turret_armor.2": 20,
+          "engine.horse_power_ab": 2290,
+          "engine.horse_power_rb_sb": 1200,
+          "engine.max_speed_ab": 76,
+          "engine.max_reverse_speed_ab": -35,
+          "engine.max_speed_rb_sb": 69,
+          "engine.max_reverse_speed_rb_sb": -32,
+          "main_gun_ammo_capacity": 49,
+          "gun_depression": -6,
+          "gun_elevation": 14,
+          "turret_traverse_speed": 30,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 240000,
+          "train2_cost": 830000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1140000,
+          "value": 830000,
+          "req_exp": 300000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.51,
+          "sl_mul_realistic": 1.96,
+          "sl_mul_simulator": 2.35,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 4056,
+          "repair_cost_realistic": 3990,
+          "repair_cost_simulator": 4693,
+          "repair_cost_full_upgraded_arcade": 6650,
+          "repair_cost_full_upgraded_realistic": 6542,
+          "repair_cost_full_upgraded_simulator": 7694,
+          "modifications.length": 21,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_mbt2000",
+        "gameVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11,
+          "realistic_br": 11,
+          "realistic_ground_br": 11,
+          "simulator_br": 11,
+          "simulator_ground_br": 11,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 48000,
+          "hull_armor.0": 100,
+          "hull_armor.1": 50,
+          "hull_armor.2": 45,
+          "turret_armor.0": 220,
+          "turret_armor.1": 50,
+          "turret_armor.2": 20,
+          "engine.horse_power_ab": 2290,
+          "engine.horse_power_rb_sb": 1200,
+          "engine.max_speed_ab": 77,
+          "engine.max_reverse_speed_ab": -35,
+          "engine.max_speed_rb_sb": 70,
+          "engine.max_reverse_speed_rb_sb": -32,
+          "main_gun_ammo_capacity": 49,
+          "gun_depression": -6,
+          "gun_elevation": 14,
+          "turret_traverse_speed": 30,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 240000,
+          "train2_cost": 830000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1140000,
+          "value": 830000,
+          "req_exp": 300000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.51,
+          "sl_mul_realistic": 1.96,
+          "sl_mul_simulator": 2.35,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 4056,
+          "repair_cost_realistic": 3990,
+          "repair_cost_simulator": 4693,
+          "repair_cost_full_upgraded_arcade": 6650,
+          "repair_cost_full_upgraded_realistic": 6542,
+          "repair_cost_full_upgraded_simulator": 7694,
+          "modifications.length": 21,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_mbt2000",
+        "gameVersion": "2.47.0.143",
+        "major": "2.47",
+        "officialUpdateDate": "2025-06-25",
+        "officialUpdateName": "Leviathans",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11.3,
+          "realistic_br": 11.3,
+          "realistic_ground_br": 11.3,
+          "simulator_br": 11.3,
+          "simulator_ground_br": 11.3,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 48000,
+          "hull_armor.0": 100,
+          "hull_armor.1": 50,
+          "hull_armor.2": 45,
+          "turret_armor.0": 220,
+          "turret_armor.1": 50,
+          "turret_armor.2": 20,
+          "engine.horse_power_ab": 2290,
+          "engine.horse_power_rb_sb": 1200,
+          "engine.max_speed_ab": 77,
+          "engine.max_reverse_speed_ab": -35,
+          "engine.max_speed_rb_sb": 70,
+          "engine.max_reverse_speed_rb_sb": -32,
+          "main_gun_ammo_capacity": 49,
+          "gun_depression": -6,
+          "gun_elevation": 14,
+          "turret_traverse_speed": 30,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 240000,
+          "train2_cost": 830000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1140000,
+          "value": 830000,
+          "req_exp": 300000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.51,
+          "sl_mul_realistic": 1.96,
+          "sl_mul_simulator": 2.35,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 4056,
+          "repair_cost_realistic": 3990,
+          "repair_cost_simulator": 4693,
+          "repair_cost_full_upgraded_arcade": 6650,
+          "repair_cost_full_upgraded_realistic": 6542,
+          "repair_cost_full_upgraded_simulator": 7694,
+          "modifications.length": 21,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_mbt2000",
+        "gameVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11.7,
+          "realistic_br": 11.7,
+          "realistic_ground_br": 11.7,
+          "simulator_br": 11.7,
+          "simulator_ground_br": 11.7,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 48000,
+          "hull_armor.0": 100,
+          "hull_armor.1": 50,
+          "hull_armor.2": 45,
+          "turret_armor.0": 220,
+          "turret_armor.1": 50,
+          "turret_armor.2": 20,
+          "engine.horse_power_ab": 2290,
+          "engine.horse_power_rb_sb": 1200,
+          "engine.max_speed_ab": 77,
+          "engine.max_reverse_speed_ab": -35,
+          "engine.max_speed_rb_sb": 70,
+          "engine.max_reverse_speed_rb_sb": -32,
+          "main_gun_ammo_capacity": 49,
+          "gun_depression": -6,
+          "gun_elevation": 14,
+          "turret_traverse_speed": 30,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 240000,
+          "train2_cost": 830000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1140000,
+          "value": 830000,
+          "req_exp": 300000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.51,
+          "sl_mul_realistic": 1.96,
+          "sl_mul_simulator": 2.35,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 4056,
+          "repair_cost_realistic": 3990,
+          "repair_cost_simulator": 4693,
+          "repair_cost_full_upgraded_arcade": 6650,
+          "repair_cost_full_upgraded_realistic": 6542,
+          "repair_cost_full_upgraded_simulator": 7694,
+          "modifications.length": 21,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_mbt2000",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 11.7,
+          "realistic_br": 11.7,
+          "realistic_ground_br": 11.7,
+          "simulator_br": 11.7,
+          "simulator_ground_br": 11.7,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 48000,
+          "hull_armor.0": 100,
+          "hull_armor.1": 50,
+          "hull_armor.2": 45,
+          "turret_armor.0": 220,
+          "turret_armor.1": 50,
+          "turret_armor.2": 20,
+          "engine.horse_power_ab": 2290,
+          "engine.horse_power_rb_sb": 1200,
+          "engine.max_speed_ab": 77,
+          "engine.max_reverse_speed_ab": -35,
+          "engine.max_speed_rb_sb": 70,
+          "engine.max_reverse_speed_rb_sb": -32,
+          "main_gun_ammo_capacity": 49,
+          "gun_depression": -6,
+          "gun_elevation": 14,
+          "turret_traverse_speed": 30,
+          "gun_elevation_speed": 5,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 240000,
+          "train2_cost": 830000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1140000,
+          "value": 830000,
+          "req_exp": 300000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.51,
+          "sl_mul_realistic": 1.96,
+          "sl_mul_simulator": 2.35,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 4056,
+          "repair_cost_realistic": 3990,
+          "repair_cost_simulator": 4693,
+          "repair_cost_full_upgraded_arcade": 6650,
+          "repair_cost_full_upgraded_realistic": 6542,
+          "repair_cost_full_upgraded_simulator": 7694,
+          "modifications.length": 21,
+          "weapons.length": 3,
+          "presets.length": 0
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "api-2.29-mbt-2000-2.29.0.111-2.31.1.65-sl_mul_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_arcade",
+        "fieldLabel": "街机银狮收益",
+        "unit": "×",
+        "oldValue": 1.52,
+        "newValue": 1.47,
+        "fromVersion": "2.29.0.111",
+        "toVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.31.1.65",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.29.0.111-2.31.1.65-sl_mul_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_realistic",
+        "fieldLabel": "历史银狮收益",
+        "unit": "×",
+        "oldValue": 1.95,
+        "newValue": 1.91,
+        "fromVersion": "2.29.0.111",
+        "toVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.31.1.65",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.29.0.111-2.31.1.65-sl_mul_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_simulator",
+        "fieldLabel": "全真银狮收益",
+        "unit": "×",
+        "oldValue": 2.45,
+        "newValue": 2.29,
+        "fromVersion": "2.29.0.111",
+        "toVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.31.1.65",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.29.0.111-2.31.1.65-repair_cost_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_arcade",
+        "fieldLabel": "街机维修费",
+        "unit": "SL",
+        "oldValue": 4034,
+        "newValue": 3973,
+        "fromVersion": "2.29.0.111",
+        "toVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.31.1.65",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.29.0.111-2.31.1.65-repair_cost_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_realistic",
+        "fieldLabel": "历史维修费",
+        "unit": "SL",
+        "oldValue": 3909,
+        "newValue": 3912,
+        "fromVersion": "2.29.0.111",
+        "toVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.31.1.65",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.29.0.111-2.31.1.65-repair_cost_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_simulator",
+        "fieldLabel": "全真维修费",
+        "unit": "SL",
+        "oldValue": 4568,
+        "newValue": 4600,
+        "fromVersion": "2.29.0.111",
+        "toVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.31.1.65",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.29.0.111-2.31.1.65-repair_cost_full_upgraded_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_arcade",
+        "fieldLabel": "街机完全体维修费",
+        "unit": "SL",
+        "oldValue": 6613,
+        "newValue": 6513,
+        "fromVersion": "2.29.0.111",
+        "toVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.31.1.65",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.29.0.111-2.31.1.65-repair_cost_full_upgraded_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_realistic",
+        "fieldLabel": "历史完全体维修费",
+        "unit": "SL",
+        "oldValue": 6409,
+        "newValue": 6413,
+        "fromVersion": "2.29.0.111",
+        "toVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.31.1.65",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.29.0.111-2.31.1.65-repair_cost_full_upgraded_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_simulator",
+        "fieldLabel": "全真完全体维修费",
+        "unit": "SL",
+        "oldValue": 7490,
+        "newValue": 7542,
+        "fromVersion": "2.29.0.111",
+        "toVersion": "2.31.1.65",
+        "major": "2.31",
+        "officialUpdateDate": "2023-10-31",
+        "officialUpdateName": "Kings of Battle",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.31.1.65",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-train1_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train1_cost",
+        "fieldLabel": "乘员培训费用 1",
+        "unit": "SL",
+        "oldValue": 250000,
+        "newValue": 240000,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-train2_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train2_cost",
+        "fieldLabel": "乘员培训费用 2",
+        "unit": "SL",
+        "oldValue": 870000,
+        "newValue": 830000,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-train3_cost_exp",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train3_cost_exp",
+        "fieldLabel": "王牌乘员研发点",
+        "unit": "RP",
+        "oldValue": 1080000,
+        "newValue": 1140000,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-value",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "value",
+        "fieldLabel": "购买费用",
+        "unit": "SL",
+        "oldValue": 870000,
+        "newValue": 830000,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-req_exp",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "req_exp",
+        "fieldLabel": "研发点需求",
+        "unit": "RP",
+        "oldValue": 320000,
+        "newValue": 300000,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-sl_mul_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_arcade",
+        "fieldLabel": "街机银狮收益",
+        "unit": "×",
+        "oldValue": 1.47,
+        "newValue": 1.51,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-sl_mul_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_realistic",
+        "fieldLabel": "历史银狮收益",
+        "unit": "×",
+        "oldValue": 1.91,
+        "newValue": 1.96,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-sl_mul_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_simulator",
+        "fieldLabel": "全真银狮收益",
+        "unit": "×",
+        "oldValue": 2.29,
+        "newValue": 2.35,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-exp_mul",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "exp_mul",
+        "fieldLabel": "研发收益",
+        "unit": "×",
+        "oldValue": 2.32,
+        "newValue": 2.38,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-repair_cost_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_arcade",
+        "fieldLabel": "街机维修费",
+        "unit": "SL",
+        "oldValue": 3973,
+        "newValue": 4056,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-repair_cost_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_realistic",
+        "fieldLabel": "历史维修费",
+        "unit": "SL",
+        "oldValue": 3912,
+        "newValue": 3990,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-repair_cost_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_simulator",
+        "fieldLabel": "全真维修费",
+        "unit": "SL",
+        "oldValue": 4600,
+        "newValue": 4693,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-repair_cost_full_upgraded_arcade",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_arcade",
+        "fieldLabel": "街机完全体维修费",
+        "unit": "SL",
+        "oldValue": 6513,
+        "newValue": 6650,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-repair_cost_full_upgraded_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_realistic",
+        "fieldLabel": "历史完全体维修费",
+        "unit": "SL",
+        "oldValue": 6413,
+        "newValue": 6542,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.31.1.65-2.37.0.169-repair_cost_full_upgraded_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_simulator",
+        "fieldLabel": "全真完全体维修费",
+        "unit": "SL",
+        "oldValue": 7542,
+        "newValue": 7694,
+        "fromVersion": "2.31.1.65",
+        "toVersion": "2.37.0.169",
+        "major": "2.37",
+        "officialUpdateDate": "2024-06-19",
+        "officialUpdateName": "Seek & Destroy",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.37.0.169",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "费用/研发成本提高，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.37.0.169-2.45.1.111-arcade_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "arcade_br",
+        "fieldLabel": "街机战斗评分",
+        "unit": "",
+        "oldValue": 10.7,
+        "newValue": 11,
+        "fromVersion": "2.37.0.169",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.45.1.111",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.37.0.169-2.45.1.111-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 10.7,
+        "newValue": 11,
+        "fromVersion": "2.37.0.169",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.45.1.111",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.37.0.169-2.45.1.111-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 10.7,
+        "newValue": 11,
+        "fromVersion": "2.37.0.169",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.45.1.111",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.37.0.169-2.45.1.111-simulator_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_br",
+        "fieldLabel": "全真战斗评分",
+        "unit": "",
+        "oldValue": 10.7,
+        "newValue": 11,
+        "fromVersion": "2.37.0.169",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.45.1.111",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.37.0.169-2.45.1.111-simulator_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_ground_br",
+        "fieldLabel": "全真陆战评分",
+        "unit": "",
+        "oldValue": 10.7,
+        "newValue": 11,
+        "fromVersion": "2.37.0.169",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.45.1.111",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.37.0.169-2.45.1.111-engine.max_speed_ab",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "engine.max_speed_ab",
+        "fieldLabel": "街机最大速度",
+        "unit": "km/h",
+        "oldValue": 76,
+        "newValue": 77,
+        "fromVersion": "2.37.0.169",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.45.1.111",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "机动/转速数值提高，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.37.0.169-2.45.1.111-engine.max_speed_rb_sb",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "engine.max_speed_rb_sb",
+        "fieldLabel": "历史/全真最大速度",
+        "unit": "km/h",
+        "oldValue": 69,
+        "newValue": 70,
+        "fromVersion": "2.37.0.169",
+        "toVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.45.1.111",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "机动/转速数值提高，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.45.1.111-2.47.0.143-arcade_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "arcade_br",
+        "fieldLabel": "街机战斗评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 11.3,
+        "fromVersion": "2.45.1.111",
+        "toVersion": "2.47.0.143",
+        "major": "2.47",
+        "officialUpdateDate": "2025-06-25",
+        "officialUpdateName": "Leviathans",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.47.0.143",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.45.1.111-2.47.0.143-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 11.3,
+        "fromVersion": "2.45.1.111",
+        "toVersion": "2.47.0.143",
+        "major": "2.47",
+        "officialUpdateDate": "2025-06-25",
+        "officialUpdateName": "Leviathans",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.47.0.143",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.45.1.111-2.47.0.143-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 11.3,
+        "fromVersion": "2.45.1.111",
+        "toVersion": "2.47.0.143",
+        "major": "2.47",
+        "officialUpdateDate": "2025-06-25",
+        "officialUpdateName": "Leviathans",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.47.0.143",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.45.1.111-2.47.0.143-simulator_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_br",
+        "fieldLabel": "全真战斗评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 11.3,
+        "fromVersion": "2.45.1.111",
+        "toVersion": "2.47.0.143",
+        "major": "2.47",
+        "officialUpdateDate": "2025-06-25",
+        "officialUpdateName": "Leviathans",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.47.0.143",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.45.1.111-2.47.0.143-simulator_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_ground_br",
+        "fieldLabel": "全真陆战评分",
+        "unit": "",
+        "oldValue": 11,
+        "newValue": 11.3,
+        "fromVersion": "2.45.1.111",
+        "toVersion": "2.47.0.143",
+        "major": "2.47",
+        "officialUpdateDate": "2025-06-25",
+        "officialUpdateName": "Leviathans",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.47.0.143",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.47.0.143-2.49.0.86-arcade_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "arcade_br",
+        "fieldLabel": "街机战斗评分",
+        "unit": "",
+        "oldValue": 11.3,
+        "newValue": 11.7,
+        "fromVersion": "2.47.0.143",
+        "toVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.49.0.86",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.47.0.143-2.49.0.86-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 11.3,
+        "newValue": 11.7,
+        "fromVersion": "2.47.0.143",
+        "toVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.49.0.86",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.47.0.143-2.49.0.86-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 11.3,
+        "newValue": 11.7,
+        "fromVersion": "2.47.0.143",
+        "toVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.49.0.86",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.47.0.143-2.49.0.86-simulator_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_br",
+        "fieldLabel": "全真战斗评分",
+        "unit": "",
+        "oldValue": 11.3,
+        "newValue": 11.7,
+        "fromVersion": "2.47.0.143",
+        "toVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.49.0.86",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.29-mbt-2000-2.47.0.143-2.49.0.86-simulator_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_ground_br",
+        "fieldLabel": "全真陆战评分",
+        "unit": "",
+        "oldValue": 11.3,
+        "newValue": 11.7,
+        "fromVersion": "2.47.0.143",
+        "toVersion": "2.49.0.86",
+        "major": "2.49",
+        "officialUpdateDate": "2025-09-23",
+        "officialUpdateName": "Tusk Force",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_mbt2000?version=2.49.0.86",
+        "apiId": "cn_mbt2000",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      }
+    ],
+    "summary": {
+      "buff": 12,
+      "nerf": 29,
+      "neutral": 0,
+      "unknown": 0
+    }
+  }
+}

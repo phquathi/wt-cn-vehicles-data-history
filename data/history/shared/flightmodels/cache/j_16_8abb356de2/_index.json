@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "j_16_8abb356de2",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_16.blkx",
+  "fetchedAt": "2026-12-11T06:53:39.533Z",
+  "commitCount": 3,
+  "baselineSha": "fe43b1bea2e9432c6ca62e6917d4ae67478db5fa",
+  "order": [
+    {
+      "sha": "fe43b1bea2e9432c6ca62e6917d4ae67478db5fa",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/j_16_8abb356de2/fe43b1bea2e9432c6ca62e6917d4ae67478db5fa.json.gz",
+      "gzBytes": 303
+    },
+    {
+      "sha": "3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_16_8abb356de2/3b3eab9c0c92834b3e8a940c4c98f8f0b43c8b03.json.gz",
+      "bytes": 59550,
+      "gzBytes": 9976,
+      "sha256": "a419e98af69b0c59574a619c2b90ed5c381354f3b0b749c4016c512b2b02f9fa"
+    },
+    {
+      "sha": "412aab2a8773298d6cf9b872af94b30cf0d23eef",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_16_8abb356de2/412aab2a8773298d6cf9b872af94b30cf0d23eef.json.gz",
+      "bytes": 59552,
+      "gzBytes": 9971,
+      "sha256": "c4a94c2c75e4e86f430defc28216ce3ac1706d0c98246526795150e93b7e6952"
+    },
+    {
+      "sha": "2f5e9d140a008c9ab9563b929f55f165a1247c23",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_16_8abb356de2/2f5e9d140a008c9ab9563b929f55f165a1247c23.json.gz",
+      "bytes": 59679,
+      "gzBytes": 9994,
+      "sha256": "c1314c069627b9684b766f4a142b3f02dace0125c697b79f7dd8d7c701c6b3ae"
+    }
+  ],
+  "counts": {
+    "blobs": 4,
+    "ok": 3,
+    "missing404": 1,
+    "failed": 0
+  }
+}

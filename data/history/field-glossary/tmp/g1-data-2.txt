@@ -1,0 +1,74 @@
+Aerodynamics|Arm[]§气动臂长表§各气动部件相对重心的力臂长度表。§变化会影响力矩与配平计算，具体手感还取决于整机布局。§aerodynamics§high
+Aerodynamics|OswaldsEfficiencyNumber§奥斯瓦尔德效率§机翼诱导阻力随升力变化的效率系数。§变化会影响诱导阻力与盘旋效率，具体手感取决于整机气动。§aerodynamics§high
+Aerodynamics|MultMachMax3§马赫上限倍率3§极曲线第 3 段马赫数上限的倍率。§会改变高速段气动特性，实际表现取决于整机极曲线。§aerodynamics§medium
+Aerodynamics|CombinedCl§组合升力系数§是否合并计算升力系数的开关。§属于计算方式开关，变化会影响升力合成方式。§aerodynamics§medium
+Aerodynamics|Cl0§零升力系数§迎角为零时的升力系数基准。§变化会平移升力曲线，实际升力还取决于迎角与襟翼状态。§aerodynamics§high
+Aerodynamics|MultLineCoeff6§线性段系数6§极曲线第 6 段线性区的系数倍率。§会改变该段极曲线斜率，实际气动还取决于整机配置。§aerodynamics§medium
+Aerodynamics|AfterCritParabAngle§临界后抛物角§超过临界迎角后抛物线段的转折角度。§变化会影响失速后的升力衰减形态。§aerodynamics§high
+Aerodynamics|MultLineCoeff5§线性段系数5§极曲线第 5 段线性区的系数倍率。§会改变该段极曲线斜率，实际气动还取决于整机配置。§aerodynamics§medium
+Aerodynamics|MultLimit5§极曲线限制5§极曲线第 5 段升力或力矩的限制倍率。§变化会限制该段气动系数的上限，实际表现取决于整机极曲线。§aerodynamics§medium
+Aerodynamics|ClToCmByMach1[]§俯仰力矩表1§升力到俯仰力矩转换的马赫数插值表。§变化会改变俯仰力矩随马赫数的分布，实际配平还取决于重心。§aerodynamics§medium
+Aerodynamics|AnglesRoll[]§滚转角表§对应操纵面的滚转偏转角表。§变化会影响滚转操纵幅度，实际响应还取决于操纵面效率。§aerodynamics§high
+Aerodynamics|MultLimit7§极曲线限制7§极曲线第 7 段升力或力矩的限制倍率。§变化会限制该段气动系数上限，实际表现取决于整机极曲线。§aerodynamics§medium
+Aerodynamics|Arm§气动臂长配置§气动部件力臂的配置块。§属于气动结构，变化会影响力矩计算。§aerodynamics§medium
+Aerodynamics|ClToCmByMach5[]§俯仰力矩表5§第 5 组升力到俯仰力矩转换的马赫数表。§变化会改变对应马赫段的俯仰力矩，实际配平还取决于重心。§aerodynamics§medium
+Aerodynamics|FlapsPolarBlending2[]§襟翼极曲线混合2§襟翼极曲线与主翼极曲线的混合权重表。§变化会影响襟翼放下后的气动过渡，具体表现取决于襟翼档位。§aerodynamics§medium
+Aerodynamics|SensitivityMultiplier2[]§操纵灵敏度倍率2§对应操纵通道的灵敏度倍率表。§变化会改变该通道的操纵响应，实际手感还取决于控制设置。§aerodynamics§medium
+Aerodynamics|AnglesMultiplierPitch2D13[]§俯仰角倍率表13§俯仰操纵角度的二维倍率表项。§变化会调整俯仰操纵幅度，实际响应还取决于操纵面与速度。§aerodynamics§medium
+Aerodynamics|Polar§极曲线定义§该气动部件的极曲线定义块。§属于气动基础数据，变化会整体影响升阻特性。§aerodynamics§high
+Aerodynamics|AnglesMultiplierPitch2D03[]§俯仰角倍率表03§俯仰操纵角度的另一组二维倍率表项。§变化会调整俯仰操纵幅度，实际响应还取决于操纵面与速度。§aerodynamics§medium
+Aerodynamics|AnglesMultiplierRoll0[]§滚转角倍率表0§滚转操纵角度的二维倍率表项。§变化会调整滚转操纵幅度，实际响应还取决于副翼效率。§aerodynamics§medium
+Aerodynamics|GearShift[]§起落架气动偏移§起落架放下时对气动系数的偏移量。§变化会影响放起落架后的阻力与配平，具体表现取决于速度。§aerodynamics§medium
+Aerodynamics|AoaShiftAdd4[]§迎角偏移附加4§第 4 组迎角偏移的附加量表。§变化会改变对应状态下的迎角基准，实际气动还取决于整机布局。§aerodynamics§medium
+Aerodynamics|ClToCmByMach2§俯仰力矩表2§第 2 组升力到俯仰力矩转换表。§变化会改变对应马赫段的俯仰力矩，实际配平还取决于重心。§aerodynamics§medium
+Aerodynamics|LeftOut§左外翼面积§左翼外侧部分的参考面积。§变化会影响升力与阻力计算，实际表现还取决于翼型与襟翼。§aerodynamics§high
+Aerodynamics|UseSpinLoss§螺旋损失开关§是否启用失速螺旋状态气动损失的开关。§属于气动模型开关，变化会影响失速后的操控表现。§aerodynamics§medium
+Aerodynamics|AoaShift§迎角偏移§气动计算中使用的迎角偏移量。§变化会平移有效迎角，实际升力还取决于速度与襟翼。§aerodynamics§high
+Aerodynamics|Flaps1§襟翼档1§第 1 组襟翼位置的气动定义块。§属于襟翼结构，变化会影响该档位的升阻与配平。§aerodynamics§medium
+Aerodynamics|SlipStreamDistance§滑流距离§螺旋桨滑流影响的距离参数。§变化会改变滑流作用范围，实际效果还取决于螺旋桨与速度。§aerodynamics§medium
+Aerodynamics|ClToCmByMach6§俯仰力矩表6§第 6 组升力到俯仰力矩转换表。§变化会改变对应马赫段的俯仰力矩，实际配平还取决于重心。§aerodynamics§medium
+Aerodynamics|AoaShiftAdd5§迎角偏移附加5§第 5 组迎角偏移的附加量。§变化会改变对应状态下的迎角基准，实际气动还取决于整机布局。§aerodynamics§medium
+Aerodynamics|FlapsPolar1§襟翼极曲线1§第 1 组襟翼位置的极曲线定义。§属于襟翼气动数据，变化会影响该档位的升阻特性。§aerodynamics§medium
+Aerodynamics|HorStabPlane§平尾气动配置§水平尾翼的气动配置块。§属于气动结构，变化会影响俯仰稳定性与配平。§aerodynamics§high
+Aerodynamics|Strength§结构强度配置§机翼或部件的结构强度配置块。§属于结构参数，变化会影响过载承受能力。§structure§medium
+Aerodynamics|AnglesMultiplierPitch2D03§俯仰角倍率配置§俯仰操纵角度的二维倍率配置块。§变化会调整俯仰操纵幅度，实际响应还取决于操纵面与速度。§aerodynamics§medium
+Aerodynamics|AnglesMultiplierPitch2D13§俯仰角倍率配置§另一组俯仰操纵角度的二维倍率配置块。§变化会调整俯仰操纵幅度，实际响应还取决于操纵面与速度。§aerodynamics§medium
+Aerodynamics|AnglesMultiplierRoll0§滚转角倍率配置§滚转操纵角度的二维倍率配置块。§变化会调整滚转操纵幅度，实际响应还取决于副翼效率。§aerodynamics§medium
+Aerodynamics|AoaShiftAdd6[]§迎角偏移附加6§第 6 组迎角偏移的附加量表。§变化会改变对应状态下的迎角基准，实际气动还取决于整机布局。§aerodynamics§medium
+Aerodynamics|SensitivityMultiplier5§操纵灵敏度倍率5§第 5 组操纵通道的灵敏度倍率。§变化会改变该通道的操纵响应，实际手感还取决于控制设置。§aerodynamics§medium
+Aerodynamics|ArcadeSensitivityMultiplier3[]§街机灵敏度倍率3§街机模式下第 3 组操纵灵敏度倍率表。§变化会影响街机模式的操纵响应，历史模式通常不受影响。§aerodynamics§medium
+Gear|FullBrakeSlidingFrictionMult[]§满刹车滑动摩擦§机轮完全刹车时的滑动摩擦系数表。§变化会影响刹车距离与抓地表现，实际还取决于跑道与载重。§mobility§high
+Gear|WheelRadus§机轮半径§起落架机轮的半径取值。§属于几何参数，变化会影响接地姿态与滚动表现。§mobility§medium
+Gear|WaterFriction§水面摩擦§机轮在水面滑行时的摩擦系数。§变化会影响湿滑跑道上的滑行与刹车表现。§mobility§medium
+Gear|WheelRestitutionCoeff§机轮弹性恢复§机轮碰撞地面的弹性恢复系数。§变化会影响接地弹跳表现，实际还取决于下沉率与载重。§mobility§medium
+Gear|RetractableCentralGear§中央起落架可收放§中央起落架是否可收放的标记。§属于结构开关，变化会影响起落架操作可用性。§structure§medium
+Gear|StrutC§中央支柱§中央起落架支柱的配置块。§属于起落架结构，变化会影响支柱与机轮的组合参数。§mobility§medium
+Gear|CenterGearBrakes§中央起落架刹车§中央起落架是否带刹车的标记。§属于结构开关，变化会影响刹车配置。§mobility§medium
+Passport|minClimbTimeNom[][]§标准爬升时间表§标准状态下按高度划分的最短爬升时间表。§属于资料卡性能数据，变化会影响展示数值，实际爬升还取决于挂载与操作。§mobility§medium
+Passport|minClimbTimeWep[]§加力爬升时间表§加力状态下按高度划分的爬升时间表。§属于资料卡性能数据，变化会影响展示数值，实际爬升还取决于挂载与操作。§mobility§medium
+Passport|minTurnTimeNom[]§标准盘旋时间§标准状态下的最短盘旋时间数据。§属于资料卡性能数据，变化会影响展示数值，实际盘旋还取决于速度与高度。§mobility§medium
+Passport|mass§资料卡质量§载具资料卡中登记的质量数值。§属于资料卡数据，变化会影响展示数值，实际重量还取决于挂载与燃油。§mobility§medium
+Passport|stallSpeedLanding[]§着陆失速速度§按配置划分的着陆失速速度数据。§属于资料卡性能数据，变化会影响展示数值，实际失速还取决于襟翼与重量。§mobility§medium
+Passport|IAS§指示空速配置§资料卡中指示空速相关的配置块。§属于资料卡结构，变化会影响速度数据的组织方式。§structure§medium
+Passport|alt3§高度档3§资料卡高度表中第 3 个高度档位。§属于资料卡数据，变化会影响该高度档的展示。§mobility§medium
+Passport|Passport§资料卡根节点§载具资料卡数据的根节点。§属于资料卡整体结构，变化通常只影响数据组织。§structure§medium
+Passport|speedType3§速度类型3§资料卡第 3 项速度数据使用的类型标识。§属于资料卡结构，变化会影响该速度项的取值方式。§reference§medium
+Mass|CenterOfGravity[]§重心位置§载具重心在机体坐标系中的位置。§变化会影响配平与操纵稳定性，实际手感还取决于载重分布。§mobility§high
+Mass|MaxFuelMass0§最大燃油质量§内部油箱可装载的最大燃油质量。§变化会影响满载航程与重量，实际表现还取决于油耗与挂载。§mobility§high
+Mass|FlapsDestructionIndSpeedP2[]§襟翼破坏空速表2§第 2 组襟翼的破坏指示空速表。§变化会影响襟翼可使用的速度上限，实际限制还取决于档位。§structure§medium
+Mass|Takeoff§起飞质量§载具的起飞质量取值。§变化会影响加速与爬升表现，实际重量还取决于挂载与燃油。§mobility§high
+Mass|WingCritOverload[]§机翼临界过载§机翼结构可承受的临界过载表。§变化会影响极限机动下的结构判定，实际表现还取决于速度与挂载。§structure§medium
+Mass|MaxFuelMassExternal0§外挂燃油质量§外挂油箱可装载的最大燃油质量。§变化会影响转场航程与重量，实际表现还取决于挂载配置。§mobility§medium
+Mass|FlapsDestructionIndSpeedP2§襟翼破坏空速2§第 2 组襟翼破坏指示空速的配置。§变化会影响襟翼速度限制，实际限制还取决于档位与挂载。§structure§medium
+Mass|FlapsDestructionIndSpeedP4§襟翼破坏空速4§第 4 组襟翼破坏指示空速的配置。§变化会影响襟翼速度限制，实际限制还取决于档位与挂载。§structure§medium
+Instructor|overloadMult[]§过载倍率表§飞行辅助限制机动过载的倍率表。§变化会影响自动限制下的可用过载，实际手感还取决于操纵设置。§aerodynamics§medium
+Instructor|overloadTimeRate§过载时间速率§过载限制随时间变化的速率。§变化会影响限制介入的快慢，具体表现取决于机动方式。§aerodynamics§medium
+Instructor|autoBankLevelMultToLocalDirYawPitchRotYZMax§自动改平倍率§自动改平时偏航俯仰旋转的倍率上限。§属于辅助操纵参数，变化会影响自动改平力度。§aerodynamics§low
+Instructor|dirXZToRollRateLim§方向滚转速率限制§水平方向输入对应的滚转速率限制表。§变化会影响滚转响应上限，实际手感还取决于操纵设置。§aerodynamics§low
+Instructor|rollPidKpMult§滚转PID比例倍率§滚转通道 PID 控制的比例倍率。§属于辅助控制参数，变化会影响滚转稳定与响应。§aerodynamics§low
+VehiclePhys|TakeOff§物理起飞质量§物理模型中使用的起飞质量。§变化会影响加速、悬挂与接地表现，实际还取决于载重分布。§mobility§high
+VehiclePhys|topGearRadius§传动齿轮半径§变速箱最高档齿轮的半径。§变化会影响传动比与极速表现，实际还取决于发动机与履带。§mobility§medium
+VehiclePhys|trackMesh§履带模型§履带使用的三维模型名称。§属于表现层模型引用，通常不作为性能依据。§visual§medium
+VehiclePhys|mainGearRatio§主传动比§变速箱主传动比取值。§变化会影响加速与极速的平衡，实际表现还取决于发动机曲线。§mobility§high
+VehiclePhys|movableSuspension§可动悬挂§可动悬挂的配置块。§属于悬挂结构，变化会影响悬挂行程与地形适应。§mobility§medium
+VehiclePhys|wheel_l_03§左三负重轮损伤权重§左第三负重轮的损伤权重取值。§变化会影响该轮的受损判定，实际表现还取决于命中与悬挂。§armor§medium

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "f_6c_pakistan_9804983eb2",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+  "fetchedAt": "2026-12-11T06:53:42.216Z",
+  "commitCount": 2,
+  "baselineSha": "1110a623c432d1f346c2893aa4b2c13862813419",
+  "order": [
+    {
+      "sha": "1110a623c432d1f346c2893aa4b2c13862813419",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/f_6c_pakistan_9804983eb2/1110a623c432d1f346c2893aa4b2c13862813419.json.gz",
+      "gzBytes": 310
+    },
+    {
+      "sha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_6c_pakistan_9804983eb2/31282f871f2618eda86946aaa058c40e92fa03e0.json.gz",
+      "bytes": 42347,
+      "gzBytes": 7646,
+      "sha256": "c135152e4005d434db51f2c10857c079e2e9f0349f07d54dc4e3bb06137fea59"
+    },
+    {
+      "sha": "c29b229c436604744f599777a034c9dbdacb3b00",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/f_6c_pakistan_9804983eb2/c29b229c436604744f599777a034c9dbdacb3b00.json.gz",
+      "bytes": 42347,
+      "gzBytes": 7644,
+      "sha256": "c6d165222a48ae12c406c43fd09c570ef50f62cf4648b3169e6444dda1b0fabe"
+    }
+  ],
+  "counts": {
+    "blobs": 3,
+    "ok": 2,
+    "missing404": 1,
+    "failed": 0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "stage": "commits",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "dummy_weapon_29facc9293",
+  "path": "aces.vromfs.bin_u/gamedata/weapons/dummy_weapon.blkx",
+  "since": "2022-01-01T00:00:00Z",
+  "fetchedAt": "2026-12-11T08:27:46.324Z",
+  "pagesFetched": 1,
+  "complete": true,
+  "order": "oldest-first",
+  "commitCount": 1,
+  "errors": [],
+  "commits": [
+    {
+      "sha": "b09ba35a0df106fee567a332176035e630839508",
+      "parents": [
+        "3106753b580bbcaf6534c22971b18f1a3aa476af"
+      ],
+      "date": "2022-06-27T13:59:48Z",
+      "authorDate": "2022-06-27T13:59:48Z",
+      "message": "2.17.0.37_new_format",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/b09ba35a0df106fee567a332176035e630839508",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/b09ba35a0df106fee567a332176035e630839508"
+    }
+  ]
+}

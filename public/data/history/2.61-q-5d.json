@@ -1,0 +1,2425 @@
+{
+  "vehicleId": "2.61-q-5d",
+  "generatedAt": "2026-12-11T08:33:43.563Z",
+  "source": "War-Thunder-Datamine",
+  "sourcePath": "aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+  "coverage": {
+    "commitsTotal": 6,
+    "commitsProcessed": 6,
+    "baselineCommits": 1,
+    "missingBlob": 0,
+    "notCached": 0,
+    "parseFailed": 0,
+    "rawChanges": 20,
+    "sameChannelChanges": 16,
+    "crossChannelChanges": 4,
+    "displayChanges": 16,
+    "suppressed": {
+      "majorBefore217": 0,
+      "formatMigration": 0,
+      "arrayReorder": 0,
+      "floatPrecision": 0,
+      "emptyContainer": 0,
+      "category": 0
+    },
+    "categories": {
+      "unclassified": 9,
+      "weapons": 11
+    },
+    "displayedCategories": {
+      "weapons": 7,
+      "unclassified": 9
+    },
+    "channels": [
+      {
+        "cycle": "dev:2.60",
+        "channel": "dev",
+        "evidence": "major-not-in-timeline",
+        "commits": 5,
+        "changes": 16
+      },
+      {
+        "cycle": "live",
+        "channel": "live",
+        "evidence": "on-or-after-official-major-date",
+        "commits": 1,
+        "changes": 4
+      }
+    ],
+    "formatMigrations": 0,
+    "firstVersion": "2.60.0.20",
+    "lastVersion": "2.61.0.9",
+    "firstDisplayVersion": "2.60.0.23",
+    "lastDisplayVersion": "2.60.0.34",
+    "firstCommit": "786352eff7590fea784b902487d7389977072964",
+    "lastCommit": "7897e5c17bfb66ed6582772f4bba3ab1db1de9f3"
+  },
+  "commits": [
+    {
+      "commitSha": "fed84a3c61c518a1c4f16c45190918046fdafd6b",
+      "version": "2.60.0.34",
+      "previousVersion": "2.60.0.33",
+      "date": "2026-11-06T09:02:57Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/fed84a3c61c518a1c4f16c45190918046fdafd6b/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/464bffd32f6baa7f2fe4dfe6a60dd8174e976b27/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 2,
+      "categories": {
+        "weapons": 2
+      },
+      "changes": [
+        {
+          "fieldPath": "/WeaponSlots/WeaponSlot/1/WeaponPreset/2/reqModification",
+          "fieldLabel": "所需改装件",
+          "fieldKey": "reqModification",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": "cn_q5_type_250",
+          "newValue": "cn_q5_type_500",
+          "oldText": "cn_q5_type_250",
+          "newText": "cn_q5_type_500",
+          "category": "weapons",
+          "categoryLabel": "武器与弹药",
+          "subcategory": "weapon-system",
+          "direction": "neutral",
+          "focus": "loadout",
+          "interpretation": "武器预设需要解锁的改装件标识。 本次由 cn_q5_type_250 变为 cn_q5_type_500。 属于挂载前置条件，变化会影响该预设是否可用。",
+          "impact": "引用/文本变化",
+          "deltaText": "字符串变更",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/fed84a3c61c518a1c4f16c45190918046fdafd6b/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "武器预设需要解锁的改装件标识。",
+          "aiEffect": "属于挂载前置条件，变化会影响该预设是否可用。",
+          "aiChange": "本次由 cn_q5_type_250 变为 cn_q5_type_500。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "WeaponSlots|reqModification"
+        },
+        {
+          "fieldPath": "/WeaponSlots/WeaponSlot/7/WeaponPreset/2/reqModification",
+          "fieldLabel": "所需改装件",
+          "fieldKey": "reqModification",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": "cn_q5_type_250",
+          "newValue": "cn_q5_type_500",
+          "oldText": "cn_q5_type_250",
+          "newText": "cn_q5_type_500",
+          "category": "weapons",
+          "categoryLabel": "武器与弹药",
+          "subcategory": "weapon-system",
+          "direction": "neutral",
+          "focus": "loadout",
+          "interpretation": "武器预设需要解锁的改装件标识。 本次由 cn_q5_type_250 变为 cn_q5_type_500。 属于挂载前置条件，变化会影响该预设是否可用。",
+          "impact": "引用/文本变化",
+          "deltaText": "字符串变更",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/fed84a3c61c518a1c4f16c45190918046fdafd6b/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "武器预设需要解锁的改装件标识。",
+          "aiEffect": "属于挂载前置条件，变化会影响该预设是否可用。",
+          "aiChange": "本次由 cn_q5_type_250 变为 cn_q5_type_500。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "WeaponSlots|reqModification"
+        }
+      ]
+    },
+    {
+      "commitSha": "464bffd32f6baa7f2fe4dfe6a60dd8174e976b27",
+      "version": "2.60.0.33",
+      "previousVersion": "2.60.0.31",
+      "date": "2026-11-05T09:21:08Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/464bffd32f6baa7f2fe4dfe6a60dd8174e976b27/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/0e7df6a7da99eb5c04e418540cfe48fa1551f3cb/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 6,
+      "categories": {
+        "unclassified": 6
+      },
+      "changes": [
+        {
+          "fieldPath": "/wingVapors/wingVapor/0/wingsVaporMinMaxNoiseSpeed/0",
+          "fieldLabel": "翼尖涡流蒸汽",
+          "fieldKey": "wingsVaporMinMaxNoiseSpeed",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 4,
+          "newValue": 5,
+          "oldText": "4",
+          "newText": "5",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "mobility",
+          "interpretation": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。 本次由 4 变为 5，变化 +1（+25.0%）。 属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "impact": "数值调整",
+          "deltaText": "+1（+25.0%）",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/464bffd32f6baa7f2fe4dfe6a60dd8174e976b27/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。",
+          "aiEffect": "属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "aiChange": "本次由 4 变为 5，变化 +1（+25.0%）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "wingVapors|[]"
+        },
+        {
+          "fieldPath": "/wingVapors/wingVapor/0/wingsVaporMinMaxNoiseSpeed/1",
+          "fieldLabel": "翼尖涡流蒸汽",
+          "fieldKey": "wingsVaporMinMaxNoiseSpeed",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 4,
+          "newValue": 5,
+          "oldText": "4",
+          "newText": "5",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "mobility",
+          "interpretation": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。 本次由 4 变为 5，变化 +1（+25.0%）。 属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "impact": "数值调整",
+          "deltaText": "+1（+25.0%）",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/464bffd32f6baa7f2fe4dfe6a60dd8174e976b27/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。",
+          "aiEffect": "属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "aiChange": "本次由 4 变为 5，变化 +1（+25.0%）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "wingVapors|[]"
+        },
+        {
+          "fieldPath": "/wingVapors/wingVapor/1/vorticesVaporMinMaxNoiseSpeed/0",
+          "fieldLabel": "翼尖涡流蒸汽",
+          "fieldKey": "vorticesVaporMinMaxNoiseSpeed",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 4,
+          "newValue": 6,
+          "oldText": "4",
+          "newText": "6",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "mobility",
+          "interpretation": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。 本次由 4 变为 6，变化 +2（+50.0%）。 属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "impact": "数值调整",
+          "deltaText": "+2（+50.0%）",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/464bffd32f6baa7f2fe4dfe6a60dd8174e976b27/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。",
+          "aiEffect": "属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "aiChange": "本次由 4 变为 6，变化 +2（+50.0%）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "wingVapors|[]"
+        },
+        {
+          "fieldPath": "/wingVapors/wingVapor/1/vorticesVaporMinMaxNoiseSpeed/1",
+          "fieldLabel": "翼尖涡流蒸汽",
+          "fieldKey": "vorticesVaporMinMaxNoiseSpeed",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 4,
+          "newValue": 6,
+          "oldText": "4",
+          "newText": "6",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "mobility",
+          "interpretation": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。 本次由 4 变为 6，变化 +2（+50.0%）。 属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "impact": "数值调整",
+          "deltaText": "+2（+50.0%）",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/464bffd32f6baa7f2fe4dfe6a60dd8174e976b27/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。",
+          "aiEffect": "属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "aiChange": "本次由 4 变为 6，变化 +2（+50.0%）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "wingVapors|[]"
+        },
+        {
+          "fieldPath": "/wingVapors/wingVapor/1/wingsVaporMinMaxNoiseSpeed/0",
+          "fieldLabel": "翼尖涡流蒸汽",
+          "fieldKey": "wingsVaporMinMaxNoiseSpeed",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 4,
+          "newValue": 5,
+          "oldText": "4",
+          "newText": "5",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "mobility",
+          "interpretation": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。 本次由 4 变为 5，变化 +1（+25.0%）。 属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "impact": "数值调整",
+          "deltaText": "+1（+25.0%）",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/464bffd32f6baa7f2fe4dfe6a60dd8174e976b27/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。",
+          "aiEffect": "属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "aiChange": "本次由 4 变为 5，变化 +1（+25.0%）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "wingVapors|[]"
+        },
+        {
+          "fieldPath": "/wingVapors/wingVapor/1/wingsVaporMinMaxNoiseSpeed/1",
+          "fieldLabel": "翼尖涡流蒸汽",
+          "fieldKey": "wingsVaporMinMaxNoiseSpeed",
+          "unit": "",
+          "changeType": "modified",
+          "oldValue": 4,
+          "newValue": 5,
+          "oldText": "4",
+          "newText": "5",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "mobility",
+          "interpretation": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。 本次由 4 变为 5，变化 +1（+25.0%）。 属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "impact": "数值调整",
+          "deltaText": "+1（+25.0%）",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/464bffd32f6baa7f2fe4dfe6a60dd8174e976b27/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "机翼涡流蒸汽（翼尖拉烟）效果的一个配置条目。",
+          "aiEffect": "属表现层特效参数，变化只影响拉烟的观感与触发条件。",
+          "aiChange": "本次由 4 变为 5，变化 +1（+25.0%）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "wingVapors|[]"
+        }
+      ]
+    },
+    {
+      "commitSha": "0e7df6a7da99eb5c04e418540cfe48fa1551f3cb",
+      "version": "2.60.0.31",
+      "previousVersion": "2.60.0.23",
+      "date": "2026-11-04T16:22:08Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/0e7df6a7da99eb5c04e418540cfe48fa1551f3cb/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/700bdf569583ddbc6a983b1cd3ead4c9f51ab2c0/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 5,
+      "categories": {
+        "weapons": 5
+      },
+      "changes": [
+        {
+          "fieldPath": "/WeaponSlots/WeaponSlot/1/WeaponPreset/2",
+          "fieldLabel": "挂载槽条目",
+          "fieldKey": "WeaponPreset",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "iconType": "bombs_small_high_drag",
+            "name": "gp250_3_cluster_slot1",
+            "reqModification": "cn_q5_type_250",
+            "ShowNodes": {
+              "node": "bomb_pylon5"
+            },
+            "Weapon": {
+              "trigger": "bombs",
+              "blk": "gamedata/weapons/bombguns/cn_250_3_cluster.blk",
+              "emitter": "bomb250_9",
+              "bullets": 1,
+              "external": true,
+              "separate": true,
+              "machLimit": 1.01
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（5 个键）",
+          "category": "weapons",
+          "categoryLabel": "武器与弹药",
+          "subcategory": "weapon-system",
+          "direction": "neutral",
+          "focus": "loadout",
+          "interpretation": "挂载槽列表中按索引给出的武器槽条目。 本次新增「挂载槽条目」，对象（5 个键）。 属于挂载结构项，变化通常表示某型挂载被增删。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/0e7df6a7da99eb5c04e418540cfe48fa1551f3cb/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "挂载槽列表中按索引给出的武器槽条目。",
+          "aiEffect": "属于挂载结构项，变化通常表示某型挂载被增删。",
+          "aiChange": "本次新增「挂载槽条目」，对象（5 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "WeaponSlots|[]"
+        },
+        {
+          "fieldPath": "/WeaponSlots/WeaponSlot/2/WeaponPreset/6",
+          "fieldLabel": "挂载槽条目",
+          "fieldKey": "WeaponPreset",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "iconType": "bombs_small_high_drag",
+            "name": "gp250_3_cluster_slot2",
+            "reqModification": "cn_q5_type_500",
+            "ShowNodes": {
+              "node": "pylon3"
+            },
+            "Weapon": {
+              "trigger": "bombs",
+              "blk": "gamedata/weapons/bombguns/cn_250_3_cluster.blk",
+              "emitter": "bomb250_5",
+              "bullets": 1,
+              "external": true,
+              "separate": true,
+              "machLimit": 1.01
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（5 个键）",
+          "category": "weapons",
+          "categoryLabel": "武器与弹药",
+          "subcategory": "weapon-system",
+          "direction": "neutral",
+          "focus": "loadout",
+          "interpretation": "挂载槽列表中按索引给出的武器槽条目。 本次新增「挂载槽条目」，对象（5 个键）。 属于挂载结构项，变化通常表示某型挂载被增删。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/0e7df6a7da99eb5c04e418540cfe48fa1551f3cb/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "挂载槽列表中按索引给出的武器槽条目。",
+          "aiEffect": "属于挂载结构项，变化通常表示某型挂载被增删。",
+          "aiChange": "本次新增「挂载槽条目」，对象（5 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "WeaponSlots|[]"
+        },
+        {
+          "fieldPath": "/WeaponSlots/WeaponSlot/6/WeaponPreset/6",
+          "fieldLabel": "挂载槽条目",
+          "fieldKey": "WeaponPreset",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "iconType": "bombs_small_high_drag",
+            "name": "gp250_3_cluster_slot6",
+            "reqModification": "cn_q5_type_500",
+            "ShowNodes": {
+              "node": "pylon4"
+            },
+            "Weapon": {
+              "trigger": "bombs",
+              "blk": "gamedata/weapons/bombguns/cn_250_3_cluster.blk",
+              "emitter": "bomb250_6",
+              "bullets": 1,
+              "external": true,
+              "separate": true,
+              "machLimit": 1.01
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（5 个键）",
+          "category": "weapons",
+          "categoryLabel": "武器与弹药",
+          "subcategory": "weapon-system",
+          "direction": "neutral",
+          "focus": "loadout",
+          "interpretation": "挂载槽列表中按索引给出的武器槽条目。 本次新增「挂载槽条目」，对象（5 个键）。 属于挂载结构项，变化通常表示某型挂载被增删。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/0e7df6a7da99eb5c04e418540cfe48fa1551f3cb/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "挂载槽列表中按索引给出的武器槽条目。",
+          "aiEffect": "属于挂载结构项，变化通常表示某型挂载被增删。",
+          "aiChange": "本次新增「挂载槽条目」，对象（5 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "WeaponSlots|[]"
+        },
+        {
+          "fieldPath": "/WeaponSlots/WeaponSlot/7/WeaponPreset/2",
+          "fieldLabel": "挂载槽条目",
+          "fieldKey": "WeaponPreset",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "iconType": "bombs_small_high_drag",
+            "name": "gp250_3_cluster_slot7",
+            "reqModification": "cn_q5_type_250",
+            "ShowNodes": {
+              "node": "bomb_pylon6"
+            },
+            "Weapon": {
+              "trigger": "bombs",
+              "blk": "gamedata/weapons/bombguns/cn_250_3_cluster.blk",
+              "emitter": "bomb250_10",
+              "bullets": 1,
+              "external": true,
+              "separate": true,
+              "machLimit": 1.01
+            }
+          },
+          "oldText": "—",
+          "newText": "对象（5 个键）",
+          "category": "weapons",
+          "categoryLabel": "武器与弹药",
+          "subcategory": "weapon-system",
+          "direction": "neutral",
+          "focus": "loadout",
+          "interpretation": "挂载槽列表中按索引给出的武器槽条目。 本次新增「挂载槽条目」，对象（5 个键）。 属于挂载结构项，变化通常表示某型挂载被增删。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/0e7df6a7da99eb5c04e418540cfe48fa1551f3cb/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "挂载槽列表中按索引给出的武器槽条目。",
+          "aiEffect": "属于挂载结构项，变化通常表示某型挂载被增删。",
+          "aiChange": "本次新增「挂载槽条目」，对象（5 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "WeaponSlots|[]"
+        },
+        {
+          "fieldPath": "/weapon_presets/preset/6",
+          "fieldLabel": "武器预设数组",
+          "fieldKey": "preset",
+          "unit": "",
+          "changeType": "added",
+          "oldValue": null,
+          "newValue": {
+            "name": "q_5d_4x250kg_3_cluster_bombs",
+            "blk": "gamedata/flightModels/weaponPresets/q_5d_4x250kg_3_cluster_bombs.blk"
+          },
+          "oldText": "—",
+          "newText": "对象（2 个键）",
+          "category": "weapons",
+          "categoryLabel": "武器与弹药",
+          "subcategory": "weapon-system",
+          "direction": "neutral",
+          "focus": "loadout",
+          "interpretation": "载具可用武器预设的数组条目。 本次新增「武器预设数组」，对象（2 个键）。 增删会改变可选挂载组合，具体效果取决于武器配置。",
+          "impact": "结构变化",
+          "deltaText": "新增配置",
+          "classificationStatus": "classified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/0e7df6a7da99eb5c04e418540cfe48fa1551f3cb/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "载具可用武器预设的数组条目。",
+          "aiEffect": "增删会改变可选挂载组合，具体效果取决于武器配置。",
+          "aiChange": "本次新增「武器预设数组」，对象（2 个键）。",
+          "aiDirection": "",
+          "aiConfidence": "medium",
+          "glossaryId": "weapon_presets|[]"
+        }
+      ]
+    },
+    {
+      "commitSha": "700bdf569583ddbc6a983b1cd3ead4c9f51ab2c0",
+      "version": "2.60.0.23",
+      "previousVersion": "2.60.0.20",
+      "date": "2026-11-02T09:32:07Z",
+      "channel": "dev",
+      "previousChannel": "dev",
+      "comparisonType": "same-channel",
+      "fallbackCrossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/700bdf569583ddbc6a983b1cd3ead4c9f51ab2c0/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/786352eff7590fea784b902487d7389977072964/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+      "officialSourceUrl": null,
+      "changeCount": 3,
+      "categories": {
+        "unclassified": 3
+      },
+      "changes": [
+        {
+          "fieldPath": "/customClassIco",
+          "fieldLabel": "自定义图标",
+          "fieldKey": "customClassIco",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": "!#ui/gameuiskin#image_in_progress_ico.svg",
+          "newValue": null,
+          "oldText": "!#ui/gameuiskin#image_in_progress_ico.svg",
+          "newText": "—",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "载具在界面中使用的自定义类别图标资源。 本次移除「自定义图标」（!#ui/gameuiskin#image_in_progress_ico.svg）。 属界面资源引用，只影响图标显示。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/700bdf569583ddbc6a983b1cd3ead4c9f51ab2c0/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "载具在界面中使用的自定义类别图标资源。",
+          "aiEffect": "属界面资源引用，只影响图标显示。",
+          "aiChange": "本次移除「自定义图标」（!#ui/gameuiskin#image_in_progress_ico.svg）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "customClassIco|customClassIco"
+        },
+        {
+          "fieldPath": "/customImage",
+          "fieldLabel": "自定义图片",
+          "fieldKey": "customImage",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": "!#ui/unitskin#image_in_progress.ddsx",
+          "newValue": null,
+          "oldText": "!#ui/unitskin#image_in_progress.ddsx",
+          "newText": "—",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "载具自定义涂装或图标使用的图片引用。 本次移除「自定义图片」（!#ui/unitskin#image_in_progress.ddsx）。 属于表现层资源，变化只影响外观显示。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/700bdf569583ddbc6a983b1cd3ead4c9f51ab2c0/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "载具自定义涂装或图标使用的图片引用。",
+          "aiEffect": "属于表现层资源，变化只影响外观显示。",
+          "aiChange": "本次移除「自定义图片」（!#ui/unitskin#image_in_progress.ddsx）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "customImage|customImage"
+        },
+        {
+          "fieldPath": "/customTooltipImage",
+          "fieldLabel": "自定义提示图",
+          "fieldKey": "customTooltipImage",
+          "unit": "",
+          "changeType": "removed",
+          "oldValue": "!#ui/aircrafts/image_in_progress.avif",
+          "newValue": null,
+          "oldText": "!#ui/aircrafts/image_in_progress.avif",
+          "newText": "—",
+          "category": "unclassified",
+          "categoryLabel": "未分类",
+          "subcategory": "unclassified",
+          "direction": "neutral",
+          "focus": "irrelevant",
+          "interpretation": "载具提示卡使用的自定义图片路径。 本次移除「自定义提示图」（!#ui/aircrafts/image_in_progress.avif）。 属于界面资源引用，变化只影响提示图显示。",
+          "impact": "结构变化",
+          "deltaText": "移除配置",
+          "classificationStatus": "unclassified",
+          "noiseFlags": [],
+          "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/700bdf569583ddbc6a983b1cd3ead4c9f51ab2c0/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+          "aiMeaning": "载具提示卡使用的自定义图片路径。",
+          "aiEffect": "属于界面资源引用，变化只影响提示图显示。",
+          "aiChange": "本次移除「自定义提示图」（!#ui/aircrafts/image_in_progress.avif）。",
+          "aiDirection": "",
+          "aiConfidence": "high",
+          "glossaryId": "customTooltipImage|customTooltipImage"
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "commitSha": "7897e5c17bfb66ed6582772f4bba3ab1db1de9f3",
+      "version": "2.61.0.9",
+      "previousVersion": "2.60.0.34",
+      "date": "2026-11-11T06:28:11Z",
+      "channel": "live",
+      "previousChannel": "dev",
+      "comparisonType": "cross-channel",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/7897e5c17bfb66ed6582772f4bba3ab1db1de9f3/aces.vromfs.bin_u/gamedata/flightmodels/q_5d.blkx",
+      "changeCount": 4,
+      "categories": {
+        "weapons": 4
+      }
+    }
+  ],
+  "totals": {
+    "commits": 4,
+    "changes": 16,
+    "categories": {
+      "weapons": 7,
+      "unclassified": 9
+    }
+  },
+  "sharedWeapons": [
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/cannon_type23_2k.blkx",
+      "name": "cannon_type23_2k",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/cannon_type23_2k.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "key": "reloadTime",
+          "label": "装填时间",
+          "value": 0.052,
+          "type": "number",
+          "displayValue": "0.052 s",
+          "unit": "s",
+          "derived": true
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 19.166,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "19.166 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 150,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "150 发",
+          "unit": "发"
+        },
+        {
+          "path": "bullet/0/caliber",
+          "label": "口径",
+          "value": 0.023,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "23.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bullet/1/caliber",
+          "label": "口径",
+          "value": 0.023,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "23.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "ns23_armor_targets/bullet/0/caliber",
+          "label": "口径",
+          "value": 0.023,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "23.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bullet/0/speed",
+          "label": "弹速",
+          "value": 720,
+          "type": "number",
+          "key": "speed",
+          "displayValue": "720 m/s",
+          "unit": "m/s"
+        },
+        {
+          "path": "bullet/1/speed",
+          "label": "弹速",
+          "value": 720,
+          "type": "number",
+          "key": "speed",
+          "displayValue": "720 m/s",
+          "unit": "m/s"
+        },
+        {
+          "path": "ns23_armor_targets/bullet/0/speed",
+          "label": "弹速",
+          "value": 720,
+          "type": "number",
+          "key": "speed",
+          "displayValue": "720 m/s",
+          "unit": "m/s"
+        },
+        {
+          "path": "bullet/0/maxDistance",
+          "label": "最大距离",
+          "value": 5000,
+          "type": "number",
+          "key": "maxDistance",
+          "displayValue": "5000 m",
+          "unit": "m"
+        },
+        {
+          "path": "bullet/1/maxDistance",
+          "label": "最大距离",
+          "value": 5000,
+          "type": "number",
+          "key": "maxDistance",
+          "displayValue": "5000 m",
+          "unit": "m"
+        },
+        {
+          "path": "ns23_armor_targets/bullet/0/maxDistance",
+          "label": "最大距离",
+          "value": 5000,
+          "type": "number",
+          "key": "maxDistance",
+          "displayValue": "5000 m",
+          "unit": "m"
+        },
+        {
+          "path": "bullet/1/explosiveMass",
+          "label": "装药质量",
+          "value": 0.0174,
+          "type": "number",
+          "key": "explosiveMass",
+          "displayValue": "0.0174 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/0/mass",
+          "label": "质量",
+          "value": 0.174,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.174 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/1/mass",
+          "label": "质量",
+          "value": 0.174,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.174 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "ns23_armor_targets/bullet/0/mass",
+          "label": "质量",
+          "value": 0.174,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.174 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/0/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        },
+        {
+          "path": "bullet/1/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/rocketguns/countermeasure_split_launcher_jet.blkx",
+      "name": "countermeasure_split_launcher_jet",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/rocketguns/countermeasure_split_launcher_jet.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "label": "装填时间",
+          "value": 48,
+          "type": "number",
+          "key": "reloadTime",
+          "displayValue": "48 s",
+          "unit": "s"
+        },
+        {
+          "path": "bullet/reloadTime",
+          "label": "装填时间",
+          "value": 8,
+          "type": "number",
+          "key": "reloadTime",
+          "displayValue": "8 s",
+          "unit": "s"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/reloadTime",
+          "label": "装填时间",
+          "value": 8,
+          "type": "number",
+          "key": "reloadTime",
+          "displayValue": "8 s",
+          "unit": "s"
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 100,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "100 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 90,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "90 发",
+          "unit": "发"
+        },
+        {
+          "path": "bullet/rocket/caliber",
+          "label": "口径",
+          "value": 0.026,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "26.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/caliber",
+          "label": "口径",
+          "value": 0.026,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "26.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bullet/rocket/maxDistance",
+          "label": "最大距离",
+          "value": 1000,
+          "type": "number",
+          "key": "maxDistance",
+          "displayValue": "1000 m",
+          "unit": "m"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 0,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/mass",
+          "label": "质量",
+          "value": 0.09,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.09 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/rocket/mass",
+          "label": "质量",
+          "value": 0.09,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.09 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/mass",
+          "label": "质量",
+          "value": 0.1,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.1 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/mass",
+          "label": "质量",
+          "value": 0.01,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "0.01 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bullet/rocket/endSpeed",
+          "label": "末速",
+          "value": 0,
+          "type": "number",
+          "key": "endSpeed",
+          "displayValue": "0 m/s",
+          "unit": "m/s"
+        },
+        {
+          "path": "bullet/rocket/force",
+          "label": "推力",
+          "value": 0.1,
+          "type": "number",
+          "key": "force",
+          "displayValue": "0.1",
+          "unit": ""
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/force",
+          "label": "推力",
+          "value": 0.1,
+          "type": "number",
+          "key": "force",
+          "displayValue": "0.1",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/timeFire",
+          "label": "燃烧时间",
+          "value": 4.4,
+          "type": "number",
+          "key": "timeFire",
+          "displayValue": "4.4 s",
+          "unit": "s"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/timeFire",
+          "label": "燃烧时间",
+          "value": 0,
+          "type": "number",
+          "key": "timeFire",
+          "displayValue": "0 s",
+          "unit": "s"
+        },
+        {
+          "path": "bullet/rocket/timeLife",
+          "label": "制导寿命",
+          "value": 4.4,
+          "type": "number",
+          "key": "timeLife",
+          "displayValue": "4.4 s",
+          "unit": "s"
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/timeLife",
+          "label": "制导寿命",
+          "value": 15,
+          "type": "number",
+          "key": "timeLife",
+          "displayValue": "15 s",
+          "unit": "s"
+        },
+        {
+          "path": "bullet/rocket/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        },
+        {
+          "path": "bulletsCluster",
+          "label": "集束数量",
+          "value": 1,
+          "type": "number",
+          "key": "bulletsCluster",
+          "displayValue": "1 发",
+          "unit": "发"
+        },
+        {
+          "path": "bullet/rocket/stabilityCaliberToArmorThreshold",
+          "label": "口径/装甲稳定阈值",
+          "value": 5,
+          "type": "number",
+          "key": "stabilityCaliberToArmorThreshold",
+          "displayValue": "5",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/CxK",
+          "label": "阻力系数",
+          "value": 2.58,
+          "type": "number",
+          "key": "CxK",
+          "displayValue": "2.58",
+          "unit": ""
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/CxK",
+          "label": "阻力系数",
+          "value": 100,
+          "type": "number",
+          "key": "CxK",
+          "displayValue": "100",
+          "unit": ""
+        },
+        {
+          "path": "maxDeltaAngle",
+          "label": "最大离轴角",
+          "value": 0.1,
+          "type": "number",
+          "key": "maxDeltaAngle",
+          "displayValue": "0.1 rad",
+          "unit": "rad"
+        },
+        {
+          "path": "bullet/rocket/maxDeltaAngle",
+          "label": "最大离轴角",
+          "value": 25,
+          "type": "number",
+          "key": "maxDeltaAngle",
+          "displayValue": "25 rad",
+          "unit": "rad"
+        },
+        {
+          "path": "bullet/allowHumanReload",
+          "label": "allowHumanReload",
+          "value": true,
+          "type": "boolean",
+          "key": "allowHumanReload",
+          "displayValue": "true",
+          "unit": ""
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/allowHumanReload",
+          "label": "allowHumanReload",
+          "value": true,
+          "type": "boolean",
+          "key": "allowHumanReload",
+          "displayValue": "true",
+          "unit": ""
+        },
+        {
+          "path": "changeBulletTypeReloadTime",
+          "label": "changeBulletTypeReloadTime",
+          "value": 1,
+          "type": "number",
+          "key": "changeBulletTypeReloadTime",
+          "displayValue": "1",
+          "unit": ""
+        },
+        {
+          "path": "dragCx",
+          "label": "dragCx",
+          "value": 0.00005,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.0001",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/dragCx",
+          "label": "dragCx",
+          "value": 0.0001,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.0001",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/maxDeltaAngleVertical",
+          "label": "maxDeltaAngleVertical",
+          "value": 5,
+          "type": "number",
+          "key": "maxDeltaAngleVertical",
+          "displayValue": "5",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/rendinstDamageRadius",
+          "label": "rendinstDamageRadius",
+          "value": 0,
+          "type": "number",
+          "key": "rendinstDamageRadius",
+          "displayValue": "0",
+          "unit": ""
+        },
+        {
+          "path": "shotFreqRndK",
+          "label": "shotFreqRndK",
+          "value": 0,
+          "type": "number",
+          "key": "shotFreqRndK",
+          "displayValue": "0",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/startSpeed",
+          "label": "startSpeed",
+          "value": 55,
+          "type": "number",
+          "key": "startSpeed",
+          "displayValue": "55",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/thrustDeviation",
+          "label": "thrustDeviation",
+          "value": 0.01,
+          "type": "number",
+          "key": "thrustDeviation",
+          "displayValue": "0.01",
+          "unit": ""
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/thrustDeviation",
+          "label": "thrustDeviation",
+          "value": 0.01,
+          "type": "number",
+          "key": "thrustDeviation",
+          "displayValue": "0.01",
+          "unit": ""
+        },
+        {
+          "path": "bullet/rocket/useStartSpeed",
+          "label": "useStartSpeed",
+          "value": true,
+          "type": "boolean",
+          "key": "useStartSpeed",
+          "displayValue": "true",
+          "unit": ""
+        },
+        {
+          "path": "countermeasures_launcher_chaff/bullet/rocket/useStartSpeed",
+          "label": "useStartSpeed",
+          "value": true,
+          "type": "boolean",
+          "key": "useStartSpeed",
+          "displayValue": "true",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_250_3_cluster.blkx",
+      "name": "cn_250_3_cluster",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_250_3_cluster.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "key": "reloadTime",
+          "label": "装填时间",
+          "value": 0.1,
+          "type": "number",
+          "displayValue": "0.1 s",
+          "unit": "s",
+          "derived": true
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 10,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "10 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 1,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "1 发",
+          "unit": "发"
+        },
+        {
+          "path": "bomb/caliber",
+          "label": "口径",
+          "value": 0.419,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "419.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bomb/explosiveMass",
+          "label": "装药质量",
+          "value": 0.228,
+          "type": "number",
+          "key": "explosiveMass",
+          "displayValue": "0.228 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/cumulativeDamage/armorPower",
+          "label": "穿甲威力",
+          "value": 220,
+          "type": "number",
+          "key": "armorPower",
+          "displayValue": "220 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bomb/mass",
+          "label": "质量",
+          "value": 277,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "277 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/cumulativeDamage/damage",
+          "label": "伤害",
+          "value": 100,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "100",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damage",
+          "label": "伤害",
+          "value": 40,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "40",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damage",
+          "label": "伤害",
+          "value": 110,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "110",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/2/damage",
+          "label": "伤害",
+          "value": 70,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "70",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/3/damage",
+          "label": "伤害",
+          "value": 250,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "250",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/4/damage",
+          "label": "伤害",
+          "value": 15,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/stabilityCaliberToArmorThreshold",
+          "label": "口径/装甲稳定阈值",
+          "value": 5,
+          "type": "number",
+          "key": "stabilityCaliberToArmorThreshold",
+          "displayValue": "5",
+          "unit": ""
+        },
+        {
+          "path": "bomb/pressureDamage/damageType",
+          "label": "伤害类型",
+          "value": "pressure",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "pressure",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_gp_250_4.blkx",
+      "name": "cn_gp_250_4",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_gp_250_4.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "key": "reloadTime",
+          "label": "装填时间",
+          "value": 0.1,
+          "type": "number",
+          "displayValue": "0.1 s",
+          "unit": "s",
+          "derived": true
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 10,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "10 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "bomb/caliber",
+          "label": "口径",
+          "value": 0.3,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "300.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bomb/explosiveMass",
+          "label": "装药质量",
+          "value": 91.4,
+          "type": "number",
+          "key": "explosiveMass",
+          "displayValue": "91.4 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/mass",
+          "label": "质量",
+          "value": 240,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "240 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damage",
+          "label": "伤害",
+          "value": 40,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "40",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damage",
+          "label": "伤害",
+          "value": 110,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "110",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/2/damage",
+          "label": "伤害",
+          "value": 70,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "70",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/3/damage",
+          "label": "伤害",
+          "value": 250,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "250",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/4/damage",
+          "label": "伤害",
+          "value": 15,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/stabilityCaliberToArmorThreshold",
+          "label": "口径/装甲稳定阈值",
+          "value": 5,
+          "type": "number",
+          "key": "stabilityCaliberToArmorThreshold",
+          "displayValue": "5",
+          "unit": ""
+        },
+        {
+          "path": "bomb/pressureDamage/damageType",
+          "label": "伤害类型",
+          "value": "pressure",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "pressure",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/2/damageType",
+          "label": "伤害类型",
+          "value": "explosion",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "explosion",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/3/damageType",
+          "label": "伤害类型",
+          "value": "explosion",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "explosion",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/4/damageType",
+          "label": "伤害类型",
+          "value": "shatter",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "shatter",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_gp_500_4.blkx",
+      "name": "cn_gp_500_4",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_gp_500_4.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "key": "reloadTime",
+          "label": "装填时间",
+          "value": 0.1,
+          "type": "number",
+          "displayValue": "0.1 s",
+          "unit": "s",
+          "derived": true
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 10,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "10 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "bomb/caliber",
+          "label": "口径",
+          "value": 0.38,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "380.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bomb/explosiveMass",
+          "label": "装药质量",
+          "value": 325,
+          "type": "number",
+          "key": "explosiveMass",
+          "displayValue": "325 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/mass",
+          "label": "质量",
+          "value": 508.3,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "508.3 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damage",
+          "label": "伤害",
+          "value": 40,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "40",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damage",
+          "label": "伤害",
+          "value": 110,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "110",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/2/damage",
+          "label": "伤害",
+          "value": 70,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "70",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/3/damage",
+          "label": "伤害",
+          "value": 250,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "250",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/4/damage",
+          "label": "伤害",
+          "value": 15,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/stabilityCaliberToArmorThreshold",
+          "label": "口径/装甲稳定阈值",
+          "value": 5,
+          "type": "number",
+          "key": "stabilityCaliberToArmorThreshold",
+          "displayValue": "5",
+          "unit": ""
+        },
+        {
+          "path": "bomb/pressureDamage/damageType",
+          "label": "伤害类型",
+          "value": "pressure",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "pressure",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/2/damageType",
+          "label": "伤害类型",
+          "value": "explosion",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "explosion",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/3/damageType",
+          "label": "伤害类型",
+          "value": "explosion",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "explosion",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/4/damageType",
+          "label": "伤害类型",
+          "value": "shatter",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "shatter",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_gp_250_3.blkx",
+      "name": "cn_gp_250_3",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_gp_250_3.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "key": "reloadTime",
+          "label": "装填时间",
+          "value": 0.1,
+          "type": "number",
+          "displayValue": "0.1 s",
+          "unit": "s",
+          "derived": true
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 10,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "10 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "bomb/caliber",
+          "label": "口径",
+          "value": 0.3,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "300.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bomb/explosiveMass",
+          "label": "装药质量",
+          "value": 91.4,
+          "type": "number",
+          "key": "explosiveMass",
+          "displayValue": "91.4 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/mass",
+          "label": "质量",
+          "value": 216.5,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "216.5 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damage",
+          "label": "伤害",
+          "value": 40,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "40",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damage",
+          "label": "伤害",
+          "value": 110,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "110",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/2/damage",
+          "label": "伤害",
+          "value": 70,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "70",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/3/damage",
+          "label": "伤害",
+          "value": 250,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "250",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/4/damage",
+          "label": "伤害",
+          "value": 15,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/stabilityCaliberToArmorThreshold",
+          "label": "口径/装甲稳定阈值",
+          "value": 5,
+          "type": "number",
+          "key": "stabilityCaliberToArmorThreshold",
+          "displayValue": "5",
+          "unit": ""
+        },
+        {
+          "path": "bomb/pressureDamage/damageType",
+          "label": "伤害类型",
+          "value": "pressure",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "pressure",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/2/damageType",
+          "label": "伤害类型",
+          "value": "explosion",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "explosion",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/3/damageType",
+          "label": "伤害类型",
+          "value": "explosion",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "explosion",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/4/damageType",
+          "label": "伤害类型",
+          "value": "shatter",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "shatter",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_gp_500_3.blkx",
+      "name": "cn_gp_500_3",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_gp_500_3.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "key": "reloadTime",
+          "label": "装填时间",
+          "value": 0.1,
+          "type": "number",
+          "displayValue": "0.1 s",
+          "unit": "s",
+          "derived": true
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 10,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "10 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "bomb/caliber",
+          "label": "口径",
+          "value": 0.38,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "380.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bomb/explosiveMass",
+          "label": "装药质量",
+          "value": 218.6,
+          "type": "number",
+          "key": "explosiveMass",
+          "displayValue": "218.6 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/mass",
+          "label": "质量",
+          "value": 469,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "469 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damage",
+          "label": "伤害",
+          "value": 40,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "40",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damage",
+          "label": "伤害",
+          "value": 110,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "110",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/2/damage",
+          "label": "伤害",
+          "value": 70,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "70",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/3/damage",
+          "label": "伤害",
+          "value": 250,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "250",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/4/damage",
+          "label": "伤害",
+          "value": 15,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/stabilityReductionAfterPenetration",
+          "label": "穿透后稳定衰减",
+          "value": 0.15,
+          "type": "number",
+          "key": "stabilityReductionAfterPenetration",
+          "displayValue": "0.15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/stabilityCaliberToArmorThreshold",
+          "label": "口径/装甲稳定阈值",
+          "value": 5,
+          "type": "number",
+          "key": "stabilityCaliberToArmorThreshold",
+          "displayValue": "5",
+          "unit": ""
+        },
+        {
+          "path": "bomb/pressureDamage/damageType",
+          "label": "伤害类型",
+          "value": "pressure",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "pressure",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/2/damageType",
+          "label": "伤害类型",
+          "value": "explosion",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "explosion",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/3/damageType",
+          "label": "伤害类型",
+          "value": "explosion",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "explosion",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/4/damageType",
+          "label": "伤害类型",
+          "value": "shatter",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "shatter",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_gp_250_2_incendiary.blkx",
+      "name": "cn_gp_250_2_incendiary",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/bombguns/cn_gp_250_2_incendiary.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "key": "reloadTime",
+          "label": "装填时间",
+          "value": 0.1,
+          "type": "number",
+          "displayValue": "0.1 s",
+          "unit": "s",
+          "derived": true
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 10,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "10 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "bomb/caliber",
+          "label": "口径",
+          "value": 0.325,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "325.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bomb/explosiveMass",
+          "label": "装药质量",
+          "value": 60,
+          "type": "number",
+          "key": "explosiveMass",
+          "displayValue": "60 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/splash/penetration",
+          "label": "穿深",
+          "value": 20,
+          "type": "number",
+          "key": "penetration",
+          "displayValue": "20 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bomb/fireDamage/penetration",
+          "label": "穿深",
+          "value": 10,
+          "type": "number",
+          "key": "penetration",
+          "displayValue": "10 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "bomb/mass",
+          "label": "质量",
+          "value": 135,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "135 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "bomb/splash/damage",
+          "label": "伤害",
+          "value": 14500,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "14500",
+          "unit": ""
+        },
+        {
+          "path": "bomb/fireDamage/damage",
+          "label": "伤害",
+          "value": 10,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "10",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damage",
+          "label": "伤害",
+          "value": 40,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "40",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damage",
+          "label": "伤害",
+          "value": 110,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "110",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/2/damage",
+          "label": "伤害",
+          "value": 70,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "70",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/3/damage",
+          "label": "伤害",
+          "value": 250,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "250",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/4/damage",
+          "label": "伤害",
+          "value": 15,
+          "type": "number",
+          "key": "damage",
+          "displayValue": "15",
+          "unit": ""
+        },
+        {
+          "path": "bomb/splash/damageType",
+          "label": "伤害类型",
+          "value": "napalm",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "napalm",
+          "unit": ""
+        },
+        {
+          "path": "bomb/fireDamage/damageType",
+          "label": "伤害类型",
+          "value": "napalm",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "napalm",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/0/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        },
+        {
+          "path": "bomb/DamageEffects/part/onHit/1/damageType",
+          "label": "伤害类型",
+          "value": "generic",
+          "type": "string",
+          "key": "damageType",
+          "displayValue": "generic",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/drop_tank/cn_760l_q_5d_drop_tank_l.blkx",
+      "name": "cn_760l_q_5d_drop_tank_l",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/drop_tank/cn_760l_q_5d_drop_tank_l.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "key": "reloadTime",
+          "label": "装填时间",
+          "value": 0.1,
+          "type": "number",
+          "displayValue": "0.1 s",
+          "unit": "s",
+          "derived": true
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 10,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "10 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "payload/caliber",
+          "label": "口径",
+          "value": 0.813,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "813.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "payload/mass",
+          "label": "质量",
+          "value": 145,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "145 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "tags/booster",
+          "label": "助推器",
+          "value": true,
+          "type": "boolean",
+          "key": "booster",
+          "displayValue": "true",
+          "unit": ""
+        },
+        {
+          "path": "payload/dragCx",
+          "label": "dragCx",
+          "value": 0.001,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.001",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/drop_tank/cn_760l_q_5d_drop_tank_r.blkx",
+      "name": "cn_760l_q_5d_drop_tank_r",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/drop_tank/cn_760l_q_5d_drop_tank_r.blkx",
+      "fields": [
+        {
+          "path": "reloadTime",
+          "key": "reloadTime",
+          "label": "装填时间",
+          "value": 0.1,
+          "type": "number",
+          "displayValue": "0.1 s",
+          "unit": "s",
+          "derived": true
+        },
+        {
+          "path": "shotFreq",
+          "label": "射击频率",
+          "value": 10,
+          "type": "number",
+          "key": "shotFreq",
+          "displayValue": "10 发/s",
+          "unit": "发/s"
+        },
+        {
+          "path": "payload/caliber",
+          "label": "口径",
+          "value": 0.813,
+          "type": "number",
+          "key": "caliber",
+          "displayValue": "813.0 mm",
+          "unit": "mm"
+        },
+        {
+          "path": "payload/mass",
+          "label": "质量",
+          "value": 145,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "145 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "tags/booster",
+          "label": "助推器",
+          "value": true,
+          "type": "boolean",
+          "key": "booster",
+          "displayValue": "true",
+          "unit": ""
+        },
+        {
+          "path": "payload/dragCx",
+          "label": "dragCx",
+          "value": 0.001,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.001",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/containers/type_130_cn_hf14.blkx",
+      "name": "type_130_cn_hf14",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/containers/type_130_cn_hf14.blkx",
+      "fields": [
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 4,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "4 发",
+          "unit": "发"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 51.25,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "51.25 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "dragCx",
+          "label": "dragCx",
+          "value": 0.005,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.005",
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "path": "aces.vromfs.bin_u/gamedata/weapons/containers/type_90_cn_hf7.blkx",
+      "name": "type_90_cn_hf7",
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/weapons/containers/type_90_cn_hf7.blkx",
+      "fields": [
+        {
+          "path": "bullets",
+          "label": "弹药数",
+          "value": 7,
+          "type": "number",
+          "key": "bullets",
+          "displayValue": "7 发",
+          "unit": "发"
+        },
+        {
+          "path": "mass",
+          "label": "质量",
+          "value": 51.25,
+          "type": "number",
+          "key": "mass",
+          "displayValue": "51.25 kg",
+          "unit": "kg"
+        },
+        {
+          "path": "dragCx",
+          "label": "dragCx",
+          "value": 0.005,
+          "type": "number",
+          "key": "dragCx",
+          "displayValue": "0.005",
+          "unit": ""
+        }
+      ]
+    }
+  ]
+}

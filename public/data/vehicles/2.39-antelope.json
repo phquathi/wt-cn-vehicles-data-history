@@ -1,0 +1,1337 @@
+{
+  "id": "2.39-antelope",
+  "name": "Antelope",
+  "version": "2.39",
+  "updateName": "Dance of Dragons",
+  "date": "2024-09-10",
+  "category": "ground",
+  "role": "自行防空",
+  "rank": 7,
+  "acquisition": "研发",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_39"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.39-antelope-0bcd7fbe.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "Antelope 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/cn_antelope_tc_1l_ads"
+  },
+  "wiki": {
+    "unitId": "cn_antelope_tc_1l_ads",
+    "url": "https://wiki.warthunder.com/unit/cn_antelope_tc_1l_ads",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "Antelope",
+    "nation": "Ground Vehicles",
+    "rank": "VII",
+    "br": {
+      "AB": "10.3",
+      "RB": "10.0",
+      "SB": "10.0"
+    },
+    "role": "SPAA",
+    "research": "260,000",
+    "purchase": "710,000",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "survivability-and-armour",
+      "title": "Survivability and armour",
+      "rows": [
+        {
+          "group": "Armour front / side / back",
+          "label": "Hull",
+          "value": "0 / 0 / 0 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "0 / 0 / 0 mm"
+        },
+        {
+          "group": "Armour front / side / back",
+          "label": "Turret",
+          "value": "0 / 0 / 0 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "0 / 0 / 0 mm"
+        },
+        {
+          "group": "",
+          "label": "Visibility",
+          "value": "250 %",
+          "unit": "",
+          "currency": "",
+          "raw": "250 %"
+        },
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "3 persons",
+          "unit": "",
+          "currency": "",
+          "raw": "3 persons"
+        }
+      ],
+      "features": [
+        "Dual control"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "mobility",
+      "title": "Mobility",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "Forward",
+          "value": "RB 90 · AB 98 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "9098 km/h"
+        },
+        {
+          "group": "Max speed",
+          "label": "Backward",
+          "value": "RB 11 · AB 12 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "1112 km/h"
+        },
+        {
+          "group": "",
+          "label": "Power-to-weight ratio",
+          "value": "RB 20.4 / 18 · AB 35.8 / 29 hp/t",
+          "unit": "hp/t",
+          "currency": "",
+          "raw": "20.41835.829 hp/t"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Engine power",
+          "value": "RB 145 / 128 · AB 254 / 206 hp",
+          "unit": "hp",
+          "currency": "",
+          "raw": "145128254206 hp"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Weight",
+          "value": "7.1 t",
+          "unit": "",
+          "currency": "",
+          "raw": "7.1 t"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "optics",
+      "title": "Optics",
+      "rows": [],
+      "features": [
+        "Radar/Optical Detection"
+      ],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Gunner",
+              "Commander",
+              "Driver"
+            ]
+          ]
+        },
+        {
+          "label": "Optics zoom",
+          "rows": [
+            [
+              "8.0x–12.0x",
+              "—",
+              "—"
+            ]
+          ]
+        },
+        {
+          "label": "Optical device",
+          "rows": [
+            [
+              "Thermal imager",
+              "—",
+              "Night vision device"
+            ]
+          ]
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": "armaments",
+      "title": "Armaments",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "AAM TC-1L",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "4 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "4 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "60 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "60 shots/min"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-8 / 90°",
+              "unit": "",
+              "currency": "",
+              "raw": "-8 / 90°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 42 / 60 / 35.7 / 51 · AB 73.1 / 104.5 / 52.8 / 75.5 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "4235.773.152.8 → 6051104.575.5 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 42 / 60 / 33.6 / 48 · AB 128.1 / 183 / 82 / 117.1 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "4233.6128.182 → 6048183117.1 °/s"
+            },
+            {
+              "group": "",
+              "label": "Fire on the move",
+              "value": "up to 10 km/h",
+              "unit": "",
+              "currency": "",
+              "raw": "up to 10 km/h"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Ammunition",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Type",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "TC-1L",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AAM",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "—",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "—",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "—",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "—",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "—",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "—",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "4,740 → 6,864 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "4,740 → 6,864"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "4,600 → 6,661 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "4,600 → 6,661"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "5,267 → 7,627 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "5,267 → 7,627"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "200,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "200,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "710,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "710,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "2,100 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,100"
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "1,080,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "1,080,000"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "160 / 190 / 230 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "160 / 190 / 230 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "232 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "232 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "206,500 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "206,500"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "351,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "351,000"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "2,800 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,800"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [],
+  "otherChangeIds": [],
+  "generatedAt": "2026-12-11T05:22:18.444Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.204Z",
+    "official": {
+      "timelineDate": "2024-09-10",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2024-09-10",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2024-09-10",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "cn_antelope_tc_1l_ads",
+        "versionCount": 4,
+        "firstVersion": "2.41.0.65",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.29",
+        "2.31",
+        "2.33",
+        "2.35",
+        "2.37",
+        "2.39",
+        "2.43",
+        "2.45",
+        "2.47",
+        "2.49",
+        "2.53",
+        "2.55",
+        "2.59"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "gameVersion": "2.41.0.65",
+        "major": "2.41",
+        "officialUpdateDate": "2024-11-19",
+        "officialUpdateName": "Firebirds",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 10.3,
+          "realistic_br": 10.3,
+          "realistic_ground_br": 10.3,
+          "simulator_br": 10.3,
+          "simulator_ground_br": 10.3,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 7100,
+          "hull_armor.0": 0,
+          "hull_armor.1": 0,
+          "hull_armor.2": 0,
+          "turret_armor.0": 0,
+          "turret_armor.1": 0,
+          "turret_armor.2": 0,
+          "engine.horse_power_ab": 277,
+          "engine.horse_power_rb_sb": 145,
+          "engine.max_speed_ab": 99,
+          "engine.max_reverse_speed_ab": -13,
+          "engine.max_speed_rb_sb": 90,
+          "engine.max_reverse_speed_rb_sb": -12,
+          "main_gun_ammo_capacity": 4,
+          "gun_depression": -8,
+          "gun_elevation": 90,
+          "turret_traverse_speed": 60,
+          "gun_elevation_speed": 60,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 240000,
+          "train2_cost": 830000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1140000,
+          "value": 830000,
+          "req_exp": 300000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.6,
+          "sl_mul_realistic": 1.98,
+          "sl_mul_simulator": 2.38,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 4740,
+          "repair_cost_realistic": 4691,
+          "repair_cost_simulator": 5373,
+          "repair_cost_full_upgraded_arcade": 6870,
+          "repair_cost_full_upgraded_realistic": 6799,
+          "repair_cost_full_upgraded_simulator": 7787,
+          "modifications.length": 15,
+          "weapons.length": 1,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "gameVersion": "2.51.0.64",
+        "major": "2.51",
+        "officialUpdateDate": "2025-11-11",
+        "officialUpdateName": "Spearhead",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 10.3,
+          "realistic_br": 10.3,
+          "realistic_ground_br": 10.3,
+          "simulator_br": 10.3,
+          "simulator_ground_br": 10.3,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 7100,
+          "hull_armor.0": 0,
+          "hull_armor.1": 0,
+          "hull_armor.2": 0,
+          "turret_armor.0": 0,
+          "turret_armor.1": 0,
+          "turret_armor.2": 0,
+          "engine.horse_power_ab": 277,
+          "engine.horse_power_rb_sb": 145,
+          "engine.max_speed_ab": 99,
+          "engine.max_reverse_speed_ab": -13,
+          "engine.max_speed_rb_sb": 90,
+          "engine.max_reverse_speed_rb_sb": -12,
+          "main_gun_ammo_capacity": 4,
+          "gun_depression": -8,
+          "gun_elevation": 90,
+          "turret_traverse_speed": 60,
+          "gun_elevation_speed": 60,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 240000,
+          "train2_cost": 830000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1140000,
+          "value": 830000,
+          "req_exp": 300000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.6,
+          "sl_mul_realistic": 1.98,
+          "sl_mul_simulator": 2.38,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 4740,
+          "repair_cost_realistic": 4691,
+          "repair_cost_simulator": 5373,
+          "repair_cost_full_upgraded_arcade": 6870,
+          "repair_cost_full_upgraded_realistic": 6799,
+          "repair_cost_full_upgraded_simulator": 7787,
+          "modifications.length": 15,
+          "weapons.length": 1,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "gameVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 10.3,
+          "realistic_br": 10,
+          "realistic_ground_br": 10,
+          "simulator_br": 10,
+          "simulator_ground_br": 10,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 7100,
+          "hull_armor.0": 0,
+          "hull_armor.1": 0,
+          "hull_armor.2": 0,
+          "turret_armor.0": 0,
+          "turret_armor.1": 0,
+          "turret_armor.2": 0,
+          "engine.horse_power_ab": 277,
+          "engine.horse_power_rb_sb": 145,
+          "engine.max_speed_ab": 99,
+          "engine.max_reverse_speed_ab": -13,
+          "engine.max_speed_rb_sb": 90,
+          "engine.max_reverse_speed_rb_sb": -12,
+          "main_gun_ammo_capacity": 4,
+          "gun_depression": -8,
+          "gun_elevation": 90,
+          "turret_traverse_speed": 60,
+          "gun_elevation_speed": 60,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 240000,
+          "train2_cost": 830000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1140000,
+          "value": 830000,
+          "req_exp": 300000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.6,
+          "sl_mul_realistic": 1.98,
+          "sl_mul_simulator": 2.38,
+          "exp_mul": 2.38,
+          "repair_cost_arcade": 4740,
+          "repair_cost_realistic": 4691,
+          "repair_cost_simulator": 5373,
+          "repair_cost_full_upgraded_arcade": 6870,
+          "repair_cost_full_upgraded_realistic": 6799,
+          "repair_cost_full_upgraded_simulator": 7787,
+          "modifications.length": 15,
+          "weapons.length": 1,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 10.3,
+          "realistic_br": 10,
+          "realistic_ground_br": 10,
+          "simulator_br": 10,
+          "simulator_ground_br": 10,
+          "crew_total_count": 3,
+          "visibility": 0,
+          "mass": 7100,
+          "hull_armor.0": 0,
+          "hull_armor.1": 0,
+          "hull_armor.2": 0,
+          "turret_armor.0": 0,
+          "turret_armor.1": 0,
+          "turret_armor.2": 0,
+          "engine.horse_power_ab": 277,
+          "engine.horse_power_rb_sb": 145,
+          "engine.max_speed_ab": 99,
+          "engine.max_reverse_speed_ab": -13,
+          "engine.max_speed_rb_sb": 90,
+          "engine.max_reverse_speed_rb_sb": -12,
+          "main_gun_ammo_capacity": 4,
+          "gun_depression": -8,
+          "gun_elevation": 90,
+          "turret_traverse_speed": 60,
+          "gun_elevation_speed": 60,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 200000,
+          "train2_cost": 710000,
+          "train3_cost_gold": 2100,
+          "train3_cost_exp": 1080000,
+          "value": 710000,
+          "req_exp": 260000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.6,
+          "sl_mul_realistic": 1.93,
+          "sl_mul_simulator": 2.32,
+          "exp_mul": 2.32,
+          "repair_cost_arcade": 4740,
+          "repair_cost_realistic": 4600,
+          "repair_cost_simulator": 5267,
+          "repair_cost_full_upgraded_arcade": 6870,
+          "repair_cost_full_upgraded_realistic": 6666,
+          "repair_cost_full_upgraded_simulator": 7634,
+          "modifications.length": 15,
+          "weapons.length": 1,
+          "presets.length": 0
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "api-2.39-antelope-2.51.0.64-2.57.1.132-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 10.3,
+        "newValue": 10,
+        "fromVersion": "2.51.0.64",
+        "toVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.57.1.132",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "战斗评分下调，通常意味着匹配环境放宽，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.51.0.64-2.57.1.132-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 10.3,
+        "newValue": 10,
+        "fromVersion": "2.51.0.64",
+        "toVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.57.1.132",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "战斗评分下调，通常意味着匹配环境放宽，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.51.0.64-2.57.1.132-simulator_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_br",
+        "fieldLabel": "全真战斗评分",
+        "unit": "",
+        "oldValue": 10.3,
+        "newValue": 10,
+        "fromVersion": "2.51.0.64",
+        "toVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.57.1.132",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "战斗评分下调，通常意味着匹配环境放宽，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.51.0.64-2.57.1.132-simulator_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_ground_br",
+        "fieldLabel": "全真陆战评分",
+        "unit": "",
+        "oldValue": 10.3,
+        "newValue": 10,
+        "fromVersion": "2.51.0.64",
+        "toVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.57.1.132",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "战斗评分下调，通常意味着匹配环境放宽，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-train1_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train1_cost",
+        "fieldLabel": "乘员培训费用 1",
+        "unit": "SL",
+        "oldValue": 240000,
+        "newValue": 200000,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-train2_cost",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train2_cost",
+        "fieldLabel": "乘员培训费用 2",
+        "unit": "SL",
+        "oldValue": 830000,
+        "newValue": 710000,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-train3_cost_exp",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "train3_cost_exp",
+        "fieldLabel": "王牌乘员研发点",
+        "unit": "RP",
+        "oldValue": 1140000,
+        "newValue": 1080000,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-value",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "value",
+        "fieldLabel": "购买费用",
+        "unit": "SL",
+        "oldValue": 830000,
+        "newValue": 710000,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-req_exp",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "req_exp",
+        "fieldLabel": "研发点需求",
+        "unit": "RP",
+        "oldValue": 300000,
+        "newValue": 260000,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-sl_mul_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_realistic",
+        "fieldLabel": "历史银狮收益",
+        "unit": "×",
+        "oldValue": 1.98,
+        "newValue": 1.93,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-sl_mul_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "sl_mul_simulator",
+        "fieldLabel": "全真银狮收益",
+        "unit": "×",
+        "oldValue": 2.38,
+        "newValue": 2.32,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-exp_mul",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "exp_mul",
+        "fieldLabel": "研发收益",
+        "unit": "×",
+        "oldValue": 2.38,
+        "newValue": 2.32,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "按该字段的数值方向（越高/越低越好）判断为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-repair_cost_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_realistic",
+        "fieldLabel": "历史维修费",
+        "unit": "SL",
+        "oldValue": 4691,
+        "newValue": 4600,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-repair_cost_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_simulator",
+        "fieldLabel": "全真维修费",
+        "unit": "SL",
+        "oldValue": 5373,
+        "newValue": 5267,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-repair_cost_full_upgraded_realistic",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_realistic",
+        "fieldLabel": "历史完全体维修费",
+        "unit": "SL",
+        "oldValue": 6799,
+        "newValue": 6666,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.39-antelope-2.57.1.132-2.61.0.21-repair_cost_full_upgraded_simulator",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "repair_cost_full_upgraded_simulator",
+        "fieldLabel": "全真完全体维修费",
+        "unit": "SL",
+        "oldValue": 7787,
+        "newValue": 7634,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_antelope_tc_1l_ads?version=2.61.0.21",
+        "apiId": "cn_antelope_tc_1l_ads",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "费用/研发成本降低，自动标为增强向；非官方结论。"
+      }
+    ],
+    "summary": {
+      "buff": 13,
+      "nerf": 3,
+      "neutral": 0,
+      "unknown": 0
+    }
+  }
+}

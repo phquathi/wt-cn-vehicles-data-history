@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "ah_1w_79da5251c4",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/ah_1w.blkx",
+  "fetchedAt": "2026-12-11T06:53:29.742Z",
+  "commitCount": 5,
+  "baselineSha": "55cedfc96eb727532cb83c854ed9df5cb6d7d41c",
+  "order": [
+    {
+      "sha": "55cedfc96eb727532cb83c854ed9df5cb6d7d41c",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/ah_1w_79da5251c4/55cedfc96eb727532cb83c854ed9df5cb6d7d41c.json.gz",
+      "gzBytes": 304
+    },
+    {
+      "sha": "e465941af28118767ac364e94130c56d5c8f634b",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/ah_1w_79da5251c4/e465941af28118767ac364e94130c56d5c8f634b.json.gz",
+      "bytes": 56050,
+      "gzBytes": 9039,
+      "sha256": "97eebdc51884bcf7e4207f674dfeaddd888e50f6b82bd0090a44169ba496fc1d"
+    },
+    {
+      "sha": "bcde66666683fb1623c042537f35c73149c8e406",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/ah_1w_79da5251c4/bcde66666683fb1623c042537f35c73149c8e406.json.gz",
+      "bytes": 56046,
+      "gzBytes": 9032,
+      "sha256": "d032d007b00aad75d986b7a259e09d51118e9f303483c63f68493da26c9704f7"
+    },
+    {
+      "sha": "ee1327983275cf2ad8f08279786fd5061b4d1a78",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/ah_1w_79da5251c4/ee1327983275cf2ad8f08279786fd5061b4d1a78.json.gz",
+      "bytes": 56046,
+      "gzBytes": 9033,
+      "sha256": "5edc2fd784a178e66b1bb3c9f08c3920f6c3adfa24d7158f2f6dc65463d72011"
+    },
+    {
+      "sha": "4809ab181ae19bb2ad7f24a297a3b5d810f9db68",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/ah_1w_79da5251c4/4809ab181ae19bb2ad7f24a297a3b5d810f9db68.json.gz",
+      "bytes": 56046,
+      "gzBytes": 9035,
+      "sha256": "f596caf6446bfba53ab2fda9c7d7ada63d170c80cfedb4db312a95306bc81f92"
+    },
+    {
+      "sha": "acf7092e1bd88712e3a932bfadfd2644f26053f5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/ah_1w_79da5251c4/acf7092e1bd88712e3a932bfadfd2644f26053f5.json.gz",
+      "bytes": 56153,
+      "gzBytes": 9041,
+      "sha256": "eddc2961d90d1e9f88e7d9855f1891be9cd0a12c529fc8ef0ccd8f034e03d0f7"
+    }
+  ],
+  "counts": {
+    "blobs": 6,
+    "ok": 5,
+    "missing404": 1,
+    "failed": 0
+  }
+}

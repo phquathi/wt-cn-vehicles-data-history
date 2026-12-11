@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "j_11b_d345078c56",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_11b.blkx",
+  "fetchedAt": "2026-12-11T06:53:26.448Z",
+  "commitCount": 10,
+  "baselineSha": "672c183a75f46b482e80e8076b3e0b0e4c780991",
+  "order": [
+    {
+      "sha": "672c183a75f46b482e80e8076b3e0b0e4c780991",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/j_11b_d345078c56/672c183a75f46b482e80e8076b3e0b0e4c780991.json.gz",
+      "gzBytes": 305
+    },
+    {
+      "sha": "2ac294da44275d323f97a8b6589e6362a158c966",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_11b_d345078c56/2ac294da44275d323f97a8b6589e6362a158c966.json.gz",
+      "bytes": 58676,
+      "gzBytes": 9809,
+      "sha256": "7b67a96901b4b5883b01bc5dd1a302384adcd5cf66d49ed495305831231ddf81"
+    },
+    {
+      "sha": "d784b4c2024900eafc569d9747f8248d9684d7b7",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_11b_d345078c56/d784b4c2024900eafc569d9747f8248d9684d7b7.json.gz",
+      "bytes": 58676,
+      "gzBytes": 9813,
+      "sha256": "5d1f306ff736f402cb2843d3ad81cd559386a22ec351defb1f2ba4e2c7adeea4"
+    },
+    {
+      "sha": "56fddbd03bbd6fbf48ab3edc64ca669109058139",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_11b_d345078c56/56fddbd03bbd6fbf48ab3edc64ca669109058139.json.gz",
+      "bytes": 58675,
+      "gzBytes": 9816,
+      "sha256": "dc9a3bb81f8a009b2c59d1dbd2aedaa78f3fed92cec70c42dbd6105851b9a540"
+    },
+    {
+      "sha": "c21e8c1988f4f369601acef53a3fc156a3f28ae5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_11b_d345078c56/c21e8c1988f4f369601acef53a3fc156a3f28ae5.json.gz",
+      "bytes": 58732,
+      "gzBytes": 9833,
+      "sha256": "4a0c6ac7a4ecfdc9b69ff507c1681fed845e85d54c4f7c8e1299f338bf062517"
+    },
+    {
+      "sha": "4809ab181ae19bb2ad7f24a297a3b5d810f9db68",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_11b_d345078c56/4809ab181ae19bb2ad7f24a297a3b5d810f9db68.json.gz",
+      "bytes": 58739,
+      "gzBytes": 9829,
+      "sha256": "a55fcce46d31b725605c415f823197eb2499b0d5a56ea8df5891301c19630a12"
+    },
+    {
+      "sha": "ea42b6da2263ff1ad390809c85247ebf969fb7f0",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_11b_d345078c56/ea42b6da2263ff1ad390809c85247ebf969fb7f0.json.gz",
+      "bytes": 59055,
+      "gzBytes": 9890,
+      "sha256": "1d611f7694d27084dbb9bc7feb55423ea8ea2028b84f3d7a32119f01327ba505"
+    },
+    {
+      "sha": "6592d1488bcdc4d9e3cb1d2be1df14293148f866",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_11b_d345078c56/6592d1488bcdc4d9e3cb1d2be1df14293148f866.json.gz",
+      "bytes": 59057,
+      "gzBytes": 9893,
+      "sha256": "58339ec18187e40ac54d9d88c65fbf86911ea0acef1ac8f34496b9bbb7ba0714"
+    },
+    {
+      "sha": "8b2668f3994d515c27a90cacf64798bb2a8abba2",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_11b_d345078c56/8b2668f3994d515c27a90cacf64798bb2a8abba2.json.gz",
+      "bytes": 59081,
+      "gzBytes": 9901,
+      "sha256": "2bc1d2132f8809c7c702cd06cfdfa1315bac54a857c39a60079153b92fef900c"
+    },
+    {
+      "sha": "7cd685cfa4174c016eae972cbf8a3bd50f3b14ed",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_11b_d345078c56/7cd685cfa4174c016eae972cbf8a3bd50f3b14ed.json.gz",
+      "bytes": 59086,
+      "gzBytes": 9927,
+      "sha256": "435469395456b071924142a3386aa72e88bc456607038fbb26325a6633b9e57d"
+    },
+    {
+      "sha": "2f5e9d140a008c9ab9563b929f55f165a1247c23",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/j_11b_d345078c56/2f5e9d140a008c9ab9563b929f55f165a1247c23.json.gz",
+      "bytes": 59213,
+      "gzBytes": 9948,
+      "sha256": "8fe124f272be9955862e99b3e9751c1f558e4dc48353cda2e462dd601c8c3963"
+    }
+  ],
+  "counts": {
+    "blobs": 11,
+    "ok": 10,
+    "missing404": 1,
+    "failed": 0
+  }
+}

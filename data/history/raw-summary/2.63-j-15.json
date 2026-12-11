@@ -1,0 +1,48 @@
+{
+  "vehicleId": "2.63-j-15",
+  "unitId": "j_15",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/j_15.blkx",
+  "generatedAt": "2026-12-11T06:51:37.475Z",
+  "commitsTotal": 3,
+  "commitsProcessed": 3,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 11,
+  "sameChannelChanges": 11,
+  "crossChannelChanges": 0,
+  "changesByCategory": {
+    "unclassified": 4,
+    "weapons": 6,
+    "sensors-firecontrol": 1
+  },
+  "changesByChangeType": {
+    "removed": 3,
+    "modified": 8
+  },
+  "changesByChannel": {
+    "dev": 11
+  },
+  "changesByVersion": {
+    "2.62.0.25": 3,
+    "2.62.0.29": 8
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 0,
+  "unclassifiedChanges": 4,
+  "channels": [
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 3,
+      "changes": 11
+    }
+  ],
+  "firstCommit": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+  "lastCommit": "cf2ddfb1bf635dc659ba2a29913892b177fb43b6",
+  "firstVersion": "2.62.0.21",
+  "lastVersion": "2.62.0.29",
+  "errors": []
+}

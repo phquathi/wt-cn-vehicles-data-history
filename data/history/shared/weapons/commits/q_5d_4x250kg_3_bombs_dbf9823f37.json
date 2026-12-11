@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "stage": "commits",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "q_5d_4x250kg_3_bombs_dbf9823f37",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/q_5d_4x250kg_3_bombs.blkx",
+  "since": "2022-01-01T00:00:00Z",
+  "fetchedAt": "2026-12-11T08:28:03.396Z",
+  "pagesFetched": 1,
+  "complete": true,
+  "order": "oldest-first",
+  "commitCount": 1,
+  "errors": [],
+  "commits": [
+    {
+      "sha": "786352eff7590fea784b902487d7389977072964",
+      "parents": [
+        "2423f3099e2a5ec3f31efdce87b9f4380ea761ec"
+      ],
+      "date": "2026-10-30T16:26:59Z",
+      "authorDate": "2026-10-30T16:26:59Z",
+      "message": "2.60.0.20",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/786352eff7590fea784b902487d7389977072964",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/786352eff7590fea784b902487d7389977072964"
+    }
+  ]
+}

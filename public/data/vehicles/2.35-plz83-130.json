@@ -1,0 +1,1325 @@
+{
+  "id": "2.35-plz83-130",
+  "name": "PLZ83-130",
+  "version": "2.35",
+  "updateName": "Alpha Strike",
+  "date": "2024-04-24",
+  "category": "ground",
+  "role": "自行火炮",
+  "rank": 5,
+  "acquisition": "活动",
+  "status": "活动结束",
+  "eventEnd": "2024-05-08",
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://warthunder.com/en/news/8854-event-earn-the-plz-83-130-in-the-inferno-cannon-event-en"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.35-plz83-130-72614c0d.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "PLZ83-130 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/cn_plz_83_130"
+  },
+  "wiki": {
+    "unitId": "cn_plz_83_130",
+    "url": "https://wiki.warthunder.com/unit/cn_plz_83_130",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "PLZ83-130",
+    "nation": "Ground Vehicles",
+    "rank": "V",
+    "br": {
+      "AB": "7.3",
+      "RB": "7.3",
+      "SB": "7.3"
+    },
+    "role": "Tank destroyer",
+    "research": "",
+    "purchase": "",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "survivability-and-armour",
+      "title": "Survivability and armour",
+      "rows": [
+        {
+          "group": "Armour front / side / back",
+          "label": "Hull",
+          "value": "15 / 15 / 15 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "15 / 15 / 15 mm"
+        },
+        {
+          "group": "Armour front / side / back",
+          "label": "Turret",
+          "value": "30 / 15 / 10 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "30 / 15 / 10 mm"
+        },
+        {
+          "group": "",
+          "label": "Visibility",
+          "value": "93 %",
+          "unit": "",
+          "currency": "",
+          "raw": "93 %"
+        },
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "5 persons",
+          "unit": "",
+          "currency": "",
+          "raw": "5 persons"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "mobility",
+      "title": "Mobility",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "Forward",
+          "value": "RB 56 · AB 61 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "5661 km/h"
+        },
+        {
+          "group": "Max speed",
+          "label": "Backward",
+          "value": "9 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "9 km/h"
+        },
+        {
+          "group": "",
+          "label": "Power-to-weight ratio",
+          "value": "RB 17.3 / 15.3 · AB 30.3 / 24.6 hp/t",
+          "unit": "hp/t",
+          "currency": "",
+          "raw": "17.315.330.324.6 hp/t"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Engine power",
+          "value": "RB 520 / 460 · AB 909 / 739 hp",
+          "unit": "hp",
+          "currency": "",
+          "raw": "520460909739 hp"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Weight",
+          "value": "30 t",
+          "unit": "",
+          "currency": "",
+          "raw": "30 t"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "optics",
+      "title": "Optics",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Gunner",
+              "Commander",
+              "Driver"
+            ]
+          ]
+        },
+        {
+          "label": "Optics zoom",
+          "rows": [
+            [
+              "3.7x–5.5x",
+              "—",
+              "—"
+            ]
+          ]
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": "armaments",
+      "title": "Armaments",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "130 mm PL59A Gai cannon",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "38 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "38 rounds",
+              "changeIds": [
+                "c-2-37-3"
+              ]
+            },
+            {
+              "group": "Ammunition",
+              "label": "First-order",
+              "value": "26 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "26 rounds"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-5 / 65°",
+              "unit": "",
+              "currency": "",
+              "raw": "-5 / 65°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 7 / 10 / 6 / 8.5 · AB 12.2 / 17.4 / 8.8 / 12.6 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "7612.28.8 → 108.517.412.6 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 7 / 10 / 5.6 / 8 · AB 21.3 / 30.5 / 13.7 / 19.5 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "75.621.313.7 → 10830.519.5 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Ammunition",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Type",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "BR-482B",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "APCBC",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "328",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "324",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "308",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "290",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "272",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "256",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "DJB2/PL59A-130",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HE",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "DJB3/PL59A-130",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HE-VT",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "37",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Type 59-1 Smoke",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "Smoke",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        },
+        {
+          "title": "12.7 mm Type 54 machine gun",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "600 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "600 rounds",
+              "changeIds": [
+                "c-2-37-3"
+              ]
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "50 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "50 rounds",
+              "changeIds": [
+                "c-2-37-3"
+              ]
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "600 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "600 shots/min"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-6 / 85°",
+              "unit": "",
+              "currency": "",
+              "raw": "-6 / 85°"
+            },
+            {
+              "group": "",
+              "label": "Horizontal guidance",
+              "value": "-161 / 156°",
+              "unit": "",
+              "currency": "",
+              "raw": "-161 / 156°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 63 / 90 / 53.6 / 76.5 · AB 109.7 / 156.7 / 79.3 / 113.2 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "6353.6109.779.3 → 9076.5156.7113.2 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 63 / 90 / 50.4 / 72 · AB 192.1 / 274.5 / 123 / 175.7 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "6350.4192.1123 → 9072274.5175.7 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "API-T/IAI/API-T/AP-I(c)",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "32",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "24",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "17",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "5,297 → 6,552 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "5,297 → 6,552"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "5,446 → 6,737 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "5,446 → 6,737"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "8,857 → 10,956 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "8,857 → 10,956"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "78,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "78,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "270,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "270,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "1,100 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "1,100"
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "670,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "670,000"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "150 / 210 / 240 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "150 / 210 / 240 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "190 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "190 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "77,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "77,000"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "129,600 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "129,600"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "2,000 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,000"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-37-3",
+      "version": "2.37",
+      "updateName": "Seek & Destroy",
+      "date": "2024-06-19",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1626",
+      "text": "PLZ83-130 — the explosive mass for the DJB1 shell has been changed (increased) from 3.41 kg to 3.74 kg. The explosive mass for the DJB1 (VT) shell has been increased from 3.41 to 3.69 kg. (Report).",
+      "textZh": "PLZ83-130 — DJB1 炮弹的炸药质量已从 3.41 kg 变更为（提高至）3.74 kg。DJB1 (VT) 炮弹的炸药质量已从 3.41 kg 提高至 3.69 kg。（报告）。",
+      "tags": [
+        "armaments"
+      ]
+    }
+  ],
+  "otherChangeIds": [],
+  "generatedAt": "2026-12-11T05:22:18.350Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.197Z",
+    "official": {
+      "timelineDate": "2024-04-24",
+      "dateType": "活动开启",
+      "dateTypeKey": "event-start",
+      "eventEnd": "2024-05-08",
+      "status": "活动结束",
+      "devFirstAppearance": null,
+      "releaseDate": null,
+      "eventOpenDate": "2024-04-24",
+      "apiReleaseDate": "2024-04-24",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "cn_plz_83_130",
+        "versionCount": 5,
+        "firstVersion": "2.35.1.112",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.29",
+        "2.31",
+        "2.33",
+        "2.37",
+        "2.41",
+        "2.43",
+        "2.49",
+        "2.51",
+        "2.53",
+        "2.55",
+        "2.57",
+        "2.59"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_plz_83_130",
+        "gameVersion": "2.35.1.112",
+        "major": "2.35",
+        "officialUpdateDate": "2024-03-13",
+        "officialUpdateName": "Alpha Strike",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 7.3,
+          "realistic_br": 7.3,
+          "realistic_ground_br": 7.3,
+          "simulator_br": 7.3,
+          "simulator_ground_br": 7.3,
+          "crew_total_count": 5,
+          "visibility": 0,
+          "mass": 30000,
+          "hull_armor.0": 15,
+          "hull_armor.1": 15,
+          "hull_armor.2": 15,
+          "turret_armor.0": 30,
+          "turret_armor.1": 15,
+          "turret_armor.2": 10,
+          "engine.horse_power_ab": 992,
+          "engine.horse_power_rb_sb": 520,
+          "engine.max_speed_ab": 62,
+          "engine.max_reverse_speed_ab": -10,
+          "engine.max_speed_rb_sb": 56,
+          "engine.max_reverse_speed_rb_sb": -9,
+          "main_gun_ammo_capacity": 38,
+          "gun_depression": -5,
+          "gun_elevation": 65,
+          "turret_traverse_speed": 10,
+          "gun_elevation_speed": 10,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 78000,
+          "train2_cost": 270000,
+          "train3_cost_gold": 1100,
+          "train3_cost_exp": 670000,
+          "value": 270000,
+          "req_exp": 95000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.48,
+          "sl_mul_realistic": 2.1,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 1.9,
+          "repair_cost_arcade": 5297,
+          "repair_cost_realistic": 5446,
+          "repair_cost_simulator": 8857,
+          "repair_cost_full_upgraded_arcade": 6556,
+          "repair_cost_full_upgraded_realistic": 6740,
+          "repair_cost_full_upgraded_simulator": 10962,
+          "modifications.length": 14,
+          "weapons.length": 2,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_plz_83_130",
+        "gameVersion": "2.39.0.103",
+        "major": "2.39",
+        "officialUpdateDate": "2024-09-10",
+        "officialUpdateName": "Dance of Dragons",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 7.3,
+          "realistic_br": 7.3,
+          "realistic_ground_br": 7.3,
+          "simulator_br": 7.3,
+          "simulator_ground_br": 7.3,
+          "crew_total_count": 5,
+          "visibility": 0,
+          "mass": 30000,
+          "hull_armor.0": 15,
+          "hull_armor.1": 15,
+          "hull_armor.2": 15,
+          "turret_armor.0": 30,
+          "turret_armor.1": 15,
+          "turret_armor.2": 10,
+          "engine.horse_power_ab": 992,
+          "engine.horse_power_rb_sb": 520,
+          "engine.max_speed_ab": 62,
+          "engine.max_reverse_speed_ab": -10,
+          "engine.max_speed_rb_sb": 56,
+          "engine.max_reverse_speed_rb_sb": -9,
+          "main_gun_ammo_capacity": 38,
+          "gun_depression": -5,
+          "gun_elevation": 65,
+          "turret_traverse_speed": 10,
+          "gun_elevation_speed": 10,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 78000,
+          "train2_cost": 270000,
+          "train3_cost_gold": 1100,
+          "train3_cost_exp": 670000,
+          "value": 270000,
+          "req_exp": 95000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.48,
+          "sl_mul_realistic": 2.1,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 1.9,
+          "repair_cost_arcade": 5297,
+          "repair_cost_realistic": 5446,
+          "repair_cost_simulator": 8857,
+          "repair_cost_full_upgraded_arcade": 6556,
+          "repair_cost_full_upgraded_realistic": 6740,
+          "repair_cost_full_upgraded_simulator": 10962,
+          "modifications.length": 14,
+          "weapons.length": 2,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_plz_83_130",
+        "gameVersion": "2.45.1.111",
+        "major": "2.45",
+        "officialUpdateDate": "2025-03-18",
+        "officialUpdateName": "Hornet's Sting",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 7.3,
+          "realistic_br": 7.3,
+          "realistic_ground_br": 7.3,
+          "simulator_br": 7.3,
+          "simulator_ground_br": 7.3,
+          "crew_total_count": 5,
+          "visibility": 0,
+          "mass": 30000,
+          "hull_armor.0": 15,
+          "hull_armor.1": 15,
+          "hull_armor.2": 15,
+          "turret_armor.0": 30,
+          "turret_armor.1": 15,
+          "turret_armor.2": 10,
+          "engine.horse_power_ab": 992,
+          "engine.horse_power_rb_sb": 520,
+          "engine.max_speed_ab": 62,
+          "engine.max_reverse_speed_ab": -10,
+          "engine.max_speed_rb_sb": 56,
+          "engine.max_reverse_speed_rb_sb": -9,
+          "main_gun_ammo_capacity": 38,
+          "gun_depression": -5,
+          "gun_elevation": 65,
+          "turret_traverse_speed": 10,
+          "gun_elevation_speed": 10,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 78000,
+          "train2_cost": 270000,
+          "train3_cost_gold": 1100,
+          "train3_cost_exp": 670000,
+          "value": 270000,
+          "req_exp": 95000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.48,
+          "sl_mul_realistic": 2.1,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 1.9,
+          "repair_cost_arcade": 5297,
+          "repair_cost_realistic": 5446,
+          "repair_cost_simulator": 8857,
+          "repair_cost_full_upgraded_arcade": 6556,
+          "repair_cost_full_upgraded_realistic": 6740,
+          "repair_cost_full_upgraded_simulator": 10962,
+          "modifications.length": 14,
+          "weapons.length": 2,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_plz_83_130",
+        "gameVersion": "2.47.0.143",
+        "major": "2.47",
+        "officialUpdateDate": "2025-06-25",
+        "officialUpdateName": "Leviathans",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 7.3,
+          "realistic_br": 7.3,
+          "realistic_ground_br": 7.3,
+          "simulator_br": 7.3,
+          "simulator_ground_br": 7.3,
+          "crew_total_count": 5,
+          "visibility": 0,
+          "mass": 30000,
+          "hull_armor.0": 15,
+          "hull_armor.1": 15,
+          "hull_armor.2": 15,
+          "turret_armor.0": 30,
+          "turret_armor.1": 15,
+          "turret_armor.2": 10,
+          "engine.horse_power_ab": 992,
+          "engine.horse_power_rb_sb": 520,
+          "engine.max_speed_ab": 62,
+          "engine.max_reverse_speed_ab": -10,
+          "engine.max_speed_rb_sb": 56,
+          "engine.max_reverse_speed_rb_sb": -9,
+          "main_gun_ammo_capacity": 38,
+          "gun_depression": -5,
+          "gun_elevation": 65,
+          "turret_traverse_speed": 10,
+          "gun_elevation_speed": 10,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 78000,
+          "train2_cost": 270000,
+          "train3_cost_gold": 1100,
+          "train3_cost_exp": 670000,
+          "value": 270000,
+          "req_exp": 95000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.48,
+          "sl_mul_realistic": 2.1,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 1.9,
+          "repair_cost_arcade": 5297,
+          "repair_cost_realistic": 5446,
+          "repair_cost_simulator": 8857,
+          "repair_cost_full_upgraded_arcade": 6556,
+          "repair_cost_full_upgraded_realistic": 6740,
+          "repair_cost_full_upgraded_simulator": 10962,
+          "modifications.length": 14,
+          "weapons.length": 2,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_plz_83_130",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 7.3,
+          "realistic_br": 7.3,
+          "realistic_ground_br": 7.3,
+          "simulator_br": 7.3,
+          "simulator_ground_br": 7.3,
+          "crew_total_count": 5,
+          "visibility": 0,
+          "mass": 30000,
+          "hull_armor.0": 15,
+          "hull_armor.1": 15,
+          "hull_armor.2": 15,
+          "turret_armor.0": 30,
+          "turret_armor.1": 15,
+          "turret_armor.2": 10,
+          "engine.horse_power_ab": 992,
+          "engine.horse_power_rb_sb": 520,
+          "engine.max_speed_ab": 62,
+          "engine.max_reverse_speed_ab": -10,
+          "engine.max_speed_rb_sb": 56,
+          "engine.max_reverse_speed_rb_sb": -9,
+          "main_gun_ammo_capacity": 38,
+          "gun_depression": -5,
+          "gun_elevation": 65,
+          "turret_traverse_speed": 10,
+          "gun_elevation_speed": 10,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 78000,
+          "train2_cost": 270000,
+          "train3_cost_gold": 1100,
+          "train3_cost_exp": 670000,
+          "value": 270000,
+          "req_exp": 95000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.48,
+          "sl_mul_realistic": 2.1,
+          "sl_mul_simulator": 2.44,
+          "exp_mul": 1.9,
+          "repair_cost_arcade": 5297,
+          "repair_cost_realistic": 5446,
+          "repair_cost_simulator": 8857,
+          "repair_cost_full_upgraded_arcade": 6556,
+          "repair_cost_full_upgraded_realistic": 6740,
+          "repair_cost_full_upgraded_simulator": 10962,
+          "modifications.length": 14,
+          "weapons.length": 2,
+          "presets.length": 0
+        }
+      }
+    ],
+    "changes": [],
+    "summary": {
+      "buff": 0,
+      "nerf": 0,
+      "neutral": 0,
+      "unknown": 0
+    }
+  }
+}

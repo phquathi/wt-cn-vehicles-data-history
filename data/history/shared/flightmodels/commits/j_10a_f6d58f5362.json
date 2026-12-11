@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "stage": "commits",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "j_10a_f6d58f5362",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/j_10a.blkx",
+  "since": "2022-01-01T00:00:00Z",
+  "fetchedAt": "2026-12-11T06:52:41.859Z",
+  "pagesFetched": 1,
+  "complete": true,
+  "order": "oldest-first",
+  "commitCount": 18,
+  "errors": [],
+  "commits": [
+    {
+      "sha": "5d8adec811d8b202f5291171d85d0a953ce29529",
+      "parents": [
+        "146a7bbf624c025800cdf15f77333fe28c2464f1"
+      ],
+      "date": "2024-08-30T15:55:11Z",
+      "authorDate": "2024-08-30T15:55:11Z",
+      "message": "2.38.0.15",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/5d8adec811d8b202f5291171d85d0a953ce29529",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/5d8adec811d8b202f5291171d85d0a953ce29529"
+    },
+    {
+      "sha": "5fc477d19ea954957ce282a39a9d557c66631fa8",
+      "parents": [
+        "6a521c04a23c0300638a7c2fbee0521eb5107598"
+      ],
+      "date": "2024-09-02T09:08:03Z",
+      "authorDate": "2024-09-02T09:08:03Z",
+      "message": "2.38.0.17",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/5fc477d19ea954957ce282a39a9d557c66631fa8",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/5fc477d19ea954957ce282a39a9d557c66631fa8"
+    },
+    {
+      "sha": "dfca6e75be92e9adbcb261e2c386c477dbc71d16",
+      "parents": [
+        "1e26164e9e588e64e7ef48fa9a4ebbee16783b3d"
+      ],
+      "date": "2024-09-04T10:19:08Z",
+      "authorDate": "2024-09-04T10:19:08Z",
+      "message": "2.38.0.20",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/dfca6e75be92e9adbcb261e2c386c477dbc71d16",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/dfca6e75be92e9adbcb261e2c386c477dbc71d16"
+    },
+    {
+      "sha": "5587eba144b861b6c02499fbbff07ac9c7d09a5b",
+      "parents": [
+        "dfca6e75be92e9adbcb261e2c386c477dbc71d16"
+      ],
+      "date": "2024-09-05T14:06:16Z",
+      "authorDate": "2024-09-05T14:06:16Z",
+      "message": "2.38.0.21",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/5587eba144b861b6c02499fbbff07ac9c7d09a5b",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/5587eba144b861b6c02499fbbff07ac9c7d09a5b"
+    },
+    {
+      "sha": "56ea47679cb91ce8e59a49237aa3351ea72d9340",
+      "parents": [
+        "5587eba144b861b6c02499fbbff07ac9c7d09a5b"
+      ],
+      "date": "2024-09-10T07:21:32Z",
+      "authorDate": "2024-09-10T07:21:32Z",
+      "message": "2.39.0.8",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/56ea47679cb91ce8e59a49237aa3351ea72d9340",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/56ea47679cb91ce8e59a49237aa3351ea72d9340"
+    },
+    {
+      "sha": "48fa5274dfd00a5385b4dc6acd703123351c189e",
+      "parents": [
+        "27e7330ef1c827083fd76e399bde28317900ff97"
+      ],
+      "date": "2024-09-12T09:58:15Z",
+      "authorDate": "2024-09-12T09:58:15Z",
+      "message": "2.39.0.18",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/48fa5274dfd00a5385b4dc6acd703123351c189e",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/48fa5274dfd00a5385b4dc6acd703123351c189e"
+    },
+    {
+      "sha": "d8d253b6a08fa2e1075008f08e955e315f65fee7",
+      "parents": [
+        "33c44e35391a0771d82fa561db008c715ebaf881"
+      ],
+      "date": "2024-10-01T13:00:53Z",
+      "authorDate": "2024-10-01T13:00:53Z",
+      "message": "2.39.0.53",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/d8d253b6a08fa2e1075008f08e955e315f65fee7",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/d8d253b6a08fa2e1075008f08e955e315f65fee7"
+    },
+    {
+      "sha": "2ac294da44275d323f97a8b6589e6362a158c966",
+      "parents": [
+        "672c183a75f46b482e80e8076b3e0b0e4c780991"
+      ],
+      "date": "2025-02-28T16:18:14Z",
+      "authorDate": "2025-02-28T16:18:14Z",
+      "message": "2.44.0.21",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/2ac294da44275d323f97a8b6589e6362a158c966",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/2ac294da44275d323f97a8b6589e6362a158c966"
+    },
+    {
+      "sha": "56fddbd03bbd6fbf48ab3edc64ca669109058139",
+      "parents": [
+        "6921e6b5b88fbbda744feaa9c3bba1ca28360bba"
+      ],
+      "date": "2025-03-06T09:54:32Z",
+      "authorDate": "2025-03-06T09:54:32Z",
+      "message": "2.44.0.30",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/56fddbd03bbd6fbf48ab3edc64ca669109058139",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/56fddbd03bbd6fbf48ab3edc64ca669109058139"
+    },
+    {
+      "sha": "4809ab181ae19bb2ad7f24a297a3b5d810f9db68",
+      "parents": [
+        "a51592ba5e4e58c2236e91c25bc85c99a870f3d2"
+      ],
+      "date": "2025-10-24T15:14:24Z",
+      "authorDate": "2025-10-24T15:14:24Z",
+      "message": "2.50.0.17",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/4809ab181ae19bb2ad7f24a297a3b5d810f9db68",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/4809ab181ae19bb2ad7f24a297a3b5d810f9db68"
+    },
+    {
+      "sha": "acf7092e1bd88712e3a932bfadfd2644f26053f5",
+      "parents": [
+        "ccdf938ccd771cc853f74d6085b67c4b2c4f2c46"
+      ],
+      "date": "2025-12-05T16:11:25Z",
+      "authorDate": "2025-12-05T16:11:25Z",
+      "message": "2.52.0.30",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/acf7092e1bd88712e3a932bfadfd2644f26053f5",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/acf7092e1bd88712e3a932bfadfd2644f26053f5"
+    },
+    {
+      "sha": "d520a0ca8591898baa86bbb6e720d0e211edd4f1",
+      "parents": [
+        "a5308d7bdf9c29ae9a8179deb8ee8ed8dd87ac8e"
+      ],
+      "date": "2025-12-11T09:50:24Z",
+      "authorDate": "2025-12-11T09:50:24Z",
+      "message": "2.52.0.46",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/d520a0ca8591898baa86bbb6e720d0e211edd4f1",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/d520a0ca8591898baa86bbb6e720d0e211edd4f1"
+    },
+    {
+      "sha": "883950d218ed41c3e5747edf57fc8eefde36335e",
+      "parents": [
+        "a3ee0504e5046792ca2b716b40abaa5b797493d6"
+      ],
+      "date": "2026-06-05T14:59:06Z",
+      "authorDate": "2026-06-05T14:59:06Z",
+      "message": "2.56.0.28",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/883950d218ed41c3e5747edf57fc8eefde36335e",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/883950d218ed41c3e5747edf57fc8eefde36335e"
+    },
+    {
+      "sha": "c304381ae0f77fa505a79d5a4acafe80c6965381",
+      "parents": [
+        "bbd907ba8c8dced7d0fc301dd9d92f335871c10e"
+      ],
+      "date": "2026-07-16T10:13:55Z",
+      "authorDate": "2026-07-16T10:13:55Z",
+      "message": "2.57.1.28",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/c304381ae0f77fa505a79d5a4acafe80c6965381",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/c304381ae0f77fa505a79d5a4acafe80c6965381"
+    },
+    {
+      "sha": "5b801b3384d3220aa1a8f7d917425aad770fc2bf",
+      "parents": [
+        "412aab2a8773298d6cf9b872af94b30cf0d23eef"
+      ],
+      "date": "2026-09-09T08:54:54Z",
+      "authorDate": "2026-09-09T08:54:54Z",
+      "message": "2.58.0.28",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/5b801b3384d3220aa1a8f7d917425aad770fc2bf",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/5b801b3384d3220aa1a8f7d917425aad770fc2bf"
+    },
+    {
+      "sha": "83cc435508350d42a0aff85d43a9755d8aa158a4",
+      "parents": [
+        "3b66fbcd874ca3789c130be28628e87ce69ccb8f"
+      ],
+      "date": "2026-09-11T08:34:20Z",
+      "authorDate": "2026-09-11T08:34:20Z",
+      "message": "2.58.0.35",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/83cc435508350d42a0aff85d43a9755d8aa158a4",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/83cc435508350d42a0aff85d43a9755d8aa158a4"
+    },
+    {
+      "sha": "786352eff7590fea784b902487d7389977072964",
+      "parents": [
+        "2423f3099e2a5ec3f31efdce87b9f4380ea761ec"
+      ],
+      "date": "2026-10-30T16:26:59Z",
+      "authorDate": "2026-10-30T16:26:59Z",
+      "message": "2.60.0.20",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/786352eff7590fea784b902487d7389977072964",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/786352eff7590fea784b902487d7389977072964"
+    },
+    {
+      "sha": "7897e5c17bfb66ed6582772f4bba3ab1db1de9f3",
+      "parents": [
+        "6869f5d428002e65ea6bc4965177fd1508e114f6"
+      ],
+      "date": "2026-11-11T06:28:11Z",
+      "authorDate": "2026-11-11T06:28:11Z",
+      "message": "2.61.0.9",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/7897e5c17bfb66ed6582772f4bba3ab1db1de9f3",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/7897e5c17bfb66ed6582772f4bba3ab1db1de9f3"
+    }
+  ]
+}

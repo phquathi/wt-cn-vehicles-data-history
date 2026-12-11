@@ -1,0 +1,1467 @@
+{
+  "id": "2.55-f-6c",
+  "name": "F-6C",
+  "version": "2.55",
+  "updateName": "Ninth Wave",
+  "date": "2026-04-15",
+  "category": "air",
+  "role": "战斗机",
+  "rank": 6,
+  "acquisition": "活动",
+  "status": "活动结束",
+  "eventEnd": "2026-04-29",
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://warthunder.com/en/news/9991"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.55-f-6c-51d841dc.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "F-6C 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/f_6c_pakistan"
+  },
+  "wiki": {
+    "unitId": "f_6c_pakistan",
+    "url": "https://wiki.warthunder.com/unit/f_6c_pakistan",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "▄F-6C",
+    "nation": "Aviation",
+    "rank": "VI",
+    "br": {
+      "AB": "9.7",
+      "RB": "9.7",
+      "SB": "—"
+    },
+    "role": "Fighter",
+    "research": "",
+    "purchase": "",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "flight-performance",
+      "title": "Flight performance",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "at 10,000 m",
+          "value": "RB 1,451 / 1,435 · AB 1,466 / 1,440 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "1,4511,4351,4661,440 km/h"
+        },
+        {
+          "group": "",
+          "label": "Rate of Climb",
+          "value": "RB 190 / 156.7 · AB 215.2 / 168.4 m/s",
+          "unit": "m/s",
+          "currency": "",
+          "raw": "190156.7215.2168.4 m/s"
+        },
+        {
+          "group": "",
+          "label": "Turn time",
+          "value": "RB 24 / 25.6 · AB 23.3 / 24.8 s",
+          "unit": "s",
+          "currency": "",
+          "raw": "2425.623.324.8 s"
+        },
+        {
+          "group": "",
+          "label": "Max altitude",
+          "value": "17,700 m",
+          "unit": "",
+          "currency": "",
+          "raw": "17,700 m"
+        },
+        {
+          "group": "",
+          "label": "Takeoff Run",
+          "value": "515 m",
+          "unit": "",
+          "currency": "",
+          "raw": "515 m"
+        }
+      ],
+      "features": [
+        "Drogue parachute"
+      ],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Landingflaps",
+              "Take-offflaps",
+              "Combatflaps",
+              "Airbrake"
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": "general-characteristics",
+      "title": "General characteristics",
+      "rows": [
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "1 person",
+          "unit": "",
+          "currency": "",
+          "raw": "1 person"
+        },
+        {
+          "group": "",
+          "label": "Engine",
+          "value": "2 x WP-6a",
+          "unit": "",
+          "currency": "",
+          "raw": "2 x WP-6a"
+        },
+        {
+          "group": "",
+          "label": "Length",
+          "value": "12.5 m",
+          "unit": "",
+          "currency": "",
+          "raw": "12.5 m"
+        },
+        {
+          "group": "",
+          "label": "Wingspan",
+          "value": "9 m",
+          "unit": "",
+          "currency": "",
+          "raw": "9 m"
+        },
+        {
+          "group": "",
+          "label": "Wing Loading",
+          "value": "292 kg/m²",
+          "unit": "",
+          "currency": "",
+          "raw": "292 kg/m²"
+        },
+        {
+          "group": "",
+          "label": "Base weight",
+          "value": "RB 5.55 / 5.73 · AB 5.41 / 5.7 t",
+          "unit": "t",
+          "currency": "",
+          "raw": "5.555.735.415.7 t"
+        },
+        {
+          "group": "",
+          "label": "Fuel in main tanks",
+          "value": "1.8 t (25m)",
+          "unit": "",
+          "currency": "",
+          "raw": "1.8 t (25m)"
+        },
+        {
+          "group": "",
+          "label": "Fuel in drop tanks",
+          "value": "2.11 t (30m)",
+          "unit": "",
+          "currency": "",
+          "raw": "2.11 t (30m)"
+        },
+        {
+          "group": "",
+          "label": "Max Speed Limit (IAS)",
+          "value": "1,260 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "1,260 km/h"
+        },
+        {
+          "group": "",
+          "label": "Mach Number Limit",
+          "value": "1.68 M",
+          "unit": "",
+          "currency": "",
+          "raw": "1.68 M"
+        },
+        {
+          "group": "",
+          "label": "G limit",
+          "value": "≈ -6/12 G",
+          "unit": "",
+          "currency": "",
+          "raw": "≈ -6/12 G"
+        },
+        {
+          "group": "",
+          "label": "Gear Speed Limit (IAS)",
+          "value": "577 km/h",
+          "unit": "",
+          "currency": "",
+          "raw": "577 km/h"
+        }
+      ],
+      "features": [
+        "RWR"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "offensive-armament",
+      "title": "Offensive armament",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "3 × 30 mm Type 30-1 cannon",
+          "features": [],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "210 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "210 rounds"
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "850 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "850 shots/min"
+            },
+            {
+              "group": "",
+              "label": "One-second Burst Mass",
+              "value": "5.87 kg",
+              "unit": "",
+              "currency": "",
+              "raw": "5.87 kg"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/HEFI-T/APHE",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "40",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "39",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "28",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "23",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "19",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Ground targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEFI-T/APHE/APHE/APHE",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "40",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "39",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "34",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "28",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "23",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "19",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Air targets",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEF-I/HEFI-T/HEFI-T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "4",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "4",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ]
+    },
+    {
+      "id": "suspended-armament",
+      "title": "Suspended armament",
+      "rows": [
+        {
+          "group": "",
+          "label": "Max weight",
+          "value": "1,600 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "1,600 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Maximum",
+          "value": "800 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "800 kg"
+        },
+        {
+          "group": "Wing loading left / right",
+          "label": "Max. difference",
+          "value": "650 kg",
+          "unit": "",
+          "currency": "",
+          "raw": "650 kg"
+        }
+      ],
+      "features": [],
+      "tables": [
+        {
+          "headers": [
+            [
+              {
+                "text": "Name",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Weight",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": true
+              },
+              {
+                "text": "Slot",
+                "colspan": 7,
+                "rowspan": 1,
+                "header": true
+              }
+            ]
+          ],
+          "rows": [
+            [
+              {
+                "text": "AIM-9P Sidewinder air-to-air missiles",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "76.9 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "8 × S-5KP rockets",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "95.1 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "100 kg 100-2 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "140 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "250 kg 250-2 bomb",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "236 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Drop tank (760 liters)",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "145 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ],
+            [
+              {
+                "text": "Conformal fuel tank (1140 liters)",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "160 kg",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "rowspan": 1,
+                "header": false
+              }
+            ]
+          ]
+        }
+      ],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "2,884 → 4,182 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "2,884 → 4,182"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "10,119 → 14,673 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "10,119 → 14,673"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "9,463 → 13,721 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "9,463 → 13,721"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "150,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "150,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "530,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "530,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "2,600 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,600"
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "1,010,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "1,010,000"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "130 / 380 / 600 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "130 / 380 / 600 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "226 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "226 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "157,600 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "157,600"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "247,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "247,000"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "2,700 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,700"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [],
+  "otherChangeIds": [],
+  "generatedAt": "2026-12-11T05:22:19.077Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.244Z",
+    "official": {
+      "timelineDate": "2026-04-15",
+      "dateType": "活动开启",
+      "dateTypeKey": "event-start",
+      "eventEnd": "2026-04-29",
+      "status": "活动结束",
+      "devFirstAppearance": null,
+      "releaseDate": null,
+      "eventOpenDate": "2026-04-15",
+      "apiReleaseDate": "2026-04-15",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "f_6c_pakistan",
+        "versionCount": 3,
+        "firstVersion": "2.55.1.153",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": false,
+        "path": null,
+        "snapshotCount": 0,
+        "firstCommitDate": null,
+        "lastCommitDate": null,
+        "firstGameVersion": null,
+        "lastGameVersion": null,
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.25",
+        "2.27",
+        "2.29",
+        "2.31",
+        "2.33",
+        "2.35",
+        "2.37",
+        "2.39",
+        "2.41",
+        "2.43",
+        "2.45",
+        "2.47",
+        "2.49",
+        "2.51",
+        "2.53",
+        "2.59"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f_6c_pakistan",
+        "gameVersion": "2.55.1.153",
+        "major": "2.55",
+        "officialUpdateDate": "2026-03-18",
+        "officialUpdateName": "Ninth Wave",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 10,
+          "realistic_br": 9.7,
+          "realistic_ground_br": 9.7,
+          "simulator_br": 9.7,
+          "simulator_ground_br": 9.7,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 9373,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1504,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1450,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 150000,
+          "train2_cost": 530000,
+          "train3_cost_gold": 2600,
+          "train3_cost_exp": 1010000,
+          "value": 530000,
+          "req_exp": 190000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.25,
+          "sl_mul_realistic": 3.8,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.26,
+          "repair_cost_arcade": 2884,
+          "repair_cost_realistic": 10119,
+          "repair_cost_simulator": 9463,
+          "repair_cost_full_upgraded_arcade": 4180,
+          "repair_cost_full_upgraded_realistic": 14665,
+          "repair_cost_full_upgraded_simulator": 13715,
+          "modifications.length": 15,
+          "weapons.length": 0,
+          "presets.length": 5
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f_6c_pakistan",
+        "gameVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 10,
+          "realistic_br": 9.7,
+          "realistic_ground_br": 9.3,
+          "simulator_br": 9.7,
+          "simulator_ground_br": 9.7,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 9373,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1504,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1450,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 150000,
+          "train2_cost": 530000,
+          "train3_cost_gold": 2600,
+          "train3_cost_exp": 1010000,
+          "value": 530000,
+          "req_exp": 190000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.25,
+          "sl_mul_realistic": 3.8,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.26,
+          "repair_cost_arcade": 2884,
+          "repair_cost_realistic": 10119,
+          "repair_cost_simulator": 9463,
+          "repair_cost_full_upgraded_arcade": 4180,
+          "repair_cost_full_upgraded_realistic": 14665,
+          "repair_cost_full_upgraded_simulator": 13715,
+          "modifications.length": 15,
+          "weapons.length": 0,
+          "presets.length": 5
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "f_6c_pakistan",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 9.7,
+          "realistic_br": 9.7,
+          "realistic_ground_br": 9,
+          "simulator_br": 9.7,
+          "simulator_ground_br": 9.7,
+          "crew_total_count": 1,
+          "visibility": 0,
+          "mass": 9373,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 0,
+          "engine.horse_power_rb_sb": 0,
+          "engine.max_speed_ab": 1504,
+          "engine.max_reverse_speed_ab": 0,
+          "engine.max_speed_rb_sb": 1450,
+          "engine.max_reverse_speed_rb_sb": 0,
+          "main_gun_ammo_capacity": 0,
+          "gun_depression": null,
+          "gun_elevation": null,
+          "turret_traverse_speed": null,
+          "gun_elevation_speed": null,
+          "has_ess": 0,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": null,
+          "train1_cost": 150000,
+          "train2_cost": 530000,
+          "train3_cost_gold": 2600,
+          "train3_cost_exp": 1010000,
+          "value": 530000,
+          "req_exp": 190000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.25,
+          "sl_mul_realistic": 3.8,
+          "sl_mul_simulator": 6,
+          "exp_mul": 2.26,
+          "repair_cost_arcade": 2884,
+          "repair_cost_realistic": 10119,
+          "repair_cost_simulator": 9463,
+          "repair_cost_full_upgraded_arcade": 4180,
+          "repair_cost_full_upgraded_realistic": 14665,
+          "repair_cost_full_upgraded_simulator": 13715,
+          "modifications.length": 15,
+          "weapons.length": 0,
+          "presets.length": 5
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "api-2.55-f-6c-2.55.1.153-2.57.1.132-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 9.7,
+        "newValue": 9.3,
+        "fromVersion": "2.55.1.153",
+        "toVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f_6c_pakistan?version=2.57.1.132",
+        "apiId": "f_6c_pakistan",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "战斗评分下调，通常意味着匹配环境放宽，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.55-f-6c-2.57.1.132-2.61.0.21-arcade_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "arcade_br",
+        "fieldLabel": "街机战斗评分",
+        "unit": "",
+        "oldValue": 10,
+        "newValue": 9.7,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f_6c_pakistan?version=2.61.0.21",
+        "apiId": "f_6c_pakistan",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "战斗评分下调，通常意味着匹配环境放宽，自动标为增强向；非官方结论。"
+      },
+      {
+        "id": "api-2.55-f-6c-2.57.1.132-2.61.0.21-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 9.3,
+        "newValue": 9,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/f_6c_pakistan?version=2.61.0.21",
+        "apiId": "f_6c_pakistan",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "战斗评分下调，通常意味着匹配环境放宽，自动标为增强向；非官方结论。"
+      }
+    ],
+    "summary": {
+      "buff": 3,
+      "nerf": 0,
+      "neutral": 0,
+      "unknown": 0
+    }
+  }
+}

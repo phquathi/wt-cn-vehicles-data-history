@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "stage": "commits",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "su_30mkk_r77_6cf3a15743",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/su_30mkk_r77.blkx",
+  "since": "2022-01-01T00:00:00Z",
+  "fetchedAt": "2026-12-11T08:28:01.249Z",
+  "pagesFetched": 1,
+  "complete": true,
+  "order": "oldest-first",
+  "commitCount": 1,
+  "errors": [],
+  "commits": [
+    {
+      "sha": "6c0228fad2360bc4eba5300565f31217e875f174",
+      "parents": [
+        "48937cc421507db9d026add107e4f10a6b2b29b4"
+      ],
+      "date": "2025-12-08T09:24:49Z",
+      "authorDate": "2025-12-08T09:24:49Z",
+      "message": "2.52.0.34",
+      "htmlUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/6c0228fad2360bc4eba5300565f31217e875f174",
+      "apiUrl": "https://api.github.com/repos/gszabi99/War-Thunder-Datamine/commits/6c0228fad2360bc4eba5300565f31217e875f174"
+    }
+  ]
+}

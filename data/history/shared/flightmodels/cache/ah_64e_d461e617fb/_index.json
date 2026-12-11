@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "stage": "blobs",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "pathHash": "ah_64e_d461e617fb",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/ah_64e.blkx",
+  "fetchedAt": "2026-12-11T06:53:39.507Z",
+  "commitCount": 4,
+  "baselineSha": "768de0c993b959273d0b108831f04305d5144956",
+  "order": [
+    {
+      "sha": "768de0c993b959273d0b108831f04305d5144956",
+      "role": "baseline",
+      "httpStatus": 404,
+      "missing": true,
+      "cacheFile": "cache/ah_64e_d461e617fb/768de0c993b959273d0b108831f04305d5144956.json.gz",
+      "gzBytes": 305
+    },
+    {
+      "sha": "c21e8c1988f4f369601acef53a3fc156a3f28ae5",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/ah_64e_d461e617fb/c21e8c1988f4f369601acef53a3fc156a3f28ae5.json.gz",
+      "bytes": 56412,
+      "gzBytes": 9147,
+      "sha256": "7c78f584adf2d952d7973b2c38dfade7159cde66687c7dbf29a086297e3893d9"
+    },
+    {
+      "sha": "b1ba2fd7ad5e680bee5458cf79bf8a1b40e03040",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/ah_64e_d461e617fb/b1ba2fd7ad5e680bee5458cf79bf8a1b40e03040.json.gz",
+      "bytes": 56412,
+      "gzBytes": 9159,
+      "sha256": "0ddc53a2d5df3a34b10aa5e4cdd927c586fdcbdffb563bcbfdafae7cdabe5ddd"
+    },
+    {
+      "sha": "4809ab181ae19bb2ad7f24a297a3b5d810f9db68",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/ah_64e_d461e617fb/4809ab181ae19bb2ad7f24a297a3b5d810f9db68.json.gz",
+      "bytes": 56412,
+      "gzBytes": 9156,
+      "sha256": "83dc1e26a0c35ba56ce6125eb229941eb37e15d6f333dfa414da92f07986f5f4"
+    },
+    {
+      "sha": "829400da4e23a5d975b1ca278987b203bd441703",
+      "role": "commit",
+      "httpStatus": 200,
+      "cacheFile": "cache/ah_64e_d461e617fb/829400da4e23a5d975b1ca278987b203bd441703.json.gz",
+      "bytes": 56411,
+      "gzBytes": 9152,
+      "sha256": "b3aa8e841f1f8c628a63a0d0c55c0a810e8a6b27e39c1e54e805209a59168771"
+    }
+  ],
+  "counts": {
+    "blobs": 5,
+    "ok": 4,
+    "missing404": 1,
+    "failed": 0
+  }
+}

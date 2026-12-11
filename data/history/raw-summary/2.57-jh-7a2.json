@@ -1,0 +1,91 @@
+{
+  "vehicleId": "2.57-jh-7a2",
+  "unitId": "jh_7a2",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/jh_7a2.blkx",
+  "generatedAt": "2026-12-11T06:51:37.017Z",
+  "commitsTotal": 14,
+  "commitsProcessed": 14,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 459,
+  "sameChannelChanges": 193,
+  "crossChannelChanges": 266,
+  "changesByCategory": {
+    "weapons": 355,
+    "progression": 3,
+    "sensors-firecontrol": 21,
+    "protection": 67,
+    "unclassified": 13
+  },
+  "changesByChangeType": {
+    "removed": 53,
+    "modified": 270,
+    "added": 136
+  },
+  "changesByChannel": {
+    "dev": 448,
+    "live": 11
+  },
+  "changesByVersion": {
+    "2.56.0.39": 8,
+    "2.56.0.42": 128,
+    "2.56.0.46": 2,
+    "2.56.0.47": 1,
+    "2.57.0.8": 7,
+    "2.58.0.21": 16,
+    "2.60.0.20": 235,
+    "2.60.0.27": 39,
+    "2.60.0.31": 5,
+    "2.60.0.33": 4,
+    "2.61.0.9": 4,
+    "2.62.0.21": 4,
+    "2.62.0.33": 6
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 0,
+  "unclassifiedChanges": 13,
+  "channels": [
+    {
+      "cycle": "dev:2.56",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 5,
+      "changes": 139
+    },
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 2,
+      "changes": 11
+    },
+    {
+      "cycle": "dev:2.58",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 16
+    },
+    {
+      "cycle": "dev:2.60",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 4,
+      "changes": 283
+    },
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 2,
+      "changes": 10
+    }
+  ],
+  "firstCommit": "883950d218ed41c3e5747edf57fc8eefde36335e",
+  "lastCommit": "a2a85fba1af5a8e87add679b812b76c53346c6db",
+  "firstVersion": "2.56.0.28",
+  "lastVersion": "2.62.0.33",
+  "errors": []
+}

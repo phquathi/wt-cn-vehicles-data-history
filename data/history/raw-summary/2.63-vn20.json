@@ -1,0 +1,47 @@
+{
+  "vehicleId": "2.63-vn20",
+  "unitId": "cn_vn_20",
+  "path": "aces.vromfs.bin_u/gamedata/units/tankmodels/cn_vn_20.blkx",
+  "generatedAt": "2026-12-11T06:51:37.519Z",
+  "commitsTotal": 3,
+  "commitsProcessed": 3,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 15,
+  "sameChannelChanges": 15,
+  "crossChannelChanges": 0,
+  "changesByCategory": {
+    "unclassified": 1,
+    "protection": 14
+  },
+  "changesByChangeType": {
+    "added": 9,
+    "removed": 6
+  },
+  "changesByChannel": {
+    "dev": 15
+  },
+  "changesByVersion": {
+    "2.62.0.27": 1,
+    "2.62.0.29": 14
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 8,
+  "unclassifiedChanges": 1,
+  "channels": [
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 3,
+      "changes": 15
+    }
+  ],
+  "firstCommit": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+  "lastCommit": "cf2ddfb1bf635dc659ba2a29913892b177fb43b6",
+  "firstVersion": "2.62.0.21",
+  "lastVersion": "2.62.0.29",
+  "errors": []
+}

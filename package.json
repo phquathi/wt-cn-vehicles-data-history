@@ -1,0 +1,24 @@
+{
+  "name": "wt-cn-vehicle-timeline",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "战争雷霆中系载具发布时间线 — 非官方玩家资料站（静态站点）",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "data": "node scripts/parse-timeline.mjs",
+    "data:check": "node scripts/parse-timeline.mjs --check",
+    "dev": "npm run data && vite",
+    "build": "npm run data && tsc --noEmit && vite build && node scripts/build-vehicle-pages.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "marked": "^16.4.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2"
+  }
+}

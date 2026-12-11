@@ -1,0 +1,13 @@
+{
+  "name": "wt-timeline-browser-tests",
+  "private": true,
+  "type": "module",
+  "description": "Browser acceptance tests for the built static site (Playwright).",
+  "scripts": {
+    "test": "node check.mjs",
+    "test:editor": "node editor-check.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

@@ -1,0 +1,1181 @@
+{
+  "id": "2.57-pgz88",
+  "name": "PGZ88",
+  "version": "2.57",
+  "updateName": "Heavy Cavalry",
+  "date": "2026-06-24",
+  "category": "ground",
+  "role": "自行防空",
+  "rank": 5,
+  "acquisition": "研发",
+  "status": "已上线",
+  "eventEnd": null,
+  "sources": [
+    {
+      "label": "来源1",
+      "url": "https://wiki.warthunder.com/collections/update/update_2_57"
+    }
+  ],
+  "image": {
+    "src": "/assets/vehicles/2.57-pgz88-c0c77e30.webp",
+    "width": 384,
+    "height": 192,
+    "alt": "PGZ88 官方载具图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://wiki.warthunder.com/unit/cn_pgz_88"
+  },
+  "wiki": {
+    "unitId": "cn_pgz_88",
+    "url": "https://wiki.warthunder.com/unit/cn_pgz_88",
+    "specVersion": "2.61.0.55",
+    "retrievedAt": "2026-12-11"
+  },
+  "identity": {
+    "name": "PGZ88",
+    "nation": "Ground Vehicles",
+    "rank": "V",
+    "br": {
+      "AB": "8.7",
+      "RB": "8.7",
+      "SB": "8.7"
+    },
+    "role": "SPAA",
+    "research": "95,000",
+    "purchase": "270,000",
+    "country": "China"
+  },
+  "sections": [
+    {
+      "id": "survivability-and-armour",
+      "title": "Survivability and armour",
+      "rows": [
+        {
+          "group": "Armour front / side / back",
+          "label": "Hull",
+          "value": "80 / 40 / 45 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "80 / 40 / 45 mm"
+        },
+        {
+          "group": "Armour front / side / back",
+          "label": "Turret",
+          "value": "30 / 30 / 20 mm",
+          "unit": "",
+          "currency": "",
+          "raw": "30 / 30 / 20 mm"
+        },
+        {
+          "group": "",
+          "label": "Visibility",
+          "value": "250 %",
+          "unit": "",
+          "currency": "",
+          "raw": "250 %"
+        },
+        {
+          "group": "",
+          "label": "Crew",
+          "value": "4 persons",
+          "unit": "",
+          "currency": "",
+          "raw": "4 persons"
+        }
+      ],
+      "features": [
+        "ESS",
+        "Dual control"
+      ],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    },
+    {
+      "id": "mobility",
+      "title": "Mobility",
+      "rows": [
+        {
+          "group": "Max speed",
+          "label": "Forward",
+          "value": "RB 50 · AB 54 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "5054 km/h"
+        },
+        {
+          "group": "Max speed",
+          "label": "Backward",
+          "value": "RB 7 · AB 8 km/h",
+          "unit": "km/h",
+          "currency": "",
+          "raw": "78 km/h"
+        },
+        {
+          "group": "",
+          "label": "Power-to-weight ratio",
+          "value": "RB 16.6 / 14.7 · AB 29 / 23.5 hp/t",
+          "unit": "hp/t",
+          "currency": "",
+          "raw": "16.614.72923.5 hp/t"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Engine power",
+          "value": "RB 580 / 513 · AB 1,014 / 824 hp",
+          "unit": "hp",
+          "currency": "",
+          "raw": "5805131,014824 hp"
+        },
+        {
+          "group": "Power-to-weight ratio",
+          "label": "Weight",
+          "value": "35 t",
+          "unit": "",
+          "currency": "",
+          "raw": "35 t"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [],
+      "changeIds": [
+        "c-2-61-3"
+      ]
+    },
+    {
+      "id": "optics",
+      "title": "Optics",
+      "rows": [],
+      "features": [
+        "Laser rangefinder",
+        "Radar/Optical Detection"
+      ],
+      "tables": [],
+      "specTables": [
+        {
+          "label": "",
+          "rows": [
+            [
+              "Gunner",
+              "Commander",
+              "Driver"
+            ]
+          ]
+        },
+        {
+          "label": "Optics zoom",
+          "rows": [
+            [
+              "1.5x–6.0x",
+              "—",
+              "—"
+            ]
+          ]
+        },
+        {
+          "label": "Optical device",
+          "rows": [
+            [
+              "—",
+              "Night vision device",
+              "Night vision device"
+            ]
+          ]
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": "armaments",
+      "title": "Armaments",
+      "rows": [],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": [
+        {
+          "title": "2 x 37 mm Type 76 Improved version cannon",
+          "features": [
+            "Two-plane stabilizer"
+          ],
+          "rows": [
+            {
+              "group": "",
+              "label": "Ammunition",
+              "value": "500 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "500 rounds",
+              "changeIds": [
+                "c-2-57-31"
+              ]
+            },
+            {
+              "group": "Ammunition",
+              "label": "Belt capacity",
+              "value": "250 rounds",
+              "unit": "",
+              "currency": "",
+              "raw": "250 rounds",
+              "changeIds": [
+                "c-2-57-31"
+              ]
+            },
+            {
+              "group": "",
+              "label": "Fire rate",
+              "value": "360 shots/min",
+              "unit": "",
+              "currency": "",
+              "raw": "360 shots/min"
+            },
+            {
+              "group": "",
+              "label": "Vertical guidance",
+              "value": "-5 / 85°",
+              "unit": "",
+              "currency": "",
+              "raw": "-5 / 85°"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Horizontal",
+              "value": "RB 42 / 60 / 35.7 / 51 · AB 73.1 / 104.5 / 52.8 / 75.5 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "4235.773.152.8 → 6051104.575.5 °/s"
+            },
+            {
+              "group": "Turret Rotation Speed basic crew → aces",
+              "label": "Vertical",
+              "value": "RB 28 / 40 / 22.4 / 32 · AB 85.4 / 122 / 54.7 / 78.1 → °/s",
+              "unit": "→ °/s",
+              "currency": "",
+              "raw": "2822.485.454.7 → 403212278.1 °/s"
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                [
+                  {
+                    "text": "Belt",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Belt filling",
+                    "colspan": 1,
+                    "rowspan": 2,
+                    "header": true
+                  },
+                  {
+                    "text": "Armor penetration (mm) at a distance:",
+                    "colspan": 6,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ],
+                [
+                  {
+                    "text": "10 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "100 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "1500 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  },
+                  {
+                    "text": "2000 m",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": true
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  {
+                    "text": "Default",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEFI-T/AP-T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "86",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "83",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "69",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "55",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "44",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "35",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "HEI-T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "HEFI-T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "10",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "10",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "7",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "4",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ],
+                [
+                  {
+                    "text": "AP-T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "AP-T",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "86",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "83",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "69",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "55",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "44",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  },
+                  {
+                    "text": "35",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "header": false
+                  }
+                ]
+              ]
+            }
+          ],
+          "specTables": []
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Economy",
+      "rows": [
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "AB",
+          "value": "3,973 → 5,483 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "3,973 → 5,483"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "RB",
+          "value": "3,605 → 4,975 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "3,605 → 4,975"
+        },
+        {
+          "group": "Repair cost Basic → Reference",
+          "label": "SB",
+          "value": "4,839 → 6,678 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "4,839 → 6,678"
+        },
+        {
+          "group": "",
+          "label": "Crew training",
+          "value": "78,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "78,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Experts",
+          "value": "270,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "270,000"
+        },
+        {
+          "group": "Crew training",
+          "label": "Aces",
+          "value": "1,100 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "1,100"
+        },
+        {
+          "group": "Crew training",
+          "label": "Research Aces",
+          "value": "670,000 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "670,000"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "140 / 180 / 240 % SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "140 / 180 / 240 %"
+        },
+        {
+          "group": "Reward multiplier",
+          "label": "",
+          "value": "190 % RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "190 %"
+        },
+        {
+          "group": "",
+          "label": "Total cost of modifications",
+          "value": "77,400 RP",
+          "unit": "",
+          "currency": "RP",
+          "raw": "77,400"
+        },
+        {
+          "group": "Total cost of modifications",
+          "label": "",
+          "value": "130,000 SL",
+          "unit": "",
+          "currency": "SL",
+          "raw": "130,000"
+        },
+        {
+          "group": "",
+          "label": "Talisman cost",
+          "value": "2,000 GE",
+          "unit": "",
+          "currency": "GE",
+          "raw": "2,000"
+        }
+      ],
+      "features": [],
+      "tables": [],
+      "specTables": [],
+      "weapons": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "c-2-57-31",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "Changes in Ground Simulator Battles lineups: 3_1: Added Hummel. Removed Churchill Crocodile and A.C.IV 5_1. Removed M26E1 8_2. Removed CLOVIS (France) and CLOVIS (Germany) 8_2_2. Removed VBC (PT2) and T58. Added Palmaria, Object 120 and Object 906 9_2. Added PGZ88, Leopard 1A5BE (France), M60A1 Predator, F-101C, L-39ZA/ART Albatros (Japan), Mi-24D (Germany), Type 16 (FPS) and VBC (PT2) 10_2. Added J-22M1A, Yak-130, Puma u14, Hunter AFV. Removed AGS and HSTV-L 11_2. Added MBT-2000 (SM), T-90M (Arena-M), MiG-29KR (9-41R), JH-7A2, F-16V (China), F-14D, F-16AM (France), M-346FA, MiG-21 2000 (Israel), AJS37 (Early), Leopard 2 RI, Type 90 (B) (SM), Puma u14, NOMADS, Challenger 2 OES (SM), M1A1 (Britain), M1A2 (Britain), M1A2 (Trophy-HV), M1A2 SEPv3, AGS.",
+      "textZh": "陆战全真模式阵容变动：3_1：新增 Hummel。移除 Churchill Crocodile 和 A.C.IV 5_1。移除 M26E1 8_2。移除 CLOVIS（法国）和 CLOVIS（德国）8_2_2。移除 VBC (PT2) 和 T58。新增 Palmaria、Object 120 和 Object 906 9_2。新增 PGZ88、Leopard 1A5BE（法国）、M60A1 Predator、F-101C、L-39ZA/ART Albatros（日本）、Mi-24D（德国）、Type 16 (FPS) 和 VBC (PT2) 10_2。新增 J-22M1A、Yak-130、Puma u14、Hunter AFV。移除 AGS 和 HSTV-L 11_2。新增 MBT-2000 (SM)、T-90M (Arena-M)、MiG-29KR (9-41R)、JH-7A2、F-16V（中国）、F-14D、F-16AM（法国）、M-346FA、MiG-21 2000（以色列）、AJS37 (Early)、Leopard 2 RI、Type 90 (B) (SM)、Puma u14、NOMADS、Challenger 2 OES (SM)、M1A1（英国）、M1A2（英国）、M1A2 (Trophy-HV)、M1A2 SEPv3、AGS。",
+      "tags": [
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-57-32",
+      "version": "2.57",
+      "updateName": "Heavy Cavalry",
+      "date": "2026-06-24",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1863",
+      "text": "9_2. Added PGZ88, Leopard 1A5BE (France), M60A1 Predator, F-101C, L-39ZA/ART Albatros (Japan), Mi-24D (Germany), Type 16 (FPS) and VBC (PT2)",
+      "textZh": "9_2. 新增 PGZ88、Leopard 1A5BE（法国）、M60A1 Predator、F-101C、L-39ZA/ART Albatros（日本）、Mi-24D（德国）、Type 16 (FPS) 和 VBC (PT2)",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "c-2-61-3",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "Object 122MT \"MC\", PGZ88, QN506, Type 59, ZTZ59D1, Type 69-IIa, T-69 II G, Type 69, WZ305, ZTZ59A, ZTZ88 (all variants), BMP-1 (all variants), BMP-2 (all variants), IS-3, IT-1, SU-122-54, T-54 (all variants), T-55 (all variants), T-62 (all variants), ZTZ96 (all variants), 2S1, 2S3M, Strela-10M2, Shturm-S, ASU-85, IS-1, IS-2 (all variants), IS-6, IS-7, ISU-152, Object 140, Object 248, ZSU-23-4 (all variants), ZSU-57-2, IS-4M, Object 268, Object 279, T-10 (all variants), Chi-Nu II, Chi-To, Chi-To Late, Chi-Ri, Chi-Nu, Ho-Ro, Ho-Ni I, Ho-Ni III, Chi-Ha LG, Chi-Ha Short Gun, Chi-Ha Kai, Chi-Ha, Chi-He, Chi-He (5th Regiment), Ho-I, I-Go Ko, Ka-Chi, SUB-I-II, Type 61, ST-A3, Type 61 (B), Type 60, Type 60 ATM, Type 75 MLRS — planetary (epicyclic) steering mechanism has been added.",
+      "textZh": "Object 122MT \"MC\", PGZ88, QN506, Type 59, ZTZ59D1, Type 69-IIa, T-69 II G, Type 69, WZ305, ZTZ59A, ZTZ88 (all variants), BMP-1 (all variants), BMP-2 (all variants), IS-3, IT-1, SU-122-54, T-54 (all variants), T-55 (all variants), T-62 (all variants), ZTZ96 (all variants), 2S1, 2S3M, Strela-10M2, Shturm-S, ASU-85, IS-1, IS-2 (all variants), IS-6, IS-7, ISU-152, Object 140, Object 248, ZSU-23-4 (all variants), ZSU-57-2, IS-4M, Object 268, Object 279, T-10 (all variants), Chi-Nu II, Chi-To, Chi-To Late, Chi-Ri, Chi-Nu, Ho-Ro, Ho-Ni I, Ho-Ni III, Chi-Ha LG, Chi-Ha Short Gun, Chi-Ha Kai, Chi-Ha, Chi-He, Chi-He (5th Regiment), Ho-I, I-Go Ko, Ka-Chi, SUB-I-II, Type 61, ST-A3, Type 61 (B), Type 60, Type 60 ATM, Type 75 MLRS — 已添加行星（差动）转向机构。",
+      "tags": [
+        "mobility",
+        "armaments"
+      ]
+    },
+    {
+      "id": "c-2-61-4",
+      "version": "2.61",
+      "updateName": "Eagle's Shadow",
+      "date": "2026-11-11",
+      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1915",
+      "text": "PGZ88 — the guns can now overheat. (Report).",
+      "textZh": "PGZ88 — 火炮现在会过热。（报告）。",
+      "tags": [
+        "other"
+      ]
+    }
+  ],
+  "otherChangeIds": [
+    "c-2-57-32",
+    "c-2-61-4"
+  ],
+  "generatedAt": "2026-12-11T05:22:19.114Z",
+  "history": {
+    "generatedAt": "2026-12-11T07:00:48.245Z",
+    "official": {
+      "timelineDate": "2026-06-24",
+      "dateType": "正式大版本",
+      "dateTypeKey": "release",
+      "eventEnd": null,
+      "status": "已上线",
+      "devFirstAppearance": null,
+      "releaseDate": "2026-06-24",
+      "eventOpenDate": null,
+      "apiReleaseDate": "2026-06-24",
+      "clientDataDate": null,
+      "note": "timelineDate/dateType 来自本项目官方发布时间线；apiReleaseDate 是 API 的 release_date 字段，二者独立保留。"
+    },
+    "coverage": {
+      "method": "API 取 vehicleold 版本快照；Datamine 取完整路径历史（84 台载具 + 共享飞行模型），不只看大版本。",
+      "api": {
+        "mapped": true,
+        "apiId": "cn_pgz_88",
+        "versionCount": 2,
+        "firstVersion": "2.57.1.132",
+        "lastVersion": "2.61.0.21",
+        "covers217": false,
+        "note": "API vehicleold 表提供的客户端快照；无快照时间或 Commit SHA。"
+      },
+      "datamine": {
+        "available": true,
+        "path": "units/tankmodels/cn_pgz_88.blkx",
+        "snapshotCount": 2,
+        "firstCommitDate": "2023-04-25T13:46:55Z",
+        "lastCommitDate": "2023-05-30T14:04:29Z",
+        "firstGameVersion": "2.25.1.76",
+        "lastGameVersion": "2.26.0.34",
+        "covers217": false,
+        "note": "Datamine 仅取 2.17–2.27 缺口期的代表性提交；commitDate 为 Git 提交日期。"
+      },
+      "majors": [
+        {
+          "version": "2.17",
+          "date": "2022-06-15",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.19",
+          "date": "2022-09-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.21",
+          "date": "2022-10-26",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.23",
+          "date": "2022-12-20",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.25",
+          "date": "2023-03-07",
+          "api": false,
+          "datamine": true
+        },
+        {
+          "version": "2.27",
+          "date": "2023-06-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.29",
+          "date": "2023-09-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.31",
+          "date": "2023-10-31",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.33",
+          "date": "2023-12-14",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.35",
+          "date": "2024-03-13",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.37",
+          "date": "2024-06-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.39",
+          "date": "2024-09-10",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.41",
+          "date": "2024-11-19",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.43",
+          "date": "2024-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.45",
+          "date": "2025-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.47",
+          "date": "2025-06-25",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.49",
+          "date": "2025-09-23",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.51",
+          "date": "2025-11-11",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.53",
+          "date": "2025-12-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.55",
+          "date": "2026-03-18",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.57",
+          "date": "2026-06-24",
+          "api": true,
+          "datamine": false
+        },
+        {
+          "version": "2.59",
+          "date": "2026-09-16",
+          "api": false,
+          "datamine": false
+        },
+        {
+          "version": "2.61",
+          "date": "2026-11-11",
+          "api": true,
+          "datamine": false
+        }
+      ],
+      "gaps": [
+        "2.17",
+        "2.19",
+        "2.21",
+        "2.23",
+        "2.27",
+        "2.29",
+        "2.31",
+        "2.33",
+        "2.35",
+        "2.37",
+        "2.39",
+        "2.41",
+        "2.43",
+        "2.45",
+        "2.47",
+        "2.49",
+        "2.51",
+        "2.53",
+        "2.55",
+        "2.59"
+      ],
+      "note": "majors 只表示数据是否存在，不推断载具在缺失版本中是否存在或参数值。",
+      "noiseControl": {
+        "nullSideChanges": "suppressed",
+        "floatTolerance": 0.001,
+        "arrayPolicy": "ordered arrays compared by index; unordered arrays are not diffed",
+        "renamePolicy": "canonical field registry; no fuzzy rename pairing",
+        "migrationPolicy": "empty/unparsable snapshots skipped; no values inferred"
+      }
+    },
+    "snapshots": [
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "db65e1416670190f96eed1511e2a0f3639130567",
+        "commitDate": "2023-04-25T13:46:55Z",
+        "commitMessage": "2.25.1.76",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/db65e1416670190f96eed1511e2a0f3639130567",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/db65e1416670190f96eed1511e2a0f3639130567/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_pgz_88.blkx",
+        "gameVersion": "2.25.1.76",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_pgz_88.blkx",
+        "major": "2.25",
+        "officialUpdateDate": "2023-03-07",
+        "officialUpdateName": "Sky Guardians",
+        "fields": {
+          "mass": 46000,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 2,
+          "firstWeaponBullets": 240,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 90,
+          "firstWeaponSpeedPitch": 42,
+          "hullArmorMax": 25,
+          "turretArmorMax": null,
+          "hullArmorParts": 24,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "war-thunder-datamine",
+        "commitSha": "66ca3fd66a2335d3ac0aa5646613ab634cd645b6",
+        "commitDate": "2023-05-30T14:04:29Z",
+        "commitMessage": "2.26.0.34",
+        "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/66ca3fd66a2335d3ac0aa5646613ab634cd645b6",
+        "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/66ca3fd66a2335d3ac0aa5646613ab634cd645b6/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_pgz_88.blkx",
+        "gameVersion": "2.26.0.34",
+        "gameVersionSource": "commit-message",
+        "path": "units/tankmodels/cn_pgz_88.blkx",
+        "major": "2.26",
+        "officialUpdateDate": null,
+        "officialUpdateName": null,
+        "fields": {
+          "mass": 46000,
+          "maxFwdSpeed": 60,
+          "maxRevSpeed": 10,
+          "maxAccel": 4,
+          "maxDecel": 8,
+          "maxAngSpeed": 30,
+          "balanceMaxSpeed": null,
+          "balanceClimbSpeed": null,
+          "balanceTurnTime": null,
+          "balanceAccSpd": null,
+          "maxloadMass": null,
+          "weaponSlotCount": 0,
+          "weaponCount": 2,
+          "firstWeaponBullets": 240,
+          "firstWeaponAutoLoader": null,
+          "firstWeaponSpeedYaw": 90,
+          "firstWeaponSpeedPitch": 42,
+          "hullArmorMax": 25,
+          "turretArmorMax": null,
+          "hullArmorParts": 24,
+          "turretArmorParts": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_pgz_88",
+        "gameVersion": "2.57.1.132",
+        "major": "2.57",
+        "officialUpdateDate": "2026-06-24",
+        "officialUpdateName": "Heavy Cavalry",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 8,
+          "realistic_br": 8,
+          "realistic_ground_br": 8,
+          "simulator_br": 8,
+          "simulator_ground_br": 8,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 35000,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 1107,
+          "engine.horse_power_rb_sb": 580,
+          "engine.max_speed_ab": 54,
+          "engine.max_reverse_speed_ab": -9,
+          "engine.max_speed_rb_sb": 49,
+          "engine.max_reverse_speed_rb_sb": -8,
+          "main_gun_ammo_capacity": 250,
+          "gun_depression": -5,
+          "gun_elevation": 85,
+          "turret_traverse_speed": 60,
+          "gun_elevation_speed": 40,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 78000,
+          "train2_cost": 270000,
+          "train3_cost_gold": 1100,
+          "train3_cost_exp": 670000,
+          "value": 270000,
+          "req_exp": 95000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.4,
+          "sl_mul_realistic": 1.76,
+          "sl_mul_simulator": 2.36,
+          "exp_mul": 1.9,
+          "repair_cost_arcade": 3973,
+          "repair_cost_realistic": 3605,
+          "repair_cost_simulator": 4839,
+          "repair_cost_full_upgraded_arcade": 5480,
+          "repair_cost_full_upgraded_realistic": 4973,
+          "repair_cost_full_upgraded_simulator": 6674,
+          "modifications.length": 17,
+          "weapons.length": 1,
+          "presets.length": 0
+        }
+      },
+      {
+        "source": "wt-vehicles-api",
+        "apiId": "cn_pgz_88",
+        "gameVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "snapshotDate": null,
+        "commitSha": null,
+        "fields": {
+          "arcade_br": 8.7,
+          "realistic_br": 8.7,
+          "realistic_ground_br": 8.7,
+          "simulator_br": 8.7,
+          "simulator_ground_br": 8.7,
+          "crew_total_count": 4,
+          "visibility": 0,
+          "mass": 35000,
+          "hull_armor.0": null,
+          "hull_armor.1": null,
+          "hull_armor.2": null,
+          "turret_armor.0": null,
+          "turret_armor.1": null,
+          "turret_armor.2": null,
+          "engine.horse_power_ab": 1107,
+          "engine.horse_power_rb_sb": 580,
+          "engine.max_speed_ab": 54,
+          "engine.max_reverse_speed_ab": -9,
+          "engine.max_speed_rb_sb": 49,
+          "engine.max_reverse_speed_rb_sb": -8,
+          "main_gun_ammo_capacity": 250,
+          "gun_depression": -5,
+          "gun_elevation": 85,
+          "turret_traverse_speed": 60,
+          "gun_elevation_speed": 40,
+          "has_ess": 1,
+          "has_maw": 0,
+          "has_lws": 0,
+          "rangefinder_type": "laser",
+          "train1_cost": 78000,
+          "train2_cost": 270000,
+          "train3_cost_gold": 1100,
+          "train3_cost_exp": 670000,
+          "value": 270000,
+          "req_exp": 95000,
+          "ge_cost": 0,
+          "sl_mul_arcade": 1.4,
+          "sl_mul_realistic": 1.76,
+          "sl_mul_simulator": 2.36,
+          "exp_mul": 1.9,
+          "repair_cost_arcade": 3973,
+          "repair_cost_realistic": 3605,
+          "repair_cost_simulator": 4839,
+          "repair_cost_full_upgraded_arcade": 5480,
+          "repair_cost_full_upgraded_realistic": 4973,
+          "repair_cost_full_upgraded_simulator": 6674,
+          "modifications.length": 17,
+          "weapons.length": 1,
+          "presets.length": 0
+        }
+      }
+    ],
+    "changes": [
+      {
+        "id": "api-2.57-pgz88-2.57.1.132-2.61.0.21-arcade_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "arcade_br",
+        "fieldLabel": "街机战斗评分",
+        "unit": "",
+        "oldValue": 8,
+        "newValue": 8.7,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_pgz_88?version=2.61.0.21",
+        "apiId": "cn_pgz_88",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.57-pgz88-2.57.1.132-2.61.0.21-realistic_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_br",
+        "fieldLabel": "历史战斗评分",
+        "unit": "",
+        "oldValue": 8,
+        "newValue": 8.7,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_pgz_88?version=2.61.0.21",
+        "apiId": "cn_pgz_88",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.57-pgz88-2.57.1.132-2.61.0.21-realistic_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "realistic_ground_br",
+        "fieldLabel": "历史陆战评分",
+        "unit": "",
+        "oldValue": 8,
+        "newValue": 8.7,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_pgz_88?version=2.61.0.21",
+        "apiId": "cn_pgz_88",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.57-pgz88-2.57.1.132-2.61.0.21-simulator_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_br",
+        "fieldLabel": "全真战斗评分",
+        "unit": "",
+        "oldValue": 8,
+        "newValue": 8.7,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_pgz_88?version=2.61.0.21",
+        "apiId": "cn_pgz_88",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      },
+      {
+        "id": "api-2.57-pgz88-2.57.1.132-2.61.0.21-simulator_ground_br",
+        "source": "wt-vehicles-api",
+        "sourceType": "api-snapshot",
+        "field": "simulator_ground_br",
+        "fieldLabel": "全真陆战评分",
+        "unit": "",
+        "oldValue": 8,
+        "newValue": 8.7,
+        "fromVersion": "2.57.1.132",
+        "toVersion": "2.61.0.21",
+        "major": "2.61",
+        "officialUpdateDate": "2026-11-11",
+        "officialUpdateName": "Eagle's Shadow",
+        "sourceUrl": "https://wtvehiclesapi.duckdns.org/api/vehicles/cn_pgz_88?version=2.61.0.21",
+        "apiId": "cn_pgz_88",
+        "commitSha": null,
+        "commitDate": null,
+        "commitUrl": null,
+        "snapshotDate": null,
+        "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "战斗评分上调，通常意味着匹配环境更严苛，自动标为削弱向；非官方结论。"
+      }
+    ],
+    "summary": {
+      "buff": 0,
+      "nerf": 5,
+      "neutral": 0,
+      "unknown": 0
+    }
+  }
+}

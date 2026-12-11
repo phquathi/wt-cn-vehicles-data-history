@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-12-11T08:33:46.049Z",
+  "vehicleId": "2.17-ztz99a",
+  "boundary": {
+    "version": "2.53.0.39",
+    "previousVersion": "2.50.0.17",
+    "date": "2025-12-25T13:12:22Z",
+    "previousDate": "2025-10-24T15:14:24Z",
+    "commitSha": "e0d808b3a403cd7c4d8b60fd985e826803d88a1b",
+    "previousCommitSha": "4809ab181ae19bb2ad7f24a297a3b5d810f9db68"
+  },
+  "raw": {
+    "vehicleOld": null,
+    "vehicleNew": 0.15,
+    "cannonOld": 0.1408,
+    "cannonNew": 0.142857
+  },
+  "effectiveReloadSeconds": {
+    "old": 7.102,
+    "new": 6.667
+  },
+  "changes": [
+    {
+      "fieldPath": "/derived/weaponReload",
+      "fieldLabel": "武器文件装填时间",
+      "fieldKey": "weaponReload",
+      "unit": "s",
+      "changeType": "modified",
+      "oldValue": 7.102,
+      "newValue": 7,
+      "oldText": "7.1 s",
+      "newText": "7.0 s",
+      "category": "weapons",
+      "categoryLabel": "武器与弹药",
+      "subcategory": "reload-chain",
+      "focus": "weapon",
+      "direction": "buff",
+      "interpretation": "共享武器文件的 shotFreq 从基准 7.1 秒变为 7.0 秒；这是基础装填时间，车辆配置可以用自己的 shotFreq 覆盖它。",
+      "impact": "数值调整",
+      "deltaText": "-0.10 s（-1.4%）",
+      "aiMeaning": "共享武器文件中 shotFreq 换算出的基础装填时间。",
+      "aiChange": "本次由 7.1 s 变为 7.0 s。",
+      "aiEffect": "武器文件决定基础装填；若车辆配置存在 shotFreq 覆盖，最终装填以覆盖值为准。",
+      "aiDirection": "装填时间降低，按当前规则属于增强向。",
+      "aiConfidence": "high",
+      "glossaryId": null,
+      "classificationStatus": "derived",
+      "noiseFlags": [],
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/e0d808b3a403cd7c4d8b60fd985e826803d88a1b/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/125mm_type_99a_user_cannon.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/4809ab181ae19bb2ad7f24a297a3b5d810f9db68/aces.vromfs.bin_u/gamedata/weapons/groundmodels_weapons/125mm_type_99a_user_cannon.blkx",
+      "derivedFrom": [
+        "weapon-file"
+      ]
+    },
+    {
+      "fieldPath": "/derived/vehicleReloadOverride",
+      "fieldLabel": "车辆覆盖装填时间",
+      "fieldKey": "vehicleReloadOverride",
+      "unit": "s",
+      "changeType": "modified",
+      "oldValue": 7,
+      "newValue": 6.667,
+      "oldText": "7.0 s",
+      "newText": "6.7 s",
+      "category": "weapons",
+      "categoryLabel": "武器与弹药",
+      "subcategory": "reload-chain",
+      "focus": "weapon",
+      "direction": "buff",
+      "interpretation": "车辆配置在 2.53.0.39 新增 shotFreq: 0.15，覆盖共享武器文件的 7.0 秒基础值，使最终装填再变为约 6.7 秒。",
+      "impact": "数值调整",
+      "deltaText": "-0.33 s（-4.8%）",
+      "aiMeaning": "车辆配置中覆盖共享武器文件装填频率的 shotFreq。",
+      "aiChange": "本次新增覆盖值，使最终装填由 7.0 s 再变为 6.7 s。",
+      "aiEffect": "车辆覆盖优先于共享武器文件；覆盖值决定实际装填，不能只看武器文件的 7.0 秒。",
+      "aiDirection": "装填时间降低，按当前规则属于增强向。",
+      "aiConfidence": "high",
+      "glossaryId": null,
+      "classificationStatus": "derived",
+      "noiseFlags": [],
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/e0d808b3a403cd7c4d8b60fd985e826803d88a1b/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_ztz_99a.blkx",
+      "previousSourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/blob/4809ab181ae19bb2ad7f24a297a3b5d810f9db68/aces.vromfs.bin_u/gamedata/units/tankmodels/cn_ztz_99a.blkx",
+      "derivedFrom": [
+        "vehicle-config-override"
+      ]
+    }
+  ]
+}

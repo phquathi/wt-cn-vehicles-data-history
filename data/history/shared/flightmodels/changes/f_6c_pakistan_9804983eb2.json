@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T06:57:09.553Z",
+  "pathHash": "f_6c_pakistan_9804983eb2",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+  "basename": "f_6c_pakistan.blkx",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "branch": "master",
+  "windowSince": "2022-01-01T00:00:00Z",
+  "vehicles": [
+    "2.55-f-6c"
+  ],
+  "vehicleMapping": {
+    "basis": "data/history/shared/flightmodels-paths.json",
+    "policy": "current-reference",
+    "note": "Vehicle IDs are the archive current mapping of this file path; they are NOT proven historical ownership. A file can be shared, renamed, or repurposed across versions (see basename caveat in REPORT.md)."
+  },
+  "channelRules": {
+    "evenMinor": "dev",
+    "oddMinor": "live when commit date >= official release date of that major, otherwise dev",
+    "source": "data/history/version-index-full.json",
+    "crossChannelPolicy": "Comparisons across a channel boundary are labelled cross-channel-comparison and are not evidence of a continuous live-server change."
+  },
+  "coverage": {
+    "commitCount": 2,
+    "snapshots": 3,
+    "present": 2,
+    "absent": 1,
+    "unavailable": 0,
+    "comparisons": 1,
+    "presenceTransitions": 1,
+    "firstCommitDate": "2026-04-13T13:12:03Z",
+    "lastCommitDate": "2026-05-14T10:08:52Z"
+  },
+  "stats": {
+    "changes": 4,
+    "contentChanges": 3,
+    "formatArtifactChanges": 0,
+    "withinChannelChanges": 3,
+    "crossChannelChanges": 0,
+    "floatEpsilonSuppressed": 0,
+    "arrayReorders": 0,
+    "crossChannelComparisons": 0,
+    "comparisons": 1,
+    "byChangeType": {
+      "modified": 3,
+      "file-created": 1
+    },
+    "bySection": {
+      "Areas": 1,
+      "Length": 1,
+      "Mass": 1
+    },
+    "byChannelPair": {
+      "live->live": 3
+    },
+    "bySeries": {
+      "within-channel": 3
+    },
+    "byNoiseFlag": {},
+    "byMajor": {
+      "2.55": 3
+    }
+  },
+  "unresolved": [],
+  "snapshots": [
+    {
+      "sha": "1110a623c432d1f346c2893aa4b2c13862813419",
+      "role": "baseline",
+      "presence": "absent",
+      "httpStatus": 404,
+      "date": "2026-04-13T08:02:33Z",
+      "version": "2.55.1.54",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "live",
+      "channelCycle": "live",
+      "officialMajorDate": "2026-03-18",
+      "parents": [
+        "8787d73a714c41db065b1efca32873f8591ac80c"
+      ],
+      "message": "2.55.1.54",
+      "preWindow": true,
+      "bytes": 0,
+      "sha256": null,
+      "format": null,
+      "topLevelKeys": null,
+      "normalization": null,
+      "reason": "raw-404-not-found-at-this-sha",
+      "sourceUrl": null,
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/1110a623c432d1f346c2893aa4b2c13862813419",
+      "cacheFile": "cache/f_6c_pakistan_9804983eb2/1110a623c432d1f346c2893aa4b2c13862813419.json.gz"
+    },
+    {
+      "sha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+      "role": "commit",
+      "presence": "present",
+      "httpStatus": 200,
+      "date": "2026-04-13T13:12:03Z",
+      "version": "2.55.1.55",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "live",
+      "channelCycle": "live",
+      "officialMajorDate": "2026-03-18",
+      "parents": [
+        "1110a623c432d1f346c2893aa4b2c13862813419"
+      ],
+      "message": "2.55.1.55",
+      "preWindow": false,
+      "bytes": 42347,
+      "sha256": "c135152e4005d434db51f2c10857c079e2e9f0349f07d54dc4e3bb06137fea59",
+      "format": "modern-object",
+      "topLevelKeys": 75,
+      "normalization": {
+        "rootWasArray": false,
+        "mergesApplied": 0,
+        "topLevelKeys": 75
+      },
+      "reason": null,
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/31282f871f2618eda86946aaa058c40e92fa03e0/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/31282f871f2618eda86946aaa058c40e92fa03e0",
+      "cacheFile": "cache/f_6c_pakistan_9804983eb2/31282f871f2618eda86946aaa058c40e92fa03e0.json.gz"
+    },
+    {
+      "sha": "c29b229c436604744f599777a034c9dbdacb3b00",
+      "role": "commit",
+      "presence": "present",
+      "httpStatus": 200,
+      "date": "2026-05-14T10:08:52Z",
+      "version": "2.55.1.109",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "live",
+      "channelCycle": "live",
+      "officialMajorDate": "2026-03-18",
+      "parents": [
+        "8dfaa7d1e77df1adc1c595d03edb5af5baed5f05"
+      ],
+      "message": "2.55.1.109",
+      "preWindow": false,
+      "bytes": 42347,
+      "sha256": "c6d165222a48ae12c406c43fd09c570ef50f62cf4648b3169e6444dda1b0fabe",
+      "format": "modern-object",
+      "topLevelKeys": 75,
+      "normalization": {
+        "rootWasArray": false,
+        "mergesApplied": 0,
+        "topLevelKeys": 75
+      },
+      "reason": null,
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/c29b229c436604744f599777a034c9dbdacb3b00/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/c29b229c436604744f599777a034c9dbdacb3b00",
+      "cacheFile": "cache/f_6c_pakistan_9804983eb2/c29b229c436604744f599777a034c9dbdacb3b00.json.gz"
+    }
+  ],
+  "comparisons": [
+    {
+      "i": 0,
+      "fromSha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+      "toSha": "c29b229c436604744f599777a034c9dbdacb3b00",
+      "fromRole": "commit",
+      "toRole": "commit",
+      "fromVersion": "2.55.1.55",
+      "toVersion": "2.55.1.109",
+      "fromChannel": "live",
+      "toChannel": "live",
+      "channelPair": "live->live",
+      "channelCyclePair": "live->live",
+      "crossChannel": false,
+      "series": "within-channel",
+      "sameVersionPair": false,
+      "formatConversion": false,
+      "previousSnapshotFormatConversion": false,
+      "fromDate": "2026-04-13T13:12:03Z",
+      "toDate": "2026-05-14T10:08:52Z",
+      "fromMessage": "2.55.1.55",
+      "toMessage": "2.55.1.109",
+      "toParents": [
+        "8dfaa7d1e77df1adc1c595d03edb5af5baed5f05"
+      ],
+      "interveningAbsent": [],
+      "fromFormat": "modern-object",
+      "toFormat": "modern-object",
+      "sourceUrls": {
+        "commit": "https://github.com/gszabi99/War-Thunder-Datamine/commit/c29b229c436604744f599777a034c9dbdacb3b00",
+        "rawFrom": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/31282f871f2618eda86946aaa058c40e92fa03e0/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+        "rawTo": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/c29b229c436604744f599777a034c9dbdacb3b00/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx"
+      },
+      "counts": {
+        "changes": 3,
+        "floatEpsilonSuppressed": 0,
+        "arrayReorders": 0,
+        "crossChannel": false,
+        "artifactFlagged": 0
+      }
+    }
+  ],
+  "changes": [
+    {
+      "seq": 1,
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "field": "",
+      "changeType": "file-created",
+      "oldType": "absent",
+      "newType": "absent",
+      "oldValue": {
+        "present": false
+      },
+      "newValue": {
+        "present": true,
+        "sha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+        "sha256": "c135152e4005d434db51f2c10857c079e2e9f0349f07d54dc4e3bb06137fea59",
+        "bytes": 42347,
+        "version": "2.55.1.55",
+        "channel": "live",
+        "format": "modern-object",
+        "topLevelKeys": 75
+      },
+      "noiseFlags": [],
+      "commitSha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+      "commitParents": [
+        "1110a623c432d1f346c2893aa4b2c13862813419"
+      ],
+      "version": "2.55.1.55",
+      "channel": "live",
+      "date": "2026-04-13T13:12:03Z",
+      "fromSha": null,
+      "fromVersion": null,
+      "fromChannel": null,
+      "fromDate": null,
+      "channelPair": "none->live",
+      "crossChannel": false,
+      "series": "first-observation",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/31282f871f2618eda86946aaa058c40e92fa03e0",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/31282f871f2618eda86946aaa058c40e92fa03e0/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "rawFromUrl": null
+    },
+    {
+      "seq": 1,
+      "field": "Areas.Fuselage",
+      "changeType": "modified",
+      "oldType": "number",
+      "newType": "number",
+      "oldValue": 18.1,
+      "newValue": 17.2,
+      "noiseFlags": [],
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "commitSha": "c29b229c436604744f599777a034c9dbdacb3b00",
+      "commitParents": [
+        "8dfaa7d1e77df1adc1c595d03edb5af5baed5f05"
+      ],
+      "version": "2.55.1.109",
+      "channel": "live",
+      "date": "2026-05-14T10:08:52Z",
+      "fromSha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+      "fromVersion": "2.55.1.55",
+      "fromChannel": "live",
+      "fromDate": "2026-04-13T13:12:03Z",
+      "channelPair": "live->live",
+      "crossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/c29b229c436604744f599777a034c9dbdacb3b00",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/c29b229c436604744f599777a034c9dbdacb3b00/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "rawFromUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/31282f871f2618eda86946aaa058c40e92fa03e0/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "comparison": 0,
+      "series": "within-channel"
+    },
+    {
+      "seq": 2,
+      "field": "Length",
+      "changeType": "modified",
+      "oldType": "number",
+      "newType": "number",
+      "oldValue": 13.02,
+      "newValue": 12.54,
+      "noiseFlags": [],
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "commitSha": "c29b229c436604744f599777a034c9dbdacb3b00",
+      "commitParents": [
+        "8dfaa7d1e77df1adc1c595d03edb5af5baed5f05"
+      ],
+      "version": "2.55.1.109",
+      "channel": "live",
+      "date": "2026-05-14T10:08:52Z",
+      "fromSha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+      "fromVersion": "2.55.1.55",
+      "fromChannel": "live",
+      "fromDate": "2026-04-13T13:12:03Z",
+      "channelPair": "live->live",
+      "crossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/c29b229c436604744f599777a034c9dbdacb3b00",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/c29b229c436604744f599777a034c9dbdacb3b00/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "rawFromUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/31282f871f2618eda86946aaa058c40e92fa03e0/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "comparison": 0,
+      "series": "within-channel"
+    },
+    {
+      "seq": 3,
+      "field": "Mass.EmptyMass",
+      "changeType": "modified",
+      "oldType": "number",
+      "newType": "number",
+      "oldValue": 5750,
+      "newValue": 5450,
+      "noiseFlags": [],
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "commitSha": "c29b229c436604744f599777a034c9dbdacb3b00",
+      "commitParents": [
+        "8dfaa7d1e77df1adc1c595d03edb5af5baed5f05"
+      ],
+      "version": "2.55.1.109",
+      "channel": "live",
+      "date": "2026-05-14T10:08:52Z",
+      "fromSha": "31282f871f2618eda86946aaa058c40e92fa03e0",
+      "fromVersion": "2.55.1.55",
+      "fromChannel": "live",
+      "fromDate": "2026-04-13T13:12:03Z",
+      "channelPair": "live->live",
+      "crossChannel": false,
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/c29b229c436604744f599777a034c9dbdacb3b00",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/c29b229c436604744f599777a034c9dbdacb3b00/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "rawFromUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/31282f871f2618eda86946aaa058c40e92fa03e0/aces.vromfs.bin_u/gamedata/flightmodels/fm/f_6c_pakistan.blkx",
+      "comparison": 0,
+      "series": "within-channel"
+    }
+  ]
+}

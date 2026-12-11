@@ -1,0 +1,110 @@
+{
+  "vehicleId": "2.47-wz141-1",
+  "unitId": "cn_wz_141",
+  "path": "aces.vromfs.bin_u/gamedata/units/tankmodels/cn_wz_141.blkx",
+  "generatedAt": "2026-12-11T06:51:35.448Z",
+  "commitsTotal": 18,
+  "commitsProcessed": 18,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 642,
+  "sameChannelChanges": 91,
+  "crossChannelChanges": 551,
+  "changesByCategory": {
+    "protection": 600,
+    "mobility": 4,
+    "effects": 15,
+    "cosmetic": 3,
+    "unclassified": 1,
+    "weapons": 19
+  },
+  "changesByChangeType": {
+    "modified": 286,
+    "removed": 64,
+    "added": 292
+  },
+  "changesByChannel": {
+    "live": 282,
+    "dev": 360
+  },
+  "changesByVersion": {
+    "2.47.0.68": 12,
+    "2.47.0.69": 1,
+    "2.47.0.89": 2,
+    "2.48.0.16": 13,
+    "2.54.0.20": 6,
+    "2.55.1.18": 16,
+    "2.56.0.28": 10,
+    "2.56.0.42": 10,
+    "2.56.0.43": 2,
+    "2.56.0.47": 1,
+    "2.57.0.18": 21,
+    "2.58.0.21": 247,
+    "2.58.0.27": 63,
+    "2.59.0.13": 229,
+    "2.60.0.20": 5,
+    "2.61.0.9": 1,
+    "2.62.0.21": 3
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 21,
+  "unclassifiedChanges": 1,
+  "channels": [
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 8,
+      "changes": 282
+    },
+    {
+      "cycle": "dev:2.48",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 13
+    },
+    {
+      "cycle": "dev:2.54",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 6
+    },
+    {
+      "cycle": "dev:2.56",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 4,
+      "changes": 23
+    },
+    {
+      "cycle": "dev:2.58",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 2,
+      "changes": 310
+    },
+    {
+      "cycle": "dev:2.60",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 5
+    },
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 3
+    }
+  ],
+  "firstCommit": "7615c5b32e88e4113b25f3c76afcc71eb209f09c",
+  "lastCommit": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+  "firstVersion": "2.47.0.64",
+  "lastVersion": "2.62.0.21",
+  "errors": []
+}

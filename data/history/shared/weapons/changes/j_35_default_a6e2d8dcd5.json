@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T08:31:58.113Z",
+  "pathHash": "j_35_default_a6e2d8dcd5",
+  "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_35_default.blkx",
+  "basename": "j_35_default.blkx",
+  "repo": "gszabi99/War-Thunder-Datamine",
+  "branch": "master",
+  "windowSince": "2022-01-01T00:00:00Z",
+  "vehicles": [
+    "2.63-j-35"
+  ],
+  "vehicleMapping": {
+    "basis": "data/history/shared/weapons-paths.json",
+    "policy": "current-reference",
+    "note": "Vehicle IDs are the archive current mapping of this file path; they are NOT proven historical ownership. A file can be shared, renamed, or repurposed across versions (see REPORT.md caveats)."
+  },
+  "channelRules": {
+    "evenMinor": "dev",
+    "oddMinor": "live when commit date >= official release date of that major, otherwise dev",
+    "source": "data/history/version-index-full.json",
+    "crossChannelPolicy": "Comparisons across a channel boundary are labelled cross-channel-comparison and are not evidence of a continuous live-server change."
+  },
+  "importanceModel": {
+    "source": "field-name + value-type heuristic (lib.classifyWeaponField); raw changes are never filtered out",
+    "high": [
+      "fire-rate",
+      "burst-salvo",
+      "dispersion",
+      "missile",
+      "ballistics-ammo",
+      "sensor"
+    ],
+    "medium": [
+      "other-numeric"
+    ],
+    "low": [
+      "reference",
+      "text",
+      "structure",
+      "presence"
+    ],
+    "none": [
+      "cosmetic"
+    ],
+    "note": "importanceCategory is a triage label, not proof of gameplay effect; cosmetic changes carry the cosmetic-field noise flag."
+  },
+  "coverage": {
+    "commitCount": 1,
+    "snapshots": 2,
+    "present": 1,
+    "empty": 0,
+    "absent": 1,
+    "unavailable": 0,
+    "comparisons": 0,
+    "presenceTransitions": 1,
+    "firstCommitDate": "2026-12-04T16:40:42Z",
+    "lastCommitDate": "2026-12-04T16:40:42Z"
+  },
+  "stats": {
+    "changes": 1,
+    "contentChanges": 0,
+    "formatArtifactChanges": 0,
+    "withinChannelChanges": 0,
+    "crossChannelChanges": 0,
+    "importantChanges": 0,
+    "importantContentChanges": 0,
+    "cosmeticChanges": 0,
+    "gameplayRelevantChanges": 1,
+    "floatEpsilonSuppressed": 0,
+    "arrayReorders": 0,
+    "crossChannelComparisons": 0,
+    "comparisons": 0,
+    "byChangeType": {
+      "file-created": 1
+    },
+    "bySection": {},
+    "byChannelPair": {},
+    "bySeries": {},
+    "byNoiseFlag": {},
+    "byMajor": {},
+    "byImportance": {
+      "low": 1
+    },
+    "byImportanceCategory": {
+      "presence": 1
+    },
+    "byImportanceDomain": {
+      "structure": 1
+    }
+  },
+  "unresolved": [],
+  "snapshots": [
+    {
+      "sha": "872142b06588d682128b64f4edc4732cda8ead30",
+      "role": "baseline",
+      "presence": "absent",
+      "httpStatus": 404,
+      "date": "2026-12-04T11:35:49Z",
+      "version": "2.61.0.65",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "live",
+      "channelCycle": "live",
+      "officialMajorDate": "2026-11-11",
+      "channelRule": "odd-minor-on-or-after-official-release-date",
+      "channelConfidence": "high",
+      "channelCaveat": null,
+      "parents": [
+        "f5c107409e77bb3aac63d8ea07c8d4fb39e1990a"
+      ],
+      "message": "2.61.0.65",
+      "preWindow": true,
+      "bytes": 0,
+      "sha256": null,
+      "format": null,
+      "topLevelKeys": null,
+      "normalization": null,
+      "reason": "raw-404-not-found-at-this-sha",
+      "sourceUrl": null,
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/872142b06588d682128b64f4edc4732cda8ead30",
+      "cacheFile": "cache/j_35_default_a6e2d8dcd5/872142b06588d682128b64f4edc4732cda8ead30.json.gz"
+    },
+    {
+      "sha": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+      "role": "commit",
+      "presence": "present",
+      "httpStatus": 200,
+      "date": "2026-12-04T16:40:42Z",
+      "version": "2.62.0.21",
+      "versionBasis": "tagged-commit-sha",
+      "channel": "dev",
+      "channelCycle": "dev:2.62",
+      "officialMajorDate": null,
+      "channelRule": "even-minor",
+      "channelConfidence": "high",
+      "channelCaveat": null,
+      "parents": [
+        "872142b06588d682128b64f4edc4732cda8ead30"
+      ],
+      "message": "2.62.0.21",
+      "preWindow": false,
+      "bytes": 292,
+      "sha256": "2b433c9be9f3288f5677d698619bf415077fa2b7ecc078eb997ebb68fbb9e4fd",
+      "format": "modern-object",
+      "topLevelKeys": 1,
+      "normalization": {
+        "rootWasArray": false,
+        "mergesApplied": 0,
+        "topLevelKeys": 1
+      },
+      "reason": null,
+      "sourceUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/12e6e3d4acbb5c4218aeb4c37e52a177e99b123f/aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_35_default.blkx",
+      "commitUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+      "cacheFile": "cache/j_35_default_a6e2d8dcd5/12e6e3d4acbb5c4218aeb4c37e52a177e99b123f.json.gz"
+    }
+  ],
+  "comparisons": [],
+  "changes": [
+    {
+      "seq": 1,
+      "path": "aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_35_default.blkx",
+      "field": "",
+      "changeType": "file-created",
+      "oldType": "absent",
+      "newType": "absent",
+      "oldValue": {
+        "present": false
+      },
+      "newValue": {
+        "present": true,
+        "sha": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+        "sha256": "2b433c9be9f3288f5677d698619bf415077fa2b7ecc078eb997ebb68fbb9e4fd",
+        "bytes": 292,
+        "version": "2.62.0.21",
+        "channel": "dev",
+        "format": "modern-object",
+        "topLevelKeys": 1
+      },
+      "noiseFlags": [],
+      "importanceCategory": "presence",
+      "importanceDomain": "structure",
+      "importance": "low",
+      "importanceReason": "file-presence-transition",
+      "cosmetic": false,
+      "commitSha": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+      "commitParents": [
+        "872142b06588d682128b64f4edc4732cda8ead30"
+      ],
+      "version": "2.62.0.21",
+      "channel": "dev",
+      "date": "2026-12-04T16:40:42Z",
+      "fromSha": null,
+      "fromVersion": null,
+      "fromChannel": null,
+      "fromDate": null,
+      "channelPair": "none->dev",
+      "crossChannel": false,
+      "series": "first-observation",
+      "sourceUrl": "https://github.com/gszabi99/War-Thunder-Datamine/commit/12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+      "rawUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/12e6e3d4acbb5c4218aeb4c37e52a177e99b123f/aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/j_35_default.blkx",
+      "rawFromUrl": null
+    }
+  ]
+}

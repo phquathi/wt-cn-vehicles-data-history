@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-12-11T06:00:56.190Z",
+  "scope": "Chinese vehicles in this project, from 2.17 Danger Zone onward",
+  "sources": {
+    "api": {
+      "repository": "https://github.com/Sgambe33/WarThunder-Vehicles-API",
+      "documentation": "https://wtvehiclesapi.duckdns.org/docs/",
+      "model": "vehicle + vehicleold (SQLite/Sequelize); versions from vehicleold",
+      "endpoints": [
+        "GET /api/vehicles?country=china&limit=200&page=N",
+        "GET /api/vehicles/{identifier}",
+        "GET /api/vehicles/{identifier}?version={version}"
+      ]
+    },
+    "datamine": {
+      "repository": "https://github.com/gszabi99/War-Thunder-Datamine",
+      "model": "unpacked .blkx JSON under aces.vromfs.bin_u/gamedata; Git commit history",
+      "pathPatterns": [
+        "aces.vromfs.bin_u/gamedata/units/tankmodels/{unit}.blkx",
+        "aces.vromfs.bin_u/gamedata/flightmodels/{unit}.blkx"
+      ]
+    }
+  },
+  "totals": {
+    "vehicles": 84,
+    "apiMapped": 80,
+    "apiSnapshots": 537,
+    "datamineVehicles": 27,
+    "datamineSnapshots": 154,
+    "noHistory": 4,
+    "standardizedChanges": 1104
+  },
+  "apiCoverage": {
+    "firstVersion": "2.27.2.59",
+    "lastVersion": "2.61.0.21",
+    "covers217": false,
+    "note": "Every API version list starts at a client version from 2.27 or later; the API does not provide 2.17–2.25 snapshots for the checked vehicles."
+  },
+  "datamineCoverage": {
+    "firstGameVersion": "2.17.0.187",
+    "lastGameVersion": "2.27.0.61",
+    "snapshotCount": 154,
+    "vehiclesWith217": 6,
+    "note": "Datamine histories use representative commits in the 2.17–2.27 gap; commit dates are Git dates, not release dates."
+  },
+  "noHistory": [
+    "T-34-85 (TPO-50)",
+    "VN20",
+    "J-35",
+    "J-15"
+  ],
+  "limitations": [
+    "API version snapshots have no snapshot timestamp and no commit SHA.",
+    "Datamine commit messages supply the game version when the historical version file is unavailable.",
+    "No missing parameter is inferred; one-sided null changes are suppressed and raw nulls remain in snapshots.",
+    "Current Wiki Rank/BR are never backfilled into historical snapshots.",
+    "API and Datamine fields are compared only within their own source; no cross-source identity is assumed."
+  ]
+}

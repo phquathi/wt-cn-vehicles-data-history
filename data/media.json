@@ -1,0 +1,670 @@
+{
+  "_readme": "官方素材本地化清单。图片均下载到 public/assets 下并由本站自行托管，不热链官网。授权说明见各项 license 与 sourcePage。",
+  "_usage": "key 必须对应 scripts/parse-timeline.mjs 生成的载具 ID。src 必须是本站 /assets/ 本地路径；hero 为首屏背景图，可省略。",
+  "hero": {
+    "src": "/assets/hero/vn20-1a44083e.webp",
+    "width": 1920,
+    "height": 1080,
+    "alt": "VN20 官方开发日志渲染图",
+    "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+    "sourcePage": "https://warthunder.com/en/news/10346-development-vn20-a-big-plus-en"
+  },
+  "items": {
+    "2.17-ztz99a": {
+      "src": "/assets/vehicles/2.17-ztz99a-67253422.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "ZTZ99A 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_ztz_99a"
+    },
+    "2.17-f-5e": {
+      "src": "/assets/vehicles/2.17-f-5e-5ee14318.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "F-5E 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/f-5e_aidc"
+    },
+    "2.17-d-510c": {
+      "src": "/assets/vehicles/2.17-d-510c-1ed573ba.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "D.510C 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/d_510c"
+    },
+    "2.17-z-19e": {
+      "src": "/assets/vehicles/2.17-z-19e-5c7bb517.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Z-19E 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/z_19e"
+    },
+    "2.17-object-122mt-mc": {
+      "src": "/assets/vehicles/2.17-object-122mt-mc-7efe3e73.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Object 122MT \"MC\" 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_object_122tm"
+    },
+    "2.19-aft09": {
+      "src": "/assets/vehicles/2.19-aft09-19a6c8b4.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "AFT09 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_hj_9"
+    },
+    "2.19-sa-342l-gazelle": {
+      "src": "/assets/vehicles/2.19-sa-342l-gazelle-78c061ca.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "SA.342L Gazelle 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/sa_342l_china"
+    },
+    "2.19-z-11wa": {
+      "src": "/assets/vehicles/2.19-z-11wa-fc03e913.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Z-11WA 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/z_11wa"
+    },
+    "2.19-z-9w": {
+      "src": "/assets/vehicles/2.19-z-9w-95d05237.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Z-9W 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/z_9w"
+    },
+    "2.19-z-9wa": {
+      "src": "/assets/vehicles/2.19-z-9wa-c5be503a.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Z-9WA 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/z_9wa"
+    },
+    "2.19-z-19": {
+      "src": "/assets/vehicles/2.19-z-19-c6df431b.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Z-19 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/z_19"
+    },
+    "2.19-z-10": {
+      "src": "/assets/vehicles/2.19-z-10-ecbf4884.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Z-10 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/z_10"
+    },
+    "2.19-type-69-iia": {
+      "src": "/assets/vehicles/2.19-type-69-iia-77f34b98.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Type 69-IIa 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_type_69_2a"
+    },
+    "2.21-tor-m1": {
+      "src": "/assets/vehicles/2.21-tor-m1-3b47ecc0.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Tor-M1 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_tor_m1"
+    },
+    "2.21-q-5l": {
+      "src": "/assets/vehicles/2.21-q-5l-833de7f4.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Q-5L 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/q_5l"
+    },
+    "2.23-wz1001-e-lct": {
+      "src": "/assets/vehicles/2.23-wz1001-e-lct-c9d17f9d.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "WZ1001(E) LCT 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_wz_1001"
+    },
+    "2.23-f-16a-mlu": {
+      "src": "/assets/vehicles/2.23-f-16a-mlu-20d1aade.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "F-16A MLU 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/f_16a_block_20_mlu"
+    },
+    "2.23-j-7d": {
+      "src": "/assets/vehicles/2.23-j-7d-083341ab.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "J-7D 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/j_7d"
+    },
+    "2.25-zts63": {
+      "src": "/assets/vehicles/2.25-zts63-2de84b71.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "ZTS63 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_zts_63_1980"
+    },
+    "2.25-sd-kfz-222": {
+      "src": "/assets/vehicles/2.25-sd-kfz-222-a595104b.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Sd.Kfz.222 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_sdkfz_222_early"
+    },
+    "2.25-f-84g-31-re": {
+      "src": "/assets/vehicles/2.25-f-84g-31-re-debdfec1.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "F-84G-31-RE 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/f-84g-31-re_china"
+    },
+    "2.25-qn506": {
+      "src": "/assets/vehicles/2.25-qn506-a99b54e5.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "QN506 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_qn506"
+    },
+    "2.27-ztz88b": {
+      "src": "/assets/vehicles/2.27-ztz88b-2d0df716.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "ZTZ88B 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_ztz_88b"
+    },
+    "2.27-object-211": {
+      "src": "/assets/vehicles/2.27-object-211-487f71a2.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Object 211 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_object_211"
+    },
+    "2.27-j-8f": {
+      "src": "/assets/vehicles/2.27-j-8f-9fc1a21d.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "J-8F 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/j_8f"
+    },
+    "2.29-mbt-2000": {
+      "src": "/assets/vehicles/2.29-mbt-2000-4f5e68ef.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "MBT-2000 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_mbt2000"
+    },
+    "2.29-m41a3": {
+      "src": "/assets/vehicles/2.29-m41a3-8ebd148a.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "M41A3 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_m41_a3_walker_bulldog"
+    },
+    "2.29-oh-58d": {
+      "src": "/assets/vehicles/2.29-oh-58d-5a2ebf8e.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "OH-58D 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/oh_58d_china"
+    },
+    "2.29-f-100f": {
+      "src": "/assets/vehicles/2.29-f-100f-a0e30c7e.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "F-100F 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/f_100f_china"
+    },
+    "2.31-plz83": {
+      "src": "/assets/vehicles/2.31-plz83-8daee292.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "PLZ83 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_plz_83"
+    },
+    "2.31-jh-7a": {
+      "src": "/assets/vehicles/2.31-jh-7a-8e973d28.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "JH-7A 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/jh_7a"
+    },
+    "2.33-vt4a1": {
+      "src": "/assets/vehicles/2.33-vt4a1-27ed126f.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "VT4A1 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_vt_4b"
+    },
+    "2.33-j-11": {
+      "src": "/assets/vehicles/2.33-j-11-2f8b228b.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "J-11 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/j_11"
+    },
+    "2.35-zbd04a": {
+      "src": "/assets/vehicles/2.35-zbd04a-39361a77.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "ZBD04A 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_zbd_04a"
+    },
+    "2.35-ah-1w": {
+      "src": "/assets/vehicles/2.35-ah-1w-48ea8b51.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "AH-1W 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/ah_1w_china"
+    },
+    "2.35-plz83-130": {
+      "src": "/assets/vehicles/2.35-plz83-130-72614c0d.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "PLZ83-130 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_plz_83_130"
+    },
+    "2.35-p-51c-11-nt": {
+      "src": "/assets/vehicles/2.35-p-51c-11-nt-6796c6fb.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "P-51C-11-NT 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/p-51c-11-nt_china"
+    },
+    "2.37-zsl92": {
+      "src": "/assets/vehicles/2.37-zsl92-aa96bb52.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "ZSL92 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_zsl_92"
+    },
+    "2.37-j-11a": {
+      "src": "/assets/vehicles/2.37-j-11a-e2ac4237.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "J-11A 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/j_11a"
+    },
+    "2.37-f-47n-25-re": {
+      "src": "/assets/vehicles/2.37-f-47n-25-re-4a0d109f.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "F-47N-25-RE 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/f_47n_25_re_china"
+    },
+    "2.39-antelope": {
+      "src": "/assets/vehicles/2.39-antelope-0bcd7fbe.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Antelope 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_antelope_tc_1l_ads"
+    },
+    "2.39-al-khalid-i": {
+      "src": "/assets/vehicles/2.39-al-khalid-i-3c9e643c.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Al-Khalid-I 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_al_khalid_1"
+    },
+    "2.39-j-10a": {
+      "src": "/assets/vehicles/2.39-j-10a-10dec37f.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "J-10A 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/j_10a"
+    },
+    "2.39-jf-17": {
+      "src": "/assets/vehicles/2.39-jf-17-2782fe15.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "JF-17 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/jf_17"
+    },
+    "2.41-plz05": {
+      "src": "/assets/vehicles/2.41-plz05-30792baa.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "PLZ05 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_plz_05"
+    },
+    "2.41-mirage-2000-5ei": {
+      "src": "/assets/vehicles/2.41-mirage-2000-5ei-775508cd.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Mirage 2000-5Ei 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/mirage_2000_5ei"
+    },
+    "2.41-mi-35m": {
+      "src": "/assets/vehicles/2.41-mi-35m-366590b7.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Mi-35M 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/mi_35m_pakistan"
+    },
+    "2.43-hq17": {
+      "src": "/assets/vehicles/2.43-hq17-cf05684f.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "HQ17 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_hq_17"
+    },
+    "2.43-t-80ud-be": {
+      "src": "/assets/vehicles/2.43-t-80ud-be-039c9be3.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "T-80UD/BE 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_t_80ud_478be"
+    },
+    "2.45-vt5": {
+      "src": "/assets/vehicles/2.45-vt5-155c1bce.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "VT5 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_vt_5"
+    },
+    "2.45-j-11b": {
+      "src": "/assets/vehicles/2.45-j-11b-659fb67c.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "J-11B 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/j_11b"
+    },
+    "2.47-cs-sa5": {
+      "src": "/assets/vehicles/2.47-cs-sa5-1d11bbae.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "CS/SA5 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_pgz_625_fb10"
+    },
+    "2.47-z-10me": {
+      "src": "/assets/vehicles/2.47-z-10me-6eb6cb37.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Z-10ME 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/z_10me"
+    },
+    "2.47-z-10a": {
+      "src": "/assets/vehicles/2.47-z-10a-13e5eb57.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Z-10A 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/z_10a"
+    },
+    "2.47-wz141-1": {
+      "src": "/assets/vehicles/2.47-wz141-1-cf8a1ffc.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "WZ141-1 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_wz_141"
+    },
+    "2.49-vt4": {
+      "src": "/assets/vehicles/2.49-vt4-bbb498b6.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "VT4 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_vt_4"
+    },
+    "2.49-m55": {
+      "src": "/assets/vehicles/2.49-m55-4044a102.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "M55 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_m55"
+    },
+    "2.49-qing-6": {
+      "src": "/assets/vehicles/2.49-qing-6-21cd6d1a.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Qing-6 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/quing_6"
+    },
+    "2.51-cm34": {
+      "src": "/assets/vehicles/2.51-cm34-142100bc.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "CM34 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_cm_34"
+    },
+    "2.51-oplot-m": {
+      "src": "/assets/vehicles/2.51-oplot-m-d478e515.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Oplot-M 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_oplot_t"
+    },
+    "2.51-jh-7": {
+      "src": "/assets/vehicles/2.51-jh-7-6721d89f.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "JH-7 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/jh_7"
+    },
+    "2.51-jh-7a-prototype": {
+      "src": "/assets/vehicles/2.51-jh-7a-prototype-0ec6532b.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "JH-7A Prototype 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/jh_7a_prototype"
+    },
+    "2.51-ah-64e": {
+      "src": "/assets/vehicles/2.51-ah-64e-852163a1.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "AH-64E 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/ah_64e_china"
+    },
+    "2.53-m1a2t": {
+      "src": "/assets/vehicles/2.53-m1a2t-9e0311d9.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "M1A2T 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_m1a2t"
+    },
+    "2.53-hq11": {
+      "src": "/assets/vehicles/2.53-hq11-aba64442.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "HQ11 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_hq_11"
+    },
+    "2.53-j-10c": {
+      "src": "/assets/vehicles/2.53-j-10c-ba69fb96.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "J-10C 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/j_10c"
+    },
+    "2.53-su-30mkk": {
+      "src": "/assets/vehicles/2.53-su-30mkk-83042376.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Su-30MKK 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/su_30mkk"
+    },
+    "2.53-h-75m": {
+      "src": "/assets/vehicles/2.53-h-75m-7565dbe7.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "H-75M 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/h-75m_china"
+    },
+    "2.55-ztz96b": {
+      "src": "/assets/vehicles/2.55-ztz96b-3e17b49f.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "ZTZ96B 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_ztz_96b"
+    },
+    "2.55-j-15t": {
+      "src": "/assets/vehicles/2.55-j-15t-d06b2cec.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "J-15T 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/j_15t"
+    },
+    "2.55-f-6c": {
+      "src": "/assets/vehicles/2.55-f-6c-51d841dc.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "F-6C 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/f_6c_pakistan"
+    },
+    "2.55-mbt-2000-sm": {
+      "src": "/assets/vehicles/2.55-mbt-2000-sm-38a609bd.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "MBT-2000 (SM) 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_mbt2000_sm"
+    },
+    "2.57-pgz88": {
+      "src": "/assets/vehicles/2.57-pgz88-c0c77e30.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "PGZ88 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_pgz_88"
+    },
+    "2.57-jh-7a2": {
+      "src": "/assets/vehicles/2.57-jh-7a2-2be73b8d.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "JH-7A2 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/jh_7a2"
+    },
+    "2.57-f-16v": {
+      "src": "/assets/vehicles/2.57-f-16v-ce258ff5.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "F-16V 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/f_16a_block_72v_china"
+    },
+    "2.59-fk-2000": {
+      "src": "/assets/vehicles/2.59-fk-2000-4523562d.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "FK-2000 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_fk_2000"
+    },
+    "2.59-plz45": {
+      "src": "/assets/vehicles/2.59-plz45-45f365c7.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "PLZ45 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_plz_45"
+    },
+    "2.59-j-16": {
+      "src": "/assets/vehicles/2.59-j-16-e8bf3640.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "J-16 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/j_16"
+    },
+    "2.61-zbd04": {
+      "src": "/assets/vehicles/2.61-zbd04-1e7be0e9.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "ZBD04 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_zbd_04"
+    },
+    "2.61-q-5d": {
+      "src": "/assets/vehicles/2.61-q-5d-3ba44547.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "Q-5D 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/q_5d"
+    },
+    "2.61-t-34-85-tpo-50": {
+      "src": "/assets/vehicles/2.61-t-34-85-tpo-50-6f9603ec.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "T-34-85 (TPO-50) 官方载具图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://wiki.warthunder.com/unit/cn_t_34_85_tpo_50"
+    },
+    "2.63-vn20": {
+      "src": "/assets/vehicles/2.63-vn20-1f67e3be.webp",
+      "width": 384,
+      "height": 192,
+      "alt": "VN20 官方开发日志渲染图",
+      "license": "War Thunder 官方公开素材，版权归 Gaijin Entertainment；依项目所有者授权本地使用",
+      "sourcePage": "https://warthunder.com/en/news/10346-development-vn20-a-big-plus-en"
+    }
+  }
+}

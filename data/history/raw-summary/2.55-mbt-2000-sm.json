@@ -1,0 +1,99 @@
+{
+  "vehicleId": "2.55-mbt-2000-sm",
+  "unitId": "cn_mbt2000_sm",
+  "path": "aces.vromfs.bin_u/gamedata/units/tankmodels/cn_mbt2000_sm.blkx",
+  "generatedAt": "2026-12-11T06:51:36.769Z",
+  "commitsTotal": 18,
+  "commitsProcessed": 18,
+  "commitsMissingBlob": 0,
+  "commitsNotCached": 0,
+  "commitsParseFailed": 0,
+  "baselineCommits": 1,
+  "changesTotal": 950,
+  "sameChannelChanges": 339,
+  "crossChannelChanges": 611,
+  "changesByCategory": {
+    "audio": 1,
+    "unclassified": 16,
+    "protection": 871,
+    "weapons": 28,
+    "effects": 3,
+    "progression": 28,
+    "mobility": 1,
+    "sensors-firecontrol": 2
+  },
+  "changesByChangeType": {
+    "type_changed": 4,
+    "removed": 79,
+    "added": 195,
+    "modified": 672
+  },
+  "changesByChannel": {
+    "live": 529,
+    "dev": 421
+  },
+  "changesByVersion": {
+    "2.55.1.130": 1,
+    "2.55.1.142": 6,
+    "2.56.0.28": 17,
+    "2.56.0.39": 1,
+    "2.56.0.42": 10,
+    "2.56.0.43": 2,
+    "2.56.0.47": 4,
+    "2.57.0.18": 21,
+    "2.58.0.21": 269,
+    "2.58.0.27": 63,
+    "2.59.0.7": 248,
+    "2.59.0.13": 246,
+    "2.60.0.20": 34,
+    "2.60.0.27": 1,
+    "2.60.0.34": 5,
+    "2.61.0.9": 7,
+    "2.62.0.21": 15
+  },
+  "formatMigrations": 0,
+  "noiseChanges": 10,
+  "unclassifiedChanges": 16,
+  "channels": [
+    {
+      "cycle": "live",
+      "channel": "live",
+      "evidence": "on-or-after-official-major-date",
+      "commits": 7,
+      "changes": 529
+    },
+    {
+      "cycle": "dev:2.56",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 5,
+      "changes": 34
+    },
+    {
+      "cycle": "dev:2.58",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 2,
+      "changes": 332
+    },
+    {
+      "cycle": "dev:2.60",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 3,
+      "changes": 40
+    },
+    {
+      "cycle": "dev:2.62",
+      "channel": "dev",
+      "evidence": "major-not-in-timeline",
+      "commits": 1,
+      "changes": 15
+    }
+  ],
+  "firstCommit": "ec5a9bedcb03c8a0b0aa81b4124162e2bf0baf3d",
+  "lastCommit": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+  "firstVersion": "2.55.1.128",
+  "lastVersion": "2.62.0.21",
+  "errors": []
+}
