@@ -24,6 +24,9 @@
 /vehicle/*
   Cache-Control: public, max-age=0, must-revalidate
 
+/missile/*
+  Cache-Control: public, max-age=0, must-revalidate
+
 # Parsed data downloads are regenerated on each deploy.
 /data/*
   Cache-Control: public, max-age=3600

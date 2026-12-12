@@ -463,6 +463,7 @@ export type AcquisitionFilter = 'all' | AcquisitionKey;
 export type StatusFilter = 'all' | 'served' | 'active' | 'dev';
 
 export interface FilterState {
+  type: 'all' | 'vehicle' | 'missile';
   scope: Scope;
   rankMin: number;
   category: CategoryFilter;

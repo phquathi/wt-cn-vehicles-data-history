@@ -4,9 +4,8 @@ import { formatCopy } from './copy';
 import { h, externalLink, type Child } from './dom';
 import { translateCell, translateLabel, translateTableHeader, translateValue } from './i18n';
 import { markdownToText } from './markdown';
+import { renderMissile, renderMountedMissiles, renderVehicleParameterChange, type GameplayEvent, type GameplayGroup, type MissileHistory, type VehicleGameplay } from './gameplay';
 import type {
-  ConfigChange,
-  ConfigCommit,
   DossierCell,
   DossierChange,
   DossierRow,
@@ -18,7 +17,6 @@ import type {
   HistorySnapshot,
   HistoryValue,
   TimelineData,
-  VehicleConfigHistory,
   VehicleDossier,
   VehicleHistory,
   VehicleRelease,
@@ -517,252 +515,6 @@ function renderHistoryChange(change: HistoryChange): HTMLElement {
   });
 }
 
-const FOCUS_VALUES = new Set(['armor', 'weapon', 'sensor', 'mobility', 'flight', 'loadout']);
-
-const CONFIG_CATEGORY_LABELS: Record<string, string> = {
-  protection: '装甲与损伤模型',
-  weapons: '武器与弹药',
-  'sensors-firecontrol': '传感器与火控',
-  mobility: '机动与物理',
-  'flight-model': '飞行模型',
-  progression: '改装件与进度',
-  effects: '视觉特效',
-  cosmetic: '外观',
-  audio: '音效',
-  unclassified: '未分类',
-  format: '格式迁移',
-};
-
-function configChannelLabel(channel: 'dev' | 'live' | 'unknown'): string {
-  if (channel === 'live') return formatCopy('detail.config.live');
-  if (channel === 'dev') return formatCopy('detail.config.dev');
-  return formatCopy('detail.config.unknown');
-}
-
-function renderConfigChange(change: ConfigChange): HTMLElement {
-  const element = h('div', {
-    class: `config-change config-change--${change.direction}`,
-    attrs: { 'data-focus': change.focus ?? 'irrelevant' },
-    children: [
-      h('div', {
-        class: 'config-change__head',
-        children: [
-          h('span', {
-            class: `history-badge history-badge--${change.direction}`,
-            copy: `detail.history.${change.direction}`,
-          }),
-          h('span', { class: 'config-change__label', text: change.fieldLabel }),
-          h('code', { class: 'config-change__key', text: change.fieldKey }),
-          change.impact
-            ? h('span', { class: 'config-change__impact', text: change.impact })
-            : null,
-        ],
-      }),
-      h('div', {
-        class: 'config-diff',
-        children: [
-          h('div', {
-            class: 'config-diff__side config-diff__old',
-            children: [
-              h('span', { class: 'config-diff__label', copy: 'detail.history.old' }),
-              h('code', { text: change.oldText, attrs: { title: change.oldText } }),
-            ],
-          }),
-          h('span', { class: 'config-diff__arrow', text: '→', attrs: { 'aria-hidden': 'true' } }),
-          h('div', {
-            class: 'config-diff__side config-diff__new',
-            children: [
-              h('span', { class: 'config-diff__label', copy: 'detail.history.new' }),
-              h('code', { text: change.newText, attrs: { title: change.newText } }),
-            ],
-          }),
-          h('span', {
-            class: 'config-diff__delta',
-            text: change.deltaText ?? '',
-            attrs: { title: formatCopy('detail.config.delta') },
-          }),
-        ],
-      }),
-      h('div', {
-        class: 'config-change__ai',
-        children: [
-          h('div', {
-            class: 'config-change__ai-head',
-            children: [
-              h('span', { class: 'config-change__ai-label', copy: 'detail.config.ai' }),
-              change.aiConfidence
-                ? h('span', {
-                    class: `config-change__ai-confidence config-change__ai-confidence--${change.aiConfidence}`,
-                    text: formatCopy(`detail.config.aiConfidence${change.aiConfidence[0].toUpperCase()}${change.aiConfidence.slice(1)}`),
-                  })
-                : null,
-              h('span', { class: 'config-change__ai-note', copy: 'detail.config.aiNote' }),
-            ],
-          }),
-          h('div', {
-            class: 'config-change__ai-rows',
-            children: [
-              h('div', {
-                class: 'config-change__ai-row',
-                children: [
-                  h('span', { class: 'config-change__ai-row-label', copy: 'detail.config.aiWhat' }),
-                  h('p', { text: change.aiMeaning || formatCopy('detail.config.aiUnknown') }),
-                ],
-              }),
-              h('div', {
-                class: 'config-change__ai-row',
-                children: [
-                  h('span', { class: 'config-change__ai-row-label', copy: 'detail.config.aiChangeLabel' }),
-                  h('p', { text: change.aiChange || change.interpretation }),
-                ],
-              }),
-              h('div', {
-                class: 'config-change__ai-row',
-                children: [
-                  h('span', { class: 'config-change__ai-row-label', copy: 'detail.config.aiEffectLabel' }),
-                  h('p', {
-                    children: [
-                      change.aiEffect || '',
-                      change.aiDirection ? h('strong', { text: ` ${change.aiDirection}` }) : null,
-                    ],
-                  }),
-                ],
-              }),
-            ],
-          }),
-        ],
-      }),
-      h('div', {
-        class: 'config-change__meta',
-        children: [
-          h('span', { text: change.categoryLabel }),
-          h('span', { class: 'config-change__path', text: change.fieldPath }),
-          change.changeType ? h('span', { text: change.changeType }) : null,
-        ],
-      }),
-    ],
-  });
-  (element as HTMLElement & { __search?: string }).__search = [
-    change.fieldPath,
-    change.fieldLabel,
-    change.fieldKey,
-    change.oldText,
-    change.newText,
-    change.aiMeaning,
-    change.aiChange,
-    change.aiEffect,
-    change.interpretation,
-  ].filter(Boolean).join(' ').toLocaleLowerCase();
-  return element;
-}
-
-function renderConfigCommit(commit: ConfigCommit): HTMLElement {
-  const visibleChanges = commit.changes.slice(0, 200);
-  const truncated = commit.changes.length > visibleChanges.length;
-  const searchText = commit.changes
-    .map((change) =>
-      [
-        change.fieldPath,
-        change.fieldLabel,
-        change.fieldKey,
-        change.oldText,
-        change.newText,
-        change.aiMeaning,
-        change.aiChange,
-        change.aiEffect,
-        change.interpretation,
-      ].filter(Boolean).join(' '))
-    .join(' ');
-  const categoryChips = Object.entries(commit.categories)
-    .sort((a, b) => b[1] - a[1])
-    .map(([category, count]) =>
-      h('span', {
-        class: 'config-category',
-        text: `${CONFIG_CATEGORY_LABELS[category] ?? category} ${count}`,
-        attrs: { title: category },
-      }),
-    );
-  const source = externalLink(formatCopy('detail.history.sourceLink'), commit.sourceUrl, 'history-link');
-  const element = h('details', {
-    class: 'config-commit',
-    attrs: {
-      'data-channel': commit.channel,
-      'data-cross': commit.comparisonType === 'cross-channel' ? '1' : '0',
-      'data-focus': commit.changes.some((change) => FOCUS_VALUES.has(change.focus ?? '')) ? 'relevant' : 'irrelevant',
-    },
-    children: [
-      h('summary', {
-        class: 'config-commit__summary',
-        children: [
-          h('span', { class: 'config-commit__version', text: commit.version }),
-          h('span', {
-            class: `config-channel config-channel--${commit.channel}`,
-            text: configChannelLabel(commit.channel),
-          }),
-          commit.fallbackCrossChannel
-            ? h('span', { class: 'config-category', copy: 'detail.config.cross' })
-            : null,
-          commit.derived
-            ? h('span', { class: 'config-category config-category--derived', copy: 'detail.config.derived', attrs: { title: commit.derivedNote ?? '' } })
-            : null,
-          commit.comparisonType === 'cross-channel' && !commit.fallbackCrossChannel
-            ? h('span', { class: 'config-category config-category--cross', copy: 'detail.config.crossChannel', attrs: { title: formatCopy('detail.config.crossChannelNote') } })
-            : null,
-          commit.dependencyType
-            ? h('span', {
-                class: 'config-category',
-                copy: commit.dependencyType === 'shared-weapon' ? 'detail.config.sharedWeaponBadge' : 'detail.config.sharedBadge',
-                attrs: { title: commit.mappingNote ?? formatCopy('detail.config.mappingNote') },
-              })
-            : null,
-          h('span', {
-            class: 'config-commit__count',
-            copy: 'detail.config.summary',
-            vars: { count: commit.changeCount },
-          }),
-          h('span', { class: 'config-commit__categories', children: categoryChips }),
-          commit.dependencyType === 'shared-weapon' && commit.dependencyPath
-            ? h('code', { class: 'config-commit__dep', text: commit.dependencyPath.split('/').slice(-1)[0] ?? '' })
-            : null,
-        ],
-      }),
-      h('div', {
-        class: 'config-commit__body',
-        children: [
-          h('div', {
-            class: 'config-commit__meta',
-            children: [
-              h('span', { text: `${formatCopy('detail.history.commit')} ${commit.commitSha.slice(0, 12)}` }),
-              h('span', { text: `${commit.previousVersion ?? '—'} → ${commit.version}` }),
-              commit.dependencyPath ? h('code', { class: 'config-change__key', text: commit.dependencyPath }) : null,
-              source,
-              commit.officialSourceUrl
-                ? externalLink(formatCopy('detail.changes.source'), commit.officialSourceUrl, 'history-link')
-                : null,
-            ],
-          }),
-          commit.derivedNote
-            ? h('p', { class: 'config-commit__derived-note', text: commit.derivedNote })
-            : null,
-          h('div', {
-            class: 'config-change-list',
-            children: visibleChanges.map(renderConfigChange),
-          }),
-          truncated
-            ? h('p', {
-                class: 'history-small-note',
-                copy: 'detail.config.truncated',
-                vars: { shown: visibleChanges.length, total: commit.changes.length },
-              })
-            : null,
-        ],
-      }),
-    ],
-  });
-  (element as HTMLElement & { __searchText?: string }).__searchText = searchText;
-  return element;
-}
-
 type TimelineDateKind = 'official' | 'major' | 'git' | 'config' | 'unknown';
 
 function historyEventDate(change: HistoryChange): { date: string | null; kind: TimelineDateKind } {
@@ -787,566 +539,269 @@ function timelineKindLabel(kind: TimelineDateKind): string {
 }
 
 function renderTimeline(
-  history: VehicleHistory,
   officialChanges: DossierChange[],
-  config: VehicleConfigHistory | null,
+  historicalChanges: HistoryChange[],
+  gameplay: VehicleGameplay | null,
 ): HTMLElement {
-  interface TimelineGroup {
+  type Kind = 'official' | 'field' | 'config';
+  type Counts = Record<Kind, number>;
+  interface Entry {
+    kind: Kind;
+    version: string;
+    label: string;
+    node: HTMLElement;
+    channel?: GameplayEvent['channel'];
+    category?: GameplayGroup;
+    search: string;
+  }
+  interface Day {
     date: string | null;
-    official: DossierChange[];
-    field: HistoryChange[];
-    config: ConfigCommit[];
+    entries: Entry[];
     kinds: Set<TimelineDateKind>;
-    versions: Set<string>;
   }
 
-  const groups = new Map<string, TimelineGroup>();
-  const ensureGroup = (date: string | null): TimelineGroup => {
+  const kinds: Kind[] = ['official', 'config', 'field'];
+  const days = new Map<string, Day>();
+  const add = (date: string | null, dateKind: TimelineDateKind, entry: Omit<Entry, 'search'>) => {
     const key = date ?? 'unknown';
-    if (!groups.has(key)) {
-      groups.set(key, { date, official: [], field: [], config: [], kinds: new Set(), versions: new Set() });
-    }
-    return groups.get(key)!;
+    const day = days.get(key) ?? { date, entries: [], kinds: new Set<TimelineDateKind>() };
+    const links = Array.from(entry.node.querySelectorAll('a'), (link) => link.getAttribute('href') ?? '');
+    const search = [date, entry.version, entry.label, entry.node.textContent, ...links].join(' ').toLocaleLowerCase();
+    day.entries.push({ ...entry, search });
+    day.kinds.add(dateKind);
+    days.set(key, day);
   };
 
   for (const change of officialChanges) {
-    const group = ensureGroup(change.date || null);
-    group.official.push(change);
-    group.kinds.add('official');
-    group.versions.add(change.version);
-  }
-  for (const change of history.changes) {
-    const info = historyEventDate(change);
-    const group = ensureGroup(info.date);
-    group.field.push(change);
-    group.kinds.add(info.kind);
-    group.versions.add(change.major);
-  }
-  for (const commit of config?.commits ?? []) {
-    const date = commit.date ? commit.date.slice(0, 10) : null;
-    const group = ensureGroup(date);
-    group.config.push(commit);
-    group.kinds.add('config');
-    group.versions.add(commit.version.split('.').slice(0, 2).join('.'));
-  }
-  const sharedCommits = config?.shared?.flightModels.flatMap((model) => model.commits) ?? [];
-  for (const commit of sharedCommits) {
-    const date = commit.date ? commit.date.slice(0, 10) : null;
-    const group = ensureGroup(date);
-    group.config.push(commit);
-    group.kinds.add('config');
-    group.versions.add(commit.version.split('.').slice(0, 2).join('.'));
-  }
-  for (const commit of config?.sharedWeaponsHistory ?? []) {
-    const date = commit.date ? commit.date.slice(0, 10) : null;
-    const group = ensureGroup(date);
-    group.config.push(commit);
-    group.kinds.add('config');
-    group.versions.add(commit.version.split('.').slice(0, 2).join('.'));
-  }
-
-  const ordered = [...groups.values()].sort((a, b) => {
-    if (!a.date && !b.date) return 0;
-    if (!a.date) return 1;
-    if (!b.date) return -1;
-    return a.date < b.date ? 1 : -1;
-  });
-
-  for (const group of ordered) {
-    group.official.sort((a, b) => compareVersions(b.version, a.version));
-    group.field.sort((a, b) => compareVersions(b.toVersion, a.toVersion));
-    group.config.sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')));
-  }
-
-  const railLinks = ordered.map((group) => {
-    const anchor = `timeline-${group.date ? group.date.replace(/-/g, '') : 'unknown'}`;
-    const dateLabel = group.date ?? formatCopy('detail.timeline.dateUnknown');
-    const versions = [...group.versions].sort(compareVersions).reverse().join(' / ');
-    return h('a', {
-      class: 'timeline-rail__link',
-      attrs: {
-        href: `#${anchor}`,
-        'aria-label': group.date
-          ? formatCopy('detail.timeline.jump', { date: dateLabel })
-          : formatCopy('detail.timeline.unknownJump'),
-      },
-      children: [
-        h('span', { class: 'timeline-rail__date', text: dateLabel }),
-        h('span', { class: 'timeline-rail__versions', text: versions }),
-        h('span', {
-          class: 'timeline-rail__counts',
-          copy: 'detail.timeline.groupCounts',
-          vars: { official: group.official.length, field: group.field.length, config: group.config.length },
-        }),
-      ],
+    add(change.date || null, 'official', {
+      kind: 'official', version: change.version, label: change.textZh || change.text, node: renderChange(change),
     });
-  });
-
-  const days = ordered.map((group) => {
-    const anchor = `timeline-${group.date ? group.date.replace(/-/g, '') : 'unknown'}`;
-    const dateLabel = group.date ?? formatCopy('detail.timeline.dateUnknown');
-    const versions = [...group.versions].sort(compareVersions).reverse().join(' / ');
-    const kinds = (['official', 'major', 'git', 'unknown'] as TimelineDateKind[]).filter((kind) => group.kinds.has(kind));
-    return h('article', {
-      class: 'timeline-day',
-      attrs: { id: anchor, 'data-date': group.date ?? 'unknown' },
-      children: [
-        h('header', {
-          class: 'timeline-day__head',
-          children: [
-            h('div', {
-              class: 'timeline-day__date-block',
-              children: [
-                group.date
-                  ? h('time', { class: 'timeline-day__date', text: group.date, attrs: { datetime: group.date } })
-                  : h('span', { class: 'timeline-day__date', text: dateLabel }),
-                h('span', { class: 'timeline-day__versions', text: versions }),
-              ],
-            }),
-            h('div', {
-              class: 'timeline-day__kinds',
-              children: kinds.map((kind) =>
-                h('span', {
-                  class: `timeline-kind timeline-kind--${kind}`,
-                  text: timelineKindLabel(kind),
-                }),
-              ),
-            }),
-            h('span', {
-              class: 'timeline-day__counts',
-              copy: 'detail.timeline.groupCounts',
-              vars: { official: group.official.length, field: group.field.length, config: group.config.length },
-            }),
-          ],
-        }),
-        group.official.length
-          ? h('section', {
-              class: 'timeline-day__group timeline-day__group--official',
-              children: [
-                h('h4', {
-                  class: 'timeline-day__group-title',
-                  children: [
-                    h('span', { copy: 'detail.changes.title' }),
-                    h('span', { class: 'timeline-day__group-count', text: String(group.official.length) }),
-                  ],
-                }),
-                h('ul', {
-                  class: 'change-list',
-                  children: group.official.map((change) => renderChange(change)),
-                }),
-              ],
-            })
-          : null,
-        group.field.length
-          ? h('section', {
-              class: 'timeline-day__group timeline-day__group--field',
-              children: [
-                h('h4', {
-                  class: 'timeline-day__group-title',
-                  children: [
-                    h('span', { copy: 'detail.timeline.field' }),
-                    h('span', { class: 'timeline-day__group-count', text: String(group.field.length) }),
-                  ],
-                }),
-                h('div', {
-                  class: 'history-change-list',
-                  children: group.field.map(renderHistoryChange),
-                }),
-              ],
-            })
-          : null,
-        group.config.length
-          ? h('section', {
-              class: 'timeline-day__group timeline-day__group--config',
-              children: [
-                h('h4', {
-                  class: 'timeline-day__group-title',
-                  children: [
-                    h('span', { copy: 'detail.config.changes' }),
-                    h('span', { class: 'timeline-day__group-count', text: String(group.config.length) }),
-                  ],
-                }),
-                h('div', {
-                  class: 'config-commit-list',
-                  children: group.config.map(renderConfigCommit),
-                }),
-              ],
-            })
-          : null,
-      ],
-    });
-  });
-
-  if (!ordered.length) {
-    return h('p', { class: 'dossier-empty', copy: 'detail.timeline.empty' });
   }
-
-  const searchInput = h('input', {
-    class: 'timeline-search__input',
-    attrs: {
-      type: 'search',
-      placeholder: formatCopy('detail.timeline.filterSearch'),
-      'aria-label': formatCopy('detail.timeline.filterSearchLabel'),
-      autocomplete: 'off',
-    },
-  });
-  const clearButton = h('button', {
-    class: 'timeline-search__clear',
-    attrs: { type: 'button', 'aria-label': formatCopy('detail.timeline.filterClear') },
-    copy: 'detail.timeline.filterClear',
-  });
-  const resultCount = h('p', {
-    class: 'timeline-filter-status',
-    attrs: { 'aria-live': 'polite' },
-  });
-  const filterNote = h('p', {
-    class: 'timeline-filter-note',
-    copy: 'detail.timeline.filterNote',
-  });
-  const focusNote = h('p', {
-    class: 'timeline-filter-note',
-    copy: 'detail.timeline.filterRelevantNote',
-  });
-  const empty = h('p', {
-    class: 'timeline-filter-empty',
-    copy: 'detail.timeline.filterNone',
-    attrs: { hidden: 'hidden' },
-  });
-  const firstMatch = h('p', { class: 'timeline-filter-first' });
-  const factsNote = h('p', { class: 'timeline-filter-first' });
-  const jumpButton = h('button', {
-    class: 'timeline-filter-action',
-    attrs: { type: 'button' },
-    copy: 'detail.timeline.filterJump',
-  });
-  const resetButton = h('button', {
-    class: 'timeline-filter-action',
-    attrs: { type: 'button' },
-    copy: 'detail.timeline.filterReset',
-  });
-
-  const state = { search: '', type: 'all', channel: 'all', focus: 'relevant' };
-  const railByHref = new Map(railLinks.map((link) => [link.getAttribute('href'), link]));
-
-  for (const day of days) {
-    for (const entry of day.querySelectorAll<HTMLElement>('.change, .history-change, .config-commit')) {
-      if (entry.classList.contains('change')) entry.dataset.kind = 'official';
-      else if (entry.classList.contains('history-change')) entry.dataset.kind = 'field';
-      else {
-        entry.dataset.kind = 'config';
-        entry.dataset.channel = entry.getAttribute('data-channel') ?? 'unknown';
-        entry.dataset.cross = entry.getAttribute('data-cross') ?? '0';
-      }
-      (entry as HTMLElement & { __search?: string }).__search = `${(entry as HTMLElement & { __searchText?: string }).__searchText ?? ''} ${entry.textContent ?? ''}`.toLocaleLowerCase();
-    }
-  }
-
-  const groupButtons = (group: string, options: Array<[string, string]>, activeValue = 'all') =>
-    h('div', {
-      class: 'timeline-filter-group',
-      attrs: {
-        role: 'group',
-        'aria-label': formatCopy(
-          group === 'type'
-            ? 'detail.timeline.filterType'
-            : group === 'channel'
-              ? 'detail.timeline.filterChannel'
-              : 'detail.timeline.filterScope',
-        ),
-      },
-      children: [
-        h('span', {
-          class: 'timeline-filter-group__label',
-          copy:
-            group === 'type'
-              ? 'detail.timeline.filterType'
-              : group === 'channel'
-                ? 'detail.timeline.filterChannel'
-                : 'detail.timeline.filterScope',
-        }),
-        h('div', {
-          class: 'timeline-filter-buttons',
-          children: options.map(([value, copyKey]) => {
-            const button = h('button', {
-              class: 'timeline-filter-button',
-              attrs: { type: 'button', 'data-value': value, 'aria-pressed': value === activeValue ? 'true' : 'false' },
-              copy: copyKey,
-            });
-            button.addEventListener('click', () => {
-              (state as Record<string, string>)[group] = value;
-              for (const sibling of button.parentElement?.children ?? []) {
-                if (sibling instanceof HTMLElement) {
-                  sibling.classList.toggle('is-active', sibling === button);
-                  sibling.setAttribute('aria-pressed', String(sibling === button));
-                }
-              }
-              apply();
-            });
-            if (value === activeValue) button.classList.add('is-active');
-            return button;
-          }),
-        }),
-      ],
+  for (const change of historicalChanges) {
+    const { date, kind } = historyEventDate(change);
+    add(date, kind, {
+      kind: 'field', version: change.toVersion, label: change.fieldLabel, node: renderHistoryChange(change),
     });
-
-  const focusFilter = groupButtons('focus', [
-    ['relevant', 'detail.timeline.filterRelevant'],
-    ['all', 'detail.timeline.filterEverything'],
-  ], 'relevant');
-  const typeFilter = groupButtons('type', [
-    ['all', 'detail.timeline.filterAll'],
-    ['official', 'detail.timeline.filterOfficial'],
-    ['field', 'detail.timeline.filterField'],
-    ['config', 'detail.timeline.filterConfig'],
-  ]);
-  const channelFilter = groupButtons('channel', [
-    ['all', 'detail.timeline.filterAll'],
-    ['live', 'detail.timeline.filterLive'],
-    ['dev', 'detail.timeline.filterDev'],
-    ['cross', 'detail.timeline.filterCross'],
-  ]);
-
-  const apply = () => {
-    const query = state.search.trim().toLocaleLowerCase();
-    const highlight = Boolean(query) || state.type !== 'all' || state.channel !== 'all';
-    let shown = 0;
-    let total = 0;
-    let firstHit: HTMLElement | null = null;
-    for (const element of document.querySelectorAll<HTMLElement>('.is-filter-hit')) {
-      element.classList.remove('is-filter-hit');
-    }
-    for (const day of days) {
-      let visible = 0;
-      let visibleOfficial = 0;
-      let visibleField = 0;
-      let visibleConfig = 0;
-      for (const entry of day.querySelectorAll<HTMLElement>('.change, .history-change, .config-commit')) {
-        total += 1;
-        const kind = entry.dataset.kind;
-        if (kind === 'config') {
-          const changeElements = [...entry.querySelectorAll<HTMLElement>('.config-change')];
-          for (const changeElement of changeElements) {
-            const focusMatch = state.focus !== 'relevant' || FOCUS_VALUES.has(changeElement.dataset.focus ?? '');
-            changeElement.hidden = !focusMatch;
-            changeElement.classList.remove('is-filter-hit');
-            if (focusMatch && query && ((changeElement as HTMLElement & { __search?: string }).__search ?? '').includes(query)) {
-              changeElement.classList.add('is-filter-hit');
-              if (entry instanceof HTMLDetailsElement) entry.open = true;
-              if (!firstHit) firstHit = changeElement;
-            }
-          }
-          if (state.focus === 'relevant' && !changeElements.some((changeElement) => !changeElement.hidden)) {
-            entry.hidden = true;
-            continue;
-          }
-        }
-        let match = state.type === 'all' || state.type === kind;
-        if (match && state.channel !== 'all' && kind === 'config') {
-          match = state.channel === 'cross'
-            ? entry.dataset.cross === '1'
-            : entry.dataset.channel === state.channel;
-        }
-        if (match && query) match = ((entry as HTMLElement & { __search?: string }).__search ?? '').includes(query);
-        entry.hidden = !match;
-        if (match) {
-          visible += 1;
-          shown += 1;
-          if (kind === 'official') visibleOfficial += 1;
-          else if (kind === 'field') visibleField += 1;
-          else visibleConfig += 1;
-          if (highlight) {
-            entry.classList.add('is-filter-hit');
-            if (!firstHit) firstHit = entry;
-          }
-          if (query && kind === 'config' && entry instanceof HTMLDetailsElement) entry.open = true;
-        }
-      }
-      const dayCounts = day.querySelector('.timeline-day__counts');
-      if (dayCounts) {
-        dayCounts.textContent = formatCopy('detail.timeline.groupCounts', {
-          official: visibleOfficial,
-          field: visibleField,
-          config: visibleConfig,
-        });
-      }
-      for (const section of day.querySelectorAll<HTMLElement>('.timeline-day__group')) {
-        const sectionEntries = [...section.querySelectorAll<HTMLElement>('.change, .history-change, .config-commit')];
-        const sectionVisible = sectionEntries.filter((entry) => !entry.hidden).length;
-        section.hidden = sectionEntries.length > 0 && sectionVisible === 0;
-        const sectionCount = section.querySelector('.timeline-day__group-count');
-        if (sectionCount) sectionCount.textContent = String(sectionVisible);
-      }
-      day.hidden = visible === 0;
-      const link = railByHref.get(`#${day.id}`);
-      if (link) link.hidden = visible === 0;
-    }
-    const factsCard = document.querySelector<HTMLDetailsElement>('.shared-weapons');
-    const factFiles = factsCard ? [...factsCard.querySelectorAll<HTMLDetailsElement>('.shared-weapon-file')] : [];
-    let firstFact: HTMLElement | null = null;
-    if (factsCard && query) {
-      const cardMatches = (factsCard.textContent ?? '').toLocaleLowerCase().includes(query);
-      if (cardMatches) {
-        const timelineHasHits = Boolean(document.querySelector('.timeline-feed .is-filter-hit'));
-        if (!timelineHasHits) factsCard.open = true;
-        for (const file of factFiles) {
-          const match = (file.textContent ?? '').toLocaleLowerCase().includes(query);
-          file.hidden = !match;
-          file.classList.toggle('is-filter-hit', match);
-          file.open = match;
-          if (match && !firstFact) firstFact = file;
-        }
-        factsNote.textContent = formatCopy('detail.timeline.filterFactMatch', {
-          name: firstFact?.querySelector('code')?.textContent ?? formatCopy('detail.sharedWeapons.title'),
-        });
-        factsNote.hidden = false;
-      } else {
-        for (const file of factFiles) file.hidden = false;
-        factsNote.hidden = true;
-      }
-    } else if (factsCard) {
-      for (const file of factFiles) {
-        file.hidden = false;
-        file.classList.remove('is-filter-hit');
-      }
-      factsNote.hidden = true;
-    }
-    jumpButton.disabled = shown === 0 && !firstFact;
-    if (firstHit) {
-      const entry = firstHit.closest<HTMLElement>('.timeline-day');
-      const commit = firstHit.closest<HTMLElement>('.config-commit');
-      const version = commit?.querySelector('.config-commit__version')?.textContent
-        ?? firstHit.querySelector('.history-field')?.textContent
-        ?? firstHit.querySelector('.config-change__label')?.textContent
-        ?? firstHit.textContent?.trim().slice(0, 40)
-        ?? '';
-      const label = firstHit.querySelector('.config-change__label')?.textContent
-        ?? firstHit.querySelector('.config-commit__version')?.parentElement?.textContent?.trim().slice(0, 40)
-        ?? '';
-      firstMatch.textContent = formatCopy('detail.timeline.filterFirstMatch', {
-        date: entry?.dataset.date ?? '—',
-        version: version || '—',
-        label,
+  }
+  const categories = new Set<GameplayGroup>();
+  for (const event of gameplay?.events ?? []) {
+    for (const change of event.changes) {
+      categories.add(change.group);
+      add(event.date, 'config', {
+        kind: 'config', version: event.version, label: change.label, node: renderVehicleParameterChange(event, change),
+        channel: event.channel, category: change.group,
       });
-      firstMatch.hidden = false;
-    } else {
-      firstMatch.hidden = true;
     }
-    resultCount.textContent = formatCopy('detail.timeline.filterCount', { shown, total });
-    empty.hidden = shown !== 0 || Boolean(firstFact);
-  };
+  }
+  if (!days.size) return h('p', { class: 'dossier-empty', copy: 'detail.timeline.empty' });
 
-  const jumpToFirst = () => {
-    const hit = document.querySelector<HTMLElement>('.timeline-feed .is-filter-hit')
-      ?? document.querySelector<HTMLElement>('.shared-weapon-file.is-filter-hit');
-    if (!hit) return;
-    const scroll = () => hit.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    window.requestAnimationFrame(() => window.requestAnimationFrame(scroll));
+  const sectionTitles = {
+    official: 'detail.changes.title',
+    config: 'detail.config.changes',
+    field: 'detail.timeline.field',
   };
-
-  let jumpTimer: number | undefined;
-  searchInput.addEventListener('input', () => {
-    state.search = searchInput.value;
-    apply();
-    window.clearTimeout(jumpTimer);
-    if (state.search.trim().length >= 2) {
-      jumpTimer = window.setTimeout(jumpToFirst, 320);
-    }
+  const countElement = (counts: Counts, className: string) =>
+    h('span', { class: className, copy: 'detail.timeline.groupCounts', vars: counts });
+  const sorted = [...days.values()].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
+  const cards = sorted.map((day) => {
+    const anchor = 'timeline-' + (day.date?.replace(/-/g, '') ?? 'unknown');
+    const date = day.date ?? formatCopy('detail.timeline.dateUnknown');
+    day.entries.sort((a, b) => kinds.indexOf(a.kind) - kinds.indexOf(b.kind) || compareVersions(b.version, a.version));
+    const versions = [...new Set(day.entries.map(({ version }) => version))].sort(compareVersions).reverse().join(' / ');
+    const counts: Counts = { official: 0, field: 0, config: 0 };
+    for (const entry of day.entries) counts[entry.kind] += 1;
+    const railCount = countElement(counts, 'timeline-rail__counts');
+    const dayCount = countElement(counts, 'timeline-day__counts');
+    const rail = h('a', {
+      class: 'timeline-rail__link',
+      attrs: { href: '#' + anchor, 'aria-label': formatCopy(day.date ? 'detail.timeline.jump' : 'detail.timeline.unknownJump', { date }) },
+      children: [h('span', { class: 'timeline-rail__date', text: date }),
+        h('span', { class: 'timeline-rail__versions', text: versions }), railCount],
+    });
+    const sections = kinds.filter((kind) => counts[kind] > 0).map((kind) => {
+      const count = h('span', { class: 'timeline-day__group-count', text: String(counts[kind]) });
+      const entries = day.entries.filter((entry) => entry.kind === kind).map(({ node }) => node);
+      const section = h('section', {
+        class: 'timeline-day__group timeline-day__group--' + kind,
+        children: [
+          h('h4', { class: 'timeline-day__group-title', children: [h('span', { copy: sectionTitles[kind] }), count] }),
+          kind === 'official' ? h('ul', { class: 'change-list', children: entries })
+            : h('div', { class: 'history-change-list', children: entries }),
+        ],
+      });
+      return { kind, section, count };
+    });
+    const article = h('article', {
+      class: 'timeline-day',
+      attrs: { id: anchor, 'data-date': day.date ?? 'unknown' },
+      children: [h('header', {
+        class: 'timeline-day__head',
+        children: [
+          h('div', { class: 'timeline-day__date-block', children: [
+            day.date ? h('time', { class: 'timeline-day__date', text: date, attrs: { datetime: date } })
+              : h('span', { class: 'timeline-day__date', text: date }),
+            h('span', { class: 'timeline-day__versions', text: versions }),
+          ] }),
+          h('div', { class: 'timeline-day__kinds', children: [...day.kinds].map((kind) =>
+            h('span', { class: 'timeline-kind timeline-kind--' + kind, text: timelineKindLabel(kind) })) }),
+          dayCount,
+        ],
+      }), ...sections.map(({ section }) => section)],
+    });
+    return { day, article, rail, railCount, dayCount, sections };
   });
-  searchInput.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') {
-      searchInput.value = '';
-      state.search = '';
+
+  const searchInput = h('input', { class: 'timeline-search__input', attrs: {
+    id: 'detail-timeline-query', type: 'search', placeholder: formatCopy('detail.timeline.filterSearch'), autocomplete: 'off',
+  } });
+  const clearButton = h('button', { class: 'timeline-search__clear', copy: 'detail.timeline.filterClear', attrs: { type: 'button' } });
+  const resultCount = h('p', { class: 'timeline-filter-status', attrs: { 'aria-live': 'polite' } });
+  const firstMatch = h('p', { class: 'timeline-filter-first', attrs: { hidden: 'hidden' } });
+  const jumpButton = h('button', { class: 'timeline-filter-action', copy: 'detail.timeline.filterJump', attrs: { type: 'button' } });
+  const resetButton = h('button', { class: 'timeline-filter-action', copy: 'detail.timeline.filterReset', attrs: { type: 'button' } });
+  const empty = h('p', { class: 'timeline-filter-empty', copy: 'detail.timeline.filterNone', attrs: { hidden: 'hidden' } });
+  const state = { type: 'all', channel: 'all', category: 'all' };
+  let firstHit: Entry | undefined;
+
+  function groupButtons(group: keyof typeof state, title: string, options: Array<[string, string]>): HTMLElement {
+    const buttons = options.map(([value, copy]) => h('button', {
+      class: 'timeline-filter-button',
+      attrs: { type: 'button', 'data-value': value, 'aria-pressed': String(value === 'all') }, copy,
+    }));
+    for (const [index, [value]] of options.entries()) buttons[index].addEventListener('click', () => {
+      state[group] = value;
       apply();
-    } else if (event.key === 'Enter') {
-      event.preventDefault();
-      jumpToFirst();
+    });
+    return h('div', { class: 'timeline-filter-group', attrs: {
+      role: 'group', 'aria-label': formatCopy(title), 'data-filter': group,
+    }, children: [
+      h('span', { class: 'timeline-filter-group__label', copy: title }),
+      h('div', { class: 'timeline-filter-buttons', children: buttons }),
+    ] });
+  }
+
+  const typeOptions: Array<[string, string]> = [['all', 'detail.timeline.filterAll'], ['official', 'detail.timeline.filterOfficial'],
+    ['field', 'detail.timeline.filterField']];
+  if (categories.size) typeOptions.push(['config', 'detail.timeline.filterConfig']);
+  const typeFilter = groupButtons('type', 'detail.timeline.filterType', typeOptions);
+  const channelFilter = categories.size ? groupButtons('channel', 'detail.timeline.filterChannel', [
+    ['all', 'detail.timeline.filterAll'], ['live', 'gameplay.channel.live'], ['dev', 'gameplay.channel.dev'],
+  ]) : null;
+  const categoryFilter = categories.size > 1 ? groupButtons('category', 'gameplay.filterMetric', [
+    ['all', 'gameplay.group.all'],
+    ...(['reload', 'armor', 'mobility', 'missile'] as GameplayGroup[]).filter((category) => categories.has(category))
+      .map((category): [string, string] => [category, 'gameplay.group.' + category]),
+  ]) : null;
+
+  const total = cards.reduce((sum, { day }) => sum + day.entries.length, 0);
+  function apply() {
+    const terms = searchInput.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+    const highlight = terms.length > 0 || Object.values(state).some((value) => value !== 'all');
+    let shown = 0;
+    firstHit = undefined;
+    for (const { day, article, rail, railCount, dayCount, sections } of cards) {
+      const counts: Counts = { official: 0, field: 0, config: 0 };
+      for (const entry of day.entries) {
+        const match = (state.type === 'all' || entry.kind === state.type) &&
+          (entry.kind !== 'config' || (state.channel === 'all' || entry.channel === state.channel) &&
+            (state.category === 'all' || entry.category === state.category)) &&
+          terms.every((term) => entry.search.includes(term));
+        entry.node.hidden = !match;
+        entry.node.classList.toggle('is-filter-hit', match && highlight);
+        if (!match) continue;
+        counts[entry.kind] += 1;
+        if (highlight && !firstHit) firstHit = entry;
+      }
+      const visible = counts.official + counts.field + counts.config;
+      shown += visible;
+      article.hidden = visible === 0;
+      rail.hidden = visible === 0;
+      dayCount.textContent = formatCopy('detail.timeline.groupCounts', counts);
+      railCount.textContent = dayCount.textContent;
+      for (const { kind, section, count } of sections) {
+        section.hidden = counts[kind] === 0;
+        count.textContent = String(counts[kind]);
+      }
     }
-  });
-  clearButton.addEventListener('click', () => {
-    searchInput.value = '';
-    state.search = '';
-    apply();
-    searchInput.focus();
-  });
-  jumpButton.addEventListener('click', jumpToFirst);
-  resetButton.addEventListener('click', () => {
-    searchInput.value = '';
-    state.search = '';
-    state.focus = 'relevant';
-    state.type = 'all';
-    state.channel = 'all';
-    for (const group of [focusFilter, typeFilter, channelFilter]) {
-      const buttons = [...group.querySelectorAll<HTMLButtonElement>('.timeline-filter-button')];
-      for (const button of buttons) {
-        const active = button.dataset.value === (group === focusFilter ? 'relevant' : 'all');
+    for (const group of [typeFilter, channelFilter, categoryFilter]) {
+      if (!group) continue;
+      const name = group.dataset.filter as keyof typeof state;
+      group.hidden = name !== 'type' && state.type !== 'all' && state.type !== 'config';
+      for (const button of group.querySelectorAll('button')) {
+        const active = state[name] === button.dataset.value;
         button.classList.toggle('is-active', active);
         button.setAttribute('aria-pressed', String(active));
       }
     }
+    resultCount.textContent = formatCopy('detail.timeline.filterCount', { shown, total });
+    firstMatch.hidden = !firstHit;
+    if (firstHit) firstMatch.textContent = formatCopy('detail.timeline.filterFirstMatch', {
+      date: firstHit.node.closest('.timeline-day')?.getAttribute('data-date') ?? '?',
+      version: firstHit.version, label: firstHit.label,
+    });
+    jumpButton.disabled = !firstHit;
+    empty.hidden = shown > 0;
+  }
+
+  let jumpTimer: number;
+  const jumpToFirst = () => firstHit?.node.scrollIntoView({ block: 'center' });
+  searchInput.addEventListener('input', () => {
+    apply();
+    window.clearTimeout(jumpTimer);
+    if (searchInput.value.trim().length >= 2) jumpTimer = window.setTimeout(jumpToFirst, 320);
+  });
+  const clear = () => {
+    window.clearTimeout(jumpTimer);
+    searchInput.value = '';
     apply();
     searchInput.focus();
+  };
+  searchInput.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') { event.preventDefault(); clear(); }
+    if (event.key === 'Enter') { event.preventDefault(); jumpToFirst(); }
+  });
+  clearButton.addEventListener('click', clear);
+  jumpButton.addEventListener('click', jumpToFirst);
+  resetButton.addEventListener('click', () => {
+    state.type = state.channel = state.category = 'all';
+    clear();
   });
 
-  const toolbar = h('div', {
-    class: 'timeline-toolbar',
-    children: [
-      h('div', {
-        class: 'timeline-search',
-        children: [
-          h('span', { class: 'timeline-search__label', copy: 'detail.timeline.filterSearchLabel' }),
-          searchInput,
-          clearButton,
-        ],
-      }),
-      h('div', {
-        class: 'timeline-filter-row',
-        children: [focusFilter, typeFilter, channelFilter],
-      }),
-      h('div', {
-        class: 'timeline-filter-meta',
-        children: [
-          h('div', {
-            class: 'timeline-filter-meta__left',
-            children: [resultCount, firstMatch, factsNote],
-          }),
-          h('div', {
-            class: 'timeline-filter-actions',
-            children: [jumpButton, resetButton],
-          }),
-          h('div', { class: 'timeline-filter-notes', children: [focusNote, filterNote] }),
-        ],
-      }),
-    ],
-  });
-
+  const toolbar = h('div', { class: 'timeline-toolbar', attrs: { id: 'gameplay' }, children: [
+    h('div', { class: 'timeline-search', children: [
+      h('label', { class: 'timeline-search__label', copy: 'detail.timeline.filterSearchLabel', attrs: { for: 'detail-timeline-query' } }),
+      searchInput, clearButton,
+    ] }),
+    h('div', { class: 'timeline-filter-row', children: [typeFilter, channelFilter, categoryFilter] }),
+    h('div', { class: 'timeline-filter-meta', children: [
+      h('div', { class: 'timeline-filter-meta__left', children: [resultCount, firstMatch] }),
+      h('div', { class: 'timeline-filter-actions', children: [jumpButton, resetButton] }),
+      channelFilter && h('p', { class: 'timeline-filter-note', copy: 'detail.timeline.filterNote' }),
+    ] }),
+  ] });
   apply();
-
-  return h('div', {
-    class: 'timeline-layout',
-    attrs: { id: 'dossier-changes' },
-    children: [
-      h('aside', {
-        class: 'timeline-rail',
-        children: [
-          h('p', { class: 'timeline-rail__title', copy: 'detail.timeline.rail' }),
-          h('nav', {
-            class: 'timeline-rail__nav',
-            attrs: { 'aria-label': formatCopy('detail.timeline.rail') },
-            children: railLinks,
-          }),
-        ],
-      }),
-      h('div', { class: 'timeline-feed', children: [toolbar, ...days, empty] }),
-    ],
-  });
+  return h('div', { class: 'timeline-layout', attrs: { id: 'dossier-changes' }, children: [
+    h('aside', { class: 'timeline-rail', children: [
+      h('p', { class: 'timeline-rail__title', copy: 'detail.timeline.rail' }),
+      h('nav', { class: 'timeline-rail__nav', attrs: { 'aria-label': formatCopy('detail.timeline.rail') },
+        children: cards.map(({ rail }) => rail) }),
+    ] }),
+    h('div', { class: 'timeline-feed', children: [toolbar, ...cards.map(({ article }) => article), empty] }),
+  ] });
 }
 
 function renderHistory(
   history: VehicleHistory | undefined,
   officialChanges: DossierChange[],
-  config: VehicleConfigHistory | null,
-): HTMLElement | null {
-  if (!history) return null;
+  gameplay: VehicleGameplay | null,
+): HTMLElement {
+  const timeline = renderTimeline(officialChanges, history?.changes ?? [], gameplay);
+  if (!history) return h('section', {
+    class: 'dossier-block history-block',
+    attrs: { id: 'dossier-history', 'aria-labelledby': 'dossier-history-title' },
+    children: [h('h2', { class: 'dossier-block__title', copy: 'detail.timeline.title', attrs: { id: 'dossier-history-title' } }), timeline],
+  });
+  const parameterCount = gameplay?.events.reduce((count, event) => count + event.changes.length, 0) ?? 0;
   const { coverage, summary } = history;
   const api = coverage.api;
   const datamine = coverage.datamine;
@@ -1389,35 +844,11 @@ function renderHistory(
               h('p', {
                 text: `${formatCopy('detail.history.first')}: ${datamine.firstGameVersion ?? '—'} / ${datamine.firstCommitDate ?? '—'} · ${formatCopy('detail.history.last')}: ${datamine.lastGameVersion ?? '—'} / ${datamine.lastCommitDate ?? '—'}`,
               }),
-              config
-                ? h('p', {
-                    copy: 'detail.config.coverage',
-                    vars: { commits: config.totals.commits, changes: config.totals.changes },
-                  })
-                : h('p', { copy: 'detail.config.noData' }),
-              config?.shared?.totals.changes
-                ? h('p', {
-                    copy: 'detail.config.sharedCoverage',
-                    vars: {
-                      files: config.shared.totals.files,
-                      commits: config.shared.totals.commits,
-                      changes: config.shared.totals.changes,
-                    },
-                  })
-                : null,
-              config?.sharedWeaponsTotals?.changes
-                ? h('p', {
-                    copy: 'detail.config.sharedWeaponCoverage',
-                    vars: {
-                      files: config.sharedWeaponsTotals.files,
-                      commits: config.sharedWeaponsTotals.commits,
-                      changes: config.sharedWeaponsTotals.changes,
-                    },
-                  })
-                : null,
             ],
           })
         : h('p', { copy: 'detail.history.datamineNoData' }),
+      gameplay ? h('p', { copy: 'gameplay.coverage', vars: { first: gameplay.bounds.from.version, last: gameplay.bounds.through.version } })
+        : h('p', { copy: 'gameplay.unavailable' }),
     ],
   });
 
@@ -1492,53 +923,6 @@ function renderHistory(
     vars: summary,
   });
 
-  const sharedWeaponFiles = config?.sharedWeapons ?? [];
-  const sharedWeaponFieldCount = sharedWeaponFiles.reduce((sum, file) => sum + file.fields.length, 0);
-  const sharedWeaponsCard = sharedWeaponFiles.length
-    ? h('details', {
-        class: 'shared-weapons',
-        children: [
-          h('summary', {
-            class: 'shared-weapons__summary',
-            children: [
-              h('span', { copy: 'detail.sharedWeapons.title' }),
-              h('span', {
-                class: 'shared-weapons__count',
-                copy: 'detail.sharedWeapons.coverage',
-                vars: { files: sharedWeaponFiles.length, fields: sharedWeaponFieldCount },
-              }),
-            ],
-          }),
-          h('p', { class: 'shared-weapons__note', copy: 'detail.sharedWeapons.note' }),
-          h('div', {
-            class: 'shared-weapons__files',
-            children: sharedWeaponFiles.map((file) =>
-              h('details', {
-                class: 'shared-weapon-file',
-                children: [
-                  h('summary', {
-                    class: 'shared-weapon-file__summary',
-                    children: [
-                      h('code', { text: file.name }),
-                      h('span', { text: `${file.fields.length} 项` }),
-                      externalLink(formatCopy('detail.sharedWeapons.source'), file.sourceUrl, 'history-link'),
-                    ],
-                  }),
-                  h('dl', {
-                    class: 'shared-weapon-file__fields',
-                    children: file.fields.slice(0, 40).flatMap((field) => [
-                      h('dt', { children: [h('span', { text: field.label }), h('code', { text: field.path })] }),
-                      h('dd', { text: field.displayValue ?? String(field.value) }),
-                    ]),
-                  }),
-                ],
-              }),
-            ),
-          }),
-        ],
-      })
-    : null;
-
   return h('section', {
     class: 'dossier-block history-block',
     attrs: { id: 'dossier-history', 'aria-labelledby': 'dossier-history-title' },
@@ -1560,7 +944,7 @@ function renderHistory(
                 vars: {
                   official: officialChanges.length,
                   field: history.changes.length,
-                  config: (config?.totals.changes ?? 0) + (config?.shared?.totals.changes ?? 0) + (config?.sharedWeaponsTotals?.changes ?? 0),
+                  config: parameterCount,
                 },
               }),
             ],
@@ -1568,7 +952,6 @@ function renderHistory(
         ],
       }),
       h('div', { class: 'history-coverage-grid', children: [apiCard, datamineCard, officialCard] }),
-      sharedWeaponsCard,
       h('div', {
         class: 'history-coverage-meta',
         children: [
@@ -1629,32 +1012,11 @@ function renderHistory(
           }),
         ],
       }),
-      renderTimeline(history, officialChanges, config),
-      config && config.transitions.length
-        ? h('div', {
-            children: [
-              h('p', {
-                class: 'history-small-note',
-                copy: 'detail.config.transitions',
-                vars: { count: config.transitions.length },
-              }),
-              h('p', { class: 'history-small-note', copy: 'detail.config.crossNote' }),
-            ],
-          })
-        : null,
-      config
-        ? h('p', { class: 'history-small-note', copy: 'detail.config.suppressed' })
-        : null,
-      config
-        ? h('p', {
-            class: 'history-small-note',
-            children: [externalLink(formatCopy('detail.config.rawDownload'), `/data/history/${config.vehicleId}.json`, 'history-link')],
-          })
-        : null,
-      h('p', { class: 'history-small-note', copy: 'detail.history.dateNote' }),
+      timeline,
     ],
   });
 }
+
 function setupTimelineRail(root: HTMLElement): void {
   const links = new Map(
     [...root.querySelectorAll<HTMLAnchorElement>('.timeline-rail__link')].map((link) => [
@@ -1685,7 +1047,7 @@ function setupTimelineRail(root: HTMLElement): void {
 function renderDossier(
   vehicle: VehicleRelease,
   dossier: VehicleDossier,
-  config: VehicleConfigHistory | null,
+  gameplay: VehicleGameplay | null,
 ): HTMLElement {
   const changes = changeMap(dossier);
   const identity = dossier.identity;
@@ -1844,11 +1206,11 @@ function renderDossier(
     ],
   });
 
-  const historySection = renderHistory(dossier.history, dossier.changes, config);
+  const historySection = renderHistory(dossier.history, dossier.changes, gameplay);
 
   return h('div', {
     class: 'dossier',
-    children: [breadcrumb, head, paramsSection, historySection],
+    children: [breadcrumb, head, renderMountedMissiles(gameplay), paramsSection, historySection],
   });
 }
 
@@ -1904,25 +1266,22 @@ export async function bootVehiclePage(vehicleId: string): Promise<void> {
     container.replaceChildren(loading);
     main.setAttribute('aria-busy', 'true');
     try {
-      const [response, configResponse] = await Promise.all([
+      const [response, gameplay] = await Promise.all([
         fetch(`/data/vehicles/${encodeURIComponent(vehicle.id)}.json`, {
           headers: { Accept: 'application/json' },
         }),
-        fetch(`/data/history/${encodeURIComponent(vehicle.id)}.json`, {
-          headers: { Accept: 'application/json' },
-        }).catch(() => null),
+        fetch(`/data/gameplay/vehicles/${encodeURIComponent(vehicle.id)}.json`)
+          .then(async (result) => result.ok ? await result.json() as VehicleGameplay : null)
+          .catch(() => null),
       ]);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const dossier = (await response.json()) as VehicleDossier;
       if (dossier.id !== vehicle.id) throw new Error('Dossier id mismatch');
-      let config: VehicleConfigHistory | null = null;
-      if (configResponse?.ok) {
-        const candidate = (await configResponse.json()) as VehicleConfigHistory;
-        if (candidate.vehicleId === vehicle.id) config = candidate;
-      }
-      const rendered = renderDossier(vehicle, dossier, config);
+      const rendered = renderDossier(vehicle, dossier, gameplay?.id === vehicle.id ? gameplay : null);
       container.replaceChildren(rendered);
       setupTimelineRail(rendered);
+      const target = document.getElementById(window.location.hash.slice(1));
+      if (target && rendered.contains(target)) target.scrollIntoView({ block: 'start' });
       main.removeAttribute('aria-busy');
     } catch (error) {
       console.error(error);
@@ -1946,4 +1305,35 @@ export async function bootVehiclePage(vehicleId: string): Promise<void> {
   if (import.meta.env.DEV) {
     void import('./editor').then(({ mountCopyEditor }) => mountCopyEditor());
   }
+}
+
+export async function bootMissilePage(id: string): Promise<void> {
+  const app = document.getElementById('app');
+  if (!app) return;
+  const content = h('div', { class: 'container' });
+  const main = h('main', { attrs: { id: 'main', tabindex: '-1' }, children: [content] });
+  app.replaceChildren(buildTopline(), buildHeader(), main, buildFooter());
+  const load = async () => {
+    main.setAttribute('aria-busy', 'true');
+    content.replaceChildren(h('p', { copy: 'gameplay.loadingMissile', attrs: { role: 'status' } }));
+    try {
+      const response = await fetch(`/data/gameplay/missiles/${encodeURIComponent(id)}.json`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const missile = await response.json() as MissileHistory;
+      if (missile.id !== id) throw new Error('Missile ID mismatch');
+      document.title = `${missile.name} · ${formatCopy('gameplay.missileTitle')} — ${formatCopy('brand.name')}`;
+      content.replaceChildren(renderMissile(missile));
+    } catch {
+      const retry = h('button', { class: 'btn', copy: 'detail.retry', attrs: { type: 'button' } });
+      retry.addEventListener('click', () => void load());
+      content.replaceChildren(h('div', { class: 'empty', children: [
+        h('p', { copy: 'gameplay.missileUnavailable' }), retry,
+        h('a', { class: 'source-link', copy: 'gameplay.backToMissiles', attrs: { href: '/?type=missile#timeline' } }),
+      ] }));
+    } finally {
+      main.removeAttribute('aria-busy');
+    }
+  };
+  await load();
+  if (import.meta.env.DEV) void import('./editor').then(({ mountCopyEditor }) => mountCopyEditor());
 }

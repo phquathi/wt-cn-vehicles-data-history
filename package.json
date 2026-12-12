@@ -10,6 +10,7 @@
   "scripts": {
     "data": "node scripts/parse-timeline.mjs",
     "data:check": "node scripts/parse-timeline.mjs --check",
+    "data:gameplay": "npm run data && node scripts/history/build-gameplay.mjs",
     "dev": "npm run data && vite",
     "build": "npm run data && tsc --noEmit && vite build && node scripts/build-vehicle-pages.mjs",
     "preview": "vite preview",

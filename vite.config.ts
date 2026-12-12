@@ -153,13 +153,13 @@ function heroPreloadPlugin(): Plugin {
   };
 }
 
-/** Serve /vehicle/<id>/ through the SPA entry during development. */
-function vehicleRoutePlugin(): Plugin {
+/** Serve both dossier routes through the SPA entry during development. */
+function dossierRoutePlugin(): Plugin {
   return {
-    name: 'wt-vehicle-route',
+    name: 'wt-dossier-route',
     configureServer(server) {
       server.middlewares.use((request, _response, next) => {
-        if (request.url && /^\/vehicle\/[^/?#]+\/?(?:\?.*)?$/.test(request.url)) {
+        if (request.url && /^\/(?:vehicle|missile)\/[a-z\d._-]+\/?(?:\?.*)?$/i.test(request.url)) {
           request.url = '/index.html';
         }
         next();
@@ -169,7 +169,7 @@ function vehicleRoutePlugin(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [copyEditorPlugin(), heroPreloadPlugin(), vehicleRoutePlugin()],
+  plugins: [copyEditorPlugin(), heroPreloadPlugin(), dossierRoutePlugin()],
   build: {
     target: 'es2020',
     outDir: 'dist',

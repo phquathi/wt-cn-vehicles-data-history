@@ -488,6 +488,25 @@ button:disabled {
   grid-column: span 8;
 }
 
+.filters--missile :is(.field--scope, .field--rank, .field--acq) {
+  display: none;
+}
+
+.missile-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 15px;
+  min-width: 0;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.missile-row .vrow__name-link {
+  font-size: 1.05rem;
+}
+
 .filters__actions {
   display: flex;
   align-items: flex-end;

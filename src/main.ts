@@ -3,6 +3,7 @@ import rawData from './generated/timeline.json';
 import { formatCopy, type CopyVars } from './copy';
 import { h, externalLink, setCopyContent, type Child } from './dom';
 import { markdownToText } from './markdown';
+import { missileHref, mountChannel, type MissileIndex, type MissileListing, type Mount } from './gameplay';
 import type {
   AcquisitionFilter,
   Category,
@@ -28,6 +29,7 @@ const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
 const RANK_CHOICES = [9, 8, 7, 6, 5, 4, 3, 1] as const;
 const AVAILABLE_YEARS = data.stats.years.map((year) => year.year);
 const DEFAULT_STATE: FilterState = {
+  type: 'all',
   scope: 'high',
   rankMin: 7,
   category: 'all',
@@ -89,6 +91,8 @@ function withSeparators(parts: Array<string | HTMLElement>): Child[] {
 
 function readState(): FilterState {
   const params = new URLSearchParams(window.location.search);
+  const requestedType = params.get('type');
+  const type = requestedType === 'vehicle' || requestedType === 'missile' ? requestedType : 'all';
   const scope: Scope = params.get('scope') === 'all' ? 'all' : 'high';
 
   const rankRaw = Number(params.get('rank'));
@@ -116,11 +120,12 @@ function readState(): FilterState {
   const q = (params.get('q') ?? '').trim().slice(0, 80);
   const sort: SortOrder = params.get('sort') === 'desc' ? 'desc' : 'asc';
 
-  return { scope, rankMin, category, acquisition, year, status, q, sort };
+  return { type, scope, rankMin, category, acquisition, year, status, q, sort };
 }
 
 function stateToQuery(state: FilterState): string {
   const params = new URLSearchParams();
+  if (state.type !== 'all') params.set('type', state.type);
   if (state.scope !== DEFAULT_STATE.scope) params.set('scope', state.scope);
   if (state.scope === 'high' && state.rankMin !== DEFAULT_STATE.rankMin) {
     params.set('rank', String(state.rankMin));
@@ -143,6 +148,7 @@ function writeState(state: FilterState, mode: 'push' | 'replace'): void {
 
 function isDefaultState(state: FilterState): boolean {
   return (
+    state.type === 'all' &&
     state.scope === DEFAULT_STATE.scope &&
     state.rankMin === DEFAULT_STATE.rankMin &&
     state.category === 'all' &&
@@ -156,6 +162,7 @@ function isDefaultState(state: FilterState): boolean {
 
 function activeFilterCount(state: FilterState): number {
   let count = 0;
+  if (state.type !== 'all') count += 1;
   if (state.scope !== DEFAULT_STATE.scope) count += 1;
   if (state.scope === 'high' && state.rankMin !== DEFAULT_STATE.rankMin) count += 1;
   if (state.category !== 'all') count += 1;
@@ -179,6 +186,7 @@ function matchesStatus(vehicle: VehicleRelease, filter: StatusFilter): boolean {
 }
 
 function filterVehicles(state: FilterState): VehicleRelease[] {
+  if (state.type === 'missile') return [];
   const query = normalize(state.q);
   const filtered = vehicles.filter((vehicle) => {
     if (state.scope === 'high' && vehicle.rank !== null && vehicle.rank < state.rankMin) return false;
@@ -200,11 +208,33 @@ interface TimelineEvent {
   date: string;
   version: string;
   dateType: string;
-  dateTypeKey: VehicleDateTypeKey;
+  dateTypeKey: VehicleDateTypeKey | 'missile';
   vehicles: VehicleRelease[];
+  missiles: TimelineMissile[];
 }
 
-function buildEvents(list: VehicleRelease[]): TimelineEvent[] {
+interface TimelineMissile {
+  listing: MissileListing;
+  mount: Mount;
+}
+
+function filterMissiles(missiles: MissileListing[], state: FilterState): TimelineMissile[] {
+  if (state.type === 'vehicle' || state.status === 'active') return [];
+  const query = normalize(state.q);
+  const results: TimelineMissile[] = [];
+  for (const listing of missiles) {
+    const mount = state.status === 'served' ? listing.firstLive : listing.firstSeen;
+    if (!mount || state.status === 'dev' && mount.channel !== 'dev') continue;
+    const carrier = vehicles.find(({ id }) => id === mount.vehicleId);
+    if (state.category !== 'all' && carrier?.category !== state.category) continue;
+    if (state.year !== 'all' && !mount.date.startsWith(state.year)) continue;
+    if (query && !normalize(`${listing.name} ${listing.id} ${mount.vehicleName} ${mount.version}`).includes(query)) continue;
+    results.push({ listing, mount });
+  }
+  return results;
+}
+
+function buildEvents(list: VehicleRelease[], missiles: TimelineMissile[], sort: SortOrder): TimelineEvent[] {
   const map = new Map<string, TimelineEvent>();
   for (const vehicle of list) {
     const key = `${vehicle.date}|${vehicle.version}|${vehicle.dateType}`;
@@ -217,12 +247,23 @@ function buildEvents(list: VehicleRelease[]): TimelineEvent[] {
         dateType: vehicle.dateType,
         dateTypeKey: vehicle.dateTypeKey,
         vehicles: [],
+        missiles: [],
       };
       map.set(key, event);
     }
     event.vehicles.push(vehicle);
   }
-  return [...map.values()];
+  for (const missile of missiles) {
+    const { date, version, channel } = missile.mount;
+    const major = version.split('.').slice(0, 2).join('.');
+    const matching = [...map.values()].find((event) => event.date === date && event.version === major &&
+      (channel === 'live' ? event.dateTypeKey === 'release' : event.dateTypeKey === 'devserver'));
+    const key = matching?.key ?? `${date}|${version}|missile`;
+    const event = map.get(key) ?? { key, date, version, dateType: '', dateTypeKey: 'missile', vehicles: [], missiles: [] };
+    event.missiles.push(missile);
+    map.set(key, event);
+  }
+  return [...map.values()].sort((a, b) => (sort === 'asc' ? 1 : -1) * a.date.localeCompare(b.date));
 }
 
 function groupByYear(events: TimelineEvent[]): Array<[string, TimelineEvent[]]> {
@@ -293,6 +334,7 @@ function sectionHead(id: string, titleKey: string, noteKey: string, vars?: CopyV
 }
 
 interface ShellRefs {
+  typeSelect: HTMLSelectElement;
   scopeSelect: HTMLSelectElement;
   rankSelect: HTMLSelectElement;
   categorySelect: HTMLSelectElement;
@@ -433,6 +475,7 @@ function buildShell(app: HTMLElement): ShellRefs {
     ],
   });
 
+  const type = selectField('f-type', 'gameplay.filterRelease', ['all', 'vehicle', 'missile'].map((value) => ({ value, labelKey: `gameplay.release.${value}` })), 'field--type');
   const scope = selectField(
     'f-scope',
     'filters.scope.label',
@@ -531,6 +574,7 @@ function buildShell(app: HTMLElement): ShellRefs {
   const grid = h('div', {
     class: 'filters__grid',
     children: [
+      type.field,
       scope.field,
       rank.field,
       category.field,
@@ -653,6 +697,7 @@ function buildShell(app: HTMLElement): ShellRefs {
   app.replaceChildren(topline, header, main, footer);
 
   return {
+    typeSelect: type.select,
     scopeSelect: scope.select,
     rankSelect: rank.select,
     categorySelect: category.select,
@@ -957,7 +1002,7 @@ function createVehicleRow(vehicle: VehicleRelease): HTMLElement {
 
 function renderEvent(event: TimelineEvent): HTMLElement {
   const version = versionByNumber.get(event.version);
-  const isDev = event.dateTypeKey === 'devserver';
+  const isDev = event.dateTypeKey === 'devserver' || event.dateTypeKey === 'missile' && event.missiles.every(({ mount }) => mount.channel === 'dev');
   const hasActive = event.vehicles.some((vehicle) => vehicle.statusKey === 'active');
   const className = `node${isDev ? ' node--dev' : hasActive ? ' node--active' : ''}`;
 
@@ -979,7 +1024,7 @@ function renderEvent(event: TimelineEvent): HTMLElement {
   const head = h('header', {
     class: 'node__head',
     children: [
-      h('p', { class: 'node__kicker', copy: `dateType.${event.dateTypeKey}` }),
+      h('p', { class: 'node__kicker', copy: event.dateTypeKey === 'missile' ? 'gameplay.release.missile' : `dateType.${event.dateTypeKey}` }),
       h('h4', {
         class: 'node__title',
         children: [
@@ -988,7 +1033,7 @@ function renderEvent(event: TimelineEvent): HTMLElement {
         ],
       }),
       h('div', { class: 'node__links', children: versionLinks }),
-      h('span', {
+      event.vehicles.length > 0 && h('span', {
         class: 'node__count',
         copy: 'timeline.node.count',
         vars: { count: event.vehicles.length },
@@ -996,7 +1041,7 @@ function renderEvent(event: TimelineEvent): HTMLElement {
     ],
   });
 
-  const warning = isDev
+  const warning = event.dateTypeKey === 'devserver'
     ? h('p', {
         class: 'node__warning',
         children: [
@@ -1025,6 +1070,19 @@ function renderEvent(event: TimelineEvent): HTMLElement {
     });
   }).filter((group): group is HTMLElement => group !== null);
 
+  if (event.missiles.length) groups.push(h('section', {
+    class: 'group missile-group',
+    children: [
+      h('h5', { class: 'group__title', copy: 'gameplay.missiles', vars: { count: event.missiles.length } }),
+      h('ul', { class: 'vlist', children: event.missiles.map(({ listing, mount }) => h('li', {
+        class: 'missile-row', children: [
+          h('a', { class: 'vrow__name-link', text: listing.name, attrs: { href: missileHref(listing.id) } }),
+          h('span', { class: 'vrow__meta', children: withSeparators([mount.vehicleName, mount.version, mountChannel(mount), ...(listing.variant ? [listing.variant] : [])]) }),
+        ],
+      })) }),
+    ],
+  }));
+
   return h('article', {
     class: className,
     children: [
@@ -1042,6 +1100,7 @@ function renderEvent(event: TimelineEvent): HTMLElement {
 
 function renderYearGroup(year: string, events: TimelineEvent[]): HTMLElement {
   const records = events.reduce((sum, event) => sum + event.vehicles.length, 0);
+  const missileCount = events.reduce((sum, event) => sum + event.missiles.length, 0);
   const versionCount = new Set(events.map((event) => event.version)).size;
   const headingId = `year-${year}-heading`;
 
@@ -1061,6 +1120,7 @@ function renderYearGroup(year: string, events: TimelineEvent[]): HTMLElement {
             class: 'year-head__main',
             children: [
               h('span', { copy: 'timeline.year.records', vars: { records } }),
+              missileCount > 0 && h('span', { copy: 'gameplay.missiles', vars: { count: missileCount } }),
               h('span', { copy: 'timeline.year.nodes', vars: { nodes: events.length } }),
               h('span', { copy: 'timeline.year.versions', vars: { versions: versionCount } }),
             ],
@@ -1085,8 +1145,10 @@ function boot(): void {
 
   let state = readState();
   let searchTimer = 0;
+  let missileIndex: MissileListing[] = [];
 
   const collectState = (): FilterState => ({
+    type: refs.typeSelect.value as FilterState['type'],
     scope: refs.scopeSelect.value === 'all' ? 'all' : 'high',
     rankMin: Number(refs.rankSelect.value) || DEFAULT_STATE.rankMin,
     category: refs.categorySelect.value as CategoryFilter,
@@ -1098,6 +1160,8 @@ function boot(): void {
   });
 
   const syncUi = (): void => {
+    refs.typeSelect.value = state.type;
+    refs.filtersForm.classList.toggle('filters--missile', state.type === 'missile');
     refs.scopeSelect.value = state.scope;
     refs.rankSelect.value = String(state.rankMin);
     refs.rankField.hidden = state.scope !== 'high';
@@ -1111,7 +1175,7 @@ function boot(): void {
     refs.clearButton.disabled = isDefaultState(state);
 
     const unknownRanks = vehicles.filter((vehicle) => vehicle.rank === null).length;
-    refs.rankNote.hidden = state.scope !== 'high';
+    refs.rankNote.hidden = state.scope !== 'high' || state.type === 'missile';
     setCopyContent(refs.rankNote, 'filters.rankNote', {
       rank: ROMAN[state.rankMin] ?? state.rankMin,
       unknown: unknownRanks,
@@ -1166,12 +1230,14 @@ function boot(): void {
 
   const refresh = (): void => {
     const visible = filterVehicles(state);
-    const events = buildEvents(visible);
+    const missiles = filterMissiles(missileIndex, state);
+    const events = buildEvents(visible, missiles, state.sort);
     renderTimeline(events);
     updateYearJump(events);
-    setCopyContent(refs.resultLine, 'results.summary', {
+    setCopyContent(refs.resultLine, state.type === 'missile' ? 'gameplay.resultsMissiles' : 'gameplay.results', {
       visible: visible.length,
       total: data.stats.totalVehicles,
+      missiles: missiles.length,
       nodes: events.length,
     });
     syncUi();
@@ -1191,6 +1257,7 @@ function boot(): void {
   };
 
   for (const select of [
+    refs.typeSelect,
     refs.scopeSelect,
     refs.rankSelect,
     refs.categorySelect,
@@ -1296,6 +1363,15 @@ function boot(): void {
   if (import.meta.env.DEV) {
     void import('./editor').then(({ mountCopyEditor }) => mountCopyEditor());
   }
+  void fetch('/data/gameplay/missiles/index.json').then(async (response) => {
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const index = await response.json() as MissileIndex;
+    missileIndex = index.missiles;
+    refresh();
+  }).catch(() => {
+    const status = h('p', { class: 'filters__note', copy: 'gameplay.missileIndexUnavailable', attrs: { role: 'status' } });
+    refs.resultLine.after(status);
+  });
   if (window.location.hash.length > 1) {
     const initialTarget = document.getElementById(window.location.hash.slice(1));
     if (initialTarget) {
@@ -1314,10 +1390,11 @@ function boot(): void {
   });
 }
 
-const vehicleRoute = window.location.pathname.match(/^\/vehicle\/([^/]+)\/?$/);
-if (vehicleRoute) {
-  void import('./detail').then(({ bootVehiclePage }) => {
-    void bootVehiclePage(decodeURIComponent(vehicleRoute[1]));
+const detailRoute = window.location.pathname.match(/^\/(vehicle|missile)\/([a-z0-9._-]+)\/?$/i);
+if (detailRoute) {
+  void import('./detail').then(({ bootVehiclePage, bootMissilePage }) => {
+    const open = detailRoute[1] === 'vehicle' ? bootVehiclePage : bootMissilePage;
+    void open(detailRoute[2]);
   });
 } else {
   boot();

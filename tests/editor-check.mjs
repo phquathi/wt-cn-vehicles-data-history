@@ -132,11 +132,16 @@ try {
   await page.waitForSelector('#params-collapse > summary');
   await page.locator('#params-collapse > summary').click();
   await page.waitForSelector('.dossier-section');
-  await page.locator('.dossier-block__title').first().dblclick();
+  await page.locator('#dossier-params-title').dblclick();
   await page.waitForSelector('dialog.copy-dialog[open]');
   check('载具档案文案可双击编辑', (await page.locator('.copy-edit__key').textContent()) === 'detail.params.title');
   await page.keyboard.press('Escape');
   check('载具档案编辑器可关闭', !(await page.locator('dialog.copy-dialog[open]').count()));
+
+  await page.goto(`${BASE}missile/cn_pl12/`, { waitUntil: 'networkidle' });
+  await page.locator('#gameplay-heading').dblclick();
+  await page.waitForSelector('dialog.copy-dialog[open]');
+  check('导弹开发路由与参数区文案编辑生效', (await page.locator('.copy-edit__key').textContent()) === 'gameplay.missileTitle');
 } catch (error) {
   failures.push({ name: '编辑器测试异常', detail: error instanceof Error ? error.stack ?? error.message : String(error) });
 } finally {

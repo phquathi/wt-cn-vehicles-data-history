@@ -18,6 +18,7 @@ const SHOTS = path.join(ROOT, 'tests', 'screenshots');
 const BASE = process.env.BASE_URL || 'http://127.0.0.1:4173/';
 const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'generated', 'timeline.json'), 'utf8'));
 const TOTAL = DATA.vehicles.length;
+const gameplay = (file) => JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'gameplay', file), 'utf8'));
 
 let passed = 0;
 const failures = [];
@@ -113,17 +114,24 @@ try {
   const dossierFiles = fs.readdirSync(path.join(DIST, 'data', 'vehicles')).filter((f) => f.endsWith('.json') && f !== 'index.json');
   check('84 个静态档案页', staticPages === TOTAL, String(staticPages));
   check('84 个档案 JSON', dossierFiles.length === TOTAL, String(dossierFiles.length));
-  const historyFiles = fs.readdirSync(path.join(DIST, 'data', 'history')).filter((f) => f.endsWith('.json') && f !== 'index.json' && f !== 'field-glossary.json');
-  check('84 个客户端配置 JSON', historyFiles.length === TOTAL, String(historyFiles.length));
-  check('客户端配置总变化量充足', historyFiles.reduce((sum, f) => sum + JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'history', f), 'utf8')).totals.changes, 0) > 20000);
-  const sharedWeaponVehicles = historyFiles.filter((f) => (JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'history', f), 'utf8')).sharedWeapons ?? []).length > 0).length;
-  check('84 台都有共享武器文件当前值', sharedWeaponVehicles === TOTAL, String(sharedWeaponVehicles));
-  const j10aHistory = JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'history', '2.39-j-10a.json'), 'utf8'));
-  check('J-10A 有 PL12 共享武器历史变化', (j10aHistory.sharedWeaponsHistory ?? []).some((commit) => /cn_pl12\.blkx$/i.test(commit.dependencyPath) && commit.changeCount > 0));
+  const vehicleHistories = DATA.vehicles.map(({ id }) => gameplay(`vehicles/${id}.json`));
+  check('每台载具有单独的有效参数历史', vehicleHistories.every((data, index) => data.id === DATA.vehicles[index].id && Array.isArray(data.events)));
+  const { missiles } = gameplay('missiles/index.json');
+  check('导弹首见索引与静态路由、档案数据一致', missiles.length > 0 && missiles.every(({ id, firstSeen }) =>
+    fs.existsSync(path.join(DIST, 'missile', id, 'index.html')) && gameplay(`missiles/${id}.json`).firstSeen.commit === firstSeen.commit));
+  check('档案索引排除作为火箭存储的制导炸弹', !missiles.some(({ id }) => id === 'ch_gb6a_cluster'));
+  const pl12 = gameplay('missiles/cn_pl12.json');
+  check('PL-12 首见由 J-8F 挂载证明，时间早于 J-10A', pl12.firstSeen.vehicleId === '2.27-j-8f' && pl12.firstSeen.version === '2.36.0.16' &&
+    pl12.firstSeen.evidence[0].field.includes('Weapon') && pl12.firstSeen.evidence.at(-1).file.includes('cn_pl12'));
+  const hj8 = gameplay('missiles/cn_hj_8c.json');
+  check('识别没有 guidanceType 的早期 HJ-8C', hj8.firstSeen.date < '2023-01-01' && hj8.firstSeen.evidence.length >= 3);
+  const j10aHistory = gameplay('vehicles/2.39-j-10a.json');
+  check('J-10A 有带来源的推力和 PL-12 参数变化', j10aHistory.events.some(({ changes }) => changes.some((row) => row.id.startsWith('engine-thrust'))) &&
+    j10aHistory.events.some(({ changes }) => changes.some((row) => row.group === 'missile' && row.scope === 'PL-12' && row.after.mount)));
   check('84 条时间线记录', TOTAL === 84, String(TOTAL));
-  const type69History = JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'history', '2.19-type-69-iia.json'), 'utf8'));
-  const massChange = type69History.commits.flatMap((commit) => commit.changes).find((change) => change.fieldPath === '/VehiclePhys/Mass/TakeOff');
-  check('质量增加被判定为削弱', massChange?.direction === 'nerf', massChange?.direction);
+  const tor = gameplay('vehicles/2.21-tor-m1.json');
+  check('Tor-M1 游戏发动机功率变化可定位至原字段', tor.events.some(({ changes }) =>
+    changes.some((row) => row.id === 'engine-power' && row.before.value === 840 && row.after.value === 780 && row.direction === 'nerf')));
 
   /* ---------------------------------------------------------------- */
   console.log('\n== 2. Timeline ==');
@@ -134,7 +142,9 @@ try {
   check('默认高阶时间线渲染', (await main.page.locator('.vrow').count()) > 0);
   check('全部载具表 84 行', (await main.page.locator('.vtable tbody tr').count()) === TOTAL);
   check('载具图使用本地路径', (await main.page.locator('img.vrow__thumb').evaluateAll((nodes) => nodes.every((img) => img.getAttribute('src')?.startsWith('/assets/vehicles/')))));
-  check('型号链接到档案页', (await main.page.locator('.vrow__name-link').first().getAttribute('href'))?.startsWith('/vehicle/'));
+  check('型号链接到档案页', (await main.page.locator('.vrow .vrow__name-link').first().getAttribute('href'))?.startsWith('/vehicle/'));
+  check('载具与导弹共用同一条按日期排序的时间线', (await main.page.locator('#timeline .missile-row').count()) > 0 &&
+    (await main.page.locator('#timeline .node__date').allTextContents()).every((date, index, all) => index === 0 || all[index - 1] <= date));
   check('页面无控制台错误', main.errors.length === 0, main.errors.join(' | '));
   const blocked = main.external.filter((url) => !/kaspersky-labs\.com|kis\.v2\.scr/i.test(url));
   check('主页面无外部请求', blocked.length === 0, blocked.join(', '));
@@ -146,8 +156,19 @@ try {
   check('范围切到全部后 84 条', allVisible === TOTAL, String(allVisible));
   await main.page.fill('#f-q', 'ZTZ99A');
   await main.page.waitForTimeout(350);
-  check('搜索筛选生效', (await main.page.locator('.vrow').count()) > 0 && (await main.page.locator('.vrow__name-link').allTextContents()).every((text) => /ZTZ99A|99A/.test(text)));
+  check('搜索筛选生效', (await main.page.locator('.vrow').count()) > 0 && (await main.page.locator('.vrow .vrow__name-link').allTextContents()).every((text) => /ZTZ99A|99A/.test(text)));
   await main.page.screenshot({ path: path.join(SHOTS, 'final-timeline.png') });
+  await main.page.selectOption('#f-type', 'missile');
+  await main.page.fill('#f-q', 'PL-12');
+  await main.page.locator('.missile-row a[href="/missile/cn_pl12/"]').first().click();
+  await main.page.waitForSelector('.missile-title');
+  check('首页可筛选并打开 PL-12 独立档案', (await main.page.locator('h1').textContent()) === 'PL-12');
+  check('导弹详情展示挂载证据与前后数值', (await main.page.locator('.gameplay-proof').count()) > 1 &&
+    (await main.page.locator('.gameplay-change__values').count()) > 0);
+  await main.page.goto(`${BASE}missile/239mm_9m331/`, { waitUntil: 'networkidle' });
+  const missileChanges = await main.page.locator('.gameplay-change').allTextContents();
+  check('9M331 详情区分最大过载与制导指令过载', missileChanges.some((text) => /最大过载.*16 g.*30 g/.test(text)) &&
+    missileChanges.some((text) => text.includes('视线指令制导指令过载上限')));
   const mobile = await newSession(browser, 390, 844);
   sessions.push(mobile.context);
   await mobile.page.goto(BASE, { waitUntil: 'networkidle' });
@@ -155,6 +176,9 @@ try {
   const mobileOverflow = await mobile.page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
   check('移动端时间线无横向溢出', mobileOverflow);
   await mobile.page.screenshot({ path: path.join(SHOTS, 'final-mobile.png') });
+  await mobile.page.goto(`${BASE}missile/239mm_9m331/`, { waitUntil: 'networkidle' });
+  await mobile.page.locator('.gameplay-change__sources summary').first().click();
+  check('移动端导弹参数与展开的证据无横向溢出', await mobile.page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth));
 
   /* ---------------------------------------------------------------- */
   console.log('\n== 3. Vehicle dossier ==');
@@ -190,49 +214,54 @@ try {
   console.log('\n== 5. Historical versions ==');
   check('历史版本区存在', (await page.locator('#dossier-history').count()) === 1);
   check('API / Datamine / 官方三张覆盖卡', (await page.locator('.history-card').count()) === 3);
-  check('字段级历史变更已生成', (await page.locator('.history-change').count()) > 0, String(await page.locator('.history-change').count()));
+  check('字段级历史变更已生成', (await page.locator('.timeline-day__group--field .history-change').count()) > 0);
   check('增强与削弱均有着色', (await page.locator('.history-change--buff').count()) > 0 && (await page.locator('.history-change--nerf').count()) > 0);
   check('API 来源 URL 保留', (await page.locator('a[href*="wtvehiclesapi.duckdns.org/api/vehicles/cn_ztz_99a?version="]').count()) > 0);
   check('Datamine Commit 链接保留', (await page.locator('a[href*="github.com/gszabi99/War-Thunder-Datamine/commit/"]').count()) > 0);
-  check('Datamine 客户端配置已接入', (await page.locator('.config-commit').count()) > 0, String(await page.locator('.config-commit').count()));
-  await page.locator('.config-commit summary').first().click();
-  check('配置提交可展开字段差异', (await page.locator('.config-change').count()) > 0);
-  check('配置差异有独立旧值/新值面板', (await page.locator('.config-diff__old').count()) > 0 && (await page.locator('.config-diff__new').count()) > 0);
-  check('每项配置变化都有 AI 语义解读', (await page.locator('.config-change__ai').count()) === (await page.locator('.config-change').count()) && (await page.locator('.config-change__ai p').first().textContent()).length > 15);
-  check('AI 解读拆分字段含义/本次变化/通常影响', (await page.locator('.config-change__ai-row').count()) === (await page.locator('.config-change').count()) * 3);
-  check('配置变化保留 Commit/来源', (await page.locator('.config-commit__meta a[href*="github.com/gszabi99/War-Thunder-Datamine"]').count()) > 0);
-  check('配置通道与类别标签可见', (await page.locator('.config-channel').count()) > 0 && (await page.locator('.config-category').count()) > 0);
-  check('共享武器文件当前值卡片存在', (await page.locator('.shared-weapons').count()) === 1 && (await page.locator('.shared-weapon-file').count()) > 0);
+  check('载具档案只有一条时间线，解包参数使用快照卡片样式', (await page.locator('.timeline-layout').count()) === 1 &&
+    (await page.locator('.timeline-day__group--config .history-change.timeline-parameter').count()) > 0 && (await page.locator('.gameplay-feed').count()) === 0);
+  const reloadRow = page.locator('.timeline-parameter[data-version="2.53.0.39"][data-category="reload"]');
+  check('99A 装填显示有效值和增强方向', (await reloadRow.count()) === 1 && /增强.*7\.102 s.*6\.667 s/.test(await reloadRow.textContent()));
+  await reloadRow.locator('summary').click();
+  check('99A 装填前后分别引用主炮底值和载具覆盖', await reloadRow.locator('a[href*="125mm_type_99a_user_cannon.blkx"]').first().isVisible() &&
+    await reloadRow.locator('a[href*="cn_ztz_99a.blkx"]').first().isVisible());
+  const armorRows = await page.locator('.timeline-parameter[data-category="armor"]').allTextContents();
+  check('装甲以部件毫米数展示，避免将部件消失写成等效 0 mm', armorRows.some((text) => text.includes('标称装甲') && text.includes('mm')) &&
+    armorRows.every((text) => !text.includes('移除炮盾装甲合计')));
   check('2.17 覆盖由 Datamine 而非 API 标记', (await page.locator('.history-card').nth(0).textContent()).includes('2.17 覆盖：否') && (await page.locator('.history-card').nth(1).textContent()).includes('2.17 覆盖：是'));
   check('时间线日期栏与日期组一一对应', (await page.locator('.timeline-rail__link').count()) === (await page.locator('.timeline-day').count()));
   const railDates = await page.locator('.timeline-rail__date').allTextContents();
   check('时间线由新到旧排序', railDates.every((date, index) => index === 0 || railDates[index - 1] >= date), railDates.join(' > '));
   check('日期栏锚点指向时间线分组', (await page.locator('.timeline-rail__link').first().getAttribute('href')) === `#${await page.locator('.timeline-day').first().getAttribute('id')}`);
-  const combinedGroups = await page.locator('.timeline-day').evaluateAll((days) => days.some((day) => day.querySelector('.change') && day.querySelector('.history-change')));
-  check('官方更新与字段变化按日期合并', combinedGroups);
+  const combinedGroups = await page.locator('.timeline-day').evaluateAll((days) => days.some((day) =>
+    day.querySelector('.timeline-day__group--official') && day.querySelector('.timeline-day__group--field')));
+  check('官方更新与字段变化仍按日期合并', combinedGroups);
+  check('同日官方更新和解包参数共用日期节点', (await page.locator('#timeline-20240910 .timeline-day__group--official').count()) === 1 &&
+    (await page.locator('#timeline-20240910 .timeline-day__group--config').count()) === 1);
   await page.locator('.timeline-rail__link').nth(1).click();
   check('点击日期栏可快速定位', page.url().includes('#timeline-'));
   const timelineSearch = page.locator('.timeline-search__input');
-  check('时间线有搜索框与筛选按钮', (await timelineSearch.count()) === 1 && (await page.locator('.timeline-filter-button').count()) >= 7);
-  check('默认重要数据筛选隐藏无关条目', (await page.locator('.timeline-filter-group').first().getByRole('button', { name: '重要数据' }).getAttribute('aria-pressed')) === 'true' && (await page.locator('.config-change[data-focus="irrelevant"][hidden]').count()) > 0);
-  const reloadCommit = page.locator('.config-commit').filter({ hasText: '2.53.0.39' }).first();
-  const reloadText = await reloadCommit.textContent();
-  check('99A 装填链同时包含 7.1→7.0 与 7.0→6.7', reloadText.includes('7.1 s') && reloadText.includes('7.0 s') && reloadText.includes('6.7 s') && reloadText.includes('派生对比'));
-  const armorCommit = page.locator('.config-commit').filter({ hasText: '移除炮盾装甲合计' }).first();
-  const armorText = await armorCommit.textContent();
-  check('99A 2024-09-10 装甲削弱 100 mm 可见', armorText.includes('2024-09-10') && armorText.includes('100 mm') && armorText.includes('0 mm') && armorText.includes('削弱'));
-  await timelineSearch.fill('7.1 s');
-  check('搜索能定位 99A 装填变化', (await page.locator('.timeline-filter-status').textContent()).includes('显示') && (await page.locator('.timeline-day:visible').count()) === 1 && (await page.locator('.config-commit:visible').filter({ hasText: '2.53.0.39' }).count()) === 1);
+  check('官方日志与历史快照仍可搜索和筛选', (await timelineSearch.count()) === 1 && (await page.locator('.timeline-filter-button').count()) >= 3);
+  await timelineSearch.fill('2.53.0.39 装填');
+  check('同一个搜索框可用版本和参数定位装填，日期栏同步', (await page.locator('.timeline-parameter:visible').count()) === 1 &&
+    await reloadRow.isVisible() && (await page.locator('.timeline-rail__link:visible').count()) === 1 &&
+    (await page.locator('.timeline-rail__link:visible').getAttribute('href')) === '#timeline-20251225');
+  await timelineSearch.fill('shotfreq 7.102');
+  check('统一搜索命中解包原始字段和有效值', await reloadRow.isVisible() && (await page.locator('.timeline-parameter:visible').count()) === 1);
+  await page.locator('.timeline-search__clear').click();
+  await page.locator('[data-filter="type"] [data-value="config"]').click();
+  await page.locator('[data-filter="category"] [data-value="armor"]').click();
+  await page.locator('[data-filter="channel"] [data-value="dev"]').click();
+  const filtered = await page.locator('.timeline-parameter:visible').evaluateAll((rows) => rows.map((row) => [row.dataset.category, row.dataset.channel]));
+  check('类型、装甲类别和开发线可组合筛选', filtered.length > 0 && filtered.every(([category, channel]) => category === 'armor' && channel === 'dev') &&
+    (await page.locator('.timeline-day__group--official:visible, .timeline-day__group--field:visible').count()) === 0 &&
+    (await page.locator('.timeline-rail__link:visible').count()) === 1);
+  await page.getByRole('button', { name: '重置筛选' }).click();
+  await timelineSearch.fill('烟雾弹');
   check('搜索命中项有高亮与首个匹配提示', (await page.locator('.is-filter-hit').count()) > 0 && (await page.locator('.timeline-filter-first').first().textContent()).includes('首个匹配'));
   await timelineSearch.fill('zzzz-no-such-change');
   check('搜索无匹配时显示空状态', (await page.locator('.timeline-filter-empty:visible').count()) === 1);
   await page.locator('.timeline-search__clear').click();
-  await page.locator('.timeline-filter-group').nth(1).getByRole('button', { name: '客户端配置' }).click();
-  check('类型筛选只保留客户端配置', (await page.locator('.change:visible').count()) === 0 && (await page.locator('.config-commit:visible').count()) > 0);
-  await page.locator('.timeline-filter-group').nth(2).getByRole('button', { name: '跨渠道' }).click();
-  check('跨渠道筛选可定位派生对比', (await page.locator('.config-commit:visible').count()) > 0 && (await page.locator('.config-commit:visible').filter({ hasText: '2.53.0.39' }).count()) === 1);
-  await page.locator('.timeline-filter-group').first().getByRole('button', { name: '全部数据' }).click();
-  await page.locator('.timeline-filter-group').nth(2).getByRole('button', { name: '全部' }).click();
   const dossier = JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'vehicles', '2.17-ztz99a.json'), 'utf8'));
   const apiSnapshots = dossier.history.snapshots.filter((item) => item.source === 'wt-vehicles-api');
   const datamineSnapshots = dossier.history.snapshots.filter((item) => item.source === 'war-thunder-datamine');
