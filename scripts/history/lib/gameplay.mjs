@@ -25,7 +25,7 @@ function walk(value, visit, base = '') {
   if (!value || typeof value !== 'object') return;
   for (const [name, child] of Object.entries(value)) {
     const location = `${base}/${pointer(name)}`;
-    visit(name, child, location);
+    visit(name, child, location, value);
     walk(child, visit, location);
   }
 }
@@ -43,7 +43,7 @@ function referenceList(value, base, filter) {
 const mountSource = (target) => /\/(?:weaponpresets|containers|rocketguns|groundmodels_weapons)\//.test(target);
 
 function metric(id, label, unit, group, value, fieldPath, direction = 1, scope = '') {
-  return { id, label, unit, group, value: round(value), field: fieldPath, direction, scope };
+  return { id, label, unit, group, value: value === null ? null : round(value), field: fieldPath, direction, scope };
 }
 
 const positive = (value) => finite(value) && value > 0;
@@ -78,6 +78,23 @@ function armorLabel(parts) {
   if (/hull|glacis|body/.test(name)) return `车体${position}`;
   if (/skirt|screen/.test(name)) return '侧裙板';
   return '装甲部件';
+}
+
+function launchLimits(value) {
+  const byTarget = new Map();
+  const slots = key(value, 'WeaponSlots');
+  walk(value[slots], (_name, child, location, mount) => {
+    if (!/\/Weapon(?:\/\d+)?\/blk$/i.test(location)) return;
+    const target = configPath(child);
+    if (!target || !/\/(?:rocketguns|containers)\//.test(target)) return;
+    const base = location.slice(0, location.lastIndexOf('/'));
+    const limit = directNumber(mount, base, ['machLimit']);
+    const entry = limit && positive(limit.value) ? limit : { value: null, field: location };
+    if (!byTarget.has(target)) byTarget.set(target, new Map());
+    const limits = byTarget.get(target);
+    if (!limits.has(entry.value)) limits.set(entry.value, { target, ...entry });
+  }, `/${slots}`);
+  return [...byTarget.values()].filter((limits) => limits.size === 1).map((limits) => limits.values().next().value);
 }
 
 function vehicleData(value, ground) {
@@ -127,7 +144,56 @@ function vehicleData(value, ground) {
       mainGuns.push({ target, trigger, base: `${base}/${key(entry, 'blk')}`, reload: reload(entry, base) });
     }
   }
-  return { refs: refs.filter(({ target }) => mountSource(target)), fm, direct, mainGuns };
+  return { refs: refs.filter(({ target }) => mountSource(target)), fm, direct, mainGuns,
+    launchLimits: ground ? [] : launchLimits(value) };
+}
+
+const planeDragPolars = [
+  ['wing-retracted', '机翼 · 襟翼收起', [['WingPlane', 'FlapsPolar0'], ['NoFlaps']]],
+  ['wing-extended', '机翼 · 襟翼全放', [['WingPlane', 'FlapsPolar1'], ['FullFlaps']]],
+  ['fuselage', '机身', [['FuselagePlane', 'Polar'], ['Fuselage']]],
+  ['horizontal-tail', '水平尾翼', [['HorStabPlane', 'Polar'], ['Stab']]],
+  ['vertical-tail', '垂直尾翼', [['VerStabPlane', 'Polar'], ['Fin']]],
+];
+
+const planeDragTerms = [
+  ['GearCd', '起落架放下阻力系数'],
+  ['GearCentralCd', '中央起落架放下阻力系数'],
+  ['RadiatorCd', '散热器阻力系数'],
+  ['OilRadiatorCd', '滑油散热器阻力系数'],
+  ['BombBayCd', '弹舱门开启阻力系数'],
+  ['CockpitDoorCd', '座舱盖开启阻力系数'],
+];
+
+function flightDrag(value) {
+  const aeroKey = key(value, 'Aerodynamics');
+  const aero = value[aeroKey];
+  if (!aero) return [];
+  const base = `/${aeroKey}`;
+  const metrics = [];
+  for (const [id, scope, alternatives] of planeDragPolars) {
+    const entries = alternatives.flatMap((parts) => {
+      let node = aero;
+      let location = base;
+      for (const part of parts) {
+        const name = key(node, part);
+        if (!name) return [];
+        node = node[name];
+        location += `/${pointer(name)}`;
+      }
+      const entry = directNumber(node, location, ['CdMin']);
+      return entry && entry.value >= 0 ? [entry] : [];
+    });
+    const [entry] = entries;
+    if (entry && entries.every((item) => item.value === entry.value)) {
+      metrics.push(metric(`air-drag:${id}`, '最低阻力系数', '', 'mobility', entry.value, entry.field, -1, scope));
+    }
+  }
+  for (const [fieldName, label] of planeDragTerms) {
+    const entry = directNumber(aero, base, [fieldName]);
+    if (entry && entry.value >= 0) metrics.push(metric(`air-drag:${fieldName.toLowerCase()}`, label, '', 'mobility', entry.value, entry.field, -1));
+  }
+  return metrics;
 }
 
 function flightMetrics(value) {
@@ -163,20 +229,21 @@ function flightMetrics(value) {
     }
   }
   const empty = directNumber(field(value, 'Mass'), `/${key(value, 'Mass')}`, ['EmptyMass']);
-  if (empty && positive(empty.value)) metrics.push(metric('empty-mass', '空载质量', 'kg', 'mobility', empty.value, empty.field, 0));
-  return metrics;
+  if (empty && positive(empty.value)) metrics.push(metric('empty-mass', '空重', 'kg', 'mobility', empty.value, empty.field, -1));
+  return [...metrics, ...flightDrag(value)];
 }
 
 const rocketMetrics = [
   ['overload', '最大过载', 'g', ['loadFactorMax', 'maxLoadFactor'], 1],
-  ['speed', '速度上限参数', 'm/s', ['endSpeed'], 0],
+  ['speed', '飞行速度上限', 'm/s', ['endSpeed'], 1],
   ['mach', '马赫数上限', 'Mach', ['machMax', 'maxMach'], 1],
-  ['range', '配置最大距离', 'm', ['rangeMax', 'distanceMax', 'maxDistance'], 1],
-  ['burn', '一级发动机燃烧时间', 's', ['timeFire'], 0],
-  ['sustain-burn', '二级发动机燃烧时间', 's', ['timeFire1'], 0],
-  ['thrust', '一级发动机推力', 'N', ['force'], 0],
-  ['sustain-thrust', '二级发动机推力', 'N', ['force1'], 0],
-  ['explosive', '装药质量', 'kg', ['explosiveMass'], 0],
+  ['range', '作战距离', 'm', ['rangeMax', 'distanceMax', 'maxDistance'], 1],
+  ['flight-drag', '飞行阻力系数', '', ['CxK'], -1],
+  ['burn', '一级发动机燃烧时间', 's', ['timeFire'], 1],
+  ['sustain-burn', '二级发动机燃烧时间', 's', ['timeFire1'], 1],
+  ['thrust', '一级发动机推力', 'N', ['force'], 1],
+  ['sustain-thrust', '二级发动机推力', 'N', ['force1'], 1],
+  ['explosive', '装药质量', 'kg', ['explosiveMass'], 1],
   ['fuse', '近炸引信距离', 'm', ['proximityFuseRadius', 'proximityFuseDistance'], 0],
 ];
 
@@ -268,12 +335,13 @@ export function compareMetrics(previous, current, allowArmorParts = false) {
       if (!armor(before ?? after, before ? current : previous)) continue;
     } else {
       if (before.unit !== after.unit || before.value === after.value) continue;
-      const threshold = after.group === 'reload' ? 0.01 : 0.00001;
-      if (Math.abs(after.value - before.value) < threshold) continue;
+      const threshold = after.group === 'reload' || id === 'empty-mass' ? 0.01 : after.unit ? 0.00001 : 0;
+      if (before.value !== null && after.value !== null && Math.abs(after.value - before.value) < threshold) continue;
     }
     const { label, unit, group, scope, direction } = after ?? before;
     changes.push({ id, label, unit, group, scope, before, after,
-      direction: before && after && direction ? (after.value - before.value) * direction > 0 ? 'buff' : 'nerf' : 'neutral' });
+      direction: before && after && before.value !== null && after.value !== null && direction
+        ? (after.value - before.value) * direction > 0 ? 'buff' : 'nerf' : 'neutral' });
   }
   return changes;
 }

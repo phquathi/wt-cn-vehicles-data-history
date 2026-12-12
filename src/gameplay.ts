@@ -18,7 +18,7 @@ interface Evidence {
 }
 
 interface Value extends Evidence {
-  value: number;
+  value: number | null;
   mount?: Evidence;
   inputs?: Array<{ value: number; field: string }>;
 }
@@ -77,6 +77,7 @@ export interface MissileHistory extends GameplayHistory {
   firstSeen: MountProof;
   firstLive: MountProof | null;
   mounts: Array<{ first: MountProof; live?: MountProof }>;
+  launchLimits?: Array<Snapshot & { carrierId: string; carrierName: string; setting: Value }>;
 }
 
 export const missileHref = (id: string): string => `/missile/${encodeURIComponent(id)}/`;
@@ -86,9 +87,15 @@ export function mountChannel(mount: Mount): string {
 }
 
 const number = new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 3, useGrouping: false });
+const coefficient = new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 6, useGrouping: false });
+
+function formatValue(value: number, unit: string): string {
+  return unit ? `${number.format(value)} ${unit}` : coefficient.format(value);
+}
 
 function valueText(value: Value | null, unit: string): string {
-  return value ? `${number.format(value.value)} ${unit}` : formatCopy('gameplay.missingValue');
+  if (!value) return formatCopy('gameplay.missingValue');
+  return value.value === null ? formatCopy('gameplay.unsetMountLimit') : formatValue(value.value, unit);
 }
 
 function evidenceLink(evidence: Evidence): HTMLAnchorElement {
@@ -107,7 +114,9 @@ function valueEvidence(label: string, value: Value | null): HTMLElement | null {
 }
 
 function changeRow(change: Change): HTMLElement {
-  const delta = change.before && change.after ? change.after.value - change.before.value : null;
+  const before = change.before?.value;
+  const after = change.after?.value;
+  const delta = typeof before === 'number' && typeof after === 'number' ? after - before : null;
   const direction = change.direction !== 'neutral' ? change.direction : 'changed';
   return h('li', { class: 'gameplay-change', children: [
     h('div', { class: 'gameplay-change__identity', children: [
@@ -121,7 +130,7 @@ function changeRow(change: Change): HTMLElement {
     ] }),
     h('span', { class: `gameplay-direction gameplay-direction--${direction}`, children: [
       h('span', { copy: `gameplay.direction.${direction}` }),
-      delta !== null && h('span', { text: ` ${delta >= 0 ? '+' : ''}${number.format(delta)} ${change.unit}` }),
+      delta !== null && h('span', { text: ` ${delta >= 0 ? '+' : ''}${formatValue(delta, change.unit)}` }),
     ] }),
     h('details', { class: 'gameplay-change__sources', children: [
       h('summary', { copy: 'gameplay.evidence' }),
@@ -250,6 +259,17 @@ export function renderMissile(history: MissileHistory): HTMLElement {
         proofBlock('gameplay.firstSeen', history.firstSeen),
         history.firstLive && history.firstLive.commit !== history.firstSeen.commit && proofBlock('gameplay.firstLive', history.firstLive),
       ] }),
+      history.launchLimits?.length ? h('details', { class: 'gameplay-change__sources', attrs: { open: true }, children: [
+        h('summary', { copy: 'gameplay.launchLimitTitle' }),
+        h('ul', { class: 'gameplay-mounts', children: history.launchLimits.map(({ carrierId, carrierName, channel, version, setting }) => h('li', {
+          class: 'gameplay-proof', children: [
+            h('a', { class: 'source-link', text: carrierName, attrs: { href: `/vehicle/${encodeURIComponent(carrierId)}/` } }),
+            h('strong', { text: valueText(setting, 'Mach') }),
+            h('span', { class: 'gameplay-subtle', text: `${formatCopy(`gameplay.channel.${channel}`)} · ${version}` }),
+            externalLink(formatCopy('detail.history.sourceLink'), setting.url, 'history-link'),
+          ],
+        })) }),
+      ] }) : null,
       h('details', { class: 'gameplay-change__sources', children: [
         h('summary', { copy: 'gameplay.carrierList', vars: { count: history.mounts.length } }),
         h('ul', { class: 'gameplay-mounts', children: history.mounts.map(({ first }) => h('li', { children: [

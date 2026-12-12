@@ -189,6 +189,12 @@ const vehicleStates = timeline.vehicles.map((vehicle) => ({ vehicle, file: read(
   events: [], baselines: new Map(), mounts: new Map(), lastVersion: null }));
 const missiles = new Map();
 const lastByChannel = new Map();
+const latestChannelSnapshot = new Map();
+const latestLaunchLimits = new Map();
+for (const sha of snapshots) {
+  const version = records.get(sha);
+  if (version && version.channel !== 'unknown') latestChannelSnapshot.set(version.channel, sha);
+}
 
 function mounted(rootFile, find) {
   const results = [];
@@ -221,12 +227,36 @@ function missileIdentity(profile, filename) {
   return id;
 }
 
+function launchMetrics(vehicle, config, find, targetMissiles) {
+  const output = [];
+  for (const limit of config.data.launchLimits) {
+    if (!targetMissiles.has(limit.target)) {
+      const target = find(limit.target);
+      const profiles = target ? mounted(target, find) : [];
+      targetMissiles.set(limit.target, new Map(profiles.map(({ profile, config: weapon }) => {
+        const id = missileIdentity(profile, weapon.path);
+        return [id, labelFor(id) || labelFor(path.posix.basename(weapon.path, '.blkx')) || id];
+      })));
+    }
+    for (const [id, scope] of targetMissiles.get(limit.target)) {
+      output.push({ missileId: id, metric: {
+        id: `launch-speed:${vehicle.id}:${id}:${limit.target}`, label: '最大发射速度', scope,
+        unit: 'Mach', group: 'missile', value: limit.value, field: limit.field, file: config.path, direction: 1,
+      } });
+    }
+  }
+  return output;
+}
+
 for (const [position, sha] of snapshots.entries()) {
   const version = records.get(sha);
   if (!version || version.channel === 'unknown') continue;
   const event = eventMeta(version);
   const featured = new Map();
   const resolved = new Map();
+  const targetMissiles = new Map();
+  const launchUpdates = [];
+  const latestInChannel = latestChannelSnapshot.get(version.channel) === sha;
   const find = (filename) => {
     if (!resolved.has(filename)) resolved.set(filename, lookup(filename, position));
     return resolved.get(filename);
@@ -242,11 +272,24 @@ for (const [position, sha] of snapshots.entries()) {
     const loadout = mounted(rootConfig, find);
     const old = state.baselines.get(version.channelCycle);
     const signature = `${rootConfig.sha}|${flight?.sha ?? ''}|${JSON.stringify(reload)}|${loadout.map(({ config }) => config.sha).join(',')}`;
+    const launches = latestInChannel || old?.signature !== signature ? launchMetrics(state.vehicle, rootConfig, find, targetMissiles) : [];
+    if (latestInChannel) {
+      for (const { metric, missileId } of launches) {
+        if (metric.value === null) continue;
+        if (!latestLaunchLimits.has(missileId)) latestLaunchLimits.set(missileId, new Map());
+        const limits = latestLaunchLimits.get(missileId);
+        const key = `${state.vehicle.id}:${version.channel}:${metric.value}`;
+        if (!limits.has(key)) limits.set(key, { ...event, carrierId: state.vehicle.id, carrierName: state.vehicle.name,
+          setting: extractSource(metric, sha) });
+      }
+    }
     if (old?.signature !== signature) {
       const metrics = new Map();
       for (const item of rootConfig.data.direct) metrics.set(item.id, { ...item, file: rootConfig.path });
       for (const item of flight?.data.metrics ?? []) metrics.set(item.id, { ...item, file: flight.path });
       if (reload) metrics.set(reload.id, reload);
+      const launchMissileById = new Map(launches.map(({ metric, missileId }) => [metric.id, missileId]));
+      for (const { metric } of launches) metrics.set(metric.id, metric);
       for (const { profile, config, evidence } of loadout) {
         const id = missileIdentity(profile, config.path);
         for (const item of profile.metrics) {
@@ -258,6 +301,11 @@ for (const [position, sha] of snapshots.entries()) {
       if (old) {
         const changes = extractChanges(old, metrics, version, true);
         if (changes.length) state.events.push({ ...event, previousVersion: old.version.version, changes });
+        for (const change of changes) {
+          const missileId = launchMissileById.get(change.id);
+          if (missileId) launchUpdates.push({ missileId, ...event, previousVersion: old.version.version,
+            changes: [{ ...change, scope: state.vehicle.name }] });
+        }
       }
       state.baselines.set(version.channelCycle, { version, metrics, signature });
     } else {
@@ -290,6 +338,7 @@ for (const [position, sha] of snapshots.entries()) {
         JSON.stringify(profile.metrics.map(({ id, value }) => [id, value]))) other.conflict = true;
     }
   }
+  for (const { missileId, ...update } of launchUpdates) missiles.get(missileId)?.events.push(update);
   for (const [identity, { missile, config, profile, conflict }] of featured) {
     if (conflict) continue;
     const file = missile.files.get(identity) ?? { baselines: new Map() };
@@ -330,7 +379,9 @@ for (const { id, name, firstSeen, firstLive, loadouts, events } of missiles.valu
   }
   const sorted = sortEvents([...byVersion.values()]);
   const variant = namesInCatalogue.get(name) > 1 ? id : undefined;
-  atomicWrite(`missiles/${id}.json`, { id, name, variant, firstSeen, firstLive, bounds, mounts: [...loadouts.values()], events: sorted });
+  const launchLimits = [...(latestLaunchLimits.get(id)?.values() ?? [])];
+  atomicWrite(`missiles/${id}.json`, { id, name, variant, firstSeen, firstLive, bounds, mounts: [...loadouts.values()],
+    ...(launchLimits.length ? { launchLimits } : {}), events: sorted });
   catalogue.push({ id, name, variant, firstSeen: summary(firstSeen), firstLive: firstLive ? summary(firstLive) : null, updates: sorted.length });
 }
 catalogue.sort((a, b) => a.firstSeen.date.localeCompare(b.firstSeen.date) || a.name.localeCompare(b.name) || a.id.localeCompare(b.id));

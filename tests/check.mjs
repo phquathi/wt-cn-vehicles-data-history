@@ -139,6 +139,28 @@ try {
   check('解包倒车速度按绝对值比较，正负号切换不产生调整', slowerReverse?.direction === 'nerf' &&
     slowerReverse.before.value === 34 && slowerReverse.after.value === 33 && reverseChanges(-39, -41)[0]?.direction === 'buff' &&
     reverseChanges(-34, 34).length === 0 && reverseChanges(0, -33)[0]?.direction === 'buff');
+  const flight = (value) => new Map(describeConfig(value, 'test.blkx', 'flight').metrics.map((item) => [item.id, item]));
+  const aeroChanges = compareMetrics(
+    flight({ Mass: { EmptyMass: 4710, Takeoff: 9000 }, Aerodynamics: { NoFlaps: { CdMin: 0.0069 }, FullFlaps: { CdMin: 0.02 } } }),
+    flight({ Mass: { EmptyMass: 4830, Takeoff: 9000 }, Aerodynamics: { WingPlane: { FlapsPolar0: { CdMin: 0.0067 }, FlapsPolar1: { CdMin: 0.021 } } } }),
+  );
+  check('飞行模型区分襟翼状态和空重，并正确标记强弱', aeroChanges.some((row) => row.id === 'empty-mass' && row.label === '空重' && row.direction === 'nerf') &&
+    aeroChanges.some((row) => row.id === 'air-drag:wing-retracted' && row.direction === 'buff' && row.after.value === 0.0067) &&
+    aeroChanges.some((row) => row.id === 'air-drag:wing-extended' && row.direction === 'nerf'));
+  const rocket = (values) => new Map(describeConfig({ rocket: { bulletName: 'test', guidanceType: 'ir', ...values } },
+    'test.blkx', 'weapon').missiles[0].metrics.map((item) => [item.id, item]));
+  const rocketChanges = compareMetrics(
+    rocket({ CxK: 1.32, dragCx: 0.01, endSpeed: 1500, maxDistance: 2000, explosiveMass: 2, force: 3000, timeFire: 5 }),
+    rocket({ CxK: 1.075, dragCx: 0.02, endSpeed: 2000, maxDistance: 3000, explosiveMass: 3, force: 3500, timeFire: 4 }),
+  );
+  const rocketById = new Map(rocketChanges.map((row) => [row.id, row]));
+  check('导弹飞行阻力、作战距离和发动机数值按对应字段标记强弱',
+    rocketById.get('flight-drag').after.field === '/rocket/CxK' && rocketById.get('flight-drag').direction === 'buff' &&
+    rocketById.get('range').label === '作战距离' && rocketById.get('speed').label === '飞行速度上限' &&
+    rocketById.get('explosive').direction === 'buff' && rocketById.get('thrust').direction === 'buff' && rocketById.get('burn').direction === 'nerf');
+  const harpoon = gameplay('missiles/us_agm_84d.json');
+  check('AGM-84D 发射上限来自 F-16 挂载并以马赫显示', harpoon.launchLimits?.some(({ carrierId, channel, setting }) =>
+    carrierId === '2.23-f-16a-mlu' && channel === 'dev' && setting.value === 1.01 && setting.field.endsWith('/machLimit')));
 
   /* ---------------------------------------------------------------- */
   console.log('\n== 2. Timeline ==');
@@ -310,6 +332,15 @@ try {
   const fasterReverseRow = page.locator('.timeline-day__group--field .history-change--buff').filter({ hasText: 'engine.max_reverse_speed_rb_sb' });
   check('M1A2T 倒车 39 → 41 km/h 正确列为增强', (await fasterReverseRow.count()) === 1 &&
     (await fasterReverseRow.locator('.history-value code').allTextContents()).join(' → ') === '39 km/h → 41 km/h');
+
+  await page.goto(`${BASE}vehicle/2.17-f-5e/`, { waitUntil: 'networkidle' });
+  const flightRows = page.locator('.timeline-parameter[data-version="2.31.0.15"]');
+  check('F-5E 的空重及机翼阻力调整显示不同强弱和足够小数位',
+    (await flightRows.filter({ hasText: '空重' }).locator('.history-badge').textContent()) === '削弱' &&
+    (await flightRows.filter({ hasText: '襟翼收起' }).locator('.history-value code').allTextContents()).join(' → ') === '0.0069 → 0.0067');
+  await page.goto(`${BASE}missile/us_agm_84d/`, { waitUntil: 'networkidle' });
+  check('导弹页列出最大发射速度及适用载机', (await page.getByText('最大发射速度（按挂载）', { exact: true }).count()) === 1 &&
+    (await page.locator('.gameplay-proof').allTextContents()).some((text) => text.includes('F-16A MLU') && text.includes('1.01 Mach')));
 
   /* ---------------------------------------------------------------- */
   console.log('\n== 6. Static data consistency ==');
