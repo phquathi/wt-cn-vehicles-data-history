@@ -1612,9 +1612,9 @@
         "commitUrl": null,
         "snapshotDate": null,
         "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
-        "direction": "nerf",
-        "label": "削弱",
-        "interpretation": "机动/转速数值降低，自动标为削弱向；非官方结论。"
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "倒车速度按绝对值比较，源数据中的负号表示方向。"
       },
       {
         "id": "api-2.53-m1a2t-2.55.1.153-2.57.1.132-engine.max_reverse_speed_rb_sb",
@@ -1637,9 +1637,9 @@
         "commitUrl": null,
         "snapshotDate": null,
         "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
-        "direction": "nerf",
-        "label": "削弱",
-        "interpretation": "机动/转速数值降低，自动标为削弱向；非官方结论。"
+        "direction": "buff",
+        "label": "增强",
+        "interpretation": "倒车速度按绝对值比较，源数据中的负号表示方向。"
       },
       {
         "id": "api-2.53-m1a2t-2.57.1.132-2.59.0.94-arcade_br",
@@ -1787,9 +1787,9 @@
         "commitUrl": null,
         "snapshotDate": null,
         "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
-        "direction": "buff",
-        "label": "增强",
-        "interpretation": "机动/转速数值提高，自动标为增强向；非官方结论。"
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "倒车速度按绝对值比较，源数据中的负号表示方向。"
       },
       {
         "id": "api-2.53-m1a2t-2.59.0.94-2.61.0.21-engine.max_reverse_speed_rb_sb",
@@ -1812,9 +1812,9 @@
         "commitUrl": null,
         "snapshotDate": null,
         "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
-        "direction": "buff",
-        "label": "增强",
-        "interpretation": "机动/转速数值提高，自动标为增强向；非官方结论。"
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "倒车速度按绝对值比较，源数据中的负号表示方向。"
       }
     ],
     "summary": {

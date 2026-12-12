@@ -451,7 +451,19 @@ function historySourceLabel(source: string): string {
 }
 
 function renderHistoryChange(change: HistoryChange): HTMLElement {
-  const direction = change.direction;
+  const { oldValue, newValue, unit } = change;
+  const isReverseSpeed = /^(?:engine\.max_reverse_speed(?:_ab|_rb_sb)?|\/?maxRevSpeed)$/i.test(change.field);
+  const reverseDelta = isReverseSpeed && typeof oldValue === 'number' && typeof newValue === 'number'
+    ? Math.abs(newValue) - Math.abs(oldValue)
+    : null;
+  const direction = reverseDelta === null ? change.direction : reverseDelta === 0 ? 'neutral' : reverseDelta > 0 ? 'buff' : 'nerf';
+  const valueNode = (value: HistoryValue) => {
+    const signed = isReverseSpeed && typeof value === 'number' && value < 0;
+    return h('code', {
+      text: historyValue(signed ? Math.abs(value) : value, unit),
+      attrs: { title: signed ? formatCopy('detail.history.rawValue', { value: historyValue(value, unit) }) : undefined },
+    });
+  };
   const sourceLink = externalLink(formatCopy('detail.history.sourceLink'), change.sourceUrl, 'history-link');
   const commitLink = change.commitSha
     ? externalLink(change.commitSha.slice(0, 10), change.commitUrl ?? change.sourceUrl, 'history-link')
@@ -477,7 +489,7 @@ function renderHistoryChange(change: HistoryChange): HTMLElement {
             class: 'history-value',
             children: [
               h('span', { class: 'history-value__label', copy: 'detail.history.old' }),
-              h('code', { text: historyValue(change.oldValue, change.unit) }),
+              valueNode(oldValue),
             ],
           }),
           h('span', { class: 'history-arrow', text: '→', attrs: { 'aria-hidden': 'true' } }),
@@ -485,12 +497,14 @@ function renderHistoryChange(change: HistoryChange): HTMLElement {
             class: 'history-value',
             children: [
               h('span', { class: 'history-value__label', copy: 'detail.history.new' }),
-              h('code', { text: historyValue(change.newValue, change.unit) }),
+              valueNode(newValue),
             ],
           }),
         ],
       }),
-      h('p', { class: 'history-interpretation', text: change.interpretation }),
+      reverseDelta === null
+        ? h('p', { class: 'history-interpretation', text: change.interpretation })
+        : h('p', { class: 'history-interpretation', copy: 'detail.history.reverseSpeed' }),
       h('div', {
         class: 'history-meta',
         children: [

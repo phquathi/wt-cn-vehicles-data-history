@@ -287,7 +287,10 @@ for (const file of fs.readdirSync(RAW).filter((name) => name.endsWith('.jsonl'))
 
   const toChange = (record) => {
     const field = fieldInfo(record.field_path);
-    const result = verdict(field, record.old_value, record.new_value);
+    const speedValue = (value) => field.labelKey === 'maxRevSpeed' && typeof value === 'number' ? Math.abs(value) : value;
+    const oldForComparison = speedValue(record.old_value);
+    const newForComparison = speedValue(record.new_value);
+    const result = verdict(field, oldForComparison, newForComparison);
     const nestedArmor = record.old_value && typeof record.old_value === 'object'
       ? record.old_value.armorThickness
       : record.new_value && typeof record.new_value === 'object'
@@ -306,16 +309,16 @@ for (const file of fs.readdirSync(RAW).filter((name) => name.endsWith('.jsonl'))
       if (value && typeof value === 'object') return valueSummary(value);
       return valueText(value);
     };
-    const oldText = asDisplayText(oldValue);
-    const newText = asDisplayText(newValue);
+    const oldText = asDisplayText(speedValue(oldValue));
+    const newText = asDisplayText(speedValue(newValue));
     const semantic = interpretChange({
       fieldPath: record.field_path,
       fieldKey: field.labelKey,
       fieldLabel: field.label,
       unit: field.unit,
       changeType: record.change_type,
-      oldValue: record.old_value,
-      newValue: record.new_value,
+      oldValue: oldForComparison,
+      newValue: newForComparison,
       oldText,
       newText,
       direction: result.direction,

@@ -99,13 +99,14 @@ function vehicleData(value, ground) {
     if (power && positive(power.value)) direct.push(metric('engine-power', '发动机额定功率', 'hp', 'mobility', power.value, power.field));
     const rootMetrics = [
       ['forward-speed', '最大前进速度', 'km/h', 'maxFwdSpeed', 1],
-      ['reverse-speed', '最大倒车速度', 'km/h', 'maxRevSpeed', 1],
       ['vehicle-mass', '配置车重', 'kg', 'mass', 0],
     ];
     for (const [id, label, unit, name, direction] of rootMetrics) {
       const entry = directNumber(value, '', [name]);
       if (entry && positive(entry.value)) direct.push(metric(id, label, unit, 'mobility', entry.value, entry.field, direction));
     }
+    const reverse = directNumber(value, '', ['maxRevSpeed']);
+    if (reverse) direct.push(metric('reverse-speed', '最大倒车速度', 'km/h', 'mobility', Math.abs(reverse.value), reverse.field));
     const damage = key(value, 'DamageParts');
     walk(value[damage], (name, child, location) => {
       if (!/^armorThickness$/i.test(name) || !positive(child)) return;

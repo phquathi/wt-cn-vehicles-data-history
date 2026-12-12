@@ -1805,9 +1805,9 @@
         "commitUrl": null,
         "snapshotDate": null,
         "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
-        "direction": "buff",
-        "label": "增强",
-        "interpretation": "机动/转速数值提高，自动标为增强向；非官方结论。"
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "倒车速度按绝对值比较，源数据中的负号表示方向。"
       },
       {
         "id": "api-2.45-vt5-2.45.1.111-2.47.0.143-engine.max_speed_rb_sb",
@@ -1855,9 +1855,9 @@
         "commitUrl": null,
         "snapshotDate": null,
         "dateNote": "API 未提供快照时间；gameVersion 是客户端数据版本，officialUpdateDate 只是所属大版本正式上线日，不是该快照日期。",
-        "direction": "buff",
-        "label": "增强",
-        "interpretation": "机动/转速数值提高，自动标为增强向；非官方结论。"
+        "direction": "nerf",
+        "label": "削弱",
+        "interpretation": "倒车速度按绝对值比较，源数据中的负号表示方向。"
       },
       {
         "id": "api-2.45-vt5-2.47.0.143-2.61.0.21-arcade_br",

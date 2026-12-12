@@ -11,6 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { compareMetrics, describeConfig } from '../scripts/history/lib/gameplay.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -132,6 +133,12 @@ try {
   const tor = gameplay('vehicles/2.21-tor-m1.json');
   check('Tor-M1 游戏发动机功率变化可定位至原字段', tor.events.some(({ changes }) =>
     changes.some((row) => row.id === 'engine-power' && row.before.value === 840 && row.after.value === 780 && row.direction === 'nerf')));
+  const reverseMetric = (maxRevSpeed) => new Map(describeConfig({ maxRevSpeed }, 'test.blkx', 'ground').direct.map((item) => [item.id, item]));
+  const reverseChanges = (before, after) => compareMetrics(reverseMetric(before), reverseMetric(after));
+  const slowerReverse = reverseChanges(-34, -33)[0];
+  check('解包倒车速度按绝对值比较，正负号切换不产生调整', slowerReverse?.direction === 'nerf' &&
+    slowerReverse.before.value === 34 && slowerReverse.after.value === 33 && reverseChanges(-39, -41)[0]?.direction === 'buff' &&
+    reverseChanges(-34, 34).length === 0 && reverseChanges(0, -33)[0]?.direction === 'buff');
 
   /* ---------------------------------------------------------------- */
   console.log('\n== 2. Timeline ==');
@@ -289,6 +296,20 @@ try {
   await missing.page.goto(`${BASE}vehicle/2.63-j-35/`, { waitUntil: 'networkidle' });
   await missing.page.waitForSelector('.dossier-missing');
   check('开发服无 Wiki 页显示参数缺失', (await missing.page.locator('.dossier-missing').textContent()).includes('开发服'));
+
+  await page.goto(`${BASE}vehicle/2.45-vt5/`, { waitUntil: 'networkidle' });
+  const reverseRow = page.locator('.timeline-day__group--field .history-change').filter({ hasText: 'engine.max_reverse_speed_rb_sb' });
+  const reverseApiDossier = JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'vehicles', '2.45-vt5.json'), 'utf8'));
+  const reverseApiChange = reverseApiDossier.history.changes.find((change) => change.field === 'engine.max_reverse_speed_rb_sb');
+  check('VT5 倒车 34 → 33 km/h 在档案中正确列为削弱，且保留源值', (await reverseRow.count()) === 1 &&
+    (await reverseRow.locator('.history-badge').textContent()) === '削弱' &&
+    (await reverseRow.locator('.history-value code').allTextContents()).join(' → ') === '34 km/h → 33 km/h' &&
+    reverseApiChange.oldValue === -34 && reverseApiChange.newValue === -33 && reverseApiChange.direction === 'nerf');
+
+  await page.goto(`${BASE}vehicle/2.53-m1a2t/`, { waitUntil: 'networkidle' });
+  const fasterReverseRow = page.locator('.timeline-day__group--field .history-change--buff').filter({ hasText: 'engine.max_reverse_speed_rb_sb' });
+  check('M1A2T 倒车 39 → 41 km/h 正确列为增强', (await fasterReverseRow.count()) === 1 &&
+    (await fasterReverseRow.locator('.history-value code').allTextContents()).join(' → ') === '39 km/h → 41 km/h');
 
   /* ---------------------------------------------------------------- */
   console.log('\n== 6. Static data consistency ==');
