@@ -4,7 +4,7 @@ import { formatCopy } from './copy';
 import { h, externalLink, type Child } from './dom';
 import { translateCell, translateLabel, translateTableHeader, translateValue } from './i18n';
 import { markdownToText } from './markdown';
-import { renderMissile, renderMountedMissiles, renderVehicleParameterChange, type GameplayEvent, type GameplayGroup, type MissileHistory, type VehicleGameplay } from './gameplay';
+import { renderMissile, renderMountedMissiles, renderParameterChange, type GameplayEvent, type GameplayGroup, type MissileHistory, type VehicleGameplay } from './gameplay';
 import type {
   DossierCell,
   DossierChange,
@@ -555,7 +555,8 @@ function timelineKindLabel(kind: TimelineDateKind): string {
 function renderTimeline(
   officialChanges: DossierChange[],
   historicalChanges: HistoryChange[],
-  gameplay: VehicleGameplay | null,
+  events: GameplayEvent[],
+  view: 'vehicle' | 'missile',
 ): HTMLElement {
   type Kind = 'official' | 'field' | 'config';
   type Counts = Record<Kind, number>;
@@ -575,6 +576,7 @@ function renderTimeline(
   }
 
   const kinds: Kind[] = ['official', 'config', 'field'];
+  const vehicleView = view === 'vehicle';
   const days = new Map<string, Day>();
   const add = (date: string | null, dateKind: TimelineDateKind, entry: Omit<Entry, 'search'>) => {
     const key = date ?? 'unknown';
@@ -598,11 +600,11 @@ function renderTimeline(
     });
   }
   const categories = new Set<GameplayGroup>();
-  for (const event of gameplay?.events ?? []) {
+  for (const event of events) {
     for (const change of event.changes) {
       categories.add(change.group);
       add(event.date, 'config', {
-        kind: 'config', version: event.version, label: change.label, node: renderVehicleParameterChange(event, change),
+        kind: 'config', version: event.version, label: change.label, node: renderParameterChange(event, change, vehicleView),
         channel: event.channel, category: change.group,
       });
     }
@@ -614,8 +616,9 @@ function renderTimeline(
     config: 'detail.config.changes',
     field: 'detail.timeline.field',
   };
+  const countsCopy = vehicleView ? 'detail.timeline.groupCounts' : 'detail.timeline.parameterCounts';
   const countElement = (counts: Counts, className: string) =>
-    h('span', { class: className, copy: 'detail.timeline.groupCounts', vars: counts });
+    h('span', { class: className, copy: countsCopy, vars: counts });
   const sorted = [...days.values()].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
   const cards = sorted.map((day) => {
     const anchor = 'timeline-' + (day.date?.replace(/-/g, '') ?? 'unknown');
@@ -697,7 +700,7 @@ function renderTimeline(
   const typeOptions: Array<[string, string]> = [['all', 'detail.timeline.filterAll'], ['official', 'detail.timeline.filterOfficial'],
     ['field', 'detail.timeline.filterField']];
   if (categories.size) typeOptions.push(['config', 'detail.timeline.filterConfig']);
-  const typeFilter = groupButtons('type', 'detail.timeline.filterType', typeOptions);
+  const typeFilter = vehicleView ? groupButtons('type', 'detail.timeline.filterType', typeOptions) : null;
   const channelFilter = categories.size ? groupButtons('channel', 'detail.timeline.filterChannel', [
     ['all', 'detail.timeline.filterAll'], ['live', 'gameplay.channel.live'], ['dev', 'gameplay.channel.dev'],
   ]) : null;
@@ -730,7 +733,7 @@ function renderTimeline(
       shown += visible;
       article.hidden = visible === 0;
       rail.hidden = visible === 0;
-      dayCount.textContent = formatCopy('detail.timeline.groupCounts', counts);
+      dayCount.textContent = formatCopy(countsCopy, counts);
       railCount.textContent = dayCount.textContent;
       for (const { kind, section, count } of sections) {
         section.hidden = counts[kind] === 0;
@@ -790,7 +793,7 @@ function renderTimeline(
     h('div', { class: 'timeline-filter-meta', children: [
       h('div', { class: 'timeline-filter-meta__left', children: [resultCount, firstMatch] }),
       h('div', { class: 'timeline-filter-actions', children: [jumpButton, resetButton] }),
-      channelFilter && h('p', { class: 'timeline-filter-note', copy: 'detail.timeline.filterNote' }),
+      vehicleView && channelFilter && h('p', { class: 'timeline-filter-note', copy: 'detail.timeline.filterNote' }),
     ] }),
   ] });
   apply();
@@ -809,7 +812,7 @@ function renderHistory(
   officialChanges: DossierChange[],
   gameplay: VehicleGameplay | null,
 ): HTMLElement {
-  const timeline = renderTimeline(officialChanges, history?.changes ?? [], gameplay);
+  const timeline = renderTimeline(officialChanges, history?.changes ?? [], gameplay?.events ?? [], 'vehicle');
   if (!history) return h('section', {
     class: 'dossier-block history-block',
     attrs: { id: 'dossier-history', 'aria-labelledby': 'dossier-history-title' },
@@ -1058,6 +1061,13 @@ function setupTimelineRail(root: HTMLElement): void {
   for (const day of days) observer.observe(day);
 }
 
+function showDossier(container: HTMLElement, rendered: HTMLElement): void {
+  container.replaceChildren(rendered);
+  setupTimelineRail(rendered);
+  const target = document.getElementById(window.location.hash.slice(1));
+  if (target && rendered.contains(target)) target.scrollIntoView({ block: 'start' });
+}
+
 function renderDossier(
   vehicle: VehicleRelease,
   dossier: VehicleDossier,
@@ -1292,10 +1302,7 @@ export async function bootVehiclePage(vehicleId: string): Promise<void> {
       const dossier = (await response.json()) as VehicleDossier;
       if (dossier.id !== vehicle.id) throw new Error('Dossier id mismatch');
       const rendered = renderDossier(vehicle, dossier, gameplay?.id === vehicle.id ? gameplay : null);
-      container.replaceChildren(rendered);
-      setupTimelineRail(rendered);
-      const target = document.getElementById(window.location.hash.slice(1));
-      if (target && rendered.contains(target)) target.scrollIntoView({ block: 'start' });
+      showDossier(container, rendered);
       main.removeAttribute('aria-busy');
     } catch (error) {
       console.error(error);
@@ -1336,7 +1343,7 @@ export async function bootMissilePage(id: string): Promise<void> {
       const missile = await response.json() as MissileHistory;
       if (missile.id !== id) throw new Error('Missile ID mismatch');
       document.title = `${missile.name} · ${formatCopy('gameplay.missileTitle')} — ${formatCopy('brand.name')}`;
-      content.replaceChildren(renderMissile(missile));
+      showDossier(content, renderMissile(missile, renderTimeline([], [], missile.events, 'missile')));
     } catch {
       const retry = h('button', { class: 'btn', copy: 'detail.retry', attrs: { type: 'button' } });
       retry.addEventListener('click', () => void load());

@@ -32,6 +32,7 @@ interface Change {
   before: Value | null;
   after: Value | null;
   direction: 'buff' | 'nerf' | 'neutral';
+  missileId?: string;
 }
 
 export interface GameplayEvent extends Snapshot {
@@ -113,72 +114,8 @@ function valueEvidence(label: string, value: Value | null): HTMLElement | null {
   ] });
 }
 
-function changeRow(change: Change): HTMLElement {
-  const before = change.before?.value;
-  const after = change.after?.value;
-  const delta = typeof before === 'number' && typeof after === 'number' ? after - before : null;
-  const direction = change.direction !== 'neutral' ? change.direction : 'changed';
-  return h('li', { class: 'gameplay-change', children: [
-    h('div', { class: 'gameplay-change__identity', children: [
-      h('strong', { text: change.label }),
-      change.scope && h('span', { class: 'gameplay-subtle', text: change.scope }),
-    ] }),
-    h('div', { class: 'gameplay-change__values', children: [
-      h('span', { text: valueText(change.before, change.unit) }),
-      h('span', { text: '→', attrs: { 'aria-hidden': 'true' } }),
-      h('strong', { text: valueText(change.after, change.unit) }),
-    ] }),
-    h('span', { class: `gameplay-direction gameplay-direction--${direction}`, children: [
-      h('span', { copy: `gameplay.direction.${direction}` }),
-      delta !== null && h('span', { text: ` ${delta >= 0 ? '+' : ''}${formatValue(delta, change.unit)}` }),
-    ] }),
-    h('details', { class: 'gameplay-change__sources', children: [
-      h('summary', { copy: 'gameplay.evidence' }),
-      valueEvidence(formatCopy('gameplay.before'), change.before), valueEvidence(formatCopy('gameplay.after'), change.after),
-    ] }),
-  ] });
-}
-
-function eventBlock(event: GameplayEvent, changes: Change[]): HTMLElement {
-  return h('article', { class: 'gameplay-event', attrs: { 'data-version': event.version }, children: [
-    h('header', { class: 'timeline-day__head', children: [
-      h('time', { class: 'timeline-day__date', text: event.date, attrs: { datetime: event.date } }),
-      h('strong', { text: event.version }),
-      h('span', { class: 'gameplay-subtle', copy: `gameplay.channel.${event.channel}` }),
-      h('span', { class: 'gameplay-subtle', copy: 'gameplay.comparedVersion', vars: { version: event.previousVersion } }),
-    ] }),
-    h('ul', { class: 'gameplay-changes', children: changes.map(changeRow) }),
-  ] });
-}
-
-function renderMissileTimeline(history: MissileHistory): HTMLElement {
-  const feed = h('div', { class: 'gameplay-feed' });
-  const output = h('p', { class: 'gameplay-subtle', attrs: { 'aria-live': 'polite' } });
-  const options = (values: string[], prefix: string) => values.map((value) => h('option', { attrs: { value }, copy: `${prefix}.${value}` }));
-  const available = new Set(history.events.flatMap(({ changes }) => changes.map(({ group }) => group)));
-  const groups = ['all', ...available];
-  const group = h('select', { attrs: { id: 'gameplay-metric' }, children: options(groups, 'gameplay.group') });
-  const channel = h('select', { attrs: { id: 'gameplay-channel' }, children: options(['all', 'live', 'dev'], 'gameplay.channel') });
-  if (history.events.some((event) => event.channel === 'live')) channel.value = 'live';
-  const pageSize = 24;
-  let limit = pageSize;
-  const more = h('button', { class: 'btn btn--ghost', copy: 'gameplay.more', attrs: { type: 'button' } });
-
-  const render = () => {
-    const events = history.events
-      .filter((event) => channel.value === 'all' || event.channel === channel.value)
-      .map((event) => ({ event, changes: event.changes.filter((entry) => group.value === 'all' || group.value === entry.group) }))
-      .filter(({ changes }) => changes.length);
-    feed.replaceChildren(...events.slice(0, limit).map(({ event, changes }) => eventBlock(event, changes)));
-    more.hidden = events.length <= limit;
-    output.textContent = formatCopy(events.length ? 'gameplay.count' : 'gameplay.empty', { count: events.length });
-  };
-  const reset = () => { limit = pageSize; render(); };
-  for (const input of [group, channel]) input.addEventListener('change', reset);
-  more.addEventListener('click', () => { limit += pageSize; render(); });
-  render();
-
-  return h('section', { class: 'dossier-block gameplay', attrs: { id: 'gameplay', 'aria-labelledby': 'gameplay-heading' }, children: [
+function renderMissileTimeline(history: MissileHistory, timeline: HTMLElement): HTMLElement {
+  return h('section', { class: 'dossier-block history-block', attrs: { id: 'missile-history', 'aria-labelledby': 'gameplay-heading' }, children: [
     h('div', { class: 'dossier-block__head', children: [
       h('h2', { class: 'dossier-block__title', copy: 'gameplay.missileTitle', attrs: { id: 'gameplay-heading' } }),
       h('p', { class: 'dossier-block__note', copy: 'gameplay.missileNote' }),
@@ -186,16 +123,16 @@ function renderMissileTimeline(history: MissileHistory): HTMLElement {
     h('p', { class: 'gameplay-subtle', copy: 'gameplay.coverage', vars: {
       first: history.bounds.from.version, last: history.bounds.through.version,
     } }),
-    Boolean(history.events.length) && h('div', { class: 'gameplay-filters', children: [
-      groups.length > 2 && h('label', { class: 'field', children: [h('span', { copy: 'gameplay.filterMetric' }), group] }),
-      h('label', { class: 'field', children: [h('span', { copy: 'gameplay.filterChannel' }), channel] }),
-    ] }),
-    output, feed, more,
+    timeline,
   ] });
 }
 
-export function renderVehicleParameterChange(event: GameplayEvent, change: Change): HTMLElement {
+export function renderParameterChange(event: GameplayEvent, change: Change, vehicleView: boolean): HTMLElement {
   const direction = change.direction === 'neutral' ? 'changed' : change.direction;
+  const missileName = vehicleView && change.group === 'missile' ? change.scope : '';
+  const before = change.before?.value;
+  const after = change.after?.value;
+  const delta = typeof before === 'number' && typeof after === 'number' ? after - before : null;
   const value = (key: string, entry: Value | null) => h('div', {
     class: 'history-value', children: [
       h('span', { class: 'history-value__label', copy: key }),
@@ -206,10 +143,16 @@ export function renderVehicleParameterChange(event: GameplayEvent, change: Chang
     class: `history-change history-change--${change.direction} timeline-parameter`,
     attrs: { 'data-channel': event.channel, 'data-category': change.group, 'data-version': event.version },
     children: [
+      missileName && h('div', { class: 'timeline-parameter__missile', children: [
+        h('span', { class: 'timeline-parameter__missile-label', copy: 'gameplay.mountedMissile' }),
+        change.missileId
+          ? h('a', { class: 'timeline-parameter__missile-name', text: missileName, attrs: { href: missileHref(change.missileId) } })
+          : h('strong', { class: 'timeline-parameter__missile-name', text: missileName }),
+      ] }),
       h('div', { class: 'history-change__head', children: [
         h('span', { class: `history-badge history-badge--${change.direction}`, copy: `gameplay.direction.${direction}` }),
         h('span', { class: 'history-field', text: change.label }),
-        change.scope && h('span', { class: 'history-field-code', text: change.scope }),
+        !missileName && change.scope && h('span', { class: 'history-field-code', text: change.scope }),
       ] }),
       h('div', { class: 'history-values', children: [
         value('detail.history.old', change.before),
@@ -220,6 +163,7 @@ export function renderVehicleParameterChange(event: GameplayEvent, change: Chang
         h('span', { class: 'history-meta__source', copy: `gameplay.channel.${event.channel}` }),
         h('span', { text: `${event.previousVersion} → ${event.version}` }),
         h('span', { copy: `gameplay.group.${change.group}` }),
+        delta !== null && h('span', { copy: 'gameplay.delta', vars: { value: `${delta >= 0 ? '+' : ''}${formatValue(delta, change.unit)}` } }),
         h('code', { text: event.commit.slice(0, 10) }),
       ] }),
       h('details', { class: 'gameplay-change__sources', children: [
@@ -243,7 +187,7 @@ function proofBlock(label: string, mount: MountProof): HTMLElement {
   ] });
 }
 
-export function renderMissile(history: MissileHistory): HTMLElement {
+export function renderMissile(history: MissileHistory, timeline: HTMLElement): HTMLElement {
   return h('div', { class: 'dossier', children: [
     h('nav', { class: 'breadcrumb', attrs: { 'aria-label': '面包屑' }, children: [
       h('a', { copy: 'gameplay.backToMissiles', attrs: { href: '/?type=missile#timeline' } }),
@@ -278,7 +222,7 @@ export function renderMissile(history: MissileHistory): HTMLElement {
         ] })) }),
       ] }),
     ] }),
-    renderMissileTimeline(history),
+    renderMissileTimeline(history, timeline),
   ] });
 }
 

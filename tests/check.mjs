@@ -156,7 +156,7 @@ try {
   const rocketById = new Map(rocketChanges.map((row) => [row.id, row]));
   check('导弹飞行阻力、作战距离和发动机数值按对应字段标记强弱',
     rocketById.get('flight-drag').after.field === '/rocket/CxK' && rocketById.get('flight-drag').direction === 'buff' &&
-    rocketById.get('range').label === '作战距离' && rocketById.get('speed').label === '飞行速度上限' &&
+    rocketById.get('range').label === '作战距离' && rocketById.get('speed').label === '最大发射速度' &&
     rocketById.get('explosive').direction === 'buff' && rocketById.get('thrust').direction === 'buff' && rocketById.get('burn').direction === 'nerf');
   const harpoon = gameplay('missiles/us_agm_84d.json');
   check('AGM-84D 发射上限来自 F-16 挂载并以马赫显示', harpoon.launchLimits?.some(({ carrierId, channel, setting }) =>
@@ -193,11 +193,25 @@ try {
   await main.page.waitForSelector('.missile-title');
   check('首页可筛选并打开 PL-12 独立档案', (await main.page.locator('h1').textContent()) === 'PL-12');
   check('导弹详情展示挂载证据与前后数值', (await main.page.locator('.gameplay-proof').count()) > 1 &&
-    (await main.page.locator('.gameplay-change__values').count()) > 0);
+    (await main.page.locator('.timeline-parameter .history-values').count()) > 0);
+  check('导弹详情复用载具时间线的日期栏、参数卡片和工具栏', (await main.page.locator('#missile-history .timeline-layout').count()) === 1 &&
+    (await main.page.locator('.timeline-rail__link').count()) === (await main.page.locator('.timeline-day').count()) &&
+    (await main.page.locator('.timeline-toolbar').count()) === 1);
+  await main.page.locator('.timeline-search__input').fill('endSpeed');
+  const missileSpeedRows = await main.page.locator('.timeline-parameter:visible .history-field').allTextContents();
+  check('导弹原始 endSpeed 可搜索且显示为最大发射速度', missileSpeedRows.length > 0 &&
+    missileSpeedRows.every((label) => label === '最大发射速度'));
   await main.page.goto(`${BASE}missile/239mm_9m331/`, { waitUntil: 'networkidle' });
-  const missileChanges = await main.page.locator('.gameplay-change').allTextContents();
+  const missileChanges = await main.page.locator('.timeline-parameter').allTextContents();
   check('9M331 详情区分最大过载与制导指令过载', missileChanges.some((text) => /最大过载.*16 g.*30 g/.test(text)) &&
     missileChanges.some((text) => text.includes('视线指令制导指令过载上限')));
+  await main.page.locator('.timeline-search__input').fill('CxK');
+  await main.page.locator('[data-filter="channel"] [data-value="dev"]').click();
+  const devDrag = main.page.locator('.timeline-parameter:visible');
+  check('导弹时间线可组合搜索和通道筛选', (await devDrag.count()) === 1 &&
+    (await devDrag.getAttribute('data-channel')) === 'dev' && (await devDrag.locator('.history-field').textContent()) === '飞行阻力系数');
+  await main.page.locator('.timeline-rail__link:visible').click();
+  check('导弹日期栏跳转到对应组', main.page.url().includes('#timeline-'));
   const mobile = await newSession(browser, 390, 844);
   sessions.push(mobile.context);
   await mobile.page.goto(BASE, { waitUntil: 'networkidle' });
@@ -206,7 +220,7 @@ try {
   check('移动端时间线无横向溢出', mobileOverflow);
   await mobile.page.screenshot({ path: path.join(SHOTS, 'final-mobile.png') });
   await mobile.page.goto(`${BASE}missile/239mm_9m331/`, { waitUntil: 'networkidle' });
-  await mobile.page.locator('.gameplay-change__sources summary').first().click();
+  await mobile.page.locator('.timeline-parameter .gameplay-change__sources summary').first().click();
   check('移动端导弹参数与展开的证据无横向溢出', await mobile.page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth));
 
   /* ---------------------------------------------------------------- */
@@ -248,7 +262,7 @@ try {
   check('API 来源 URL 保留', (await page.locator('a[href*="wtvehiclesapi.duckdns.org/api/vehicles/cn_ztz_99a?version="]').count()) > 0);
   check('Datamine Commit 链接保留', (await page.locator('a[href*="github.com/gszabi99/War-Thunder-Datamine/commit/"]').count()) > 0);
   check('载具档案只有一条时间线，解包参数使用快照卡片样式', (await page.locator('.timeline-layout').count()) === 1 &&
-    (await page.locator('.timeline-day__group--config .history-change.timeline-parameter').count()) > 0 && (await page.locator('.gameplay-feed').count()) === 0);
+    (await page.locator('.timeline-day__group--config .history-change.timeline-parameter').count()) > 0);
   const reloadRow = page.locator('.timeline-parameter[data-version="2.53.0.39"][data-category="reload"]');
   check('99A 装填显示有效值和增强方向', (await reloadRow.count()) === 1 && /增强.*7\.102 s.*6\.667 s/.test(await reloadRow.textContent()));
   await reloadRow.locator('summary').click();
@@ -338,8 +352,16 @@ try {
   check('F-5E 的空重及机翼阻力调整显示不同强弱和足够小数位',
     (await flightRows.filter({ hasText: '空重' }).locator('.history-badge').textContent()) === '削弱' &&
     (await flightRows.filter({ hasText: '襟翼收起' }).locator('.history-value code').allTextContents()).join(' → ') === '0.0069 → 0.0067');
+  const mountedRows = page.locator('.timeline-parameter[data-category="missile"]');
+  check('载具参数调整卡片用明显的挂载导弹标题及详情链接', (await mountedRows.count()) > 0 &&
+    await mountedRows.first().evaluate((card) => {
+      const name = card.querySelector('.timeline-parameter__missile-name');
+      const field = card.querySelector('.history-field');
+      return name?.getAttribute('href')?.startsWith('/missile/') &&
+        Number.parseFloat(getComputedStyle(name).fontSize) > Number.parseFloat(getComputedStyle(field).fontSize);
+    }) && !(await flightRows.filter({ hasText: '空重' }).locator('.timeline-parameter__missile').count()));
   await page.goto(`${BASE}missile/us_agm_84d/`, { waitUntil: 'networkidle' });
-  check('导弹页列出最大发射速度及适用载机', (await page.getByText('最大发射速度（按挂载）', { exact: true }).count()) === 1 &&
+  check('导弹页列出挂载发射限速及适用载机', (await page.getByText('挂载发射限速', { exact: true }).first().isVisible()) &&
     (await page.locator('.gameplay-proof').allTextContents()).some((text) => text.includes('F-16A MLU') && text.includes('1.01 Mach')));
 
   /* ---------------------------------------------------------------- */

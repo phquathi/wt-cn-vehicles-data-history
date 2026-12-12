@@ -175,10 +175,11 @@ const extractSource = (entry, sha) => entry ? {
 function extractChanges(before, after, version, allowArmorParts) {
   const changes = compareMetrics(before.metrics, after, allowArmorParts).map((change) => ({
     ...change, before: extractSource(change.before, before.version.commitSha), after: extractSource(change.after, version.commitSha),
+    missileId: (change.after ?? change.before)?.missileId,
   }));
   const unique = new Map();
   for (const change of changes) {
-    const key = change.group === 'missile' ? JSON.stringify([change.scope, change.label, change.before?.value, change.after?.value]) : change.id;
+    const key = change.group === 'missile' ? JSON.stringify([change.missileId ?? change.scope, change.label, change.before?.value, change.after?.value]) : change.id;
     if (!unique.has(key)) unique.set(key, change);
   }
   const priority = { reload: 0, mobility: 1, missile: 2, armor: 3 };
@@ -240,7 +241,7 @@ function launchMetrics(vehicle, config, find, targetMissiles) {
     }
     for (const [id, scope] of targetMissiles.get(limit.target)) {
       output.push({ missileId: id, metric: {
-        id: `launch-speed:${vehicle.id}:${id}:${limit.target}`, label: '最大发射速度', scope,
+        id: `launch-speed:${vehicle.id}:${id}:${limit.target}`, label: '挂载发射限速', scope, missileId: id,
         unit: 'Mach', group: 'missile', value: limit.value, field: limit.field, file: config.path, direction: 1,
       } });
     }
@@ -295,7 +296,7 @@ for (const [position, sha] of snapshots.entries()) {
         for (const item of profile.metrics) {
           const metricKey = `missile:${id}|${config.path}|${profile.field}|${item.id}`;
           metrics.set(metricKey, { ...item, id: metricKey, file: config.path, scope: labelFor(id) || labelFor(path.posix.basename(config.path, '.blkx')) || id,
-            mount: evidence[0] });
+            missileId: id, mount: evidence[0] });
         }
       }
       if (old) {

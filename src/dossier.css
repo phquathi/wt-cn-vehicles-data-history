@@ -2,8 +2,6 @@
 /* Vehicle dossier                                                      */
 /* ------------------------------------------------------------------ */
 
-.gameplay-filters,
-.gameplay-change__values,
 .gameplay-mounts--links {
   display: flex;
   flex-wrap: wrap;
@@ -11,48 +9,14 @@
   gap: 8px 16px;
 }
 
-.gameplay-filters { margin-block: 12px; }
-.gameplay-filters select {
-  padding: 7px 12px;
-  border: 1px solid var(--line-strong);
-  border-radius: 0;
-  background: #0f1416;
-  color: var(--text);
-  font: inherit;
-}
-
 .gameplay-subtle { color: var(--text-dim); font-size: 0.85rem; }
-.gameplay-feed { display: grid; gap: 12px; margin-block: 12px; }
-.gameplay-event { border: 1px solid var(--line-strong); background: #151d20; }
-.gameplay-event .timeline-day__head { display: flex; flex-wrap: wrap; gap: 5px 12px; }
-.gameplay-changes, .gameplay-mounts { list-style: none; padding: 0; margin: 0; }
-.gameplay-change {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
-  align-items: baseline;
-  gap: 5px 14px;
-  padding: 12px;
-  border-top: 1px solid var(--line);
-}
-
-.gameplay-change__identity { display: grid; overflow-wrap: anywhere; }
-.gameplay-change__values { font-variant-numeric: tabular-nums; }
-.gameplay-change__values > span { color: var(--text-dim); }
-.gameplay-change__sources { grid-column: 1 / -1; min-width: 0; font-size: 0.85rem; }
+.gameplay-mounts { list-style: none; padding: 0; margin: 8px 0 0; }
+.gameplay-change__sources { min-width: 0; font-size: 0.85rem; }
 .gameplay-change__sources summary, .gameplay-carriers summary { color: var(--text-dim); cursor: pointer; }
-.gameplay-direction { font-size: 0.85rem; font-variant-numeric: tabular-nums; }
-.gameplay-direction--buff { color: #8bd4a2; }
-.gameplay-direction--nerf { color: #f38d89; }
 .gameplay-proof { display: flex; gap: 4px 10px; flex-wrap: wrap; margin-block: 4px; overflow-wrap: anywhere; }
 .gameplay-proof code { color: var(--text-dim); }
-.gameplay-mounts { margin-top: 8px; }
 .gameplay-mounts li { overflow-wrap: anywhere; }
 .missile-title { font-size: clamp(1.8rem, 4vw, 3rem); }
-
-@media (max-width: 590px) {
-  .gameplay-change { grid-template-columns: minmax(0, 1fr) auto; }
-  .gameplay-change__identity { grid-column: 1 / -1; }
-}
 
 .vrow[data-href] {
   cursor: pointer;
@@ -1266,6 +1230,33 @@
 
 .timeline-parameter .gameplay-change__sources {
   margin-top: 7px;
+}
+
+.timeline-parameter__missile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 9px;
+  padding-bottom: 6px;
+  margin-bottom: 7px;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.timeline-parameter__missile-label {
+  color: var(--text-dim);
+  font-size: 11px;
+}
+
+.timeline-parameter__missile-name {
+  color: var(--link-hover);
+  font-size: 16px;
+  font-weight: 750;
+}
+
+a.timeline-parameter__missile-name:hover,
+a.timeline-parameter__missile-name:focus-visible {
+  text-decoration: underline;
 }
 
 .timeline-rail {

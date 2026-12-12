@@ -235,7 +235,7 @@ function flightMetrics(value) {
 
 const rocketMetrics = [
   ['overload', '最大过载', 'g', ['loadFactorMax', 'maxLoadFactor'], 1],
-  ['speed', '飞行速度上限', 'm/s', ['endSpeed'], 1],
+  ['speed', '最大发射速度', 'm/s', ['endSpeed'], 1],
   ['mach', '马赫数上限', 'Mach', ['machMax', 'maxMach'], 1],
   ['range', '作战距离', 'm', ['rangeMax', 'distanceMax', 'maxDistance'], 1],
   ['flight-drag', '飞行阻力系数', '', ['CxK'], -1],
