@@ -552,6 +552,50 @@ function timelineKindLabel(kind: TimelineDateKind): string {
   return formatCopy('detail.timeline.dateUnknown');
 }
 
+function markTimelineMatches(root: HTMLElement, pattern: RegExp, marks: HTMLElement[]): void {
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const nodes: Text[] = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode as Text);
+
+  // Match across inline elements, then mark each text node without replacing its parent.
+  const ranges: Array<{ start: number; end: number }> = [];
+  for (const match of nodes.map((node) => node.data).join('').matchAll(pattern)) {
+    const start = match.index ?? 0;
+    const end = start + match[1].length;
+    const last = ranges[ranges.length - 1];
+    if (last && start <= last.end) last.end = Math.max(last.end, end);
+    else ranges.push({ start, end });
+  }
+  if (!ranges.length) return;
+
+  let offset = 0;
+  let rangeIndex = 0;
+  for (const node of nodes) {
+    const text = node.data;
+    if (!text.length) continue;
+    const nodeEnd = offset + text.length;
+    if (ranges[rangeIndex]?.start < nodeEnd) {
+      const fragment = document.createDocumentFragment();
+      let cursor = 0;
+      for (; rangeIndex < ranges.length; rangeIndex++) {
+        const { start, end } = ranges[rangeIndex];
+        if (start >= nodeEnd) break;
+        const from = Math.max(0, start - offset);
+        const to = Math.min(text.length, end - offset);
+        if (from > cursor) fragment.append(text.slice(cursor, from));
+        const mark = h('mark', { class: 'timeline-search-match', text: text.slice(from, to) });
+        marks.push(mark);
+        fragment.append(mark);
+        cursor = to;
+        if (end > nodeEnd) break;
+      }
+      if (cursor < text.length) fragment.append(text.slice(cursor));
+      node.replaceWith(fragment);
+    }
+    offset = nodeEnd;
+  }
+}
+
 function renderTimeline(
   officialChanges: DossierChange[],
   historicalChanges: HistoryChange[],
@@ -678,6 +722,7 @@ function renderTimeline(
   const resetButton = h('button', { class: 'timeline-filter-action', copy: 'detail.timeline.filterReset', attrs: { type: 'button' } });
   const empty = h('p', { class: 'timeline-filter-empty', copy: 'detail.timeline.filterNone', attrs: { hidden: 'hidden' } });
   const state = { type: 'all', channel: 'all', category: 'all' };
+  const searchMarks: HTMLElement[] = [];
   let firstHit: Entry | undefined;
 
   function groupButtons(group: keyof typeof state, title: string, options: Array<[string, string]>): HTMLElement {
@@ -712,8 +757,18 @@ function renderTimeline(
 
   const total = cards.reduce((sum, { day }) => sum + day.entries.length, 0);
   function apply() {
+    const parents = new Set<Node>();
+    for (const mark of searchMarks) {
+      if (mark.parentNode) parents.add(mark.parentNode);
+      mark.replaceWith(...mark.childNodes);
+    }
+    for (const parent of parents) parent.normalize();
+    searchMarks.length = 0;
+
     const terms = searchInput.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
-    const highlight = terms.length > 0 || Object.values(state).some((value) => value !== 'all');
+    const filtered = terms.length > 0 || Object.values(state).some((value) => value !== 'all');
+    const literals = terms.sort((a, b) => b.length - a.length).map((term) => term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    const pattern = literals.length ? new RegExp(`(?=(${literals.join('|')}))`, 'giu') : null;
     let shown = 0;
     firstHit = undefined;
     for (const { day, article, rail, railCount, dayCount, sections } of cards) {
@@ -724,10 +779,10 @@ function renderTimeline(
             (state.category === 'all' || entry.category === state.category)) &&
           terms.every((term) => entry.search.includes(term));
         entry.node.hidden = !match;
-        entry.node.classList.toggle('is-filter-hit', match && highlight);
         if (!match) continue;
         counts[entry.kind] += 1;
-        if (highlight && !firstHit) firstHit = entry;
+        if (filtered && !firstHit) firstHit = entry;
+        if (pattern) markTimelineMatches(entry.node, pattern, searchMarks);
       }
       const visible = counts.official + counts.field + counts.config;
       shown += visible;
@@ -738,6 +793,14 @@ function renderTimeline(
       for (const { kind, section, count } of sections) {
         section.hidden = counts[kind] === 0;
         count.textContent = String(counts[kind]);
+      }
+      if (visible && pattern) {
+        for (const target of article.querySelectorAll<HTMLElement>('.timeline-day__date-block')) {
+          markTimelineMatches(target, pattern, searchMarks);
+        }
+        for (const target of rail.querySelectorAll<HTMLElement>('.timeline-rail__date, .timeline-rail__versions')) {
+          markTimelineMatches(target, pattern, searchMarks);
+        }
       }
     }
     for (const group of [typeFilter, channelFilter, categoryFilter]) {

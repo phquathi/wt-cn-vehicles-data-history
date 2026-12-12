@@ -1509,19 +1509,9 @@ a.timeline-parameter__missile-name:focus-visible {
   cursor: default;
 }
 
-.is-filter-hit {
-  outline: 1px solid var(--red) !important;
-  outline-offset: 2px;
-  background: rgba(201, 58, 48, 0.08);
-}
-
-.config-change.is-filter-hit {
-  outline-offset: 0;
-}
-
-.shared-weapon-file.is-filter-hit {
-  outline-offset: -1px;
-  background: rgba(201, 58, 48, 0.1);
+.timeline-search-match {
+  background: var(--amber);
+  color: var(--bg-deep);
 }
 
 .timeline-filter-status {

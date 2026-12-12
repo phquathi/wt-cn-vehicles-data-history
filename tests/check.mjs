@@ -197,10 +197,13 @@ try {
   check('导弹详情复用载具时间线的日期栏、参数卡片和工具栏', (await main.page.locator('#missile-history .timeline-layout').count()) === 1 &&
     (await main.page.locator('.timeline-rail__link').count()) === (await main.page.locator('.timeline-day').count()) &&
     (await main.page.locator('.timeline-toolbar').count()) === 1);
-  await main.page.locator('.timeline-search__input').fill('endSpeed');
+  await main.page.locator('.timeline-search__input').fill('ENDSpeed');
   const missileSpeedRows = await main.page.locator('.timeline-parameter:visible .history-field').allTextContents();
   check('导弹原始 endSpeed 可搜索且显示为最大发射速度', missileSpeedRows.length > 0 &&
     missileSpeedRows.every((label) => label === '最大发射速度'));
+  const missileFieldMarks = await main.page.locator('.timeline-parameter:visible code mark.timeline-search-match').allTextContents();
+  check('导弹时间线的搜索高亮保留原字段大小写', missileFieldMarks.length > 0 &&
+    missileFieldMarks.every((match) => match === 'endSpeed'));
   await main.page.goto(`${BASE}missile/239mm_9m331/`, { waitUntil: 'networkidle' });
   const missileChanges = await main.page.locator('.timeline-parameter').allTextContents();
   check('9M331 详情区分最大过载与制导指令过载', missileChanges.some((text) => /最大过载.*16 g.*30 g/.test(text)) &&
@@ -299,12 +302,25 @@ try {
   check('类型、装甲类别和开发线可组合筛选', filtered.length > 0 && filtered.every(([category, channel]) => category === 'armor' && channel === 'dev') &&
     (await page.locator('.timeline-day__group--official:visible, .timeline-day__group--field:visible').count()) === 0 &&
     (await page.locator('.timeline-rail__link:visible').count()) === 1);
+  const searchMarks = page.locator('mark.timeline-search-match');
+  check('仅使用类型、类别和通道筛选时不添加高亮',
+    (await searchMarks.count()) === 0 && (await page.locator('.is-filter-hit').count()) === 0);
   await page.getByRole('button', { name: '重置筛选' }).click();
   await timelineSearch.fill('烟雾弹');
-  check('搜索命中项有高亮与首个匹配提示', (await page.locator('.is-filter-hit').count()) > 0 && (await page.locator('.timeline-filter-first').first().textContent()).includes('首个匹配'));
-  await timelineSearch.fill('zzzz-no-such-change');
-  check('搜索无匹配时显示空状态', (await page.locator('.timeline-filter-empty:visible').count()) === 1);
+  const matchedText = await searchMarks.allTextContents();
+  check('搜索仅高亮命中字符并保留首个匹配提示', matchedText.length > 0 &&
+    matchedText.every((match) => match === '烟雾弹') && (await page.locator('.is-filter-hit').count()) === 0 &&
+    (await page.locator('.timeline-filter-first').textContent()).includes('首个匹配'));
+  await timelineSearch.fill('2025-12-25');
+  const date = page.locator('#timeline-20251225 .timeline-day__date');
+  check('日期搜索同步高亮日期栏和时间线正文',
+    (await date.locator('mark').textContent()) === '2025-12-25' &&
+    (await page.locator('.timeline-rail__date mark').textContent()) === '2025-12-25');
+  await timelineSearch.fill('[+.*');
+  check('搜索按字面匹配符号，无匹配时显示空状态', (await page.locator('.timeline-filter-empty:visible').count()) === 1);
+  await timelineSearch.fill('2025-12-25');
   await page.locator('.timeline-search__clear').click();
+  check('清空搜索移除高亮并恢复原文', (await searchMarks.count()) === 0 && (await date.textContent()) === '2025-12-25');
   const dossier = JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'vehicles', '2.17-ztz99a.json'), 'utf8'));
   const apiSnapshots = dossier.history.snapshots.filter((item) => item.source === 'wt-vehicles-api');
   const datamineSnapshots = dossier.history.snapshots.filter((item) => item.source === 'war-thunder-datamine');
