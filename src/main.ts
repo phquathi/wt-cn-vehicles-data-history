@@ -4,6 +4,7 @@ import { formatCopy, type CopyVars } from './copy';
 import { h, externalLink, setCopyContent, type Child } from './dom';
 import { markdownToText } from './markdown';
 import { missileHref, mountChannel, type MissileIndex, type MissileListing, type Mount } from './gameplay';
+import { DEFAULT_HIDDEN_VEHICLE_COUNT, isDefaultHiddenVehicle } from './vehicle-origin';
 import type {
   AcquisitionFilter,
   Category,
@@ -30,6 +31,7 @@ const RANK_CHOICES = [9, 8, 7, 6, 5, 4, 3, 1] as const;
 const AVAILABLE_YEARS = data.stats.years.map((year) => year.year);
 const DEFAULT_STATE: FilterState = {
   type: 'all',
+  includeHidden: false,
   scope: 'high',
   rankMin: 7,
   category: 'all',
@@ -93,6 +95,7 @@ function readState(): FilterState {
   const params = new URLSearchParams(window.location.search);
   const requestedType = params.get('type');
   const type = requestedType === 'vehicle' || requestedType === 'missile' ? requestedType : 'all';
+  const includeHidden = params.get('restore') === '1';
   const scope: Scope = params.get('scope') === 'all' ? 'all' : 'high';
 
   const rankRaw = Number(params.get('rank'));
@@ -120,12 +123,13 @@ function readState(): FilterState {
   const q = (params.get('q') ?? '').trim().slice(0, 80);
   const sort: SortOrder = params.get('sort') === 'desc' ? 'desc' : 'asc';
 
-  return { type, scope, rankMin, category, acquisition, year, status, q, sort };
+  return { type, includeHidden, scope, rankMin, category, acquisition, year, status, q, sort };
 }
 
 function stateToQuery(state: FilterState): string {
   const params = new URLSearchParams();
   if (state.type !== 'all') params.set('type', state.type);
+  if (state.includeHidden) params.set('restore', '1');
   if (state.scope !== DEFAULT_STATE.scope) params.set('scope', state.scope);
   if (state.scope === 'high' && state.rankMin !== DEFAULT_STATE.rankMin) {
     params.set('rank', String(state.rankMin));
@@ -149,6 +153,7 @@ function writeState(state: FilterState, mode: 'push' | 'replace'): void {
 function isDefaultState(state: FilterState): boolean {
   return (
     state.type === 'all' &&
+    !state.includeHidden &&
     state.scope === DEFAULT_STATE.scope &&
     state.rankMin === DEFAULT_STATE.rankMin &&
     state.category === 'all' &&
@@ -163,6 +168,7 @@ function isDefaultState(state: FilterState): boolean {
 function activeFilterCount(state: FilterState): number {
   let count = 0;
   if (state.type !== 'all') count += 1;
+  if (state.includeHidden) count += 1;
   if (state.scope !== DEFAULT_STATE.scope) count += 1;
   if (state.scope === 'high' && state.rankMin !== DEFAULT_STATE.rankMin) count += 1;
   if (state.category !== 'all') count += 1;
@@ -189,6 +195,7 @@ function filterVehicles(state: FilterState): VehicleRelease[] {
   if (state.type === 'missile') return [];
   const query = normalize(state.q);
   const filtered = vehicles.filter((vehicle) => {
+    if (!state.includeHidden && isDefaultHiddenVehicle(vehicle.id)) return false;
     if (state.scope === 'high' && vehicle.rank !== null && vehicle.rank < state.rankMin) return false;
     if (state.category !== 'all' && vehicle.category !== state.category) return false;
     if (state.acquisition !== 'all' && vehicle.acquisitionKey !== state.acquisition) return false;
@@ -225,6 +232,7 @@ function filterMissiles(missiles: MissileListing[], state: FilterState): Timelin
   for (const listing of missiles) {
     const mount = state.status === 'served' ? listing.firstLive : listing.firstSeen;
     if (!mount || state.status === 'dev' && mount.channel !== 'dev') continue;
+    if (!state.includeHidden && isDefaultHiddenVehicle(mount.vehicleId)) continue;
     const carrier = vehicles.find(({ id }) => id === mount.vehicleId);
     if (state.category !== 'all' && carrier?.category !== state.category) continue;
     if (state.year !== 'all' && !mount.date.startsWith(state.year)) continue;
@@ -343,6 +351,7 @@ interface ShellRefs {
   statusSelect: HTMLSelectElement;
   sortSelect: HTMLSelectElement;
   searchInput: HTMLInputElement;
+  includeHiddenInput: HTMLInputElement;
   clearButton: HTMLButtonElement;
   filtersForm: HTMLFormElement;
   filtersBody: HTMLElement;
@@ -558,6 +567,26 @@ function buildShell(app: HTMLElement): ShellRefs {
     ],
   });
 
+  const includeHiddenInput = h('input', {
+    class: 'control__checkbox',
+    attrs: { id: 'f-include-hidden', name: 'restore', type: 'checkbox' },
+  });
+  const includeHiddenField = h('div', {
+    class: 'field field--restore',
+    children: [
+      h('label', {
+        class: 'checkbox-control',
+        attrs: { for: 'f-include-hidden' },
+        children: [includeHiddenInput, h('span', { copy: 'filters.includeHidden' })],
+      }),
+      h('p', {
+        class: 'filters__note',
+        copy: 'filters.includeHiddenNote',
+        vars: { count: DEFAULT_HIDDEN_VEHICLE_COUNT },
+      }),
+    ],
+  });
+
   const clearButton = h('button', {
     class: 'btn btn--ghost',
     copy: 'filters.clear',
@@ -583,6 +612,7 @@ function buildShell(app: HTMLElement): ShellRefs {
       status.field,
       sort.field,
       searchField,
+      includeHiddenField,
       actions,
     ],
   });
@@ -706,6 +736,7 @@ function buildShell(app: HTMLElement): ShellRefs {
     statusSelect: status.select,
     sortSelect: sort.select,
     searchInput,
+    includeHiddenInput,
     clearButton,
     filtersForm,
     filtersBody,
@@ -1149,6 +1180,7 @@ function boot(): void {
 
   const collectState = (): FilterState => ({
     type: refs.typeSelect.value as FilterState['type'],
+    includeHidden: refs.includeHiddenInput.checked,
     scope: refs.scopeSelect.value === 'all' ? 'all' : 'high',
     rankMin: Number(refs.rankSelect.value) || DEFAULT_STATE.rankMin,
     category: refs.categorySelect.value as CategoryFilter,
@@ -1161,6 +1193,7 @@ function boot(): void {
 
   const syncUi = (): void => {
     refs.typeSelect.value = state.type;
+    refs.includeHiddenInput.checked = state.includeHidden;
     refs.filtersForm.classList.toggle('filters--missile', state.type === 'missile');
     refs.scopeSelect.value = state.scope;
     refs.rankSelect.value = String(state.rankMin);
@@ -1268,6 +1301,7 @@ function boot(): void {
   ]) {
     select.addEventListener('change', () => commit('push'));
   }
+  refs.includeHiddenInput.addEventListener('change', () => commit('push'));
 
   refs.filtersForm.addEventListener('submit', (event) => {
     event.preventDefault();

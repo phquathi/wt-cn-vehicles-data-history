@@ -488,6 +488,41 @@ button:disabled {
   grid-column: span 8;
 }
 
+.field--restore {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.field--restore .filters__note {
+  flex: 1 1 320px;
+}
+
+.field--restore .checkbox-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.control__checkbox {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--red);
+  cursor: pointer;
+}
+
 .filters--missile :is(.field--scope, .field--rank, .field--acq) {
   display: none;
 }

@@ -19,6 +19,8 @@ const SHOTS = path.join(ROOT, 'tests', 'screenshots');
 const BASE = process.env.BASE_URL || 'http://127.0.0.1:4173/';
 const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'generated', 'timeline.json'), 'utf8'));
 const TOTAL = DATA.vehicles.length;
+const ORIGIN = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'vehicle-origin.json'), 'utf8'));
+const DEFAULT_HIDDEN = new Set([...ORIGIN.groups.taiwan, ...ORIGIN.groups.foreign].filter((id) => !ORIGIN.alwaysVisible.includes(id)));
 const gameplay = (file) => JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'gameplay', file), 'utf8'));
 
 let passed = 0;
@@ -182,7 +184,22 @@ try {
   await main.page.goto(allQuery.href, { waitUntil: 'networkidle' });
   await main.page.waitForSelector('.vrow');
   const allVisible = await main.page.locator('.vrow').count();
-  check('范围切到全部后 84 条', allVisible === TOTAL, String(allVisible));
+  check('范围切到全部后默认隐藏 25 台非自研载具', allVisible === TOTAL - DEFAULT_HIDDEN.size, String(allVisible));
+  check('默认保留道尔 M1 并隐藏台系/外购载具',
+    (await main.page.locator('#f-include-hidden').isChecked()) === false &&
+    (await main.page.locator('.vrow__name-link', { hasText: 'Tor-M1' }).count()) === 1 &&
+    (await main.page.locator('.vrow__name-link', { hasText: 'F-16A MLU' }).count()) === 0);
+  await main.page.locator('#f-include-hidden').check();
+  await main.page.waitForTimeout(150);
+  check('勾选恢复非自研载具并写入 URL',
+    (await main.page.locator('.vrow').count()) === TOTAL &&
+    (await main.page.locator('.vrow__name-link', { hasText: 'F-16A MLU' }).count()) === 1 &&
+    new URL(main.page.url()).searchParams.get('restore') === '1');
+  await main.page.locator('#f-include-hidden').uncheck();
+  await main.page.waitForTimeout(150);
+  check('取消勾选重新隐藏非自研载具并移除 URL 参数',
+    (await main.page.locator('.vrow').count()) === TOTAL - DEFAULT_HIDDEN.size &&
+    !new URL(main.page.url()).searchParams.has('restore'));
   await main.page.fill('#f-q', 'ZTZ99A');
   await main.page.waitForTimeout(350);
   check('搜索筛选生效', (await main.page.locator('.vrow').count()) > 0 && (await main.page.locator('.vrow .vrow__name-link').allTextContents()).every((text) => /ZTZ99A|99A/.test(text)));

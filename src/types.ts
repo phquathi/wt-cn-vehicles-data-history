@@ -464,6 +464,7 @@ export type StatusFilter = 'all' | 'served' | 'active' | 'dev';
 
 export interface FilterState {
   type: 'all' | 'vehicle' | 'missile';
+  includeHidden: boolean;
   scope: Scope;
   rankMin: number;
   category: CategoryFilter;
