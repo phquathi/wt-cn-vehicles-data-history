@@ -415,13 +415,6 @@ function renderSection(section: DossierSection, changes: Map<string, DossierChan
   });
 }
 
-function metaItem(labelKey: string, value: Child): HTMLElement {
-  return h('div', {
-    class: 'dossier-meta__item',
-    children: [h('dt', { copy: labelKey }), h('dd', { children: [value] })],
-  });
-}
-
 function versionParts(version: string): number[] {
   return version.split('.').map((part) => Number.parseInt(part, 10) || 0);
 }
@@ -1191,24 +1184,19 @@ function renderDossier(
               h('span', { class: 'dossier-badge', children: [h('span', { copy: 'detail.meta.category' }), h('strong', { copy: `category.${vehicle.category}` })] }),
             ],
           }),
-          h('dl', {
-            class: 'dossier-meta',
+          h('section', {
+            class: 'dossier-legacy',
+            attrs: { 'aria-labelledby': 'legacy-issues-title' },
             children: [
-              metaItem('detail.meta.role', vehicle.role),
-              metaItem(
-                'detail.meta.acquisition',
-                vehicle.acquisitionQualifier
-                  ? h('span', {
-                      children: [
-                        h('span', { copy: `filters.acquisition.${vehicle.acquisitionKey}` }),
-                        `（${vehicle.acquisitionQualifier}）`,
-                      ],
-                    })
-                  : h('span', { copy: `filters.acquisition.${vehicle.acquisitionKey}` }),
-              ),
-              identity?.research ? metaItem('detail.meta.research', identity.research) : null,
-              identity?.purchase ? metaItem('detail.meta.purchase', identity.purchase) : null,
-              metaItem('detail.meta.status', h('span', { class: `status status--${vehicle.statusKey}`, copy: `status.${vehicle.statusKey}` })),
+              h('h2', {
+                class: 'dossier-legacy__title',
+                copy: 'detail.meta.legacyIssues',
+                attrs: { id: 'legacy-issues-title' },
+              }),
+              h('div', {
+                class: 'dossier-legacy__body',
+                copy: `vehicle.issues.${vehicle.id}`,
+              }),
             ],
           }),
           h('div', {

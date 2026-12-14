@@ -109,6 +109,8 @@ try {
   const mainCssName = fs.readdirSync(path.join(DIST, 'assets')).find((name) => /^index-.*\.css$/.test(name));
   const mainJs = fs.readFileSync(path.join(DIST, 'assets', mainJsName), 'utf8');
   const headers = fs.readFileSync(path.join(DIST, '_headers'), 'utf8');
+  const copy = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'site-copy.json'), 'utf8'));
+  check('84 台载具都有可审核的遗留问题文案', DATA.vehicles.every((vehicle) => typeof copy[`vehicle.issues.${vehicle.id}`] === 'string') && copy['detail.meta.legacyIssues'] === '截至目前版本该载具遗留问题及下毒点');
   check('dist 主页面存在', indexHtml.includes('lang="zh-CN"') && indexHtml.includes('战争雷霆'));
   check('主 JS/CSS 带 hash', Boolean(mainJsName && mainCssName));
   check('生产包不含编辑器/保存接口', !mainJs.includes('__copy/save') && !mainJs.includes('文案审核'));
@@ -266,6 +268,12 @@ try {
   check('武器标题中文化', weapons.some((text) => text.includes('125 毫米')) && weapons.some((text) => text.includes('机枪')));
   check('档案图使用本地路径', (await page.locator('.dossier__image').getAttribute('src'))?.startsWith('/assets/vehicles/'));
   check('官方 Wiki 链接存在', (await page.locator('.dossier-head__actions a[href*="wiki.warthunder.com/unit/cn_ztz_99a"]').count()) === 1);
+  const legacyIssues = await page.locator('.dossier-legacy__body').textContent();
+  check('99A 遗留问题文本框显示完整玩家反馈',
+    (await page.locator('.dossier-legacy__title').textContent())?.includes('遗留问题及下毒点') &&
+    legacyIssues.includes('激光对抗') && legacyIssues.includes('削弱了 100 mm') &&
+    legacyIssues.includes('抗崩落内衬') && legacyIssues.includes('VT4') &&
+    legacyIssues.includes('第三人称摄像头') && legacyIssues.includes('40 mm'));
 
   /* ---------------------------------------------------------------- */
   console.log('\n== 4. Original changes and translations ==');

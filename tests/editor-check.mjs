@@ -129,6 +129,10 @@ try {
   check('恢复后页面显示原文', restoredText === COPY[KEY], restoredText ?? '');
 
   await page.goto(`${BASE}vehicle/2.17-ztz99a/`, { waitUntil: 'networkidle' });
+  await page.locator('.dossier-legacy__body').dblclick();
+  await page.waitForSelector('dialog.copy-dialog[open]');
+  check('载具遗留问题文本框可双击编辑', (await page.locator('.copy-edit__key').textContent()) === 'vehicle.issues.2.17-ztz99a');
+  await page.keyboard.press('Escape');
   await page.waitForSelector('#params-collapse > summary');
   await page.locator('#params-collapse > summary').click();
   await page.waitForSelector('.dossier-section');
