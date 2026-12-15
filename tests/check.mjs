@@ -407,8 +407,8 @@ try {
 
   /* ---------------------------------------------------------------- */
   console.log('\n== 6. Static data consistency ==');
-  check('官方图片 82 + 1', Object.keys(DATA.media).length === 82 && Boolean(DATA.heroMedia));
-  check('图片文件进入 dist', fs.readdirSync(path.join(DIST, 'assets', 'vehicles')).length === 82 && fs.readdirSync(path.join(DIST, 'assets', 'hero')).length === 1);
+  check('官方图片 83 + 1', Object.keys(DATA.media).length === 83 && Boolean(DATA.heroMedia));
+  check('图片文件进入 dist', fs.readdirSync(path.join(DIST, 'assets', 'vehicles')).length === 83 && fs.readdirSync(path.join(DIST, 'assets', 'hero')).length === 1);
   check('统计交叉校验', DATA.stats.totalVehicles === TOTAL && DATA.stats.years.reduce((sum, year) => sum + year.total, 0) === TOTAL);
   check('所有历史变更都有来源与版本', Object.values(JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'vehicles', 'index.json'), 'utf8'))).length === TOTAL);
 } catch (error) {
