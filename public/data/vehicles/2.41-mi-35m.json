@@ -997,78 +997,6 @@
   ],
   "changes": [
     {
-      "id": "c-2-17-1",
-      "version": "2.17",
-      "updateName": "Danger Zone",
-      "date": "2022-06-15",
-      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1380",
-      "text": "Mi-35M — B-13L missile and S-13OF missile blocks have been added to the suspended weaponry presets.",
-      "textZh": "Mi-35M — 挂载武器预设中新增了 B-13L 导弹与 S-13OF 导弹挂架。",
-      "tags": [
-        "armaments"
-      ]
-    },
-    {
-      "id": "c-2-23-3",
-      "version": "2.23",
-      "updateName": "Apex Predators",
-      "date": "2022-12-20",
-      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1444",
-      "text": "Il-28 (all modifications), Tu-14T, Mi-4AV, Mi-24 (all modifications), Mi-35M, Yak-1 (all modifications), Yak-7B, Yak-3, Yak-9 (all modifications) — A system of inert gas inflation of fuel tanks has been added.",
-      "textZh": "Il-28 (all modifications), Tu-14T, Mi-4AV, Mi-24 (all modifications), Mi-35M, Yak-1 (all modifications), Yak-7B, Yak-3, Yak-9 (all modifications) — 新增油箱惰性气体充填系统。",
-      "tags": [
-        "survivability"
-      ]
-    },
-    {
-      "id": "c-2-27-5",
-      "version": "2.27",
-      "updateName": "La Royale",
-      "date": "2023-06-14",
-      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1503",
-      "text": "Mi-35M — free setup of 9М114 х2 missiles has been added.",
-      "textZh": "Mi-35M — 新增 9М114 х2 导弹的自由挂载配置。",
-      "tags": [
-        "armaments"
-      ]
-    },
-    {
-      "id": "c-2-29-1",
-      "version": "2.29",
-      "updateName": "Sons of Attila",
-      "date": "2023-09-19",
-      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1536",
-      "text": "Ka-50, Ka-52, Mi-28N, Mi-28NM, Mi-35M — the cockpits of modern helicopters will now also be equipped with fully functional HUDs similar to what some aircraft already have. The first helicopters to receive the new HUDS are these series of helicopters.",
-      "textZh": "Ka-50, Ka-52, Mi-28N, Mi-28NM, Mi-35M — 现代直升机的座舱现在也将装备功能完整的平视显示器（HUD），与部分飞机已有的类似。首批获得新 HUD 的正是这一系列直升机。",
-      "tags": [
-        "other"
-      ]
-    },
-    {
-      "id": "c-2-29-2",
-      "version": "2.29",
-      "updateName": "Sons of Attila",
-      "date": "2023-09-19",
-      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1536",
-      "text": "Mi-24V, Mi-24P, Mi-24D, Mi-35M, Mi-28A, Mi-28N, Mi-28NM, Ka-29, Ka-50, Ka-52 — the altitude characteristics of the TV3-117 and VK-2500 engines were adjusted, available power has been increased at altitude of 2000-2600m.",
-      "textZh": "Mi-24V, Mi-24P, Mi-24D, Mi-35M, Mi-28A, Mi-28N, Mi-28NM, Ka-29, Ka-50, Ka-52 — TV3-117 和 VK-2500 发动机的高度特性已作调整，在 2000-2600m 高度的可用功率有所提高。",
-      "tags": [
-        "mobility"
-      ]
-    },
-    {
-      "id": "c-2-37-9",
-      "version": "2.37",
-      "updateName": "Seek & Destroy",
-      "date": "2024-06-19",
-      "sourceUrl": "https://warthunder.com/en/game/changelog/current/1626",
-      "text": "G-LYNX, Lynx AH.Mk.1, Mi-24 (all variants), Mi-35M, UH-1 (all variants) — a bug where these helicopters did not lose control when the tail rotor was destroyed has been fixed.",
-      "textZh": "G-LYNX, Lynx AH.Mk.1, Mi-24 (all variants), Mi-35M, UH-1 (all variants) — 修复了这些直升机在尾桨被摧毁后不会失控的问题。",
-      "tags": [
-        "other"
-      ]
-    },
-    {
       "id": "c-2-41-4",
       "version": "2.41",
       "updateName": "Firebirds",
@@ -1119,9 +1047,6 @@
     }
   ],
   "otherChangeIds": [
-    "c-2-23-3",
-    "c-2-29-1",
-    "c-2-37-9",
     "c-2-57-14",
     "c-2-57-20",
     "c-2-61-15"

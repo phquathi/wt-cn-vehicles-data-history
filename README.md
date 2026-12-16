@@ -81,7 +81,7 @@ Vite + TypeScript + 原生 DOM + 原生 CSS。运行时零第三方依赖；`mar
 ├─ DESIGN_REFERENCE.md                # 官网视觉实测记录
 └─ tests/
    ├─ package.json                    # 仅测试用的 playwright-core
-   ├─ check.mjs                       # 生产构建验收（100 项）
+   ├─ check.mjs                       # 生产构建验收（102 项）
    └─ editor-check.mjs                # 开发期编辑器验收（19 项）
 ```
 
@@ -425,7 +425,7 @@ curl -I https://<your-domain>/vehicle/2.17-ztz99a/
 
 ## 6. 浏览器验收测试
 
-`tests/check.mjs` 使用 Playwright（`playwright-core`），覆盖 **100 项生产构建检查**；`tests/editor-check.mjs` 覆盖 **19 项开发期文案编辑器检查**。需要本机安装 Edge 或 Chrome；默认使用 `msedge`，可用 `BROWSER_CHANNEL=chrome` 切换。
+`tests/check.mjs` 使用 Playwright（`playwright-core`），覆盖 **102 项生产构建检查**；`tests/editor-check.mjs` 覆盖 **19 项开发期文案编辑器检查**。需要本机安装 Edge 或 Chrome；默认使用 `msedge`，可用 `BROWSER_CHANNEL=chrome` 切换。
 
 ```bash
 npm run build
@@ -443,7 +443,7 @@ node editor-check.mjs   # 启动 5174 端口的 dev server，编辑并恢复文�
 最近一次运行（2026-12-11，Windows / Edge headless）：
 
 ```text
-生产构建：100 项通过，0 项失败
+生产构建：102 项通过，0 项失败
 文案编辑器：19 项通过，0 项失败
 ```
 
@@ -485,6 +485,8 @@ node editor-check.mjs   # 启动 5174 端口的 dev server，编辑并恢复文�
 | 载具 BR | 未收录；需另行来源与模式/查询时间，非本次范围 |
 
 > 官方素材版权归 Gaijin Entertainment；本项目按项目所有者授权将公开素材下载到本地使用，未直接外链官网 CDN。若素材权利方提出要求，应移除对应文件并重新构建。
+
+- **官方日志匹配护栏**：官方更新按型号匹配时会撞上外国同名载具（例如瑞典 Saab J-35 / J-20）。档案层会过滤掉早于该载具出现日期的官方更新；`tests/check.mjs` 同时校验 `public/data/vehicles` 中不存在此类条目。
 
 ## 8. 已知限制
 

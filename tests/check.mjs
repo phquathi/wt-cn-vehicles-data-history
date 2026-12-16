@@ -406,9 +406,19 @@ try {
     (await page.locator('.gameplay-proof').allTextContents()).some((text) => text.includes('F-16A MLU') && text.includes('1.01 Mach')));
 
   /* ---------------------------------------------------------------- */
+  await page.goto(`${BASE}vehicle/2.63-j-35/`, { waitUntil: 'networkidle' });
+  check('J-35 不套用瑞典 J35 的官方更新', (await page.locator('.timeline-day .change').count()) === 0 &&
+    !(await page.locator('body').textContent()).includes('pilot ejection system'));
+
   console.log('\n== 6. Static data consistency ==');
   check('官方图片 84 + 1', Object.keys(DATA.media).length === 84 && Boolean(DATA.heroMedia));
   check('图片文件进入 dist', fs.readdirSync(path.join(DIST, 'assets', 'vehicles')).length === 84 && fs.readdirSync(path.join(DIST, 'assets', 'hero')).length === 1);
+  const earlyOfficial = [];
+  for (const file of fs.readdirSync(path.join(ROOT, 'public', 'data', 'vehicles')).filter((name) => name.endsWith('.json') && name !== 'index.json')) {
+    const vehicle = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'data', 'vehicles', file), 'utf8'));
+    for (const change of vehicle.changes ?? []) if (change.date < vehicle.date) earlyOfficial.push(`${vehicle.id}:${change.id}`);
+  }
+  check('所有官方更新都不早于载具出现日期', earlyOfficial.length === 0, earlyOfficial.join(', '));
   check('统计交叉校验', DATA.stats.totalVehicles === TOTAL && DATA.stats.years.reduce((sum, year) => sum + year.total, 0) === TOTAL);
   check('所有历史变更都有来源与版本', Object.values(JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'vehicles', 'index.json'), 'utf8'))).length === TOTAL);
 } catch (error) {

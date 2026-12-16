@@ -1129,7 +1129,8 @@ function renderDossier(
   dossier: VehicleDossier,
   gameplay: VehicleGameplay | null,
 ): HTMLElement {
-  const changes = changeMap(dossier);
+  const officialChanges = dossier.changes.filter((change) => change.date >= vehicle.date);
+  const changes = changeMap({ ...dossier, changes: officialChanges });
   const identity = dossier.identity;
   const image = dossier.image;
   const rankValue = identity?.rank || (vehicle.rank === null ? formatCopy('vehicle.rankUnknown') : ROMAN[vehicle.rank] ?? String(vehicle.rank));
@@ -1281,7 +1282,7 @@ function renderDossier(
     ],
   });
 
-  const historySection = renderHistory(dossier.history, dossier.changes, gameplay);
+  const historySection = renderHistory(dossier.history, officialChanges, gameplay);
 
   return h('div', {
     class: 'dossier',
